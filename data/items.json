@@ -6,7 +6,7 @@
   "threads": "https://www.threads.com/@naong_nabi",
   "youtube": "https://www.youtube.com/@naong_nabi_cat"
  },
- "updatedAt": "2026-11-28T22:50:00+09:00",
+ "updatedAt": "2026-11-29T07:00:00+09:00",
  "items": [
   {
    "id": "deal-coupang-vaseline-daily-moisture-hand-cream-500ml-2",
@@ -2847,204 +2847,6 @@
    "verifiedAt": "2026-11-18"
   },
   {
-   "id": "exp-clev-epp-cream",
-   "cat": "exp",
-   "hot": null,
-   "platform": "리뷰노트",
-   "pkey": "rnote",
-   "tag": "뷰티",
-   "title": "[끌레브] epp 재생크림 1개",
-   "highlight": "재생크림 1개 무료",
-   "highlightSub": "재택 택배형 · 50명 모집",
-   "deadline": "2026-11-28",
-   "deadlineText": null,
-   "meta": [
-    "리뷰노트 택배형",
-    "블로그 리뷰",
-    "신청 24명"
-   ],
-   "note": "11/18 확인 · 아직 신청자가 적어 당첨 확률이 높은 편이에요. 배송형이라 집에서 받아 쓰면 됩니다.",
-   "url": "https://www.reviewnote.co.kr/campaigns/1546142",
-   "cta": "체험단 신청하기",
-   "verifiedAt": "2026-11-18"
-  },
-  {
-   "id": "exp-clin-life-50k",
-   "cat": "exp",
-   "hot": null,
-   "platform": "리뷰노트",
-   "pkey": "rnote",
-   "tag": "생활",
-   "title": "[클린생활] 5만원 상품을 5,900원에",
-   "highlight": "5만원 상품 5,900원",
-   "highlightSub": "재택 · 릴스 리뷰",
-   "deadline": "2026-11-28",
-   "deadlineText": null,
-   "meta": [
-    "리뷰노트 배송형",
-    "릴스(숏폼) 리뷰",
-    "10명 모집"
-   ],
-   "note": "11/18 확인 · 5만원어치 생활용품을 5,900원만 내고 받는 캠페인이에요. 릴스 한 편 올릴 수 있으면 됩니다.",
-   "url": "https://www.reviewnote.co.kr/campaigns/1546973",
-   "cta": "체험단 신청하기",
-   "verifiedAt": "2026-11-18"
-  },
-  {
-   "id": "exp-oldog-pet-supplement",
-   "cat": "exp",
-   "hot": null,
-   "platform": "리뷰노트",
-   "pkey": "rnote",
-   "tag": "반려동물",
-   "title": "[올독] 강아지 종합영양제 1통 (23,800원)",
-   "highlight": "영양제 1통 무료",
-   "highlightSub": "재택 택배형 · 5명 모집",
-   "deadline": "2026-11-28",
-   "deadlineText": null,
-   "meta": [
-    "리뷰노트 택배형",
-    "블로그 리뷰",
-    "신청 9명"
-   ],
-   "note": "11/18 확인 · 강아지 키우는 집이면 신청자 9명뿐이라 노려볼 만해요. 후기는 블로그에 한 번만 올리면 됩니다.",
-   "url": "https://www.reviewnote.co.kr/campaigns/1546634",
-   "cta": "체험단 신청하기",
-   "verifiedAt": "2026-11-18"
-  },
-  {
-   "id": "exp-dagongbang-pet-tag",
-   "cat": "exp",
-   "hot": null,
-   "platform": "리뷰노트",
-   "pkey": "rnote",
-   "tag": "반려동물",
-   "title": "[다공방] 강아지 오벌리 인식표 네임택",
-   "highlight": "네임택 1개 무료",
-   "highlightSub": "재택 · 인스타그램 리뷰",
-   "deadline": "2026-11-28",
-   "deadlineText": null,
-   "meta": [
-    "리뷰노트 택배형",
-    "인스타그램 리뷰",
-    "소형·대형 따로 모집"
-   ],
-   "note": "11/18 확인 · 강아지 이름 새긴 인식표를 무료로 받는 캠페인이에요. 사진 한 장 올리는 인스타 리뷰라 부담이 적습니다.",
-   "url": "https://www.reviewnote.co.kr/campaigns/1545217",
-   "cta": "체험단 신청하기",
-   "verifiedAt": "2026-11-18"
-  },
-  {
-   "id": "exp-singok-meat-set",
-   "cat": "exp",
-   "hot": null,
-   "platform": "리뷰노트",
-   "pkey": "rnote",
-   "tag": "식품",
-   "title": "[신곡 맛있는정육점] 돼지모둠 3만원 세트 + 사골곰탕·양지국거리",
-   "highlight": "3만원 세트 + 사골곰탕",
-   "highlightSub": "경기 고양 · 릴스 리뷰",
-   "deadline": "2026-11-28",
-   "deadlineText": null,
-   "meta": [
-    "리뷰노트 방문형",
-    "릴스(숏폼) 리뷰",
-    "1명 모집"
-   ],
-   "note": "11/18 확인 · 고기 세트에 사골곰탕까지 주는 캠페인이에요. 경기 고양 사시는 분이면 이동 부담이 적습니다.",
-   "url": "https://www.reviewnote.co.kr/campaigns/1544644",
-   "cta": "체험단 신청하기",
-   "verifiedAt": "2026-11-18"
-  },
-  {
-   "id": "exp-yangsong-gopchang",
-   "cat": "exp",
-   "hot": null,
-   "platform": "리뷰노트",
-   "pkey": "rnote",
-   "tag": "맛집",
-   "title": "[양송한우곱창 마곡발산역점] 6만원 상당 식사",
-   "highlight": "6만원 상당 식사 무료",
-   "highlightSub": "서울 마곡 · 5명 모집",
-   "deadline": "2026-11-28",
-   "deadlineText": null,
-   "meta": [
-    "리뷰노트 방문형",
-    "블로그·클립 리뷰",
-    "신청 10명"
-   ],
-   "note": "11/18 확인 · 마곡나루·발산역 근처라 퇴근길에 들르기 좋아요. 6만원어치 메뉴를 고를 수 있습니다.",
-   "url": "https://www.reviewnote.co.kr/campaigns/1546657",
-   "cta": "체험단 신청하기",
-   "verifiedAt": "2026-11-18"
-  },
-  {
-   "id": "exp-madam-jooansang",
-   "cat": "exp",
-   "hot": null,
-   "platform": "리뷰노트",
-   "pkey": "rnote",
-   "tag": "맛집",
-   "title": "[마담 주안상] 한식오마카세 2인 + 전통주 하이볼 2잔",
-   "highlight": "오마카세 2인 무료",
-   "highlightSub": "서울 · 릴스 리뷰",
-   "deadline": "2026-11-28",
-   "deadlineText": null,
-   "meta": [
-    "리뷰노트 방문형",
-    "릴스(숏폼) 리뷰",
-    "5명 모집"
-   ],
-   "note": "11/18 확인 · 2인 오마카세에 전통주 하이볼까지 나오는 캠페인이에요. 둘이 가서 릴스 한 편 찍으면 됩니다.",
-   "url": "https://www.reviewnote.co.kr/campaigns/1546407",
-   "cta": "체험단 신청하기",
-   "verifiedAt": "2026-11-18"
-  },
-  {
-   "id": "exp-onzim-pt-8",
-   "cat": "exp",
-   "hot": null,
-   "platform": "리뷰노트",
-   "pkey": "rnote",
-   "tag": "운동",
-   "title": "[온짐 헬스&PT 야당점] 1:1 개인 PT 8회 (50만원 상당)",
-   "highlight": "1:1 PT 8회 50만원 상당",
-   "highlightSub": "경기 파주 · 블로그 리뷰",
-   "deadline": "2026-11-28",
-   "deadlineText": null,
-   "meta": [
-    "리뷰노트 방문형",
-    "블로그 리뷰",
-    "2명 모집"
-   ],
-   "note": "11/18 확인 · PT 8회를 무료로 받는 캠페인이에요. 운동 시작하려던 분이면 신청자가 4명뿐이라 해볼 만합니다.",
-   "url": "https://www.reviewnote.co.kr/campaigns/1546323",
-   "cta": "체험단 신청하기",
-   "verifiedAt": "2026-11-18"
-  },
-  {
-   "id": "exp-todam-stay",
-   "cat": "exp",
-   "hot": null,
-   "platform": "리뷰노트",
-   "pkey": "rnote",
-   "tag": "여행·숙박",
-   "title": "[토담스테이] 독채 1박 무료 (평일 18만원 상당)",
-   "highlight": "독채 1박 무료",
-   "highlightSub": "경북 · 2팀 모집",
-   "deadline": "2026-11-28",
-   "deadlineText": null,
-   "meta": [
-    "리뷰노트 방문형",
-    "블로그·클립 리뷰",
-    "최대 2인"
-   ],
-   "note": "11/18 확인 · 18만원짜리 독채 숙소를 1박 무료로 주는 캠페인이에요. 평일 일정만 맞으면 됩니다.",
-   "url": "https://www.reviewnote.co.kr/campaigns/1545506",
-   "cta": "체험단 신청하기",
-   "verifiedAt": "2026-11-18"
-  },
-  {
    "id": "exp-brewery-class",
    "cat": "exp",
    "hot": null,
@@ -3063,94 +2865,6 @@
    ],
    "note": "11/18 확인 · 술 빚기 클래스를 최대 5명까지 무료로 체험하는 캠페인이에요. 가족·친구랑 같이 가도 됩니다.",
    "url": "https://www.reviewnote.co.kr/campaigns/1544513",
-   "cta": "체험단 신청하기",
-   "verifiedAt": "2026-11-18"
-  },
-  {
-   "id": "exp-piercing-classic",
-   "cat": "exp",
-   "hot": null,
-   "platform": "리뷰노트",
-   "pkey": "rnote",
-   "tag": "뷰티",
-   "title": "[피어싱클래식] 5만원 상당 피어싱 + 1만P",
-   "highlight": "5만원 상당 + 1만P",
-   "highlightSub": "대전 · 블로그 리뷰",
-   "deadline": "2026-11-28",
-   "deadlineText": null,
-   "meta": [
-    "리뷰노트 방문형",
-    "블로그 리뷰",
-    "5명 모집"
-   ],
-   "note": "11/18 확인 · 실버·써지컬 피어싱 중 골라서 5만원어치 무료, 포인트 1만원까지 줍니다.",
-   "url": "https://www.reviewnote.co.kr/campaigns/1552903",
-   "cta": "체험단 신청하기",
-   "verifiedAt": "2026-11-18"
-  },
-  {
-   "id": "exp-yujin-gejjim-reporter",
-   "cat": "exp",
-   "hot": null,
-   "platform": "리뷰노트",
-   "pkey": "rnote",
-   "tag": "재택·원고료",
-   "title": "[유진게찜] 원고료 10,000원",
-   "highlight": "원고료 1만원",
-   "highlightSub": "재택 · 블로그 리뷰",
-   "deadline": "2026-11-28",
-   "deadlineText": null,
-   "meta": [
-    "리뷰노트 기자단",
-    "블로그 리뷰 1회",
-    "신청 32명"
-   ],
-   "note": "11/18 확인 · 상품 배송 없이 글만 쓰면 원고료 1만원을 받는 재택형이에요. 먹거리 브랜드 리뷰입니다.",
-   "url": "https://www.reviewnote.co.kr/campaigns/1553735",
-   "cta": "체험단 신청하기",
-   "verifiedAt": "2026-11-18"
-  },
-  {
-   "id": "exp-brandu-hair-reporter",
-   "cat": "exp",
-   "hot": null,
-   "platform": "리뷰노트",
-   "pkey": "rnote",
-   "tag": "재택·원고료",
-   "title": "[브랜두헤어스튜디오] 원고료 10,000원",
-   "highlight": "원고료 1만원",
-   "highlightSub": "재택 · 블로그 리뷰",
-   "deadline": "2026-11-28",
-   "deadlineText": null,
-   "meta": [
-    "리뷰노트 기자단",
-    "블로그 리뷰 1회",
-    "1명 모집"
-   ],
-   "note": "11/18 확인 · 헤어 브랜드 리뷰 원고료 캠페인이에요. 배송·방문 없이 집에서 글만 쓰면 됩니다.",
-   "url": "https://www.reviewnote.co.kr/campaigns/1545186",
-   "cta": "체험단 신청하기",
-   "verifiedAt": "2026-11-18"
-  },
-  {
-   "id": "exp-kimtaejeong-galbi",
-   "cat": "exp",
-   "hot": null,
-   "platform": "리뷰노트",
-   "pkey": "rnote",
-   "tag": "맛집",
-   "title": "[김태정숯불소갈비] 눈꽃갈비 3인분 + 냉면·찌개 + 1만P",
-   "highlight": "10만 2천원 상당 + 1만P",
-   "highlightSub": "부산 · 블로그 리뷰",
-   "deadline": "2026-11-28",
-   "deadlineText": null,
-   "meta": [
-    "리뷰노트 방문형",
-    "블로그 리뷰",
-    "13명 모집"
-   ],
-   "note": "11/18 확인 · 눈꽃갈비 3인분에 냉면·찌개·하이볼까지 나와요. 재방문 우대 캠페인이라 지난번 받은 분도 됩니다.",
-   "url": "https://www.reviewnote.co.kr/campaigns/1546740",
    "cta": "체험단 신청하기",
    "verifiedAt": "2026-11-18"
   },
@@ -3608,28 +3322,6 @@
    "verifiedAt": "2026-11-18"
   },
   {
-   "id": "exp-rnote-handwarmer",
-   "cat": "exp",
-   "hot": null,
-   "platform": "리뷰노트",
-   "pkey": "rnote",
-   "tag": "가전·디지털",
-   "title": "[그립뱅크] 듀얼 충전식 손난로 (39,800원)",
-   "highlight": "0원 배송형",
-   "highlightSub": "재택 배송형 · 모집 10명",
-   "deadline": "2026-11-28",
-   "deadlineText": null,
-   "meta": [
-    "리뷰노트 배송형",
-    "블로그 리뷰",
-    "발표 11/29"
-   ],
-   "note": "11/18 확인 · 사진 15장과 짧은 영상(또는 GIF)이 미션이에요. 얼굴 노출 없이 집에서 쓴 후기를 올리면 됩니다.",
-   "url": "https://www.reviewnote.co.kr/campaigns/1545167",
-   "cta": "체험단 신청하기",
-   "verifiedAt": "2026-11-18"
-  },
-  {
    "id": "quiz-nps-ox",
    "cat": "quiz",
    "hot": null,
@@ -3911,30 +3603,6 @@
    "image": "assets/thumbs/deal-coupang-ilwol-water-mat-single.webp",
    "url": "https://link.coupang.com/a/iVkYqOv8xM",
    "cta": "쿠팡에서 보기",
-   "verifiedAt": "2026-11-24"
-  },
-  {
-   "id": "quiz-korail-data-survey",
-   "cat": "quiz",
-   "hot": null,
-   "platform": "공공",
-   "pkey": "gov",
-   "tag": "상품권",
-   "title": "한국철도공사 공공데이터 활용·개방 수요조사",
-   "highlight": "모바일 상품권 5,000원 100명",
-   "highlightSub": "설문 참여형 · 추첨 100명",
-   "answer": [
-    "설문 참여형 (정답 없음)"
-   ],
-   "deadline": "2026-11-28",
-   "deadlineText": null,
-   "meta": [
-    "한국철도공사",
-    "발표 별도 공지"
-   ],
-   "note": "11/24 응모 완료 · 로그인 없이 네이버폼 15단계 · 이름·휴대폰만 입력 · 공공데이터 인식·수요 조사",
-   "url": "https://form.naver.com/response/8iZIZqjRoVE",
-   "cta": "설문 참여하기",
    "verifiedAt": "2026-11-24"
   },
   {
@@ -4312,6 +3980,29 @@
    "url": "https://link.coupang.com/a/i0jOvw9Nu0",
    "cta": "쿠팡에서 보기",
    "verifiedAt": "2026-11-27"
+  },
+  {
+   "id": "deal-coupang-comet-condensation-tape-5cm-5m",
+   "cat": "deal",
+   "hot": null,
+   "platform": "쿠팡",
+   "pkey": "coupang",
+   "tag": "겨울살림",
+   "title": "코멧 결로방지 물흡수 테이프 5cm x 5m, 1개",
+   "highlight": "6,310원",
+   "highlightSub": "정가 10,600원 → 40%",
+   "deadline": null,
+   "deadlineText": "가격 변동",
+   "meta": [
+    "5cm × 5m 1롤",
+    "창틀·창문 아래 물 흡수",
+    "붙였다 떼는 테이프형"
+   ],
+   "note": "11/29 확인 · 쿠팡 판매가 기준 · 가격은 언제든 바뀔 수 있어요",
+   "image": "assets/thumbs/deal-coupang-comet-condensation-tape-5cm-5m.webp",
+   "url": "https://link.coupang.com/a/i3GdB0K1xA",
+   "cta": "쿠팡에서 보기",
+   "verifiedAt": "2026-11-29"
   },
   {
    "id": "exp-revu-blauwolf-powerbank",
