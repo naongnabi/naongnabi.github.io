@@ -11,6 +11,81 @@ window.DEUKTEM_DATA = {
   "updatedAt": "2026-11-29T07:00:00+09:00",
   "items": [
     {
+      "id": "quiz-jeju-tourdata-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "네이버페이",
+      "title": "2026년 제주관광빅데이터플랫폼 2차 만족도 조사",
+      "highlight": "네이버페이 1만원 100명",
+      "highlightSub": "설문 28문항 · 3분",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-11-30",
+      "deadlineText": null,
+      "meta": [
+        "제주관광공사",
+        "네이버페이 포인트 1만원 · 100명 추첨",
+        "발표일 공지 미기재 · 로그인 없음"
+      ],
+      "note": "11/29 확인 · 응모 완료. 네이버폼으로 이름·연락처만 적으면 끝나요.",
+      "url": "https://form.naver.com/response/EzI16zSwnki",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "quiz-kh-heritage-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "편의점 상품권",
+      "title": "2026년 국가유산진흥원 홈페이지 만족도 조사",
+      "highlight": "편의점 1만원권 100명",
+      "highlightSub": "설문 15문항 · 4분",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-06",
+      "deadlineText": null,
+      "meta": [
+        "국가유산진흥원",
+        "모바일 편의점 상품권 1만원권 · 100명 추첨",
+        "발표 12/11 · 로그인 없음"
+      ],
+      "note": "11/29 확인 · 응모 완료. 이름과 휴대폰 번호만 입력하면 추첨 대상이 돼요.",
+      "url": "https://survey.metrix.co.kr/?2026kha",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "quiz-mois-goodprice-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "편의점 상품권",
+      "title": "행정안전부 착한가격업소·홈페이지 이용자 만족도 조사",
+      "highlight": "편의점 5천원 100명 · 아이스크림 1만원 3명",
+      "highlightSub": "설문 5분",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-16",
+      "deadlineText": null,
+      "meta": [
+        "행정안전부 착한가격업소",
+        "모바일 편의점 5,000원 100명 · 우수 의견 아이스크림 1만원 3명",
+        "발표 12월 중 공지 · 로그인 없음"
+      ],
+      "note": "11/29 확인. 구글폼 설문, 마지막에 이름·연령대·휴대폰 번호를 적어요.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-11-29"
+    },
+    {
       "id": "deal-coupang-vaseline-daily-moisture-hand-cream-500ml-2",
       "cat": "deal",
       "hot": null,
