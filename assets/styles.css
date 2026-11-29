@@ -222,6 +222,20 @@ h1,h2,h3,p{margin:0}
 }
 .tab-link--tarot:active{background:#E4DAFA}
 
+/* 탭 줄의 💸 숨은 돈 체크 · 🧠 소비 성향 테스트 (2026-11-29 추가) — 가이드 탭과 같은 모양, 색만 구분
+   두 개를 더해도 탭 줄이 한 줄만 늘도록 높이·글자를 조금 줄였습니다(아래 목록 가독성 유지). */
+.tab-link--refund, .tab-link--spend{height:30px;padding:0 9px;font-size:11px}
+.tab-link--refund{
+  background:linear-gradient(135deg,#EAF7F2,#DEF2E9);
+  border-color:#BFE5D7;color:#17795B;
+}
+.tab-link--refund:active{background:#D6EEE4}
+.tab-link--spend{
+  background:linear-gradient(135deg,#FFF4E8,#FFEBD6);
+  border-color:#F8D7B4;color:#B4631A;
+}
+.tab-link--spend:active{background:#FFE4C6}
+
 /* ───────── 카테고리 탭 (스크롤해도 상단 고정) ───────── */
 .tabbar{
   position:sticky;top:var(--stick-h);z-index:35;
