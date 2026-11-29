@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-11-29T12:45:00+09:00",
+  "updatedAt": "2026-11-29T18:50:00+09:00",
   "items": [
     {
       "id": "quiz-jeju-tourdata-survey",
@@ -83,6 +83,52 @@ window.DEUKTEM_DATA = {
       "note": "11/29 확인. 구글폼 설문, 마지막에 이름·연령대·휴대폰 번호를 적어요.",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
       "cta": "설문 참여하기",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "deal-toss-namdo-kimchi-5kg",
+      "cat": "deal",
+      "hot": null,
+      "platform": "토스",
+      "pkey": "toss",
+      "tag": "식품",
+      "title": "남도청년 썰은김치 맛김치 5kg 1통 (이미 썰어져 바로 먹는 김치)",
+      "highlight": "12,490원",
+      "highlightSub": "1kg당 2,498원 · 맛김치 1위 · 평점 4.4 · 리뷰 2,817",
+      "deadline": null,
+      "deadlineText": "오늘 밤까지 선착순특가",
+      "meta": [
+        "남도청년 썰은김치 맛김치 5kg 1통 · 김치통에 바로 담는 자른김치",
+        "토스쇼핑 맛김치 1위 · 평점 4.4 · 리뷰 2,817개",
+        "내일 출발 · 모레(화) 도착 예정"
+      ],
+      "note": "11/29 18:34 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순특가라 가격이 언제든 바뀔 수 있어요 · 도착일은 상세페이지 기준",
+      "image": "assets/thumbs/deal-toss-namdo-kimchi-5kg.webp",
+      "url": "https://toss.shopping/_m/VOHJ3EJl",
+      "cta": "토스쇼핑에서 보기",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "deal-toss-sosorak-rice-tteokguk-tteok-3kg",
+      "cat": "deal",
+      "hot": null,
+      "platform": "토스",
+      "pkey": "toss",
+      "tag": "식품",
+      "title": "소소락 우리쌀 일반미 쌀떡국떡 1kg 3개 (총 3kg)",
+      "highlight": "7,900원",
+      "highlightSub": "1kg당 2,633원 · 30일 내 최저가 · 평점 4.4 · 리뷰 3,026",
+      "deadline": null,
+      "deadlineText": "가격 변동",
+      "meta": [
+        "소소락 우리쌀 일반미 쌀떡국떡 1kg × 3개 · 총 3kg",
+        "평점 4.4 · 리뷰 3,026개 · 국물 요리에 쓰기 좋은 쌀떡",
+        "내일 도착 예정 · 늦으면 보상"
+      ],
+      "note": "11/29 18:42 확인 · 토스쇼핑 쉐어링크(수수료 5%) · '30일 내 최저가' 표시 상품 · 가격은 언제든 바뀔 수 있어요",
+      "image": "assets/thumbs/deal-toss-sosorak-rice-tteokguk-tteok-3kg.webp",
+      "url": "https://toss.shopping/_m/zarazAj9",
+      "cta": "토스쇼핑에서 보기",
       "verifiedAt": "2026-11-29"
     },
     {
