@@ -4,6 +4,13 @@
   --coral:#FF5A36;
   --coral-deep:#E8451F;
   --coral-soft:#FFF3EF;
+  /* 🔮 금전운 타로 · 💸 숨은 돈 체크 · 🧠 소비 성향 테스트 — 세 메뉴 공통 보라 알약 */
+  --grape:#7C3AED;
+  --grape-deep:#5B21B6;
+  --grape-soft-1:#F4ECFF;
+  --grape-soft-2:#E0CCFF;
+  --grape-line:#C2A2FA;
+  --grape-ink:#5B21B6;
   --ink:#191817;
   --ink-2:#5C554F;
   --ink-3:#8B857E;
@@ -215,26 +222,9 @@ h1,h2,h3,p{margin:0}
 }
 .tb-go .ic{width:12px;height:12px;color:#3A2A12}
 
-/* 탭 줄의 🔮 금전운 타로 — 가이드 탭과 같은 모양, 색만 밤하늘 톤 */
-.tab-link--tarot{
-  background:linear-gradient(135deg,#F3EEFF,#E9E1FB);
-  border-color:#D6C6F2;color:#5B3FD1;
-}
-.tab-link--tarot:active{background:#E4DAFA}
-
-/* 탭 줄의 💸 숨은 돈 체크 · 🧠 소비 성향 테스트 (2026-11-29 추가) — 가이드 탭과 같은 모양, 색만 구분
-   두 개를 더해도 탭 줄이 한 줄만 늘도록 높이·글자를 조금 줄였습니다(아래 목록 가독성 유지). */
-.tab-link--refund, .tab-link--spend{height:30px;padding:0 9px;font-size:11px}
-.tab-link--refund{
-  background:linear-gradient(135deg,#EAF7F2,#DEF2E9);
-  border-color:#BFE5D7;color:#17795B;
-}
-.tab-link--refund:active{background:#D6EEE4}
-.tab-link--spend{
-  background:linear-gradient(135deg,#FFF4E8,#FFEBD6);
-  border-color:#F8D7B4;color:#B4631A;
-}
-.tab-link--spend:active{background:#FFE4C6}
+/* 🔮 금전운 타로 · 💸 숨은 돈 체크 · 🧠 소비 성향 테스트 의 색은 아래 '세 메뉴 보라 알약' 한 곳에서만 정합니다.
+   (.tab-link--tarot / --refund / --spend 는 이름표로만 남기고 색 규칙은 두지 않습니다 — 예전엔 색이 제각각이었고,
+    뒤에 오는 .tab-link 기본 규칙에 덮여 홈에서는 셋 다 주황으로 보였습니다) */
 
 /* ───────── 카테고리 탭 (스크롤해도 상단 고정) ───────── */
 .tabbar{
@@ -270,6 +260,32 @@ h1,h2,h3,p{margin:0}
   font-size:12px;font-weight:800;letter-spacing:-.35px;white-space:nowrap;
 }
 .tab-link:active{background:#FFE6DC}
+
+/* ───────── 세 메뉴 보라 알약 (🔮 금전운 타로 · 💸 숨은 돈 체크 · 🧠 소비 성향 테스트) ─────────
+   홈·카테고리 페이지의 탭 줄(a.tab-link--grape)과 가이드·신뢰·하위 페이지의 상단 메뉴(.hdr-guide-nav a.is-grape)가
+   이 규칙 하나를 같이 씁니다. 색을 바꿀 때는 :root 의 --grape* 값만 고치면 전 페이지가 함께 바뀝니다.
+   · 기본: 연보라 → 보라 그라데이션 + 진보라 글자 (다른 흰 탭·주황 가이드 탭과 확실히 구분)
+   · 지금 보고 있는 메뉴(.is-on): 더 진한 보라로 채우고 흰 글자
+   · 크기(높이·글자)는 그 줄의 다른 알약과 맞춥니다 — 홈 탭 줄은 33px, 하위 페이지 메뉴 줄은 30px,
+     세 메뉴끼리는 어느 페이지에서나 같은 모양입니다. */
+.tab-link--grape,
+.hdr-guide-nav a.is-grape{
+  font-weight:800;
+  border:1px solid var(--grape-line);
+  background:linear-gradient(135deg,var(--grape-soft-1),var(--grape-soft-2));
+  color:var(--grape-ink);
+  box-shadow:0 3px 9px -7px rgba(91,33,182,.8);
+  transition:background .15s ease,color .15s ease,border-color .15s ease;
+}
+.tab-link--grape:active,
+.hdr-guide-nav a.is-grape:active{
+  background:linear-gradient(135deg,#EBDDFF,#D4B8FF);
+}
+.hdr-guide-nav a.is-grape.is-on{
+  background:linear-gradient(135deg,var(--grape),var(--grape-deep));
+  border-color:var(--grape-deep);color:#fff;
+  box-shadow:0 6px 14px -8px rgba(91,33,182,.95);
+}
 
 /* ───────── 정렬 칩 (최신순 · 마감임박순) — 목록 바로 위 ───────── */
 .sortbar{
