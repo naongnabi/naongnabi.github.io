@@ -316,50 +316,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-11-28"
     },
     {
-      "id": "exp-revu-ellinelab-ems-massager",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "가전·디지털",
-      "title": "[얼라인랩] 미니 EMS 마사지기 블랙버전",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 20명 · 신청 509명",
-      "deadline": "2026-11-29",
-      "deadlineText": null,
-      "meta": [
-        "레뷰 제품 캠페인",
-        "블로그 1,000자 + 사진 15장 + 영상 1개",
-        "발표 12/01 · 리뷰 12/02~12/09"
-      ],
-      "note": "11/28 확인 · 신청 완료. 목·어깨 승모근용 EMS 마사지기, 강도 조절되는 휴대형이에요.",
-      "url": "https://www.revu.net/campaign/1444404",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-11-28"
-    },
-    {
-      "id": "exp-revu-muas-handdryer",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "가전·디지털",
-      "title": "[무아스] 멀티 손 건조 헤어드라이기",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 10명 · 신청 579명",
-      "deadline": "2026-11-29",
-      "deadlineText": null,
-      "meta": [
-        "레뷰 제품 캠페인",
-        "블로그 1,000자 + 사진 15장 (영상 없음)",
-        "발표 12/01 · 리뷰 12/02~12/07"
-      ],
-      "note": "11/28 확인 · 신청 완료. 손 건조기 + 헤어드라이 2in1, 욕실 무타공 거치대 설치형이에요(긴급 체험단).",
-      "url": "https://www.revu.net/campaign/1445036",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-11-28"
-    },
-    {
       "id": "exp-tqueens-italico-coffee45",
       "cat": "exp",
       "hot": null,
@@ -3161,50 +3117,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-11-18"
     },
     {
-      "id": "contest-lowfloor-bus-naming",
-      "cat": "contest",
-      "hot": null,
-      "platform": "한국지체장애인협회",
-      "pkey": "etc",
-      "tag": "네이밍",
-      "title": "저상 좌석버스 네이밍·아이콘 공모전",
-      "highlight": "최우수 30만원 · 총 6명",
-      "highlightSub": "전 국민 · 1인 1건",
-      "deadline": "2026-11-29",
-      "deadlineText": null,
-      "meta": [
-        "네이밍·아이콘",
-        "이메일 접수",
-        "발표 12/7"
-      ],
-      "note": "11/18 확인 · 2027년부터 저상버스 도입이 의무화되면서 붙는 새 이름을 짓는 공모전이에요. 이름 한 개만 내면 되고 이메일로 접수합니다.",
-      "url": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112362",
-      "cta": "공모 요강 보기",
-      "verifiedAt": "2026-11-18"
-    },
-    {
-      "id": "contest-ict-plain-language-webtoon",
-      "cat": "contest",
-      "hot": null,
-      "platform": "문체부·국어문화원",
-      "pkey": "gov",
-      "tag": "웹툰",
-      "title": "쉽고 바른 정보통신기술(ICT) 공공언어 웹툰 공모전",
-      "highlight": "으뜸상 20만원 · 총 6명",
-      "highlightSub": "1장 8컷 이내 · 시민 누구나",
-      "deadline": "2026-11-29",
-      "deadlineText": null,
-      "meta": [
-        "'정보 왜곡 현상' 주제",
-        "240×150mm 이상",
-        "AI 사용 시 기재 필수"
-      ],
-      "note": "11/18 확인 · AI의 '할루시네이션'을 우리말 '정보 왜곡 현상'으로 풀어낸 웹툰이 주제예요. AI로 그렸다면 사용했다고 꼭 적어야 합니다(안 적으면 심사 제외).",
-      "url": "https://korea.donga.ac.kr/korea/CMS/Board/Board.do?mCode=MN032&mode=view&mgr_seq=1002&board_seq=8520208",
-      "cta": "공모 요강 보기",
-      "verifiedAt": "2026-11-18"
-    },
-    {
       "id": "contest-privacy-shortform",
       "cat": "contest",
       "hot": null,
@@ -3606,32 +3518,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-11-21"
     },
     {
-      "id": "quiz-bucheon-safety",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "생필품",
-      "title": "부천시 '스마트 안전 퀴즈!'",
-      "highlight": "모바일 커피 쿠폰 50명",
-      "highlightSub": "정답 2문항 · 로그인 없이 참여",
-      "answer": [
-        "8,815",
-        "비상벨"
-      ],
-      "deadline": "2026-11-29",
-      "deadlineText": null,
-      "meta": [
-        "부천시",
-        "네이버폼 제출",
-        "발표 12/02"
-      ],
-      "note": "11/21 응모 · 부천시 CCTV는 8,815대, 위급할 때 누르는 것은 CCTV에 달린 비상벨이에요.",
-      "url": "https://form.naver.com/response/J0nJDiS3qua",
-      "cta": "퀴즈 참여하기",
-      "verifiedAt": "2026-11-21"
-    },
-    {
       "id": "quiz-ggnews-survey",
       "cat": "quiz",
       "hot": null,
@@ -3653,30 +3539,6 @@ window.DEUKTEM_DATA = {
       ],
       "note": "11/21 응모 · 휴대폰 번호만 넣고 답하면 되고, 방문 경험이 없으면 중간에 문항이 줄어 10분 안쪽이에요.",
       "url": "https://survey.gg.go.kr/app/onvy/qestnnm.do?onvySn=548",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-11-21"
-    },
-    {
-      "id": "quiz-gangwon-sns-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "치킨·페이",
-      "title": "강원특별자치도 2026 SNS 만족도 설문조사",
-      "highlight": "BHC 뿌링클 20명 · 네이버페이 1만 20명 · 강원더몰 1만원권 30명",
-      "highlightSub": "설문 10단계 · 70명 추첨",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-11-29",
-      "deadlineText": "응모 마감 11/29 · 발표 12/09",
-      "meta": [
-        "강원특별자치도",
-        "발표 12/09 · 네이버폼"
-      ],
-      "note": "11/21 응모 완료 · 네이버폼 10단계 설문 · 확인 시점 기준",
-      "url": "https://form.naver.com/response/FT6Pj5TZlo9",
       "cta": "설문 참여하기",
       "verifiedAt": "2026-11-21"
     },
@@ -3775,28 +3637,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-11-24"
     },
     {
-      "id": "exp-stylec-kozis-feeder",
-      "cat": "exp",
-      "hot": null,
-      "platform": "스타일씨",
-      "pkey": "etc",
-      "tag": "반려동물",
-      "title": "[코지스] 반려동물 급식기 (제공형)",
-      "highlight": "0원 제공형",
-      "highlightSub": "모집 5명 · 신청 35명",
-      "deadline": "2026-11-29",
-      "deadlineText": null,
-      "meta": [
-        "스타일씨 제공형(제품 무료)",
-        "인스타 릴스 1편 + 음성 내레이션 필수",
-        "마감 5일 남음"
-      ],
-      "note": "11/24 확인 · 릴스·내레이션 미션이 있어 영상 촬영이 가능할 때 신청하세요",
-      "url": "https://www.stylec.co.kr/trials/167237",
-      "cta": "체험단 신청하기",
-      "verifiedAt": "2026-11-24"
-    },
-    {
       "id": "exp-tqueens-axive-pumpswing",
       "cat": "exp",
       "hot": null,
@@ -3885,50 +3725,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-11-24"
     },
     {
-      "id": "exp-rplace-maeumthe-pet-shampoo",
-      "cat": "exp",
-      "hot": null,
-      "platform": "리뷰플레이스",
-      "pkey": "etc",
-      "tag": "반려동물",
-      "title": "[블로그] 마음더 비건 고양이·강아지 샴푸 300ml + 거품용기",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 10명 · 신청 87명",
-      "deadline": "2026-11-29",
-      "deadlineText": null,
-      "meta": [
-        "리뷰플레이스 제품 캠페인",
-        "반려묘·반려견 키우는 분",
-        "발표 11/30 · 리뷰 12/01~12/14"
-      ],
-      "note": "11/24 확인 · 신청 완료(반려묘). 고양이 두 마리와 함께 쓴 후기를 쓰면 됩니다.",
-      "url": "https://www.reviewplace.co.kr/pr/?id=322602",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-11-24"
-    },
-    {
-      "id": "exp-rplace-smartbrush-cat",
-      "cat": "exp",
-      "hot": null,
-      "platform": "리뷰플레이스",
-      "pkey": "etc",
-      "tag": "반려동물",
-      "title": "[블로그] 스마트브러쉬 죽은털 제거 빗",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 20명 · 신청 80명",
-      "deadline": "2026-11-29",
-      "deadlineText": null,
-      "meta": [
-        "리뷰플레이스 제품 캠페인",
-        "단모종 고양이에 적합",
-        "발표 11/30 · 리뷰 12/01~12/15"
-      ],
-      "note": "11/24 확인 · 신청 완료. 갈색·회색 단모종 고양이 털 관리용 빗이에요.",
-      "url": "https://www.reviewplace.co.kr/pr/?id=318644",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-11-24"
-    },
-    {
       "id": "exp-tqueens-kozaat-home-pillowcover",
       "cat": "exp",
       "hot": null,
@@ -3947,28 +3743,6 @@ window.DEUKTEM_DATA = {
       ],
       "note": "11/24 확인 · 신청 완료. 신청자가 적어 당첨 확률이 높은 편이에요. 디자인은 랜덤 발송이에요.",
       "url": "https://tqueens.net/taste/1665512",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-11-24"
-    },
-    {
-      "id": "exp-rplace-sandalice-diffuser",
-      "cat": "exp",
-      "hot": null,
-      "platform": "리뷰플레이스",
-      "pkey": "etc",
-      "tag": "생활용품",
-      "title": "[블로그] 샌달리스 웨딩플라워 디퓨저",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 10명 · 신청 207명",
-      "deadline": "2026-11-29",
-      "deadlineText": null,
-      "meta": [
-        "리뷰플레이스 제품 캠페인",
-        "블로그 1,000자 + 사진 15장 + 영상 1개",
-        "발표 11/30"
-      ],
-      "note": "11/24 확인 · 신청 완료. 웨딩플라워 디자인의 디퓨저로 집 안 인테리어·향 후기 캠페인이에요.",
-      "url": "https://www.reviewplace.co.kr/pr/?id=322842",
       "cta": "캠페인 보기",
       "verifiedAt": "2026-11-24"
     },
@@ -4061,50 +3835,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-11-25"
     },
     {
-      "id": "exp-tqueens-pantech-charger",
-      "cat": "exp",
-      "hot": null,
-      "platform": "택배의여왕",
-      "pkey": "etc",
-      "tag": "가전·디지털",
-      "title": "[팬택] 파스텔 초고속 충전기 45W C to C 2세트",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 10명 · 신청 185명",
-      "deadline": "2026-11-29",
-      "deadlineText": null,
-      "meta": [
-        "택배의여왕 배송형 캠페인",
-        "블로그 800자 + 사진 15장 + 영상 1개",
-        "발표 11/30 · 리뷰 12/01~12/15"
-      ],
-      "note": "11/25 확인 · 신청 완료. 45W 초고속 충전기와 2m C to C 케이블 2세트를 받아 쓰는 캠페인이에요.",
-      "url": "https://tqueens.net/taste/1662740",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-11-25"
-    },
-    {
-      "id": "exp-revu-multilock-tower",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "etc",
-      "tag": "생활용품",
-      "title": "[멀티락] 6중안전 고성능 세로 타워형 멀티탭 12구",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 20명 · 신청 640명",
-      "deadline": "2026-11-29",
-      "deadlineText": null,
-      "meta": [
-        "레뷰 제품 캠페인",
-        "블로그 1,000자 + 사진 + 영상 1개",
-        "발표 12/02 · 리뷰 12/03~12/10"
-      ],
-      "note": "11/26 확인 · 신청 완료. 좁은 콘센트 자리에 세워 쓰는 4000W 12구 타워형 멀티탭이에요.",
-      "url": "https://www.revu.net/campaign/1442879",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-11-26"
-    },
-    {
       "id": "deal-coupang-snack24-gift-set-22p",
       "cat": "deal",
       "hot": null,
@@ -4172,28 +3902,6 @@ window.DEUKTEM_DATA = {
       "url": "https://link.coupang.com/a/i3GdB0K1xA",
       "cta": "쿠팡에서 보기",
       "verifiedAt": "2026-11-29"
-    },
-    {
-      "id": "exp-revu-blauwolf-powerbank",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "가전·디지털",
-      "title": "[블라우풍트] 블루 차지 원 보조배터리",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 30명 · 신청 924명",
-      "deadline": "2026-11-29",
-      "deadlineText": null,
-      "meta": [
-        "레뷰 제품 캠페인",
-        "블로그 1,000자 + 사진 15장 + 영상 1개",
-        "발표 12/01 · 리뷰 12/02~12/09"
-      ],
-      "note": "11/27 확인 · 신청 완료. C타입·라이트닝 케이블 내장형 보조배터리예요.",
-      "url": "https://www.revu.net/campaign/1443768",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-11-27"
     },
     {
       "id": "exp-revu-britz-openear",
@@ -4328,6 +4036,54 @@ window.DEUKTEM_DATA = {
       "url": "https://link.coupang.com/a/i34sp8TABw",
       "cta": "쿠팡에서 보기",
       "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "exp-revu-jupajip-travel-multitap",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "가전·디지털",
+      "title": "[주파집] 해외여행용 멀티탭 어댑터 AD500S",
+      "highlight": "0원 배송형",
+      "highlightSub": "모집 20명 · 신청 1,303명",
+      "deadline": "2026-12-02",
+      "deadlineText": null,
+      "meta": [
+        "레뷰 제품 캠페인",
+        "블로그 1,000자 + 사진 15장 + 영상 1개",
+        "발표 12/04 · 리뷰 12/07~12/15"
+      ],
+      "note": "11/30 확인 · 신청 완료. 멀티탭+해외 어댑터 일체형, 색상 랜덤 발송이에요.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1444601",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-11-30"
+    },
+    {
+      "id": "quiz-kocca-data-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "배달·커피",
+      "title": "2026년 한국콘텐츠진흥원 공공데이터 수요조사",
+      "highlight": "배달의민족 1만원 200명",
+      "highlightSub": "설문 17문항 · 로그인 없음",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-01",
+      "deadlineText": "응모 마감 12/01 · 발표 12/03",
+      "meta": [
+        "한국콘텐츠진흥원",
+        "발표 12/03 · 네이버폼"
+      ],
+      "note": "11/30 확인 · 응모 완료. 콘텐츠 분야 공공데이터 의견 17문항, 3분이면 끝나요.",
+      "image": null,
+      "url": "https://form.naver.com/response/9P7CNgQ1QWl",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-11-30"
     }
   ]
 };
