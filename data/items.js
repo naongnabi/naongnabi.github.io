@@ -8,8 +8,54 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-11-29T18:50:00+09:00",
+  "updatedAt": "2026-11-29T22:59:00+09:00",
   "items": [
+    {
+      "id": "deal-coupang-comet-power-water-filter-shower",
+      "cat": "deal",
+      "hot": null,
+      "platform": "쿠팡",
+      "pkey": "coupang",
+      "tag": "욕실",
+      "title": "코멧 홈 파워수압 필터 샤워기 본품 + 필터 2개입",
+      "highlight": "6,290원",
+      "highlightSub": "정가 10,000원 → 37% · 무료배송·무료반품 · 내일(월) 11/30 도착 · 필터 2개 포함",
+      "deadline": null,
+      "deadlineText": "가격 변동",
+      "meta": [
+        "수압 상승 + 필터 교체형 · 실버",
+        "상품평 20,321개 · 한 달간 1만 명 이상 구매 · 만족도 최고 84%",
+        "본품 + 필터 2개입 구성 · 기존 샤워기 헤드 교체형"
+      ],
+      "note": "11/29 22:45 확인 · 쿠팡 파트너스 · 겨울 샤워할 때 수압·물때가 신경 쓰이는 욕실용 · 가격은 수시로 바뀔 수 있어요",
+      "image": "assets/thumbs/deal-coupang-comet-power-water-filter-shower.webp",
+      "url": "https://link.coupang.com/a/i4LubTxC6m",
+      "cta": "쿠팡에서 보기",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "deal-coupang-comet-toilet-paper-30m-60roll",
+      "cat": "deal",
+      "hot": null,
+      "platform": "쿠팡",
+      "pkey": "coupang",
+      "tag": "생필품",
+      "title": "코멧 순백 3겹 라벤더 바닐라 롤화장지 30m 30롤 × 2개 (총 60롤)",
+      "highlight": "21,990원",
+      "highlightSub": "정가 39,900원 → 44%(10m당 122원·1롤당 366원) · 무료배송·무료반품 · 내일(월) 11/30 도착",
+      "deadline": null,
+      "deadlineText": "가격 변동",
+      "meta": [
+        "3겹 30m 30롤 × 2팩 = 총 60롤",
+        "상품평 961,381개 · 한 달간 20만 명 이상 구매 · 만족도 최고 83%",
+        "라벤더 바닐라 향 · 촉감 '정말 부드러워요' 54%"
+      ],
+      "note": "11/29 22:45 확인 · 쿠팡 파트너스 · 밤에 휴지 떨어졌을 때 대비해 쟁여두는 대용량 · 가격은 수시로 바뀔 수 있어요",
+      "image": "assets/thumbs/deal-coupang-comet-toilet-paper-30m-60roll.webp",
+      "url": "https://link.coupang.com/a/i4LDqAhQHY",
+      "cta": "쿠팡에서 보기",
+      "verifiedAt": "2026-11-29"
+    },
     {
       "id": "quiz-jeju-tourdata-survey",
       "cat": "quiz",
