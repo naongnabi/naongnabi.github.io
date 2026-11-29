@@ -176,17 +176,19 @@
 
   <main class="main" id="main">
 
-    <!-- 지금 제일 핫한 TOP -->
-    <section class="hot" id="hotBlock" aria-label="지금 제일 핫한 특가" hidden>
-      <div class="hot-head">
-        <h2><span class="hot-flame" aria-hidden="true">🔥</span> 지금 제일 핫한 특가 <span class="hot-top">TOP</span></h2>
-        <p>오늘 확인한 것 중 먼저 볼 것만</p>
-      </div>
-      <div class="hot-track" id="hotTrack">
-        <!-- 프리렌더 구역 (tools/prerender.py · python3 tools/validate.py --sync 가 채웁니다) -->
-        <!--prerender:hot--><!--/prerender:hot-->
-      </div>
-    </section>
+    <!-- 🔮 오늘의 금전운·득템 타로 진입 배너 (2026-11-29)
+         '지금 제일 핫한 특가' 자리(#hotBlock)를 대신합니다 — 아래 목록과 카드가 겹쳐 클릭이 적었고,
+         이 자리를 타로 진입으로 쓰면 체류시간·재방문이 훨씬 커집니다. 목록이 첫 화면에 바로 보이도록
+         높이는 1단(약 64px)으로 얇게 두었습니다. (프리렌더: tools/prerender.py 가 hot 구역을 건너뜁니다) -->
+    <a class="tarot-banner" href="../tarot/" aria-label="오늘의 금전운·득템 타로 — 카드 한 장 뽑아보기">
+      <span class="tb-icon" aria-hidden="true">🔮</span>
+      <span class="tb-text">
+        <span class="tb-kicker">오늘 뽑는 하루 한 장 · 16장 중 1장</span>
+        <strong>오늘의 금전운 타로</strong>
+        <span class="tb-sub">내 소비운 &amp; 행운템 뽑아보기</span>
+      </span>
+      <span class="tb-go">뽑기<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+    </a>
 
     <!-- 카테고리 탭 (스크롤해도 상단 고정) -->
     <div class="tabbar">
@@ -198,6 +200,7 @@
         <button class="tab" type="button" data-tab="contest" aria-pressed="false">🏆 공모전 <span class="tab-n" id="n-contest">13</span></button>
         <button class="tab" type="button" data-tab="apptech" aria-pressed="false">💸 앱테크 <span class="tab-n" id="n-apptech">13</span></button>
         <a class="tab-link" href="../guide/">📖 꿀팁 가이드</a>
+        <a class="tab-link tab-link--tarot" href="../tarot/">🔮 금전운 타로</a>
       </nav>
     </div>
 
@@ -474,6 +477,7 @@
         <a href="../contest/">공모전</a>
         <a href="../apptech/">앱테크</a>
         <a href="../guide/">📖 꿀팁 가이드</a>
+        <a href="../tarot/">🔮 금전운 타로</a>
       </nav>
 
       <!-- 신뢰 페이지 — 구글 애드센스 검토에서 확인하는 사이트 소개·개인정보처리방침·문의 (생성기: tools/build_pages.py) -->

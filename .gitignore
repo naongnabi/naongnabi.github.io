@@ -2,6 +2,7 @@
 tools/
 preview_*.png
 qa-*.json
+qa_*.png
 
 # OS·파이썬 부산물
 .DS_Store

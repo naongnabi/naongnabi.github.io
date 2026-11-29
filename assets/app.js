@@ -253,7 +253,10 @@
   }
 
   function renderHot() {
+    /* 2026-11-29 '지금 제일 핫한 특가' 자리를 🔮 금전운 타로 진입 배너로 바꿨습니다.
+       #hotBlock 이 없는 페이지(모든 페이지)에서는 조용히 넘어갑니다. */
     var block = $("#hotBlock");
+    if (!block) return;
     var show = state.tab === "all" && !state.q.trim() && !state.onlyFav;
     var hot = show ? hotPick() : [];
     if (!hot.length) { block.hidden = true; return; }

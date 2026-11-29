@@ -37,6 +37,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://naongnabi.github.io/tarot/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://naongnabi.github.io/about.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>

@@ -1,0 +1,296 @@
+/* 오늘도득템 — 🔮 오늘의 금전운·득템 타로 (/tarot/)
+   기본 색·폰트·헤더·푸터는 assets/styles.css 를 그대로 쓰고, 이 페이지에서만 쓰는 것을 여기에 둡니다.
+   밤하늘 톤(--night) + 금박(--gold) 조합으로 '타로' 분위기를 내되, 본문 카드는 앱과 같은 흰 카드예요. */
+
+.app--tarot{
+  --night:#211A38;
+  --night-2:#2E2350;
+  --gold:#E6C77E;
+  --gold-soft:#F7E9C4;
+  --plum:#3B2B63;
+}
+
+/* ───────── 상단 메뉴(가이드 페이지와 같은 모양) ───────── */
+.hdr-guide-nav{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.hdr-guide-nav a{
+  flex:none;display:flex;align-items:center;height:29px;padding:0 9px;
+  border:1px solid var(--line-2);border-radius:999px;background:#fff;
+  font-size:11.5px;font-weight:700;color:var(--ink-2);white-space:nowrap;letter-spacing:-.35px;
+}
+.hdr-guide-nav a:active{background:#FFF1EB}
+.hdr-guide-nav a.is-on{background:#F3EEFF;border-color:#D8C6F5;color:#5B3FD1}
+.hdr-home-btn{
+  display:flex;align-items:center;gap:3px;height:32px;padding:0 11px;
+  border-radius:11px;background:var(--coral);color:#fff;
+  font-size:11.5px;font-weight:800;letter-spacing:-.3px;white-space:nowrap;
+}
+.hdr-home-btn .ic{width:13px;height:13px;color:#fff}
+
+.t-crumb{display:flex;align-items:center;gap:5px;padding:11px 18px 0;font-size:11px;color:var(--ink-3);overflow:hidden;white-space:nowrap}
+.t-crumb a{color:var(--ink-2)}
+
+/* ───────── 히어로 — 밤하늘 카드 ───────── */
+.t-hero{
+  position:relative;overflow:hidden;
+  margin:10px 16px 0;padding:17px 16px 15px;border-radius:22px;
+  background:linear-gradient(155deg,#312558 0%,#1F1834 46%,#2A1F49 100%);
+  box-shadow:0 16px 30px -22px rgba(33,26,56,.95);
+  color:#fff;
+}
+.t-hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(circle at 88% 12%, rgba(230,199,126,.30), transparent 42%),
+    radial-gradient(circle at 12% 88%, rgba(139,110,224,.30), transparent 48%);
+}
+.t-hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.7;
+  background-image:
+    radial-gradient(1.4px 1.4px at 18% 22%, #fff, transparent),
+    radial-gradient(1.2px 1.2px at 33% 66%, #F2E4BE, transparent),
+    radial-gradient(1.6px 1.6px at 62% 18%, #fff, transparent),
+    radial-gradient(1.1px 1.1px at 74% 58%, #E9D9B4, transparent),
+    radial-gradient(1.3px 1.3px at 87% 34%, #fff, transparent),
+    radial-gradient(1px 1px at 47% 84%, #fff, transparent);
+}
+.t-hero > *{position:relative}
+.t-kicker{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;font-weight:800;letter-spacing:-.2px;color:#E9DCC0;background:rgba(255,255,255,.09);border:1px solid rgba(230,199,126,.32);border-radius:999px;padding:3px 9px}
+.t-hero h1{margin-top:10px;font-size:20.5px;font-weight:900;letter-spacing:-.9px;line-height:1.3;color:#FFFDF8}
+.t-hero-lead{margin-top:7px;font-size:12.5px;line-height:1.65;color:#D5CBE8;letter-spacing:-.3px}
+.t-hero-lead b{color:#F4E7C6;font-weight:800}
+.t-meta{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}
+.t-meta span{font-size:10px;font-weight:700;color:#DED3F2;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:999px;padding:3px 8px;letter-spacing:-.2px}
+
+/* ───────── 카드 펼침대 ───────── */
+.t-stage{
+  position:relative;overflow:hidden;
+  margin:12px 16px 0;padding:16px 14px 14px;border-radius:22px;
+  background:linear-gradient(180deg,#241C3E 0%,#191330 100%);
+  box-shadow:0 16px 28px -24px rgba(33,26,56,.9);
+}
+.t-stage-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.t-stage-title{font-size:12.5px;font-weight:800;letter-spacing:-.4px;color:#F3E9D2}
+.t-stage-note{font-size:10px;color:#A99BC9;letter-spacing:-.2px}
+
+.t-spread{display:flex;align-items:flex-end;justify-content:center;gap:9px;padding:2px 0}
+.t-spread--mini{gap:7px;margin-top:10px}
+
+.t-card{
+  position:relative;flex:1 1 0;min-width:0;max-width:104px;aspect-ratio:2 / 3.05;
+  padding:0;border:0;background:none;font:inherit;color:inherit;
+  perspective:900px;cursor:pointer;
+  transition:transform .28s ease, opacity .3s ease;
+}
+.t-spread--mini .t-card{max-width:84px}
+.t-card:active{transform:translateY(-4px) scale(.99)}
+.t-card:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:14px}
+.t-flip{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .78s cubic-bezier(.2,.85,.25,1)}
+.t-card.is-open .t-flip{transform:rotateY(180deg)}
+.t-card.is-open{cursor:default}
+.t-card.is-open:active{transform:none}
+.t-card.is-dim{opacity:.32;filter:saturate(.5);pointer-events:none}
+
+.t-face{position:absolute;inset:0;border-radius:13px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+
+/* 뒷면 — 남보라 바탕 + 금박 격자 + 초승달 */
+.t-back{
+  background:linear-gradient(152deg,#322763 0%,#1B1533 52%,#2B2154 100%);
+  border:1px solid rgba(230,199,126,.62);
+  box-shadow:inset 0 0 22px rgba(0,0,0,.45), 0 7px 16px -10px #000;
+}
+.t-back::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 50% 26%, rgba(230,199,126,.22), transparent 58%),
+    repeating-linear-gradient(45deg, rgba(230,199,126,.085) 0 1px, transparent 1px 8px),
+    repeating-linear-gradient(-45deg, rgba(230,199,126,.085) 0 1px, transparent 1px 8px);
+}
+.t-back::after{content:"";position:absolute;inset:5px;border:1px solid rgba(230,199,126,.34);border-radius:9px}
+.t-back-art{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+/* 앞면 — 카드별 그라데이션(--c1/--c2 는 JS 가 카드 데이터로 채웁니다) */
+.t-front{
+  transform:rotateY(180deg);
+  background:linear-gradient(158deg,var(--c1,#3B2B63) 0%,var(--c2,#1F1834) 100%);
+  border:1px solid rgba(255,255,255,.42);
+  box-shadow:inset 0 0 20px rgba(0,0,0,.28), 0 8px 18px -12px #000;
+  display:flex;flex-direction:column;align-items:center;justify-content:space-between;
+  padding:9px 5px 10px;color:#FFFDF6;text-align:center;
+}
+.t-front::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(circle at 50% 32%, rgba(255,255,255,.20), transparent 60%),
+    radial-gradient(1.2px 1.2px at 24% 18%, rgba(255,255,255,.9), transparent),
+    radial-gradient(1.2px 1.2px at 76% 26%, rgba(255,255,255,.8), transparent),
+    radial-gradient(1.2px 1.2px at 66% 78%, rgba(255,255,255,.7), transparent),
+    radial-gradient(1.2px 1.2px at 30% 70%, rgba(255,255,255,.7), transparent);
+}
+.t-front::after{content:"";position:absolute;inset:4px;border:1px solid rgba(255,255,255,.30);border-radius:9px;pointer-events:none}
+.t-num{font-size:8.5px;font-weight:800;letter-spacing:.22em;color:rgba(255,255,255,.78);position:relative}
+.t-emblem{
+  position:relative;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;
+  font-size:19px;line-height:1;
+  background:radial-gradient(circle at 34% 30%, rgba(255,255,255,.42), rgba(255,255,255,.10) 62%, rgba(255,255,255,.04));
+  border:1px solid rgba(255,255,255,.55);
+  box-shadow:0 0 14px rgba(255,248,220,.35);
+}
+.t-spread--mini .t-emblem{width:32px;height:32px;font-size:16px}
+.t-name{position:relative;font-size:10.5px;font-weight:900;letter-spacing:-.3px;line-height:1.25;color:#FFF8E7;text-shadow:0 1px 4px rgba(0,0,0,.35)}
+
+.t-hint{margin-top:12px;text-align:center;font-size:11px;color:#B4A6D4;letter-spacing:-.25px;line-height:1.5}
+.t-hint b{color:#F0E2BE;font-weight:800}
+
+/* ───────── 결과 카드(흰 패널) ───────── */
+.t-panel{
+  margin:12px 16px 0;padding:15px 15px 14px;
+  background:#fff;border:1px solid rgba(32,24,16,.045);border-radius:18px;
+  box-shadow:var(--shadow);
+}
+.t-panel + .t-panel{margin-top:10px}
+.t-result{margin-top:0}
+.t-result-head{display:flex;align-items:center;gap:8px;margin-bottom:2px}
+.t-result-badge{
+  flex:none;font-size:10px;font-weight:900;letter-spacing:-.2px;color:#4C3773;
+  background:#F1ECFE;border:1px solid #DCCDF7;border-radius:999px;padding:3px 9px;
+}
+.t-result-when{font-size:10.5px;color:var(--ink-3);letter-spacing:-.2px}
+.t-result-name{margin-top:8px;font-size:19px;font-weight:900;letter-spacing:-.8px;line-height:1.25;color:var(--ink)}
+.t-result-name em{font-style:normal;font-size:13px;font-weight:800;color:#6A4FA8;margin-left:2px}
+.t-kw{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.t-kw span{font-size:11px;font-weight:700;color:#5B4A80;background:#F6F1FF;border:1px solid #E4D8FA;border-radius:7px;padding:3px 8px;letter-spacing:-.2px}
+
+.t-read{list-style:none;margin:11px 0 0;padding:0}
+.t-read li{position:relative;padding-left:14px;font-size:12.8px;line-height:1.72;color:var(--ink-2);letter-spacing:-.35px}
+.t-read li + li{margin-top:7px}
+.t-read li::before{content:"";position:absolute;left:2px;top:8px;width:5px;height:5px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 2px #FFF6E3}
+
+.t-save{margin-top:11px;padding:11px 12px;border-radius:13px;background:#FFF6EC;border:1px solid #F3DFC2}
+.t-save strong{display:flex;align-items:center;gap:5px;font-size:11.5px;font-weight:900;color:#9A5316;letter-spacing:-.3px}
+.t-save p{margin-top:5px;font-size:12px;line-height:1.65;color:#7A5836;letter-spacing:-.3px}
+
+.t-lucky{display:flex;gap:8px;margin-top:11px}
+.t-lucky-item{
+  flex:1;display:flex;align-items:center;gap:7px;padding:9px 10px;border-radius:12px;
+  background:#FBFAF8;border:1px solid var(--line);
+}
+.t-lucky-item span{font-size:15px;line-height:1}
+.t-lucky-item div{min-width:0}
+.t-lucky-item em{display:block;font-style:normal;font-size:9.5px;font-weight:700;color:var(--ink-3);letter-spacing:-.1px}
+.t-lucky-item strong{display:block;font-size:12.5px;font-weight:900;color:var(--ink);letter-spacing:-.3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.t-dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px;vertical-align:-1px;border:1px solid rgba(0,0,0,.12)}
+
+/* ───────── 행운템(실제 특가·체험단) ───────── */
+.t-items{display:flex;flex-direction:column;gap:8px;margin-top:11px}
+.t-item{
+  display:flex;gap:10px;align-items:center;
+  padding:9px;border-radius:14px;background:#FBFAF8;border:1px solid var(--line);
+}
+.t-item:active{background:#F6F3EF}
+.t-item-thumb{
+  flex:none;width:58px;height:58px;border-radius:11px;overflow:hidden;background:#F1EDE8;
+  display:grid;place-items:center;font-size:22px;
+}
+.t-item-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.t-item-body{flex:1;min-width:0}
+.t-item-badges{display:flex;align-items:center;gap:4px;margin-bottom:3px}
+.t-item-tag{font-size:10px;font-weight:700;color:var(--ink-3);letter-spacing:-.2px}
+.t-item-body strong{
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  font-size:12px;font-weight:800;line-height:1.42;letter-spacing:-.35px;color:var(--ink);
+}
+.t-item-price{margin-top:3px;font-size:11.5px;font-weight:900;color:var(--coral-deep);letter-spacing:-.2px}
+.t-item-price em{font-style:normal;font-size:10px;font-weight:700;color:var(--ink-3);margin-left:4px}
+.t-item-go{
+  flex:none;display:flex;align-items:center;gap:2px;height:28px;padding:0 9px;
+  border-radius:9px;background:var(--coral);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:-.2px;
+}
+.t-item-go .ic{width:11px;height:11px;color:#fff}
+.t-note{margin-top:8px;font-size:10.5px;color:var(--ink-3);line-height:1.5;letter-spacing:-.2px}
+
+/* ───────── 버튼 ───────── */
+.t-actions{display:flex;gap:7px;margin-top:13px}
+.t-btn{
+  flex:1;display:flex;align-items:center;justify-content:center;gap:5px;
+  min-height:42px;padding:0 10px;border-radius:13px;border:1px solid var(--line-2);
+  background:#fff;font-size:12.5px;font-weight:800;letter-spacing:-.4px;color:var(--ink);
+  cursor:pointer;
+}
+.t-btn:active{transform:scale(.99)}
+.t-btn--main{background:linear-gradient(135deg,#4A3580,#2E2350);border-color:#3B2B63;color:#FFF9EC}
+.t-btn--ghost{background:#F7F3FF;border-color:#E1D3FA;color:#5B3FD1}
+.t-btn[disabled]{opacity:.55;cursor:default}
+
+/* ───────── 한 장 더 뽑기 ───────── */
+.t-extra{margin-top:12px}
+.t-extra-note{margin-top:6px;font-size:11px;color:var(--ink-3);line-height:1.55;letter-spacing:-.25px}
+.t-extra-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.t-x{
+  flex:none;width:28px;height:28px;border-radius:9px;border:1px solid var(--line-2);
+  background:#fff;color:var(--ink-3);font-size:13px;font-weight:800;cursor:pointer;
+}
+.t-extra-card{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line-2)}
+.t-extra-card h3{font-size:14.5px;font-weight:900;letter-spacing:-.5px}
+.t-extra-card h3 em{font-style:normal;font-size:11.5px;font-weight:800;color:#6A4FA8;margin-left:3px}
+
+/* ───────── 16장 카드 도감 ───────── */
+.t-codex{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:11px}
+.t-codex li{
+  list-style:none;padding:9px 10px;border-radius:12px;background:#FBFAF8;border:1px solid var(--line);
+}
+.t-codex b{display:block;font-size:11.5px;font-weight:900;letter-spacing:-.35px;line-height:1.35;color:var(--ink)}
+.t-codex span{display:block;margin-top:2px;font-size:10px;color:var(--ink-3);letter-spacing:-.2px;line-height:1.4}
+.t-codex b i{font-style:normal;margin-right:4px}
+
+/* ───────── 읽을거리 ───────── */
+.t-article{margin:14px 16px 0;padding:16px 15px 15px;border-radius:18px;background:#fff;border:1px solid rgba(32,24,16,.045);box-shadow:var(--shadow)}
+.t-article h2{font-size:15px;font-weight:900;letter-spacing:-.6px;line-height:1.4}
+.t-article h3{margin-top:13px;font-size:12.8px;font-weight:900;letter-spacing:-.4px;color:#4A3B2E}
+.t-article p{margin-top:7px;font-size:12.8px;line-height:1.78;color:var(--ink-2);letter-spacing:-.35px}
+.t-article p + p{margin-top:6px}
+.t-article b{color:var(--ink);font-weight:800}
+.t-tip{margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--coral-soft);border:1px solid #FFDFD3;font-size:12px;line-height:1.65;color:#8A4B34;letter-spacing:-.3px}
+
+.t-faq{margin-top:11px;display:flex;flex-direction:column;gap:6px}
+.t-faq details{border:1px solid var(--line);border-radius:12px;background:#FBFAF8;overflow:hidden}
+.t-faq summary{
+  list-style:none;cursor:pointer;padding:11px 12px;font-size:12.5px;font-weight:800;
+  letter-spacing:-.35px;color:var(--ink);display:flex;gap:6px;align-items:flex-start;
+}
+.t-faq summary::-webkit-details-marker{display:none}
+.t-faq summary::after{content:"＋";margin-left:auto;color:var(--ink-4);font-weight:700}
+.t-faq details[open] summary::after{content:"−"}
+.t-faq .t-faq-b{padding:0 12px 12px;font-size:12.2px;line-height:1.72;color:var(--ink-2);letter-spacing:-.3px}
+
+/* ───────── 다음에 볼 것 ───────── */
+.t-next{margin:14px 16px 0}
+.t-next h2{font-size:14px;font-weight:900;letter-spacing:-.5px;margin-bottom:8px}
+.t-next-links{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.t-next-links a{
+  display:flex;flex-direction:column;gap:2px;padding:11px 12px;border-radius:13px;
+  background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);
+}
+.t-next-links a b{font-size:12.5px;font-weight:800;letter-spacing:-.4px}
+.t-next-links a span{font-size:10.5px;color:var(--ink-3);letter-spacing:-.2px}
+.t-next-links a:active{background:#FBF8F5}
+
+/* ───────── 푸터(이 페이지용) ───────── */
+.foot-tab-cur{color:var(--coral-deep);font-weight:800}
+
+/* 작은 화면 */
+@media (max-width:340px){
+  .t-hero{margin-left:12px;margin-right:12px;padding:15px 13px 13px}
+  .t-hero h1{font-size:18.5px}
+  .t-stage{margin-left:12px;margin-right:12px;padding:14px 11px 12px}
+  .t-spread{gap:7px}
+  .t-card{max-width:92px}
+  .t-card .t-name{font-size:9.5px}
+  .t-panel,.t-article,.t-next{margin-left:12px;margin-right:12px}
+  .t-codex{grid-template-columns:1fr}
+  .t-lucky{flex-direction:column}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .t-flip{transition:none}
+  .t-card{transition:none}
+}
