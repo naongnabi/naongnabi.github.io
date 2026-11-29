@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-11-29T07:00:00+09:00",
+  "updatedAt": "2026-11-29T12:45:00+09:00",
   "items": [
     {
       "id": "quiz-jeju-tourdata-survey",
@@ -4190,6 +4190,52 @@ window.DEUKTEM_DATA = {
       "url": "https://www.reviewnote.co.kr/campaigns/1551869",
       "cta": "캠페인 보기",
       "verifiedAt": "2026-11-27"
+    },
+    {
+      "id": "deal-coupang-ilwol-water-mat-double-150x200",
+      "cat": "deal",
+      "hot": null,
+      "platform": "쿠팡",
+      "pkey": "coupang",
+      "tag": "계절가전",
+      "title": "일월 숲속애 온수매트 더블 (150×200cm)",
+      "highlight": "135,590원",
+      "highlightSub": "정가 237,700원 → 41% → 139,000원 · 쿠폰 받으면 135,590원 · 무료배송 · 내일(월) 도착",
+      "deadline": null,
+      "deadlineText": "가격 변동",
+      "meta": [
+        "150×200cm 더블 (싱글 100×200cm도 있어요)",
+        "상품평 11,028개 · 한 달간 2,000명 이상 구매",
+        "물 데워 순환하는 방식 · 전기요처럼 위에서 달아오르지 않아요"
+      ],
+      "note": "11/29 12:40 확인 · 쿠팡 파트너스 · 쿠폰 적용가는 로그인·기간에 따라 달라질 수 있어요",
+      "image": "assets/thumbs/deal-coupang-ilwol-water-mat-double-150x200.webp",
+      "url": "https://link.coupang.com/a/i338ERPAAK",
+      "cta": "쿠팡에서 보기",
+      "verifiedAt": "2026-11-29"
+    },
+    {
+      "id": "deal-coupang-bomond-fleece-quilted-bed-pad",
+      "cat": "deal",
+      "hot": null,
+      "platform": "쿠팡",
+      "pkey": "coupang",
+      "tag": "침구",
+      "title": "보몽드 극세사 고정밴드 누빔패드 (슈퍼싱글·크림민트)",
+      "highlight": "17,900원",
+      "highlightSub": "극세사 누빔 · 고정밴드형 · 무료배송·무료반품 · 내일(월) 도착",
+      "deadline": null,
+      "deadlineText": "가격 변동",
+      "meta": [
+        "슈퍼싱글 · 크림민트 (사이즈·색상 선택)",
+        "상품평 6,344개 · 한 달간 800명 이상 구매",
+        "겉감 극세사 · 충전재 폴리에스테르 · 침대 위에 밴드로 고정"
+      ],
+      "note": "11/29 12:41 확인 · 쿠팡 파트너스 · 온수매트·전기요 위에 까는 겨울 패드 · 가격은 수시로 바뀔 수 있어요",
+      "image": "assets/thumbs/deal-coupang-bomond-fleece-quilted-bed-pad.webp",
+      "url": "https://link.coupang.com/a/i34sp8TABw",
+      "cta": "쿠팡에서 보기",
+      "verifiedAt": "2026-11-29"
     }
   ]
 };
