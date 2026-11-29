@@ -6,7 +6,7 @@
   "threads": "https://www.threads.com/@naong_nabi",
   "youtube": "https://www.youtube.com/@naong_nabi_cat"
  },
- "updatedAt": "2026-11-29T22:59:00+09:00",
+ "updatedAt": "2026-11-30T08:55:00+09:00",
  "items": [
   {
    "id": "deal-coupang-comet-power-water-filter-shower",
@@ -386,6 +386,33 @@
    "url": "https://www.mogef.go.kr/cp/ocp/cp_ocp_s001d.do",
    "cta": "퀴즈 풀러 가기",
    "verifiedAt": "2026-11-28"
+  },
+  {
+   "id": "quiz-sjcu-ai-bulse-weekly",
+   "cat": "quiz",
+   "hot": null,
+   "platform": "세종사이버대",
+   "pkey": "etc",
+   "tag": "기프티콘",
+   "title": "세종사이버대 「AI 불씨」 AI 눈뜸 퀴즈 2주차",
+   "highlight": "매주 기프티콘 추첨 · 3문항 1분",
+   "highlightSub": "정답자 중 매주 월요일 추첨 · 주 1회 응모",
+   "answer": [
+    "Q1 할루시네이션(환각)",
+    "Q2 질문하는 힘",
+    "Q3 나의 수강 이력 데이터"
+   ],
+   "deadline": "2026-12-06",
+   "deadlineText": null,
+   "meta": [
+    "세종사이버대 AI 불씨 공모전",
+    "매주 월요일 새 퀴즈 3문항 · 지난주 정답자 기프티콘 추첨",
+    "발표 매주 월요일 · 휴대폰 문자 인증 필요"
+   ],
+   "note": "11/30 확인. 3문항 다 맞히면 자동 응모돼요. 응모는 휴대폰 번호 기준 주 1회만 유효해요.",
+   "url": "https://www.sjcu.ac.kr/aispark/quiz/quiz.asp",
+   "cta": "퀴즈 풀러 가기",
+   "verifiedAt": "2026-11-30"
   },
   {
    "id": "deal-coupang-comet-pipe-insulation-cover-25mm-5p",
