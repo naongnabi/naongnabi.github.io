@@ -95,8 +95,8 @@ body{
 .hero-img-wrap{
   border-radius:26px;overflow:hidden;
   box-shadow:0 14px 34px rgba(140,55,50,.20), 0 2px 0 rgba(255,255,255,.6) inset;
-  border:1px solid #FBE2DD;
-  background:#FCEDE9;
+  border:1px solid #F6DEC3;
+  background:#FEE9CE;
 }
 .hero-img{display:block;width:100%;height:auto}
 .bubble{
