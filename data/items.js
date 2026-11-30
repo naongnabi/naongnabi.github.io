@@ -3607,6 +3607,79 @@ window.DEUKTEM_DATA = {
       "url": "https://form.naver.com/response/9P7CNgQ1QWl",
       "cta": "설문 참여하기",
       "verifiedAt": "2026-11-30"
+    },
+    {
+      "id": "exp-revu-coms-6w-speaker",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "가전·디지털",
+      "title": "[Coms] 6W 블루투스 스피커",
+      "highlight": "0원 배송형",
+      "highlightSub": "모집 10명 · 신청 701명",
+      "deadline": "2026-12-03",
+      "deadlineText": null,
+      "meta": [
+        "레뷰 배송형",
+        "블로그 1,000자 + 사진 15장 + 영상 1개",
+        "발표 12/07 · 리뷰 12/08~12/14"
+      ],
+      "note": "12/01 확인 · 신청 완료. 책상 위에 두기 좋은 미니 스피커예요. 얼굴 없이 제품과 사용 장면만 찍으면 됩니다.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1441832",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "quiz-okcheon-tourbrand-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "커피",
+      "title": "옥천군 관광브랜드 의견 수렴 설문",
+      "highlight": "아메리카노 200명",
+      "highlightSub": "설문 4분 · 오늘 23:30 마감",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-01",
+      "deadlineText": null,
+      "meta": [
+        "옥천군",
+        "아메리카노 1잔 교환권 200명",
+        "발표일 미공지 · 로그인 불필요"
+      ],
+      "note": "12/01 확인 · 응모 완료. 옥천 대표 관광자원 3개와 도시 이미지 2개를 고르고 연락처만 적으면 끝나요.",
+      "url": "https://form.naver.com/response/5rcc0UvbIhV",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "quiz-seamuseum-sns-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "커피",
+      "title": "국립해양박물관 SNS 만족도 설문조사",
+      "highlight": "커피 쿠폰 100명",
+      "highlightSub": "15문항 · 3분",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-13",
+      "deadlineText": null,
+      "meta": [
+        "국립해양박물관",
+        "커피 쿠폰 100명",
+        "12/13 마감 · 로그인 불필요"
+      ],
+      "note": "12/01 확인 · 응모 완료. SNS 이용 경험을 묻는 15문항에 답하고 이름·연락처를 남기면 됩니다.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeKubMiPyOxp5IuHZ34MgHrk9Ll3_OfPcGmegdemxCMGgWGNg/viewform",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-01"
     }
   ]
 };
