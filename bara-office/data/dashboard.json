@@ -1,13 +1,34 @@
 {
-  "version": "2026-11-30T06:17:00+09:00",
+  "version": "2026-11-30T17:10:00+09:00",
   "today": "2026-11-30",
   "updatedLabel": "11월 30일(월) 06:17 기준",
   "bubble": "오늘도 한 번에 모아놨어! 필요한 것만 콕 집어 봐 😊",
   "badges": [
-    { "emoji": "🎯", "label": "시험", "value": "D-3", "date": "2026-12-03", "tone": "red" },
-    { "emoji": "▶️", "label": "구독자", "value": "1,030", "tone": "orange" },
-    { "emoji": "🧵", "label": "쓰레드", "value": "2.2만", "tone": "purple" },
-    { "emoji": "🛍️", "label": "오늘도득템", "value": "180", "tone": "green" }
+    {
+      "emoji": "🎯",
+      "label": "시험",
+      "value": "D-3",
+      "date": "2026-12-03",
+      "tone": "red"
+    },
+    {
+      "emoji": "▶️",
+      "label": "구독자",
+      "value": "1,030",
+      "tone": "orange"
+    },
+    {
+      "emoji": "🧵",
+      "label": "쓰레드",
+      "value": "2.2만",
+      "tone": "purple"
+    },
+    {
+      "emoji": "🛍️",
+      "label": "오늘도득템",
+      "value": "180",
+      "tone": "green"
+    }
   ],
   "sections": [
     {
@@ -22,8 +43,14 @@
           "date": "2026-12-03",
           "label": "12월 3일 시험",
           "goals": [
-            { "label": "12월 선행 목표", "value": "11단계 4명" },
-            { "label": "합격 목표", "value": "3명" }
+            {
+              "label": "12월 선행 목표",
+              "value": "11단계 4명"
+            },
+            {
+              "label": "합격 목표",
+              "value": "3명"
+            }
           ],
           "caption": "오늘은 5탄 고지의무까지, 딱 1분만 훑고 가자!"
         },
@@ -31,66 +58,165 @@
           "type": "kpis",
           "title": "오늘의 진척",
           "items": [
-            { "label": "선행 8인", "value": "4명", "sub": "금일 전진" },
-            { "label": "11단계 진입", "value": "2명", "sub": "최종 단계" },
-            { "label": "챌린지", "value": "마지막 날", "sub": "오늘 마감" }
-          ]
-        },
-        {
-          "type": "gallery",
-          "title": "오늘의 1분 퀴즈 · 5탄",
-          "sub": "계약 전 알릴의무 O/X 3문제",
-          "items": [
             {
-              "thumb": "assets/meritz/thumbs/daily-quiz-20261130.webp",
-              "full": "assets/meritz/daily-quiz-20261130.png",
-              "title": "1분 퀴즈 5탄 · 고지의무",
-              "caption": "탭하면 크게 볼 수 있어"
+              "label": "선행 8인",
+              "value": "4명",
+              "sub": "금일 전진"
+            },
+            {
+              "label": "11단계 진입",
+              "value": "2명",
+              "sub": "최종 단계"
+            },
+            {
+              "label": "챌린지",
+              "value": "마지막 날",
+              "sub": "오늘 마감"
             }
           ]
         },
         {
           "type": "gallery",
-          "title": "1~5탄 함정 포인트 총정리",
-          "sub": "시험 전 1분 컷 · 헷갈리는 부분만 한 장에",
+          "title": "🎯 매일 1분 퀴즈 1~5탄",
+          "sub": "시험장 직행! 하루 한 장 · 정답은 댓글로",
+          "items": [
+            {
+              "thumb": "assets/meritz/thumbs/daily-quiz-1.webp",
+              "full": "assets/meritz/daily-quiz-1.png",
+              "title": "1탄 · 청약철회·부활",
+              "caption": "O/X 3문제 · 자·청·약"
+            },
+            {
+              "thumb": "assets/meritz/thumbs/daily-quiz-2.webp",
+              "full": "assets/meritz/daily-quiz-2.png",
+              "title": "2탄 · 숫자 빈칸",
+              "caption": "2개월 · 14일 · 3년"
+            },
+            {
+              "thumb": "assets/meritz/thumbs/daily-quiz-3.webp",
+              "full": "assets/meritz/daily-quiz-3.png",
+              "title": "3탄 · 청약철회 3숫자",
+              "caption": "15일 · 30일 · 3영업일"
+            },
+            {
+              "thumb": "assets/meritz/thumbs/daily-quiz-4.webp",
+              "full": "assets/meritz/daily-quiz-4.png",
+              "title": "4탄 · 5세대 실손",
+              "caption": "4지선다 · 자기부담 20/30/50%"
+            },
+            {
+              "thumb": "assets/meritz/thumbs/daily-quiz-20261130.webp",
+              "full": "assets/meritz/daily-quiz-20261130.png",
+              "title": "5탄 · 고지의무",
+              "caption": "계약 전 알릴의무 O/X 3문제"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "title": "🔥 시험장 함정 포인트 1~5탄",
+          "sub": "시험 전 1분 컷 · 헷갈리는 숫자만 한 장에",
           "items": [
             {
               "thumb": "assets/meritz/thumbs/tips-1to5-1.webp",
               "full": "assets/meritz/tips-1to5-1.png",
-              "title": "1~3탄 · 숫자·O/X (1/2)",
+              "title": "1~3탄 · 숫자·O/X",
               "caption": "청약철회·미납·3숫자"
             },
             {
               "thumb": "assets/meritz/thumbs/tips-1to5-2.webp",
               "full": "assets/meritz/tips-1to5-2.png",
-              "title": "4~5탄 · 실손·알릴의무 (2/2)",
+              "title": "4~5탄 · 실손·알릴의무",
               "caption": "5세대 실손·고지의무"
             }
           ]
         },
         {
           "type": "gallery",
-          "title": "리워드 공지",
+          "title": "🎁 12월 선행 리워드 안내",
           "sub": "미션 1~12 완주 시 총 27만원 + 배민 2만원",
           "items": [
             {
               "thumb": "assets/meritz/thumbs/reward-guide-20261130.webp",
               "full": "assets/meritz/reward-guide-20261130.png",
-              "title": "리워드 안내",
+              "title": "리워드 공지",
               "caption": "11단계 14만원 · 12단계 합격 3만원"
             }
           ]
         },
         {
           "type": "gallery",
-          "title": "전국 17개 시험장 지도",
-          "sub": "서울 시험장 변경 반영 · 동작역 1번 출구 금천롯데타워",
+          "title": "📍 전국 17개 시험장 지도",
+          "sub": "서울 시험장 변경 반영 · A4는 인쇄해서 책상에",
           "items": [
             {
               "thumb": "assets/meritz/thumbs/exam-venues-map-20261130.webp",
               "full": "assets/meritz/exam-venues-map-20261130.png",
               "title": "17개 시험장 위치",
               "caption": "확대해서 내 시험장 확인"
+            },
+            {
+              "thumb": "assets/meritz/thumbs/exam-map-a4-20261130.webp",
+              "full": "assets/meritz/exam-map-a4-20261130.png",
+              "title": "A4 인쇄용 · 대표 도시",
+              "caption": "300dpi · 프린트해서 붙이기"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "title": "💡 실전 팁 · 챌린지 안내",
+          "sub": "읽는 법부터 참여 방법까지",
+          "items": [
+            {
+              "thumb": "assets/meritz/thumbs/ox-reading-tip.webp",
+              "full": "assets/meritz/ox-reading-tip.png",
+              "title": "합격 실전 팁",
+              "caption": "O/X·숫자·4지선다 읽는 법"
+            },
+            {
+              "thumb": "assets/meritz/thumbs/challenge-guide.webp",
+              "full": "assets/meritz/challenge-guide.png",
+              "title": "매일 학습 챌린지",
+              "caption": "하루 1단계 UP · 5,000원"
+            },
+            {
+              "thumb": "assets/meritz/thumbs/video-quiz-guide.webp",
+              "full": "assets/meritz/video-quiz-guide.png",
+              "title": "동영상·퀴즈 미션",
+              "caption": "퀴즈까지 풀어야 완료"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "title": "🌅 아침 응원 이미지",
+          "sub": "단톡방에 매일 아침 올린 카드",
+          "items": [
+            {
+              "thumb": "assets/meritz/thumbs/morning-20261126.webp",
+              "full": "assets/meritz/morning-20261126.png",
+              "title": "11/26 아침",
+              "caption": "토요일 · 2단계만"
+            },
+            {
+              "thumb": "assets/meritz/thumbs/morning-20261127.webp",
+              "full": "assets/meritz/morning-20261127.png",
+              "title": "11/27 아침",
+              "caption": "주말 골든타임 · 11단계"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "title": "🧸 걱정인형 6종",
+          "sub": "메리·에코·라라·인디·타타·찌지리",
+          "items": [
+            {
+              "thumb": "assets/meritz/thumbs/worrydoll-6.webp",
+              "full": "assets/meritz/worrydoll-6.png",
+              "title": "걱정인형 6종 소개",
+              "caption": "사내 교육·응원 카드용"
             }
           ]
         }
@@ -107,20 +233,41 @@
           "title": "오늘도득템",
           "sub": "제휴 링크 모바일 웹앱",
           "items": [
-            { "label": "등록 상품", "value": "180건" },
-            { "label": "누적 방문", "value": "1,058" },
-            { "label": "애드센스", "value": "심사중" }
+            {
+              "label": "등록 상품",
+              "value": "180건"
+            },
+            {
+              "label": "누적 방문",
+              "value": "1,058"
+            },
+            {
+              "label": "애드센스",
+              "value": "심사중"
+            }
           ],
-          "link": { "label": "오늘도득템 열기", "url": "https://naongnabi.github.io/" }
+          "link": {
+            "label": "오늘도득템 열기",
+            "url": "https://naongnabi.github.io/"
+          }
         },
         {
           "type": "kpis",
           "title": "쓰레드",
           "sub": "@naong_nabi",
           "items": [
-            { "label": "팔로워", "value": "125명" },
-            { "label": "30일 조회", "value": "22,431" },
-            { "label": "오늘 발행", "value": "2건" }
+            {
+              "label": "팔로워",
+              "value": "125명"
+            },
+            {
+              "label": "30일 조회",
+              "value": "22,431"
+            },
+            {
+              "label": "오늘 발행",
+              "value": "2건"
+            }
           ]
         },
         {
@@ -128,9 +275,18 @@
           "title": "블로그 · 클립",
           "sub": "allmine1981",
           "items": [
-            { "label": "오늘 블로그", "value": "2편" },
-            { "label": "오늘 클립", "value": "2편" },
-            { "label": "이웃", "value": "2,265명" }
+            {
+              "label": "오늘 블로그",
+              "value": "2편"
+            },
+            {
+              "label": "오늘 클립",
+              "value": "2편"
+            },
+            {
+              "label": "이웃",
+              "value": "2,265명"
+            }
           ]
         },
         {
@@ -138,18 +294,45 @@
           "title": "유튜브 · 틱톡",
           "sub": "국내 · 해외 채널",
           "items": [
-            { "label": "국내 구독자", "value": "1,030명", "sub": "28일 5.4만" },
-            { "label": "해외 구독자", "value": "11명", "sub": "7.6K" },
-            { "label": "오늘 쇼츠", "value": "3채널", "sub": "모두 공개" }
+            {
+              "label": "국내 구독자",
+              "value": "1,030명",
+              "sub": "28일 5.4만"
+            },
+            {
+              "label": "해외 구독자",
+              "value": "11명",
+              "sub": "7.6K"
+            },
+            {
+              "label": "오늘 쇼츠",
+              "value": "3채널",
+              "sub": "모두 공개"
+            }
           ]
         },
         {
           "type": "list",
           "title": "기존 부업 심사 현황",
           "items": [
-            { "icon": "📚", "title": "KDP", "value": "1권 Live · 2권 심사중", "state": "run" },
-            { "icon": "🎨", "title": "어도비 스톡", "value": "승인 3 · 심사중 7", "state": "run" },
-            { "icon": "🖌️", "title": "미리캔버스", "value": "12건 승인", "state": "win" }
+            {
+              "icon": "📚",
+              "title": "KDP",
+              "value": "1권 Live · 2권 심사중",
+              "state": "run"
+            },
+            {
+              "icon": "🎨",
+              "title": "어도비 스톡",
+              "value": "승인 3 · 심사중 7",
+              "state": "run"
+            },
+            {
+              "icon": "🖌️",
+              "title": "미리캔버스",
+              "value": "12건 승인",
+              "state": "win"
+            }
           ]
         }
       ]
