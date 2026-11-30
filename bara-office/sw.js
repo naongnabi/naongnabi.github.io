@@ -4,8 +4,8 @@ const CACHE = "bara-office-v1";
 const SHELL = [
   "./",
   "./index.html",
-  "./style.css?v=20261130c",
-  "./app.js?v=20261130c",
+  "./style.css?v=20261130d",
+  "./app.js?v=20261130d",
   "./manifest.json",
   "./icons/icon-192.png",
   "./assets/office-hero-720.webp"

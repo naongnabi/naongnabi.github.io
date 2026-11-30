@@ -4,7 +4,7 @@
   "updatedLabel": "11월 30일(월) 06:17 기준",
   "bubble": "오늘도 한 번에 모아놨어! 필요한 것만 콕 집어 봐 😊",
   "badges": [
-    { "emoji": "🎯", "label": "시험", "value": "D-3", "tone": "red" },
+    { "emoji": "🎯", "label": "시험", "value": "D-3", "date": "2026-12-03", "tone": "red" },
     { "emoji": "▶️", "label": "구독자", "value": "1,030", "tone": "orange" },
     { "emoji": "🧵", "label": "쓰레드", "value": "2.2만", "tone": "purple" },
     { "emoji": "🛍️", "label": "오늘도득템", "value": "180", "tone": "green" }

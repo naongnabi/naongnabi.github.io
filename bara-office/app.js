@@ -65,7 +65,10 @@
 
   /* ---------- render ---------- */
   function render(data) {
-    $("#todayLabel").textContent = fmtKoreanDate(data.today);
+    var now = new Date();
+    var todayStr = now.getFullYear() + "-" + ("0" + (now.getMonth() + 1)).slice(-2) + "-" + ("0" + now.getDate()).slice(-2);
+    var labelDate = parseDate(data.today) && daysUntil(data.today) === 0 ? data.today : todayStr;
+    $("#todayLabel").textContent = fmtKoreanDate(labelDate);
     $("#updatedLabel").textContent = data.updatedLabel ? "마지막 갱신 · " + data.updatedLabel : "";
     if (data.bubble) $("#bubble").textContent = data.bubble;
 
@@ -75,7 +78,7 @@
     (data.badges || []).forEach(function (b) {
       var card = el("div", "badge " + (b.tone || ""));
       card.appendChild(el("div", "b-emoji", b.emoji || ""));
-      card.appendChild(el("div", "b-value", b.value || ""));
+      card.appendChild(el("div", "b-value", b.date ? ddayText(b.date) : (b.value || "")));
       card.appendChild(el("div", "b-label", b.label || ""));
       badges.appendChild(card);
     });
