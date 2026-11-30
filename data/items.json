@@ -6,8 +6,54 @@
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-11-30T12:55:00+09:00",
+  "updatedAt": "2026-11-30T18:45:00+09:00",
   "items": [
+    {
+      "id": "deal-toss-gimo-nisocks-6set",
+      "cat": "deal",
+      "hot": null,
+      "platform": "토스",
+      "pkey": "toss",
+      "tag": "겨울패션",
+      "title": "기모 보온 무릎 니삭스 6켤레 1세트 (색상 골고루 6종)",
+      "highlight": "8,160원",
+      "highlightSub": "정가 18,900원 → 56% · 한 켤레 1,360원 · 무료배송",
+      "deadline": null,
+      "deadlineText": "오늘 밤까지 선착순특가",
+      "meta": [
+        "기모 보온 니삭스 · 색상 골고루 6종 · 1세트",
+        "여성무릎양말 판매 1위 · 평점 4.4 · 리뷰 2,602개",
+        "내일 도착 · 늦으면 보상 · 무료배송"
+      ],
+      "note": "11/30 18:40 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순특가라 가격이 언제든 바뀔 수 있어요 · 무릎까지 올라오는 길이라 겨울 출퇴근용으로 씁니다",
+      "image": "assets/thumbs/deal-toss-gimo-nisocks-6set.webp",
+      "url": "https://toss.shopping/_m/LqT3BIA",
+      "cta": "토스쇼핑에서 보기",
+      "verifiedAt": "2026-11-30"
+    },
+    {
+      "id": "deal-toss-welschef-smoked-drumstick-10",
+      "cat": "deal",
+      "hot": null,
+      "platform": "토스",
+      "pkey": "toss",
+      "tag": "간편식",
+      "title": "웰쉐프 훈제 닭다리 180g × 10개 (1개당 2,190원)",
+      "highlight": "21,900원",
+      "highlightSub": "정가 47,000원 → 53% · 1개당 2,190원 · 무료배송",
+      "deadline": null,
+      "deadlineText": "오늘 밤까지 선착순특가",
+      "meta": [
+        "웰쉐프 훈제 닭다리 180g · 10개",
+        "평점 4.6 · 리뷰 1,272개 · 베스트판매자",
+        "내일 도착 · 늦으면 보상 · 무료배송"
+      ],
+      "note": "11/30 18:40 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 원산지는 상세페이지 참조 · 전자레인지에 데워 바로 먹는 훈제라 저녁 반찬으로 둡니다",
+      "image": "assets/thumbs/deal-toss-welschef-smoked-drumstick-10.webp",
+      "url": "https://toss.shopping/_m/jsNG963f",
+      "cta": "토스쇼핑에서 보기",
+      "verifiedAt": "2026-11-30"
+    },
     {
       "id": "deal-coupang-hankyunghee-mulgum-humidifier-4l",
       "cat": "deal",
