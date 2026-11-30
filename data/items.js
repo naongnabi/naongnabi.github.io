@@ -8,8 +8,54 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-11-30T08:55:00+09:00",
+  "updatedAt": "2026-11-30T12:55:00+09:00",
   "items": [
+    {
+      "id": "deal-coupang-hankyunghee-mulgum-humidifier-4l",
+      "cat": "deal",
+      "hot": null,
+      "platform": "쿠팡",
+      "pkey": "coupang",
+      "tag": "생활가전",
+      "title": "한경희생활과학 초저소음 물멍 무드등 초음파 가습기 4L (HAAN-HD700M)",
+      "highlight": "29,900원",
+      "highlightSub": "정가 44,750원 → 33% · 무료배송·무료반품 · 내일(화) 12/1 도착",
+      "deadline": null,
+      "deadlineText": "가격 변동",
+      "meta": [
+        "4L 물통 · 초음파식 · 소비전력 25W · 시간당 분무량 250cc",
+        "상품평 4,302개 · 만족도 '최고' 75% · 한 달간 200명 이상 구매",
+        "물 부족 알림 · 무드등 겸용 · 상부에서 물 붓는 방식"
+      ],
+      "note": "11/30 12:36 확인 · 쿠팡 파트너스 링크 · 무드등이 같이 달려 밤에 은은한 조명으로도 씁니다 · 색상은 옵션에서 선택 · 가격은 수시로 바뀔 수 있어요",
+      "image": "assets/thumbs/deal-coupang-hankyunghee-mulgum-humidifier-4l.webp",
+      "url": "https://link.coupang.com/a/i5JkUeT9Pg",
+      "cta": "쿠팡에서 보기",
+      "verifiedAt": "2026-11-30"
+    },
+    {
+      "id": "deal-coupang-illiyoon-ceramide-ato-cream-230ml",
+      "cat": "deal",
+      "hot": null,
+      "platform": "쿠팡",
+      "pkey": "coupang",
+      "tag": "뷰티",
+      "title": "일리윤 세라마이드 아토 집중크림 230ml (겨울 건조 보습)",
+      "highlight": "13,300원",
+      "highlightSub": "정가 22,900원 → 41% · 100ml당 5,783원 · 무료배송·무료반품 · 내일(화) 새벽 도착",
+      "deadline": null,
+      "deadlineText": "가격 변동",
+      "meta": [
+        "230ml 대용량 · 얼굴·몸 겸용 보습 크림 · 무향 계열",
+        "상품평 29,422개 · 만족도 '최고' 87% · 한 달간 8,000명 이상 구매",
+        "보습력 '아주 만족' 83% · 발림성 '부드럽게 발라져요' 84%"
+      ],
+      "note": "11/30 12:40 확인 · 쿠팡 파트너스 링크 · 밤 12시 전 주문 시 내일(화) 12/1 새벽 7시 전 도착 · 난방 켜는 겨울철 얼굴·팔 다리 보습용 · 가격은 수시로 바뀔 수 있어요",
+      "image": "assets/thumbs/deal-coupang-illiyoon-ceramide-ato-cream-230ml.webp",
+      "url": "https://link.coupang.com/a/i5JmVj0RB6",
+      "cta": "쿠팡에서 보기",
+      "verifiedAt": "2026-11-30"
+    },
     {
       "id": "deal-coupang-comet-power-water-filter-shower",
       "cat": "deal",
