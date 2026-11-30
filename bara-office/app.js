@@ -209,9 +209,9 @@
       img.loading = "lazy";
       img.decoding = "async";
       gi.appendChild(img);
-      gi.appendChild(el("div", "gall-zoom", "🔍 확대"));
       var cap = el("div", "gi-cap");
       cap.appendChild(el("span", "", it.caption || it.title || ""));
+      cap.appendChild(el("span", "gi-zoom", "🔍"));
       gi.appendChild(cap);
       gi.onclick = function () { openLightbox(it); };
       gi.onkeydown = function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLightbox(it); } };
