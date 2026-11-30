@@ -1,0 +1,199 @@
+{
+  "version": "2026-12-01T03:10:00+09:00",
+  "updatedLabel": "12월 1일 정리",
+  "notice": "비밀번호·인증번호·카드·전화번호·주소는 여기에 없어. 아이디와 연결 방식만 모았어.",
+  "count": 26,
+  "sheet": {
+    "title": "바라님 수익화 3축 통합 대시보드",
+    "url": "https://docs.google.com/spreadsheets/d/1zSjbsrVE2X3jbgPgm5oT2ZJBOMhTWCFj_OwDjYEqq0o/edit",
+    "account": "allmine19811981@gmail.com",
+    "tabs": ["일별_종합", "부업_승인현황", "공모전_진행현황"],
+    "auto": "매일 06:17 아침 브리핑이 한 줄씩 자동 누적",
+    "note": "전날 성과(쓰레드·4사 제휴·유튜브·오늘도득템)와 부업·공모전 변동이 자동으로 쌓여."
+  },
+  "groups": [
+    {
+      "id": "sns",
+      "emoji": "📱",
+      "title": "블로그 · SNS · 웹앱",
+      "items": [
+        {
+          "name": "네이버",
+          "host": "naver.com",
+          "id": "allmine1981",
+          "note": "블로그 · 클립 · 메일"
+        },
+        {
+          "name": "쓰레드",
+          "host": "threads.com",
+          "id": "naong_nabi",
+          "note": "@naong_nabi · 매일 4회 발행"
+        },
+        {
+          "name": "인스타그램 (본계정)",
+          "host": "naongnabi.instagram.com",
+          "id": "naong_nabi",
+          "note": "나옹이나비 · 인스타툰"
+        },
+        {
+          "name": "인스타그램 (카드뉴스 부계정)",
+          "host": "instagram.com",
+          "id": "oneul_deuktem_card",
+          "note": "@oneul_deuktem_card · 릴스"
+        },
+        {
+          "name": "유튜브",
+          "host": "youtube.com",
+          "id": "nanananananann32@gmail.com",
+          "note": "@naong_nabi_cat · @naongandnabi"
+        },
+        {
+          "name": "틱톡",
+          "host": "tiktok.com",
+          "id": "allmine19811981@gmail.com",
+          "note": "@naongnabi · 해외용"
+        },
+        {
+          "name": "핀터레스트",
+          "host": "pinterest.com",
+          "id": "allmine19811981@gmail.com",
+          "note": "naongnabi · 유입용"
+        },
+        {
+          "name": "구글",
+          "host": "google.com",
+          "id": "allmine19811981@gmail.com",
+          "note": "시트 · 드라이브 · 유튜브 관리"
+        },
+        {
+          "name": "카카오",
+          "host": "kakao.com",
+          "id": "baby2love@hanmail.net",
+          "note": "카카오 간편로그인 원본 계정"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "emoji": "💰",
+      "title": "수익화 · 제휴 · 부업",
+      "items": [
+        {
+          "name": "쿠팡 파트너스",
+          "host": "coupang.com",
+          "id": "baby2love@hanmail.net",
+          "note": "파트너스 · 인플루언서"
+        },
+        {
+          "name": "G마켓",
+          "host": "gmarket.co.kr",
+          "id": "네이버 간편로그인 (allmine1981)",
+          "copy": "allmine1981",
+          "method": true,
+          "note": "큐레이터 · 스마일배송 · 네이버 버튼으로 로그인"
+        },
+        {
+          "name": "크몽",
+          "host": "kmong.com",
+          "id": "네이버 간편로그인 (allmine1981)",
+          "copy": "allmine1981",
+          "method": true,
+          "note": "전자책 · 외주 판매 · 네이버 버튼으로 로그인"
+        },
+        {
+          "name": "아마존 KDP",
+          "host": "amazon.com",
+          "id": "allmine1981@naver.com",
+          "note": "전자책 · 학습플래너 출간"
+        },
+        {
+          "name": "미리캔버스",
+          "host": "designhub.miricanvas.com",
+          "id": "allmine1981@naver.com",
+          "note": "템플릿 판매"
+        },
+        {
+          "name": "셔터스톡",
+          "host": "shutterstock.com",
+          "id": "allmine19811981@gmail.com",
+          "note": "스톡 이미지 · 동영상"
+        },
+        {
+          "name": "벡티지",
+          "host": "contributors.vecteezy.com",
+          "id": "allmine19811981@gmail.com",
+          "note": "스톡 (인증 차단으로 패스)"
+        },
+        {
+          "name": "레드버블",
+          "host": "redbubble.com",
+          "id": "allmine19811981@gmail.com",
+          "note": "굿즈 (현재 정지 상태)"
+        },
+        {
+          "name": "페이힙",
+          "host": "payhip.com",
+          "id": "allmine19811981@gmail.com",
+          "note": "디지털 상품 판매"
+        },
+        {
+          "name": "페이팔",
+          "host": "paypal.com",
+          "id": "allmine1981@naver.com",
+          "note": "해외 정산 수령"
+        },
+        {
+          "name": "라인 크리에이터스",
+          "host": "line.me",
+          "id": "allmine19811981@gmail.com",
+          "note": "이모티콘 8세트"
+        },
+        {
+          "name": "비비드",
+          "host": "vivid.ing",
+          "id": "구글 간편로그인 (allmine19811981@gmail.com)",
+          "copy": "allmine19811981@gmail.com",
+          "method": true,
+          "note": "IP 공모전 참여 · 구글 버튼으로 로그인"
+        }
+      ]
+    },
+    {
+      "id": "etc",
+      "emoji": "🛍️",
+      "title": "체험단 · 쇼핑 · 기타",
+      "items": [
+        {
+          "name": "레뷰",
+          "host": "revu.net",
+          "id": "allmine1981@naver.com",
+          "note": "체험단 · 캠페인"
+        },
+        {
+          "name": "리뷰플레이스",
+          "host": "reviewplace.co.kr",
+          "id": "allmine81",
+          "note": "체험단 · 리뷰"
+        },
+        {
+          "name": "택배의여왕",
+          "host": "tqueens.net",
+          "id": "allmine19811981@gmail.com",
+          "note": "배송형 체험단"
+        },
+        {
+          "name": "무신사",
+          "host": "musinsa.com",
+          "id": "allmine81",
+          "note": "체험단 · 쇼핑"
+        },
+        {
+          "name": "대한항공",
+          "host": "koreanair.com",
+          "id": "allmine81",
+          "note": "마일리지 · 사후적립"
+        }
+      ]
+    }
+  ]
+}

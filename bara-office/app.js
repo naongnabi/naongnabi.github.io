@@ -2,7 +2,8 @@
   "use strict";
 
   var DATA_URL = "data/dashboard.json";
-  var state = { data: null, tab: null };
+  var ACCOUNTS_URL = "data/accounts.json";
+  var state = { data: null, tab: null, accounts: null };
 
   /* ---------- helpers ---------- */
   function $(sel, root) { return (root || document).querySelector(sel); }
@@ -43,11 +44,24 @@
   function load() {
     var panels = $("#panels");
     panels.innerHTML = '<div class="loading">브리핑 불러오는 중…</div>';
-    var url = DATA_URL + "?v=" + Date.now();
-    fetch(url, { cache: "no-store" })
-      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-      .then(function (data) {
+    var stamp = "?v=" + Date.now();
+    Promise.all([
+      fetch(DATA_URL + stamp, { cache: "no-store" }).then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      }),
+      fetch(ACCOUNTS_URL + stamp, { cache: "no-store" })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .catch(function () { return null; })
+    ])
+      .then(function (res) {
+        var data = res[0];
+        var accounts = res[1];
         state.data = data;
+        state.accounts = accounts;
+        if (accounts && accounts.groups) {
+          data.sections = (data.sections || []).concat([accountsSection(accounts)]);
+        }
         render(data);
       })
       .catch(function (e) {
@@ -88,6 +102,7 @@
     var panels = $("#panels");
     tabs.innerHTML = "";
     panels.innerHTML = "";
+    tabs.classList.toggle("many", (data.sections || []).length > 3);
 
     (data.sections || []).forEach(function (sec, i) {
       var tab = el("button", "tab");
@@ -142,8 +157,163 @@
       case "gallery": return cardGallery(c);
       case "list": return cardList(c);
       case "timeline": return cardTimeline(c);
+      case "sheet": return cardSheet(c);
+      case "search": return cardSearch(c);
+      case "accounts": return cardAccounts(c);
       default: return cardNote(c);
     }
+  }
+
+  /* ---------- 아이디 · 구글 시트 ---------- */
+  function accountsSection(acc) {
+    var cards = [{ type: "sheet", sheet: acc.sheet || {} }];
+    cards.push({ type: "search" });
+    (acc.groups || []).forEach(function (g) { cards.push({ type: "accounts", group: g }); });
+    cards.push({
+      type: "note",
+      title: "🔒 여기엔 비밀번호가 없어",
+      text: acc.notice || "아이디와 연결 방식만 정리했어."
+    });
+    var n = acc.count || 0;
+    return {
+      id: "accounts",
+      emoji: "🔑",
+      title: "아이디 · 구글 시트",
+      tabLabel: "아이디·시트",
+      sub: (n ? "사이트 " + n + "곳 아이디 · " : "") + "수익화 시트 바로가기",
+      cards: cards
+    };
+  }
+
+  function cardSheet(c) {
+    var s = c.sheet || {};
+    var card = el("div", "card sheet");
+    var h = el("div", "card-head");
+    var left = el("div");
+    left.appendChild(el("div", "card-title", "📊 " + (s.title || "수익화 시트")));
+    left.appendChild(el("div", "card-sub", "Google Sheets · " + (s.account || "")));
+    h.appendChild(left);
+    card.appendChild(h);
+    if (s.tabs && s.tabs.length) {
+      var chips = el("div", "sheet-tabs");
+      s.tabs.forEach(function (t) { chips.appendChild(el("span", "sheet-tab", t)); });
+      card.appendChild(chips);
+    }
+    if (s.auto) card.appendChild(el("div", "sheet-auto", "⏰ " + s.auto));
+    if (s.note) card.appendChild(el("div", "sheet-note", s.note));
+    if (s.url) {
+      var a = el("a", "card-link", "시트 바로 열기  →");
+      a.href = s.url;
+      a.target = "_blank";
+      a.rel = "noopener";
+      card.appendChild(a);
+    }
+    return card;
+  }
+
+  function cardSearch() {
+    var card = el("div", "card searchcard");
+    var wrapEl = el("div", "acct-search");
+    wrapEl.appendChild(el("span", "acct-search-ico", "🔍"));
+    var inp = el("input", "acct-input");
+    inp.type = "search";
+    inp.placeholder = "사이트 · 아이디로 찾기 (예: 크몽)";
+    inp.setAttribute("aria-label", "사이트 검색");
+    inp.oninput = function () { filterAccounts(inp.value); };
+    wrapEl.appendChild(inp);
+    card.appendChild(wrapEl);
+    return card;
+  }
+
+  function filterAccounts(q) {
+    q = String(q || "").trim().toLowerCase();
+    Array.prototype.forEach.call(document.querySelectorAll(".acct-row"), function (r) {
+      r.classList.toggle("hide", !!q && (r.dataset.search || "").indexOf(q) < 0);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll(".acctgroup"), function (g) {
+      g.classList.toggle("hide", !g.querySelector(".acct-row:not(.hide)"));
+    });
+  }
+
+  function cardAccounts(c) {
+    var g = c.group || {};
+    var card = el("div", "card acctgroup");
+    var h = el("div", "card-head");
+    var left = el("div");
+    left.appendChild(el("div", "card-title", (g.emoji ? g.emoji + " " : "") + (g.title || "")));
+    left.appendChild(el("div", "card-sub", ((g.items || []).length) + "곳 · 아이디를 누르면 복사"));
+    h.appendChild(left);
+    card.appendChild(h);
+    var list = el("div", "acct-list");
+    (g.items || []).forEach(function (it) { list.appendChild(acctRow(it)); });
+    card.appendChild(list);
+    return card;
+  }
+
+  function acctRow(it) {
+    var copyValue = it.copy || it.id || "";
+    var row = el("div", "acct-row");
+    row.dataset.search = [it.name, it.host, it.id, copyValue, it.note].join(" ").toLowerCase();
+
+    var top = el("div", "acct-top");
+    top.appendChild(el("div", "acct-name", it.name || ""));
+    if (it.host) top.appendChild(el("div", "acct-host", it.host));
+    row.appendChild(top);
+
+    var bot = el("div", "acct-bot");
+    var idBtn = el("button", "acct-id" + (it.method ? " method" : ""), it.id || "");
+    idBtn.type = "button";
+    idBtn.title = "누르면 복사";
+    idBtn.onclick = function () { copyText(copyValue); };
+    bot.appendChild(idBtn);
+
+    var cb = el("button", "copy-btn");
+    cb.type = "button";
+    cb.setAttribute("aria-label", (it.name || "") + " 아이디 복사");
+    cb.appendChild(el("span", "copy-ico", "⧉"));
+    cb.appendChild(el("span", "", "복사"));
+    cb.onclick = function () { copyText(copyValue); };
+    bot.appendChild(cb);
+    row.appendChild(bot);
+
+    if (it.note) row.appendChild(el("div", "acct-note", it.note));
+    return row;
+  }
+
+  function copyText(text) {
+    if (!text) return;
+    var ok = function () { toast("복사했어! " + text); };
+    var fallback = function () {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.cssText = "position:fixed;top:0;left:0;opacity:0";
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      try { if (document.execCommand("copy")) ok(); } catch (e) { /* ignore */ }
+      document.body.removeChild(ta);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(ok).catch(fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  var toastTimer = null;
+  function toast(msg) {
+    var t = $("#toast");
+    if (!t) {
+      t = el("div", "toast");
+      t.id = "toast";
+      t.setAttribute("role", "status");
+      document.body.appendChild(t);
+    }
+    t.textContent = msg;
+    t.classList.add("on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove("on"); }, 1700);
   }
 
   function head(title, sub) {
