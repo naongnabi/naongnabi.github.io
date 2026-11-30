@@ -8,8 +8,31 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-11-30T18:45:00+09:00",
+  "updatedAt": "2026-11-30T22:50:00+09:00",
   "items": [
+    {
+      "id": "deal-coupang-comet-thermal-blackout-curtain-2p",
+      "cat": "deal",
+      "hot": null,
+      "platform": "쿠팡",
+      "pkey": "coupang",
+      "tag": "겨울살림",
+      "title": "코멧 홈 단열 아일렛 암막 커튼 2개입 (145×170cm, 블랙)",
+      "highlight": "14,990원",
+      "highlightSub": "정가 31,900원 → 53% · 2장 세트 · 무료배송·무료반품",
+      "deadline": null,
+      "deadlineText": "밤 12시 전 주문 시 내일(화) 12/1 도착",
+      "meta": [
+        "커튼 2장 + 커튼 끈 2개 · 폴리에스터 100%",
+        "상품평 18,954개 · 만족도 '최고' 82% · 한 달간 1,000명 이상 구매",
+        "비침 없음 77% · 크기 일정 81% · 내일(화) 도착"
+      ],
+      "note": "11/30 22:48 확인 · 쿠팡 파트너스 · 145×170cm 기준가, 색상·사이즈에 따라 가격이 달라집니다 · 겨울 외풍·한파 대비 단열 암막 커튼",
+      "image": "assets/thumbs/deal-coupang-comet-thermal-blackout-curtain-2p.webp",
+      "url": "https://link.coupang.com/a/i6qz9tk64i",
+      "cta": "쿠팡에서 보기",
+      "verifiedAt": "2026-11-30"
+    },
     {
       "id": "deal-toss-gimo-nisocks-6set",
       "cat": "deal",
