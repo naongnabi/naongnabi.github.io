@@ -4,11 +4,11 @@ const CACHE = "bara-office-v5";
 const SHELL = [
   "./",
   "./index.html",
-  "./style.css?v=20261201b",
-  "./app.js?v=20261201b",
-  "./manifest.json?v=20261201b",
-  "./icons/icon-192.png?v=20261201b",
-  "./assets/office-hero-720.webp?v=20261201b"
+  "./style.css?v=20261201c",
+  "./app.js?v=20261201c",
+  "./manifest.json?v=20261201c",
+  "./icons/icon-192.png?v=20261201c",
+  "./assets/office-hero-720.webp?v=20261201c"
 ];
 
 self.addEventListener("install", (e) => {
