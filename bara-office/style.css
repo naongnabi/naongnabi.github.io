@@ -88,7 +88,7 @@ body{
 }
 .tabs.many{gap:5px;padding:0 12px 10px}
 .tabs.many .tab{padding:9px 4px;font-size:12px;gap:3px;letter-spacing:-.4px}
-.tabs.many .tab>span:first-child{font-size:12.5px}
+.tabs.many .tab>span:first-child{display:none}
 
 /* ---------- 아이디 · 시트 ---------- */
 .card.sheet{
