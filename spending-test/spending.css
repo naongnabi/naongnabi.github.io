@@ -236,3 +236,12 @@
   .sp-quiz.is-in{animation:none}
   .sp-quiz.is-out{opacity:1;transform:none}
 }
+
+/* ───────── 애드핏 자리 — 상단 320×100 · 중간 300×250 · 하단 320×100 ───────── */
+.app--spend .adslot--adfit{margin:14px 16px 4px}
+.app--spend .adslot--adfit-square{margin:18px 16px 6px}
+@media (max-width:340px){
+  .app--spend .adslot--adfit{margin-left:0;margin-right:0}
+  .app--spend .adslot--adfit .adslot-head{padding-left:12px}
+  .app--spend .adslot--adfit-square{margin-left:8px;margin-right:8px}
+}

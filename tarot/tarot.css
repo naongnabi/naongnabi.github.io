@@ -295,3 +295,12 @@
   .t-flip{transition:none}
   .t-card{transition:none}
 }
+
+/* ───────── 애드핏 자리 — 상단 320×100 · 중간 300×250 · 하단 320×100 ───────── */
+.app--tarot .adslot--adfit{margin:14px 16px 4px}
+.app--tarot .adslot--adfit-square{margin:18px 16px 6px}
+@media (max-width:340px){
+  .app--tarot .adslot--adfit{margin-left:0;margin-right:0}
+  .app--tarot .adslot--adfit .adslot-head{padding-left:12px}
+  .app--tarot .adslot--adfit-square{margin-left:8px;margin-right:8px}
+}
