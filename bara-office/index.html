@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>바라 비서실</title>
+<meta name="description" content="바라님을 위한 오늘의 브리핑 대시보드" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#FFF6EE" />
+<link rel="manifest" href="manifest.json" />
+<link rel="icon" href="favicon.png" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="바라 비서실" />
+<meta name="format-detection" content="telephone=no" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">🏢 바라 비서실</div>
+    <div class="brand-meta">
+      <span id="todayLabel">오늘</span>
+      <span class="auto-badge">매일 06:17 자동 갱신</span>
+    </div>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="영역 선택"></nav>
+</header>
+
+<main class="wrap" id="main">
+  <section class="hero">
+    <div class="hero-img-wrap">
+      <img class="hero-img" src="assets/office-hero.webp" alt="바라님의 아늑한 비서실" width="1254" height="1254" />
+    </div>
+    <div class="bubble" id="bubble">오늘도 한 번에 모아놨어! 필요한 것만 콕 집어 봐 😊</div>
+  </section>
+
+  <section class="badges" id="badges" aria-label="오늘의 상태"></section>
+
+  <div id="panels" class="panels">
+    <div class="loading">브리핑 불러오는 중…</div>
+  </div>
+
+  <footer class="foot">
+    <div>바라님만 보는 비서실 · 매일 아침 6시 17분에 새로 채워짐</div>
+    <div class="foot-updated" id="updatedLabel"></div>
+  </footer>
+</main>
+
+<div class="lightbox" id="lightbox" hidden>
+  <div class="lb-bar">
+    <div class="lb-title" id="lbTitle"></div>
+    <button class="lb-close" id="lbClose" aria-label="닫기">✕</button>
+  </div>
+  <div class="lb-stage" id="lbStage">
+    <img id="lbImg" alt="" />
+  </div>
+  <div class="lb-actions">
+    <div class="lb-hint">탭하면 확대/축소 · 길게 눌러 저장도 돼</div>
+    <div class="lb-btns">
+      <a class="btn" id="lbSave" download>이미지 저장</a>
+      <a class="btn ghost" id="lbOpen" target="_blank" rel="noopener">새 탭에서 열기</a>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
