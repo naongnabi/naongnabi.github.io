@@ -92,7 +92,7 @@
       tab.setAttribute("role", "tab");
       tab.dataset.id = sec.id;
       tab.appendChild(el("span", "", sec.emoji || ""));
-      tab.appendChild(el("span", "", sec.title || ""));
+      tab.appendChild(el("span", "", sec.tabLabel || sec.title || ""));
       tab.setAttribute("aria-selected", "false");
       tab.onclick = function () { selectTab(sec.id, true); };
       tabs.appendChild(tab);
