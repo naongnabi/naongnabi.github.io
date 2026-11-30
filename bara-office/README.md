@@ -17,6 +17,13 @@
 - `assets/` 비서실 일러스트, 메리츠 자료 이미지(원본 + thumbs)
 - `icons/` 홈 화면 아이콘, `manifest.json` PWA 설정
 
+## 디자인 (2026-11-30 레드 톤 리뉴얼)
+- 테마: 따뜻한 체리 레드(`#D6223C`) + 코랄 포인트(`#E2603F`) + 로즈·크림 배경(`#FFF7F4`). 색은 `style.css`의 `:root` 변수 안에서만 바꾼다.
+- 상단 일러스트 `assets/office-hero.webp`(1254²)·`office-hero-720.webp`(720²): 바라 캐릭터(높은 똥머리·잔머리·베이지 니트)가 노트북 앞에 앉고, 러그에 나옹이(회색 러시안블루)·나비(삼색)가 나란히 쉬는 레드 톤 3D 아이소메트릭 방. 원본은 `work/bara-office-red/`.
+- 아이콘 `icons/icon-192·512.png`, `icons/apple-touch-icon.png`, `favicon.png`: 같은 바라 캐릭터 얼굴(레드 그라데이션 배경).
+- `manifest.json`의 `theme_color`는 `#D6223C`, `background_color`는 `#FFF7F4`.
+- **캐시 주의**: `style.css`·`app.js`·이미지·`manifest.json`을 고치면 `index.html`의 `?v=` 값을 **한꺼번에 올리고**, `sw.js`의 `CACHE` 이름도 함께 올린다(안 그러면 홈 화면 앱이 옛 파일을 계속 쓴다).
+
 ## 데이터 갱신 규칙
 - 파일 안에 개인정보(실명·연락처·주소·계좌·병원/질병명)를 넣지 않습니다. 숫자 요약만.
 - `version`(ISO 시각)과 `updatedLabel`(화면 표기)을 함께 갱신합니다.
