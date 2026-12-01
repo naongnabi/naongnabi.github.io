@@ -8,14 +8,14 @@
 <meta name="robots" content="noindex, nofollow" />
 <meta name="theme-color" content="#D6223C" />
 <meta name="format-detection" content="telephone=no" />
-<link rel="manifest" href="manifest.json?v=20261201q" />
-<link rel="icon" href="icons/favicon.png?v=20261201q" />
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=20261201q" />
+<link rel="manifest" href="manifest.json?v=20261201p" />
+<link rel="icon" href="icons/favicon.png?v=20261201p" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=20261201p" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 <meta name="apple-mobile-web-app-title" content="메리츠 보관함" />
-<link rel="stylesheet" href="style.css?v=20261201q" />
+<link rel="stylesheet" href="style.css?v=20261201p" />
 </head>
 <body>
 <header class="topbar">
@@ -38,7 +38,7 @@
 </header>
 
 <main class="wrap">
-  <p class="hint" id="hint">카드를 누르면 크게 보고 · <b>카톡 보내기</b>로 단톡방에 바로</p>
+  <p class="hint" id="hint">카드를 누르면 크게 보고 · <b>카톡 보내기</b>로 단톡방에 바로 · PDF는 <b>바로 열기</b></p>
   <div class="grid" id="grid"></div>
   <div class="empty" id="empty" hidden>
     <div class="empty-emoji">🔎</div>
@@ -48,7 +48,7 @@
   </div>
   <footer class="foot">
     <div>바라님 전용 이미지 보관함 · 새 이미지는 계속 여기에 쌓여</div>
-    <div><b>＋ 올리기</b>는 누구나 가능 · 지워지는 건 바라님만</div>
+    <div><b>＋ 올리기</b>는 사진도 PDF도 누구나 가능 · 지워지는 건 바라님만</div>
     <div>크롬 ⋮ → <b>홈 화면에 추가</b> 하면 앱처럼 열려</div>
     <div class="foot-updated" id="updatedLabel"></div>
   </footer>
@@ -64,14 +64,25 @@
   </div>
   <div class="lb-stage" id="lbStage">
     <img id="lbImg" alt="" />
+    <div class="lb-pdf" id="lbPdf" hidden>
+      <div class="lb-pdf-card">
+        <span class="lb-pdf-ico">📄</span>
+        <span class="lb-pdf-badge">PDF 문서</span>
+        <span class="lb-pdf-name" id="lbPdfName"></span>
+        <span class="lb-pdf-size" id="lbPdfSize">PDF 문서</span>
+      </div>
+      <p class="lb-pdf-tip">자료는 원본 그대로 보관돼 있어요 · 열어서 보거나 저장해 단톡방에 파일로 보내면 됩니다</p>
+    </div>
   </div>
   <div class="lb-actions">
     <div class="lb-desc" id="lbDesc"></div>
     <div class="lb-btns">
+      <a class="btn primary" id="lbOpen" target="_blank" rel="noopener" hidden>📖 PDF 바로 열기</a>
       <button class="btn primary" id="lbShare" type="button">💬 카톡으로 보내기</button>
       <a class="btn ghost" id="lbSave" download>⬇ 원본 저장</a>
+      <button class="btn ghost" id="lbLink" type="button" hidden>🔗 링크 공유</button>
     </div>
-    <div class="lb-hint">버튼이 안 되면 이미지를 길게 눌러 저장해도 돼</div>
+    <div class="lb-hint" id="lbHint">버튼이 안 되면 이미지를 길게 눌러 저장해도 돼</div>
   </div>
 </div>
 
@@ -79,16 +90,23 @@
   <div class="sheet-back" id="sheetBack"></div>
   <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
     <div class="sheet-head">
-      <h2 class="sheet-title" id="sheetTitle">이미지 올리기</h2>
+      <h2 class="sheet-title" id="sheetTitle">사진 · PDF 올리기</h2>
       <button class="sheet-close" id="sheetClose" type="button" aria-label="닫기">✕</button>
     </div>
     <div class="sheet-body">
       <label class="pick" id="pickBox" for="fileInput">
-        <input type="file" id="fileInput" accept="image/*" hidden />
+        <input type="file" id="fileInput" accept="image/*,application/pdf,.pdf" hidden />
         <span class="pick-ph" id="pickPh">
-          <span class="pick-emoji">📷</span>
-          <span class="pick-main">사진 고르기</span>
-          <span class="pick-sub">갤러리·카메라에서 선택</span>
+          <span class="pick-emoji">🖼️</span>
+          <span class="pick-main">사진 또는 PDF 고르기</span>
+          <span class="pick-sub">갤러리·카메라·파일에서 선택 (최대 50MB)</span>
+        </span>
+        <span class="pick-file" id="pickFile" hidden>
+          <span class="pf-ico">📄</span>
+          <span class="pf-body">
+            <span class="pf-name" id="pfName"></span>
+            <span class="pf-size" id="pfSize"></span>
+          </span>
         </span>
         <img class="pick-prev" id="pickPrev" alt="고른 이미지 미리보기" hidden />
         <span class="pick-change" id="pickChange" hidden>다른 사진으로 바꾸기</span>
@@ -118,7 +136,7 @@
       </div>
 
       <p class="up-err" id="upErr" hidden></p>
-      <p class="up-guide">올리면 바로 모두에게 보여 · 자동으로 가볍게 압축돼</p>
+      <p class="up-guide">올리면 바로 모두에게 보여 · 사진은 자동으로 가볍게 압축, PDF는 원본 그대로</p>
     </div>
     <div class="sheet-foot">
       <button class="sbtn ghost" id="upCancel" type="button">취소</button>
@@ -129,11 +147,11 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="app.js?v=20261201q"></script>
+<script src="app.js?v=20261201p"></script>
 <script>
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register("sw.js?v=20261201q").catch(function () {});
+      navigator.serviceWorker.register("sw.js?v=20261201p").catch(function () {});
     });
   }
 </script>

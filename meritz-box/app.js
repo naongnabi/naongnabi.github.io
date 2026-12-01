@@ -106,21 +106,42 @@
       });
   }
 
+  /* 파일 주소가 .pdf로 끝나는지 (PDF는 별도 스키마 없이 이것으로 판별) */
+  function isPdfUrl(u) {
+    var s = String(u || "").split("?")[0].split("#")[0];
+    return /\.pdf$/i.test(s);
+  }
+
+  function isPdfFile(f) {
+    if (!f) return false;
+    return /application\/pdf/i.test(f.type || "") || isPdfUrl(f.name || "");
+  }
+
+  function fmtSize(n) {
+    n = Number(n) || 0;
+    if (!n) return "";
+    if (n < 1024) return n + "B";
+    if (n < 1024 * 1024) return Math.round(n / 1024) + "KB";
+    return (Math.round(n / 1048576 * 10) / 10) + "MB";
+  }
+
   function toRemoteItem(row) {
     if (!row || !row.image_url) return null;
     var d = row.created_at ? new Date(row.created_at) : null;
     var path = row.storage_path || row.image_url.split("/").pop() || "";
-    var ext = (String(path).split(".").pop() || "webp").toLowerCase();
+    var pdf = isPdfUrl(path) || isPdfUrl(row.image_url);
+    var ext = pdf ? "pdf" : (String(path).split(".").pop() || "webp").toLowerCase();
     return {
       id: "sb-" + row.id,
       remote: true,
+      pdf: pdf,
       cat: CAT_ALIAS[row.category] || row.category || "tips",
-      title: row.title || "공유 이미지",
+      title: row.title || (pdf ? "공유 PDF" : "공유 이미지"),
       desc: row.note || "",
       tags: String(row.tags || "").split(/[,·\s]+/).filter(Boolean),
-      thumb: row.image_url,
+      thumb: pdf ? "" : row.image_url,
       full: row.image_url,
-      file: safeFile(row.title, ext),
+      file: pdf ? safeFile(row.title || "메리츠-PDF", "pdf") : safeFile(row.title, ext),
       date: d ? ymd(d) : "",
       uploader: row.uploader || "",
       created: d ? d.getTime() : 0
@@ -265,7 +286,43 @@
     $("#countLabel").textContent = list.length === total ? label : list.length + "장 · 전체 " + total + "장";
   }
 
+  /* PDF는 <img> 대신 메리츠 톤의 문서 카드로 (깨진 이미지 방지) */
+  function pdfCard(it) {
+    var art = el("article", "card card-pdf");
+
+    var thumbBtn = el("button", "thumb-btn pdf-btn");
+    thumbBtn.type = "button";
+    thumbBtn.setAttribute("aria-label", (it.title || "PDF") + " 열어 보기");
+    var box = el("div", "pdf-thumb");
+    box.appendChild(el("span", "pdf-tag", "PDF"));
+    box.appendChild(el("span", "pdf-ico", "📄"));
+    box.appendChild(el("span", "pdf-name", it.title || "PDF 문서"));
+    box.appendChild(el("span", "pdf-meta", [it.uploader || "공유", it.date ? it.date.slice(5).replace("-", ".") : ""].filter(Boolean).join(" · ")));
+    thumbBtn.appendChild(box);
+    thumbBtn.onclick = function () { openLightbox(it); };
+    art.appendChild(thumbBtn);
+
+    var body = el("div", "card-body");
+    var cat = catOf(it.cat);
+    var meta = el("div", "card-meta");
+    meta.appendChild(el("span", "badge", (cat.emoji ? cat.emoji + " " : "") + (cat.label || "")));
+    if (isNew(it)) meta.appendChild(el("span", "badge new", "NEW"));
+    body.appendChild(meta);
+    body.appendChild(el("h3", "card-title", it.title || "PDF 문서"));
+    if (it.desc) body.appendChild(el("p", "card-desc", it.desc));
+    if (it.uploader) body.appendChild(el("p", "card-by", "🤝 " + it.uploader));
+
+    var open = el("button", "save-btn", "📖 PDF 열기");
+    open.type = "button";
+    open.onclick = function () { openLightbox(it); };
+    body.appendChild(open);
+
+    art.appendChild(body);
+    return art;
+  }
+
   function card(it, i) {
+    if (it.pdf) return pdfCard(it);
     var art = el("article", "card");
 
     var thumbBtn = el("button", "thumb-btn");
@@ -335,7 +392,7 @@
       })
       .catch(function () {
         if (anchor) { window.open(it.full, "_blank"); }
-        toast("이미지를 길게 눌러 저장해 줘");
+        toast(it.pdf ? "PDF는 ‘바로 열기’로 열어서 저장해 줘" : "이미지를 길게 눌러 저장해 줘");
       });
   }
 
@@ -353,26 +410,70 @@
   function openLightbox(it) {
     var lb = $("#lightbox");
     lbOpenEl = it;
+    var pdf = !!it.pdf;
+    lb.classList.toggle("is-pdf", pdf);
     var cat = catOf(it.cat);
-    $("#lbBadge").textContent = (cat.emoji ? cat.emoji + " " : "") + (cat.label || "");
+    $("#lbBadge").textContent = (pdf ? "📄 PDF · " : "") + (cat.emoji && !pdf ? cat.emoji + " " : "") + (cat.label || "");
     $("#lbTitle").textContent = it.title || "";
-    $("#lbDesc").textContent = [it.desc, it.uploader ? "🤝 " + it.uploader : ""].filter(Boolean).join(" · ");
+    $("#lbDesc").textContent = [it.desc, it.uploader ? "🤝 " + it.uploader : "", it.date].filter(Boolean).join(" · ");
+
     var img = $("#lbImg");
-    img.alt = it.title || "";
-    img.src = it.full;
+    var pdfView = $("#lbPdf");
+    var open = $("#lbOpen");
+    var share = $("#lbShare");
+    var link = $("#lbLink");
     var save = $("#lbSave");
+
+    if (pdf) {
+      img.hidden = true;
+      img.removeAttribute("src");
+      pdfView.hidden = false;
+      $("#lbPdfName").textContent = it.file || fileName(it);
+      $("#lbPdfSize").textContent = it.size ? "PDF · " + fmtSize(it.size) : "PDF 문서";
+      if (!it.size && it.full) probePdfSize(it);
+      open.hidden = false;
+      open.href = it.full;
+      share.hidden = true;
+      link.hidden = false;
+      save.textContent = "⬇ PDF 저장하기";
+      $("#lbHint").textContent = "‘PDF 바로 열기’를 누르면 크롬·카톡 PDF 뷰어로 열려 · 저장한 파일은 단톡방에 파일로 보낼 수 있어";
+    } else {
+      img.hidden = false;
+      pdfView.hidden = true;
+      img.alt = it.title || "";
+      img.src = it.full;
+      open.hidden = true;
+      open.removeAttribute("href");
+      share.hidden = false;
+      link.hidden = true;
+      save.textContent = "⬇ 원본 저장";
+      $("#lbHint").textContent = "버튼이 안 되면 이미지를 길게 눌러 저장해도 돼";
+    }
+
     save.href = it.full;
     save.setAttribute("download", it.file || fileName(it));
     lb.hidden = false;
     document.body.style.overflow = "hidden";
     if (history.replaceState) history.replaceState(null, "", itemPath(it));
-    prefetch(it.full);
+    if (!pdf) prefetch(it.full);
+  }
+
+  function probePdfSize(it) {
+    fetch(it.full, { method: "HEAD", cache: "no-store" })
+      .then(function (r) {
+        var n = +(r.headers.get("content-length") || 0);
+        if (n) { it.size = n; if (lbOpenEl === it) $("#lbPdfSize").textContent = "PDF · " + fmtSize(n); }
+      })
+      .catch(function () {});
   }
 
   function closeLightbox() {
     var lb = $("#lightbox");
     lb.hidden = true;
+    lb.classList.remove("is-pdf");
+    $("#lbImg").hidden = false;
     $("#lbImg").removeAttribute("src");
+    $("#lbPdf").hidden = true;
     document.body.style.overflow = document.body.classList.contains("sheet-open") ? "hidden" : "";
     lbOpenEl = null;
     if (history.replaceState) {
@@ -387,6 +488,32 @@
       .catch(function () { return null; });
   }
 
+  /* 링크 공유 — 공유 창이 없으면 클립보드로 */
+  function copyText(text) {
+    var done = function () { toast("링크를 복사했어 · 단톡방에 붙여줘"); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(fallback);
+      return;
+    }
+    fallback();
+    function fallback() {
+      try {
+        var t = document.createElement("textarea");
+        t.value = text;
+        t.setAttribute("readonly", "");
+        t.style.position = "fixed";
+        t.style.opacity = "0";
+        document.body.appendChild(t);
+        t.select();
+        document.execCommand("copy");
+        document.body.removeChild(t);
+        done();
+      } catch (e) {
+        toast("링크를 길게 눌러 복사해 줘 · " + text);
+      }
+    }
+  }
+
   function shareItem(it) {
     var url = it.full;
     var name = it.file || fileName(it);
@@ -396,7 +523,7 @@
     getBlob
       .then(function (blob) {
         if (blob && window.File && navigator.canShare) {
-          var file = new File([blob], name, { type: blob.type || "image/webp" });
+          var file = new File([blob], name, { type: blob.type || (it.pdf ? "application/pdf" : "image/webp") });
           if (navigator.canShare({ files: [file] })) {
             return navigator.share({ files: [file], text: title }).then(function () {
               toast("공유 창에서 카톡을 골라줘");
@@ -459,13 +586,18 @@
   }
 
   function resetUpload() {
-    picked = { file: null, cat: "", preview: "" };
+    picked = { file: null, cat: "", preview: "", pdf: false };
     $("#fileInput").value = "";
     $("#pickBox").classList.remove("has");
+    $("#pickBox").classList.remove("is-pdf");
     $("#pickPrev").hidden = true;
     $("#pickPrev").removeAttribute("src");
+    $("#pickFile").hidden = true;
+    $("#pfName").textContent = "";
+    $("#pfSize").textContent = "";
     $("#pickPh").hidden = false;
     $("#pickChange").hidden = true;
+    $("#pickChange").textContent = "다른 파일로 바꾸기";
     $("#upTitle").value = "";
     $("#upNote").value = "";
     $("#upPerson").value = "";
@@ -490,14 +622,32 @@
 
   function pickFile(file) {
     if (!file) return;
-    if (!/^image\//.test(file.type || "")) { showErr("이미지 파일만 올릴 수 있어"); return; }
+    var pdf = isPdfFile(file);
+    if (!pdf && !/^image\//.test(file.type || "")) { showErr("사진 또는 PDF 파일만 올릴 수 있어"); return; }
+    if (file.size > 52428800) { showErr("50MB까지 올릴 수 있어 · 조금 작은 파일로 해줘"); return; }
     picked.file = file;
+    picked.pdf = pdf;
     if (picked.preview) URL.revokeObjectURL(picked.preview);
-    picked.preview = URL.createObjectURL(file);
     var prev = $("#pickPrev");
-    prev.src = picked.preview;
-    prev.hidden = false;
-    $("#pickBox").classList.add("has");
+    if (pdf) {
+      /* PDF는 미리보기 대신 파일명·용량 배지 */
+      picked.preview = "";
+      prev.hidden = true;
+      prev.removeAttribute("src");
+      $("#pfName").textContent = file.name || "PDF 문서";
+      $("#pfSize").textContent = "PDF · " + fmtSize(file.size) + " · 원본 그대로 올라가";
+      $("#pickFile").hidden = false;
+      $("#pickBox").classList.add("has", "is-pdf");
+      $("#pickChange").textContent = "다른 파일로 바꾸기";
+    } else {
+      picked.preview = URL.createObjectURL(file);
+      prev.src = picked.preview;
+      prev.hidden = false;
+      $("#pickFile").hidden = true;
+      $("#pickBox").classList.add("has");
+      $("#pickBox").classList.remove("is-pdf");
+      $("#pickChange").textContent = "다른 사진으로 바꾸기";
+    }
     $("#pickPh").hidden = true;
     $("#pickChange").hidden = false;
     hideErr();
@@ -569,11 +719,11 @@
     return stamp + "-" + rand + "." + ext;
   }
 
-  function uploadBlob(blob, key) {
+  function uploadBlob(blob, key, ctype) {
     var url = SB.url + "/storage/v1/object/" + SB.bucket + "/" + key;
     return fetch(url, {
       method: "POST",
-      headers: sbHeaders({ "Content-Type": blob.type || "application/octet-stream", "x-upsert": "false", "cache-control": "max-age=31536000" }),
+      headers: sbHeaders({ "Content-Type": ctype || blob.type || "application/octet-stream", "x-upsert": "false", "cache-control": "max-age=31536000" }),
       body: blob
     }).then(function (r) {
       if (!r.ok) {
@@ -603,7 +753,7 @@
   function friendly(e) {
     var m = String((e && e.message) || e || "");
     if (/storage 401|storage 403|rest 401|rest 403|permission|row-level/i.test(m)) return "지금은 올리기가 잠시 막혔어 · 잠시 뒤 다시 해줘";
-    if (/storage 413|too large|exceeded/i.test(m)) return "사진이 너무 커 · 조금 작은 사진으로 해줘";
+    if (/storage 413|too large|exceeded/i.test(m)) return "파일이 너무 커 · 50MB보다 작은 파일로 해줘";
     if (/Failed to fetch|NetworkError|network/i.test(m)) return "인터넷 연결을 확인하고 다시 해줘";
     return "올리지 못했어 · 잠시 뒤 다시 해줘";
   }
@@ -612,33 +762,40 @@
     if ($("#upSubmit").disabled) return;
     hideErr();
     var file = picked.file;
-    if (!file) { showErr("사진을 먼저 골라 주세요"); return; }
+    var isPdf = !!picked.pdf;
+    if (!file) { showErr("사진 또는 PDF를 먼저 골라 주세요"); return; }
     if (!picked.cat) { showErr("카테고리를 골라 주세요"); return; }
     var title = ($("#upTitle").value || "").trim();
-    if (!title) title = baseName(file.name) || "공유 이미지";
+    if (!title) title = baseName(file.name) || (isPdf ? "공유 PDF" : "공유 이미지");
     var note = ($("#upNote").value || "").trim();
     var uploader = ($("#upPerson").value || "").trim().slice(0, 20);
     var cat = picked.cat;
+    var fileSize = file.size || 0;
 
-    setBusy(true, "압축하는 중…");
+    setBusy(true, isPdf ? "PDF 올리는 중…" : "압축하는 중…");
     var t0 = Date.now();
-    compress(file)
+    /* PDF는 압축 없이 원본 그대로 */
+    var job = isPdf ? Promise.resolve({ blob: file, ext: "pdf" }) : compress(file);
+    job
       .then(function (out) {
         setBusy(true, "올리는 중…");
         var key = newKey(out.ext);
-        return uploadBlob(out.blob, key).then(function (publicUrl) {
+        var ctype = out.ext === "pdf" ? "application/pdf" : (out.blob.type || "image/webp");
+        return uploadBlob(out.blob, key, ctype).then(function (publicUrl) {
           setBusy(true, "목록에 추가하는 중…");
+          var tagList = String(title).split(/[\s,·]+/).filter(Boolean).slice(0, 8);
+          if (out.ext === "pdf" && !/^pdf$/i.test(tagList[0] || "")) tagList = ["PDF"].concat(tagList).slice(0, 8);
           var payload = {
             title: title.slice(0, 60),
             category: cat,
             note: note.slice(0, 120),
-            tags: String(title).split(/[\s,·]+/).filter(Boolean).slice(0, 8).join(","),
+            tags: tagList.join(","),
             image_url: publicUrl,
             storage_path: key,
             uploader: uploader || "공유"
           };
           return insertRow(payload).then(function (rows) {
-            return { row: rows && rows[0], publicUrl: publicUrl, key: key };
+            return { row: rows && rows[0], publicUrl: publicUrl, key: key, ext: out.ext };
           });
         });
       })
@@ -657,6 +814,7 @@
             created_at: new Date().toISOString()
           });
         }
+        if (isPdf) { item.pdf = true; item.size = fileSize; if (!item.file) item.file = safeFile(title, "pdf"); }
         state.remote = [item].concat(state.remote.filter(function (x) { return x.id !== item.id; }));
         rebuild();
         buildChips();
@@ -666,7 +824,7 @@
         var input = $("#q");
         if (input) { input.value = ""; $("#qClear").hidden = true; }
         selectCat(item.cat, false);
-        toast("올렸어! 맨 위에 바로 보여 👍 (" + Math.round((Date.now() - t0) / 100) / 10 + "초)");
+        toast((isPdf ? "PDF 올렸어!" : "올렸어!") + " 맨 위에 바로 보여 👍 (" + Math.round((Date.now() - t0) / 100) / 10 + "초)");
       })
       .catch(function (e) {
         console.warn("[meritz] 업로드 실패", e);
@@ -703,6 +861,18 @@
   });
 
   $("#lbClose").addEventListener("click", closeLightbox);
+  $("#lbLink").addEventListener("click", function () {
+    if (!lbOpenEl) return;
+    var url = itemUrl(lbOpenEl);
+    var title = lbOpenEl.title || "메리츠 PDF";
+    if (navigator.share) {
+      navigator.share({ title: title, text: title + " · 메리츠 이미지 보관함", url: url })
+        .then(function () { toast("공유 창에서 단톡방을 골라줘"); })
+        .catch(function () {});
+      return;
+    }
+    copyText(url);
+  });
   $("#lbShare").addEventListener("click", function () {
     if (lbOpenEl) shareItem(lbOpenEl);
   });
