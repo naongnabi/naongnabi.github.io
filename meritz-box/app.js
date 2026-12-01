@@ -33,7 +33,7 @@
     return Math.round((startOfToday() - d) / 86400000);
   }
   function isNew(it) {
-    return daysAgo(it.date) <= 1;
+    return daysAgo(it.date) === 0;
   }
 
   var toastTimer = null;
