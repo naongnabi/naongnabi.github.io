@@ -1,7 +1,7 @@
 {
   "title": "메리츠 이미지 보관함",
   "updated": "2026-12-01",
-  "updatedLabel": "12월 1일 · 17장",
+  "updatedLabel": "12월 1일 · 97장",
   "categories": [
     {
       "id": "all",
@@ -9,19 +9,29 @@
       "emoji": "🗂️"
     },
     {
-      "id": "quiz",
-      "label": "매일 1분 퀴즈",
-      "emoji": "🎯"
+      "id": "exam",
+      "label": "시험장·응시 안내",
+      "emoji": "📍"
+    },
+    {
+      "id": "dday",
+      "label": "D-Day·독려·합격",
+      "emoji": "⏳"
     },
     {
       "id": "tips",
-      "label": "함정·실전 팁",
+      "label": "학습 Tip·용어정리",
       "emoji": "🔥"
     },
     {
-      "id": "exam",
-      "label": "시험장·지도",
-      "emoji": "📍"
+      "id": "guide",
+      "label": "앱 가이드",
+      "emoji": "🧭"
+    },
+    {
+      "id": "quiz",
+      "label": "매일 1분 퀴즈",
+      "emoji": "🎯"
     },
     {
       "id": "notice",
@@ -35,6 +45,1284 @@
     }
   ],
   "items": [
+    {
+      "id": "exam-venue-list",
+      "cat": "exam",
+      "title": "전국 시험장 주소 안내표",
+      "desc": "서울·수원·부산·제주까지 18곳 한 장에",
+      "tags": [
+        "시험장",
+        "주소",
+        "전국",
+        "안내표",
+        "18곳"
+      ],
+      "thumb": "assets/thumbs/exam-venue-list.webp",
+      "full": "assets/exam-venue-list.jpg",
+      "file": "메리츠-전국시험장-주소안내표.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-venue-seoul-doksan",
+      "cat": "exam",
+      "title": "서울 · 독산역 금천롯데타워",
+      "desc": "지도·건물 외관·오시는 길",
+      "tags": [
+        "서울",
+        "독산역",
+        "금천롯데타워",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-venue-seoul-doksan.webp",
+      "full": "assets/exam-venue-seoul-doksan.jpg",
+      "file": "메리츠-시험장-서울-독산역.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-venue-incheon-bucheon",
+      "cat": "exam",
+      "title": "인천 · 메리츠화재 부천사옥 10층",
+      "desc": "지도·건물 외관·주차 안내",
+      "tags": [
+        "인천",
+        "부천",
+        "메리츠화재",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-venue-incheon-bucheon.webp",
+      "full": "assets/exam-venue-incheon-bucheon.jpg",
+      "file": "메리츠-시험장-인천-부천사옥.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-venue-suwon-chamber",
+      "cat": "exam",
+      "title": "수원 · 수원상공회의소 지하1층",
+      "desc": "지도·건물 외관·주차 안내",
+      "tags": [
+        "수원",
+        "상공회의소",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-venue-suwon-chamber.webp",
+      "full": "assets/exam-venue-suwon-chamber.jpg",
+      "file": "메리츠-시험장-수원-상공회의소.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-venue-suwon-convention",
+      "cat": "exam",
+      "title": "수원 · 수원컨벤션센터 4층",
+      "desc": "지도·건물 외관·주차 안내",
+      "tags": [
+        "수원",
+        "컨벤션센터",
+        "광교",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-venue-suwon-convention.webp",
+      "full": "assets/exam-venue-suwon-convention.jpg",
+      "file": "메리츠-시험장-수원-컨벤션센터.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-venue-suwon-ibis",
+      "cat": "exam",
+      "title": "수원 · 이비스 앰버서더 호텔 7층",
+      "desc": "지도·건물 외관·주차 안내",
+      "tags": [
+        "수원",
+        "이비스",
+        "호텔",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-venue-suwon-ibis.webp",
+      "full": "assets/exam-venue-suwon-ibis.jpg",
+      "file": "메리츠-시험장-수원-이비스호텔.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-venue-daejeon-urideul",
+      "cat": "exam",
+      "title": "대전 · 우리들공원 앞 건물 3층",
+      "desc": "중앙로역 4번 출구 도보 2분",
+      "tags": [
+        "대전",
+        "중앙로역",
+        "우리들공원",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-venue-daejeon-urideul.webp",
+      "full": "assets/exam-venue-daejeon-urideul.jpg",
+      "file": "메리츠-시험장-대전-우리들공원.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-venue-daegu-textile",
+      "cat": "exam",
+      "title": "대구 · 텍스타일콤플렉스 2층",
+      "desc": "팔공로 227 · 지하주차 무료",
+      "tags": [
+        "대구",
+        "텍스타일콤플렉스",
+        "팔공로",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-venue-daegu-textile.webp",
+      "full": "assets/exam-venue-daegu-textile.jpg",
+      "file": "메리츠-시험장-대구-텍스타일콤플렉스.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-venue-gwangju-ocean3",
+      "cat": "exam",
+      "title": "광주 · 오션3빌딩 4층",
+      "desc": "지도·건물 외관·주차 안내",
+      "tags": [
+        "광주",
+        "오션3빌딩",
+        "상무지구",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-venue-gwangju-ocean3.webp",
+      "full": "assets/exam-venue-gwangju-ocean3.jpg",
+      "file": "메리츠-시험장-광주-오션3빌딩.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-venue-ulsan-hyundai",
+      "cat": "exam",
+      "title": "울산 · 현대해상 울산사옥 21층",
+      "desc": "지도·건물 외관·주차 안내",
+      "tags": [
+        "울산",
+        "현대해상",
+        "삼산로",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-venue-ulsan-hyundai.webp",
+      "full": "assets/exam-venue-ulsan-hyundai.jpg",
+      "file": "메리츠-시험장-울산-현대해상.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-venue-pohang-queen",
+      "cat": "exam",
+      "title": "포항 · 더퀸예식장 4층",
+      "desc": "대이로 18 · 시외버스터미널 5분",
+      "tags": [
+        "포항",
+        "더퀸예식장",
+        "대이로",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-venue-pohang-queen.webp",
+      "full": "assets/exam-venue-pohang-queen.jpg",
+      "file": "메리츠-시험장-포항-더퀸예식장.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-venue-busan-meritz",
+      "cat": "exam",
+      "title": "부산 · 메리츠화재 부산사옥 21층/2층",
+      "desc": "부산진역 4번 출구 도보 2분",
+      "tags": [
+        "부산",
+        "부산진역",
+        "메리츠화재",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-venue-busan-meritz.webp",
+      "full": "assets/exam-venue-busan-meritz.jpg",
+      "file": "메리츠-시험장-부산-부산사옥.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-venue-changwon-welfare",
+      "cat": "exam",
+      "title": "창원 · 경남종합사회복지관 3층",
+      "desc": "팔용로 272 · 인근 노상주차",
+      "tags": [
+        "창원",
+        "복지관",
+        "팔용로",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-venue-changwon-welfare.webp",
+      "full": "assets/exam-venue-changwon-welfare.jpg",
+      "file": "메리츠-시험장-창원-경남종합복지관.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-venue-jeonju-chamber",
+      "cat": "exam",
+      "title": "전주 · 전주상공회의소 7층",
+      "desc": "지도·건물 외관·주차 안내",
+      "tags": [
+        "전주",
+        "상공회의소",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-venue-jeonju-chamber.webp",
+      "full": "assets/exam-venue-jeonju-chamber.jpg",
+      "file": "메리츠-시험장-전주-상공회의소.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-venue-suncheon-chamber",
+      "cat": "exam",
+      "title": "순천 · 순천상공회의소 5층",
+      "desc": "지도·건물 외관·주차 안내",
+      "tags": [
+        "순천",
+        "상공회의소",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-venue-suncheon-chamber.webp",
+      "full": "assets/exam-venue-suncheon-chamber.jpg",
+      "file": "메리츠-시험장-순천-상공회의소.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-venue-wonju-gwea",
+      "cat": "exam",
+      "title": "원주 · 강원도경제진흥원 6층",
+      "desc": "지도·건물 외관·주차 안내",
+      "tags": [
+        "원주",
+        "강원도경제진흥원",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-venue-wonju-gwea.webp",
+      "full": "assets/exam-venue-wonju-gwea.jpg",
+      "file": "메리츠-시험장-원주-강원도경제진흥원.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-venue-gangneung-munhwa",
+      "cat": "exam",
+      "title": "강릉 · 강릉문화원 3층",
+      "desc": "지도·건물 외관·주차 안내",
+      "tags": [
+        "강릉",
+        "강릉문화원",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-venue-gangneung-munhwa.webp",
+      "full": "assets/exam-venue-gangneung-munhwa.jpg",
+      "file": "메리츠-시험장-강릉-문화원.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-venue-gangneung-knou",
+      "cat": "exam",
+      "title": "강릉 · 방통대 강릉시학습관 3층",
+      "desc": "경강로 2478 · 305호 시험장",
+      "tags": [
+        "강릉",
+        "방통대",
+        "강릉시학습관",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-venue-gangneung-knou.webp",
+      "full": "assets/exam-venue-gangneung-knou.jpg",
+      "file": "메리츠-시험장-강릉-방통대학습관.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-venue-jeju-chamber",
+      "cat": "exam",
+      "title": "제주 · 제주상공회의소 5층",
+      "desc": "청사로1길 18-4 · 주변 공영주차",
+      "tags": [
+        "제주",
+        "상공회의소",
+        "청사로",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-venue-jeju-chamber.webp",
+      "full": "assets/exam-venue-jeju-chamber.jpg",
+      "file": "메리츠-시험장-제주-상공회의소.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-pass-criteria",
+      "cat": "exam",
+      "title": "시험 합격 기준",
+      "desc": "손해·공통·제3보험 각 60점",
+      "tags": [
+        "합격기준",
+        "60점",
+        "손해보험",
+        "제3보험"
+      ],
+      "thumb": "assets/thumbs/exam-pass-criteria.webp",
+      "full": "assets/exam-pass-criteria.jpg",
+      "file": "메리츠-시험합격기준.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "exam-id-card",
+      "cat": "exam",
+      "title": "시험장 필수품 · 신분증",
+      "desc": "신분증 없으면 응시 불가",
+      "tags": [
+        "신분증",
+        "준비물",
+        "시험장"
+      ],
+      "thumb": "assets/thumbs/exam-id-card.webp",
+      "full": "assets/exam-id-card.jpg",
+      "file": "메리츠-시험장-신분증.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-9",
+      "cat": "dday",
+      "title": "시험 9일 전",
+      "desc": "D-9 · 남은 9일 단톡 카드",
+      "tags": [
+        "D-9",
+        "9일전",
+        "디데이",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/dday-9.webp",
+      "full": "assets/dday-9.jpg",
+      "file": "메리츠-D9-시험9일전.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-8",
+      "cat": "dday",
+      "title": "시험 8일 전",
+      "desc": "D-8 · 8일 남았다는 사실",
+      "tags": [
+        "D-8",
+        "8일전",
+        "디데이",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/dday-8.webp",
+      "full": "assets/dday-8.jpg",
+      "file": "메리츠-D8-시험8일전.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-6",
+      "cat": "dday",
+      "title": "시험 6일 전",
+      "desc": "D-6 · 알고는 있겠지?",
+      "tags": [
+        "D-6",
+        "6일전",
+        "디데이",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/dday-6.webp",
+      "full": "assets/dday-6.jpg",
+      "file": "메리츠-D6-시험6일전.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-5",
+      "cat": "dday",
+      "title": "시험 5일 전",
+      "desc": "D-5 · 문제풀이 약속!",
+      "tags": [
+        "D-5",
+        "5일전",
+        "디데이",
+        "문제풀이"
+      ],
+      "thumb": "assets/thumbs/dday-5.webp",
+      "full": "assets/dday-5.jpg",
+      "file": "메리츠-D5-시험5일전.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-4",
+      "cat": "dday",
+      "title": "시험 4일 전",
+      "desc": "D-4 · 지켜보고 있다",
+      "tags": [
+        "D-4",
+        "4일전",
+        "디데이",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/dday-4.webp",
+      "full": "assets/dday-4.jpg",
+      "file": "메리츠-D4-시험4일전.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-3",
+      "cat": "dday",
+      "title": "시험 3일 전",
+      "desc": "D-3 · 합격전문 메리M스쿨",
+      "tags": [
+        "D-3",
+        "3일전",
+        "디데이",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/dday-3.webp",
+      "full": "assets/dday-3.jpg",
+      "file": "메리츠-D3-시험3일전.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-2",
+      "cat": "dday",
+      "title": "시험 2일 전",
+      "desc": "D-2 · 파이널 점검 · 합격할 시간",
+      "tags": [
+        "D-2",
+        "2일전",
+        "디데이",
+        "파이널"
+      ],
+      "thumb": "assets/thumbs/dday-2.webp",
+      "full": "assets/dday-2.jpg",
+      "file": "메리츠-D2-시험2일전.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-quiz-time",
+      "cat": "dday",
+      "title": "점심시간엔 모의고사 풀이",
+      "desc": "MODE 2 · 15분이면 한 회차",
+      "tags": [
+        "모의고사",
+        "점심시간",
+        "15분",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/cheer-quiz-time.webp",
+      "full": "assets/cheer-quiz-time.jpg",
+      "file": "메리츠-독려-모의고사풀이타임.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-pinky-promise",
+      "cat": "dday",
+      "title": "모의고사 풀이 약속!",
+      "desc": "핑크 캐릭터 · 약속 짤",
+      "tags": [
+        "모의고사",
+        "약속",
+        "독려",
+        "캐릭터"
+      ],
+      "thumb": "assets/thumbs/cheer-pinky-promise.webp",
+      "full": "assets/cheer-pinky-promise.jpg",
+      "file": "메리츠-독려-모의고사풀이약속.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-study-timing",
+      "cat": "dday",
+      "title": "공부는 타이밍이다",
+      "desc": "지금이 그 타이밍",
+      "tags": [
+        "타이밍",
+        "독려",
+        "밈"
+      ],
+      "thumb": "assets/thumbs/cheer-study-timing.webp",
+      "full": "assets/cheer-study-timing.jpg",
+      "file": "메리츠-독려-공부는타이밍.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-penguin-hot",
+      "cat": "dday",
+      "title": "아 덥다! 공부나 할까?",
+      "desc": "펭귄 · 더위 핑계 짤",
+      "tags": [
+        "덥다",
+        "펭귄",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/cheer-penguin-hot.webp",
+      "full": "assets/cheer-penguin-hot.jpg",
+      "file": "메리츠-독려-아덥다공부나할까.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-cat-quiz",
+      "cat": "dday",
+      "title": "모의고사 풀어주실꺼죠? (고양이)",
+      "desc": "고양이 눈빛 · 압박 짤",
+      "tags": [
+        "고양이",
+        "모의고사",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/cheer-cat-quiz.webp",
+      "full": "assets/cheer-cat-quiz.jpg",
+      "file": "메리츠-독려-고양이모의고사.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-puppy-quiz",
+      "cat": "dday",
+      "title": "모의고사 풀어주실꺼죠? (강아지)",
+      "desc": "아련한 강아지 · 부탁 짤",
+      "tags": [
+        "강아지",
+        "아련",
+        "모의고사",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/cheer-puppy-quiz.webp",
+      "full": "assets/cheer-puppy-quiz.jpg",
+      "file": "메리츠-독려-강아지모의고사.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-champion",
+      "cat": "dday",
+      "title": "지금 공부하는 당신이 챔피언",
+      "desc": "엄지척 · 응원 짤",
+      "tags": [
+        "엄지척",
+        "챔피언",
+        "응원"
+      ],
+      "thumb": "assets/thumbs/cheer-champion.webp",
+      "full": "assets/cheer-champion.jpg",
+      "file": "메리츠-독려-챔피언엄지척.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-understand",
+      "cat": "dday",
+      "title": "외우지 말고 이해하자",
+      "desc": "모의고사 풀이 · 이해 우선",
+      "tags": [
+        "이해",
+        "공부법",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/cheer-understand.webp",
+      "full": "assets/cheer-understand.jpg",
+      "file": "메리츠-독려-이해하자.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-pass-fighting",
+      "cat": "dday",
+      "title": "시험 합격 파이팅",
+      "desc": "합격 기원 · 마무리 응원",
+      "tags": [
+        "합격",
+        "파이팅",
+        "응원"
+      ],
+      "thumb": "assets/thumbs/cheer-pass-fighting.webp",
+      "full": "assets/cheer-pass-fighting.jpg",
+      "file": "메리츠-독려-시험합격파이팅.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-sushi-school",
+      "cat": "dday",
+      "title": "메리M스쿨 학습 무한리필",
+      "desc": "접속해서 오늘 미션까지",
+      "tags": [
+        "메리M스쿨",
+        "접속",
+        "무한리필",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/cheer-sushi-school.webp",
+      "full": "assets/cheer-sushi-school.jpg",
+      "file": "메리츠-독려-메리M스쿨접속.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-3days-left",
+      "cat": "dday",
+      "title": "3일 남았다 조금만 더 힘내자",
+      "desc": "수험표 든 캐릭터 · 응원 카드",
+      "tags": [
+        "3일",
+        "힘내자",
+        "응원"
+      ],
+      "thumb": "assets/thumbs/cheer-3days-left.webp",
+      "full": "assets/cheer-3days-left.jpg",
+      "file": "메리츠-독려-3일남았다.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-sleepy-cat",
+      "cat": "dday",
+      "title": "아 졸려~ 공부나 할까? (고양이)",
+      "desc": "하품하는 고양이 · 잠깨기 짤",
+      "tags": [
+        "고양이",
+        "졸려",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/cheer-sleepy-cat.webp",
+      "full": "assets/cheer-sleepy-cat.jpg",
+      "file": "메리츠-독려-아졸려공부나할까.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-keep-going",
+      "cat": "dday",
+      "title": "중꺾마 · Keep Going (고양이)",
+      "desc": "중요한 건 꺾였는데도 갈 하는 마음",
+      "tags": [
+        "중꺾마",
+        "KeepGoing",
+        "고양이",
+        "밈"
+      ],
+      "thumb": "assets/thumbs/cheer-keep-going.webp",
+      "full": "assets/cheer-keep-going.jpg",
+      "file": "메리츠-독려-중꺾마.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-fingerprint",
+      "cat": "dday",
+      "title": "지금 문제 풀고 계신거죠..? (강아지)",
+      "desc": "슈나우저 4마리 · 눈치 짤",
+      "tags": [
+        "강아지",
+        "슈나우저",
+        "문제풀이",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/cheer-fingerprint.webp",
+      "full": "assets/cheer-fingerprint.jpg",
+      "file": "메리츠-독려-지금문제풀고계신거죠.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-pass-congrats",
+      "cat": "dday",
+      "title": "완전 축하해요 합격입니다",
+      "desc": "합격 축하 카드",
+      "tags": [
+        "합격",
+        "축하",
+        "응원"
+      ],
+      "thumb": "assets/thumbs/dday-pass-congrats.webp",
+      "full": "assets/dday-pass-congrats.jpg",
+      "file": "메리츠-합격축하-합격입니다.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-two-weeks",
+      "cat": "dday",
+      "title": "시험 합격까지 2주",
+      "desc": "2주 남았을 때 보내는 카드",
+      "tags": [
+        "2주",
+        "중꺾그마",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/dday-two-weeks.webp",
+      "full": "assets/dday-two-weeks.jpg",
+      "file": "메리츠-독려-합격까지2주.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-cheer-bear",
+      "cat": "dday",
+      "title": "파트너스님의 합격을 응원합니다",
+      "desc": "응원단 곰돌이",
+      "tags": [
+        "응원",
+        "곰돌이",
+        "합격"
+      ],
+      "thumb": "assets/thumbs/dday-cheer-bear.webp",
+      "full": "assets/dday-cheer-bear.jpg",
+      "file": "메리츠-독려-합격응원곰돌이.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-pass-cat",
+      "cat": "dday",
+      "title": "당연히 합격이다옹",
+      "desc": "고양이 · 합격 자기암시",
+      "tags": [
+        "합격",
+        "고양이",
+        "응원"
+      ],
+      "thumb": "assets/thumbs/dday-pass-cat.webp",
+      "full": "assets/dday-pass-cat.jpg",
+      "file": "메리츠-독려-당연히합격이다옹.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-2days-left",
+      "cat": "dday",
+      "title": "남은 기간은 2일! 합격 할꺼야",
+      "desc": "모의고사 다 풀거야 · 2일 전",
+      "tags": [
+        "D-2",
+        "2일",
+        "합격",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/dday-2days-left.webp",
+      "full": "assets/dday-2days-left.jpg",
+      "file": "메리츠-D2-남은기간2일.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-cheer-partners",
+      "cat": "dday",
+      "title": "파트너스 여러분 힘내세요",
+      "desc": "보면 볼수록 합격이야",
+      "tags": [
+        "응원",
+        "수험표",
+        "힘내세요"
+      ],
+      "thumb": "assets/thumbs/dday-cheer-partners.webp",
+      "full": "assets/dday-cheer-partners.jpg",
+      "file": "메리츠-독려-파트너스힘내세요.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-wrongnote-eve",
+      "cat": "dday",
+      "title": "내일 시험 보시는 분들 오답노트 체크",
+      "desc": "외우지 말고 이해하고 넘어가기",
+      "tags": [
+        "오답노트",
+        "시험 전날",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/dday-wrongnote-eve.webp",
+      "full": "assets/dday-wrongnote-eve.jpg",
+      "file": "메리츠-독려-시험전날오답노트.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "tips-license-reg",
+      "cat": "tips",
+      "title": "오늘의 학습 Tip ① 설계사·대리점 등록요건",
+      "desc": "1·3·1 / 2·4·2 숫자로 외우기",
+      "tags": [
+        "학습팁",
+        "등록요건",
+        "대리점",
+        "숫자"
+      ],
+      "thumb": "assets/thumbs/tips-license-reg.webp",
+      "full": "assets/tips-license-reg.jpg",
+      "file": "메리츠-학습팁-01-설계사등록요건.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "tips-disability",
+      "cat": "tips",
+      "title": "오늘의 학습 Tip ② 상해후유장해",
+      "desc": "장해분류표 · 지급률 정리",
+      "tags": [
+        "학습팁",
+        "상해",
+        "후유장해",
+        "장해분류"
+      ],
+      "thumb": "assets/thumbs/tips-disability.webp",
+      "full": "assets/tips-disability.jpg",
+      "file": "메리츠-학습팁-02-상해후유장해.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "tips-expiry",
+      "cat": "tips",
+      "title": "오늘의 학습 Tip ③ 청구권 소멸시효",
+      "desc": "2년 · 3년 구분해서 외우기",
+      "tags": [
+        "학습팁",
+        "소멸시효",
+        "2년",
+        "3년"
+      ],
+      "thumb": "assets/thumbs/tips-expiry.webp",
+      "full": "assets/tips-expiry.jpg",
+      "file": "메리츠-학습팁-03-청구권소멸시효.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "tips-policy-terms",
+      "cat": "tips",
+      "title": "오늘의 학습 Tip ④ 보험약관의 종류·해석원칙",
+      "desc": "약관 종류 · 해석 5원칙",
+      "tags": [
+        "학습팁",
+        "약관",
+        "해석원칙"
+      ],
+      "thumb": "assets/thumbs/tips-policy-terms.webp",
+      "full": "assets/tips-policy-terms.jpg",
+      "file": "메리츠-학습팁-04-보험약관.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "tips-special-building",
+      "cat": "tips",
+      "title": "오늘의 학습 Tip ⑤ 특수건물 화재보험 가입대상",
+      "desc": "특수건물 범위 숫자로 정리",
+      "tags": [
+        "학습팁",
+        "특수건물",
+        "화재보험"
+      ],
+      "thumb": "assets/thumbs/tips-special-building.webp",
+      "full": "assets/tips-special-building.jpg",
+      "file": "메리츠-학습팁-05-특수건물화재보험.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "tips-full-sale",
+      "cat": "tips",
+      "title": "오늘의 학습 Tip ⑥ 완전판매",
+      "desc": "3대 기본지키기 · 설명의무",
+      "tags": [
+        "학습팁",
+        "완전판매",
+        "설명의무"
+      ],
+      "thumb": "assets/thumbs/tips-full-sale.webp",
+      "full": "assets/tips-full-sale.jpg",
+      "file": "메리츠-학습팁-06-완전판매.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "tips-telecom-sales",
+      "cat": "tips",
+      "title": "오늘의 학습 Tip ⑦ 통신수단을 이용한 모집·해지",
+      "desc": "전화·인터넷 모집 · 청약철회",
+      "tags": [
+        "학습팁",
+        "통신모집",
+        "청약철회"
+      ],
+      "thumb": "assets/thumbs/tips-telecom-sales.webp",
+      "full": "assets/tips-telecom-sales.jpg",
+      "file": "메리츠-학습팁-07-통신수단모집.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "tips-auto-insurance",
+      "cat": "tips",
+      "title": "오늘의 학습 Tip ⑧ 자동차보험 의무·가족한정",
+      "desc": "의무보험 · 자기부담금 · 가족한정특약",
+      "tags": [
+        "학습팁",
+        "자동차보험",
+        "가족한정",
+        "자기부담금"
+      ],
+      "thumb": "assets/thumbs/tips-auto-insurance.webp",
+      "full": "assets/tips-auto-insurance.jpg",
+      "file": "메리츠-학습팁-08-자동차보험.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "tips-accident-vs-disease",
+      "cat": "tips",
+      "title": "오늘의 학습 Tip ⑨ 상해보험 vs 질병사망",
+      "desc": "재해 vs 질병 · 사망보장 차이",
+      "tags": [
+        "학습팁",
+        "상해보험",
+        "질병",
+        "사망보장"
+      ],
+      "thumb": "assets/thumbs/tips-accident-vs-disease.webp",
+      "full": "assets/tips-accident-vs-disease.jpg",
+      "file": "메리츠-학습팁-09-상해와질병사망.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "tips-value-amount",
+      "cat": "tips",
+      "title": "오늘의 학습 Tip ⑩ 보험가액 vs 가입금액",
+      "desc": "손해보험에만 존재 · 꼭 구분",
+      "tags": [
+        "학습팁",
+        "보험가액",
+        "가입금액",
+        "손해보험"
+      ],
+      "thumb": "assets/thumbs/tips-value-amount.webp",
+      "full": "assets/tips-value-amount.jpg",
+      "file": "메리츠-학습팁-10-보험가액과가입금액.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "tips-fine",
+      "cat": "tips",
+      "title": "오늘의 학습 Tip ⑪ 과태료·제재금·특별이익",
+      "desc": "1천만원 · 3천만원 숫자 정리",
+      "tags": [
+        "학습팁",
+        "과태료",
+        "제재금",
+        "특별이익",
+        "숫자"
+      ],
+      "thumb": "assets/thumbs/tips-fine.webp",
+      "full": "assets/tips-fine.jpg",
+      "file": "메리츠-학습팁-11-과태료.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "tips-pension",
+      "cat": "tips",
+      "title": "오늘의 학습 Tip ⑫ 연금 및 퇴직연금",
+      "desc": "555 · 120/100 · 16.5%",
+      "tags": [
+        "학습팁",
+        "연금",
+        "퇴직연금",
+        "세액공제",
+        "숫자"
+      ],
+      "thumb": "assets/thumbs/tips-pension.webp",
+      "full": "assets/tips-pension.jpg",
+      "file": "메리츠-학습팁-12-연금및퇴직연금.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "tips-loan-payment",
+      "cat": "tips",
+      "title": "오늘의 학습 Tip ⑬ 대출금 대납 예외",
+      "desc": "특별이익 제공 금지 vs 허용",
+      "tags": [
+        "학습팁",
+        "대출금",
+        "대납",
+        "특별이익",
+        "보험업법"
+      ],
+      "thumb": "assets/thumbs/tips-loan-payment.webp",
+      "full": "assets/tips-loan-payment.jpg",
+      "file": "메리츠-학습팁-13-대출금대납.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "tips-loan-payment-2",
+      "cat": "tips",
+      "title": "오늘의 학습 Tip ⑭ 대출금 대납 예외 (자기담보)",
+      "desc": "자기담보대출은 허용되는 이유",
+      "tags": [
+        "학습팁",
+        "대출금",
+        "자기담보대출",
+        "보험업법"
+      ],
+      "thumb": "assets/thumbs/tips-loan-payment-2.webp",
+      "full": "assets/tips-loan-payment-2.jpg",
+      "file": "메리츠-학습팁-14-대출금대납2.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "tips-auto-liability",
+      "cat": "tips",
+      "title": "오늘의 학습 Tip ⑮ 자동차 사고책임·면책·12대중과실",
+      "desc": "대인·대물·자손 + 12대 중과실",
+      "tags": [
+        "학습팁",
+        "자동차",
+        "12대중과실",
+        "교통사고처리특례"
+      ],
+      "thumb": "assets/thumbs/tips-auto-liability.webp",
+      "full": "assets/tips-auto-liability.jpg",
+      "file": "메리츠-학습팁-15-자동차사고책임.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "tips-auto-license",
+      "cat": "tips",
+      "title": "오늘의 학습 Tip ⑯ 자동차 무면허·보험기간",
+      "desc": "무면허 사고 · 의무/임의 구분",
+      "tags": [
+        "학습팁",
+        "자동차",
+        "무면허",
+        "보험기간"
+      ],
+      "thumb": "assets/thumbs/tips-auto-license.webp",
+      "full": "assets/tips-auto-license.jpg",
+      "file": "메리츠-학습팁-16-자동차무면허.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "tips-auto-truck",
+      "cat": "tips",
+      "title": "오늘의 학습 Tip ⑰ 화물차·9종 건설기계",
+      "desc": "2·5·5t 톤급 · 사고점수 4·2·1·0.5점",
+      "tags": [
+        "학습팁",
+        "화물차",
+        "건설기계",
+        "사고점수"
+      ],
+      "thumb": "assets/thumbs/tips-auto-truck.webp",
+      "full": "assets/tips-auto-truck.jpg",
+      "file": "메리츠-학습팁-17-화물차건설기계.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "tips-auto-bodily",
+      "cat": "tips",
+      "title": "오늘의 학습 Tip ⑱ 대인배상·치료관계비·보장사업",
+      "desc": "대인Ⅰ·Ⅱ · 정부보장사업",
+      "tags": [
+        "학습팁",
+        "대인배상",
+        "치료관계비",
+        "보장사업"
+      ],
+      "thumb": "assets/thumbs/tips-auto-bodily.webp",
+      "full": "assets/tips-auto-bodily.jpg",
+      "file": "메리츠-학습팁-18-대인배상.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "tips-terms-1",
+      "cat": "tips",
+      "title": "보험 기초 용어정리 ①",
+      "desc": "계약자·피보험자·보험금·해지",
+      "tags": [
+        "용어",
+        "기초",
+        "계약자",
+        "피보험자",
+        "보험금",
+        "해지"
+      ],
+      "thumb": "assets/thumbs/tips-terms-1.webp",
+      "full": "assets/tips-terms-1.jpg",
+      "file": "메리츠-용어정리-1.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "tips-terms-2",
+      "cat": "tips",
+      "title": "보험 기초 용어정리 ②",
+      "desc": "자동차 · 의무/임의 · 보상방식",
+      "tags": [
+        "용어",
+        "자동차",
+        "의무보험",
+        "임의보험",
+        "보상"
+      ],
+      "thumb": "assets/thumbs/tips-terms-2.webp",
+      "full": "assets/tips-terms-2.jpg",
+      "file": "메리츠-용어정리-2.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "tips-terms-3",
+      "cat": "tips",
+      "title": "보험 기초 용어정리 ③",
+      "desc": "기왕증·가지급·대인Ⅰ·Ⅱ·대기기간",
+      "tags": [
+        "용어",
+        "기왕증",
+        "가지급",
+        "대인",
+        "대기기간"
+      ],
+      "thumb": "assets/thumbs/tips-terms-3.webp",
+      "full": "assets/tips-terms-3.jpg",
+      "file": "메리츠-용어정리-3.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "guide-roadmap-100",
+      "cat": "guide",
+      "title": "4단계 합격 로드맵",
+      "desc": "STEP 01~04 · 합격률 100%까지",
+      "tags": [
+        "로드맵",
+        "4단계",
+        "공부법",
+        "가이드"
+      ],
+      "thumb": "assets/thumbs/guide-roadmap-100.webp",
+      "full": "assets/guide-roadmap-100.png",
+      "file": "메리츠-합격로드맵-4단계.png",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "guide-retry-1",
+      "cat": "guide",
+      "title": "모의고사 다시풀기 ①",
+      "desc": "회차 옆 ⋯ 눌러 메뉴 열기",
+      "tags": [
+        "모의고사",
+        "다시풀기",
+        "메리M스쿨"
+      ],
+      "thumb": "assets/thumbs/guide-retry-1.webp",
+      "full": "assets/guide-retry-1.jpg",
+      "file": "메리츠-모의고사-다시풀기-1.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "guide-retry-2",
+      "cat": "guide",
+      "title": "모의고사 다시풀기 ②",
+      "desc": "메뉴에서 '다시풀기' 체크",
+      "tags": [
+        "모의고사",
+        "다시풀기",
+        "메뉴"
+      ],
+      "thumb": "assets/thumbs/guide-retry-2.webp",
+      "full": "assets/guide-retry-2.jpg",
+      "file": "메리츠-모의고사-다시풀기-2.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "guide-retry-3",
+      "cat": "guide",
+      "title": "모의고사 다시풀기 ③",
+      "desc": "팝업에서 '다시풀기' 누르기",
+      "tags": [
+        "모의고사",
+        "다시풀기",
+        "팝업"
+      ],
+      "thumb": "assets/thumbs/guide-retry-3.webp",
+      "full": "assets/guide-retry-3.jpg",
+      "file": "메리츠-모의고사-다시풀기-3.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "guide-wrong-1",
+      "cat": "guide",
+      "title": "틀린문제 확인 ①",
+      "desc": "메리M스쿨 MODE 2 모의고사",
+      "tags": [
+        "틀린문제",
+        "오답",
+        "모의고사"
+      ],
+      "thumb": "assets/thumbs/guide-wrong-1.webp",
+      "full": "assets/guide-wrong-1.jpg",
+      "file": "메리츠-틀린문제확인-1.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "guide-wrong-2",
+      "cat": "guide",
+      "title": "틀린문제 확인 ②",
+      "desc": "'모의고사 홈'으로 이동",
+      "tags": [
+        "틀린문제",
+        "오답",
+        "모의고사"
+      ],
+      "thumb": "assets/thumbs/guide-wrong-2.webp",
+      "full": "assets/guide-wrong-2.jpg",
+      "file": "메리츠-틀린문제확인-2.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "guide-wrong-3",
+      "cat": "guide",
+      "title": "틀린문제 확인 ③",
+      "desc": "'해설보며 풀기' 켜기",
+      "tags": [
+        "틀린문제",
+        "해설",
+        "오답"
+      ],
+      "thumb": "assets/thumbs/guide-wrong-3.webp",
+      "full": "assets/guide-wrong-3.jpg",
+      "file": "메리츠-틀린문제확인-3.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "guide-wrong-4",
+      "cat": "guide",
+      "title": "틀린문제 확인 ④",
+      "desc": "결과 화면에서 '틀린문제 확인'",
+      "tags": [
+        "틀린문제",
+        "결과",
+        "오답"
+      ],
+      "thumb": "assets/thumbs/guide-wrong-4.webp",
+      "full": "assets/guide-wrong-4.jpg",
+      "file": "메리츠-틀린문제확인-4.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "guide-wrong-5",
+      "cat": "guide",
+      "title": "틀린문제 확인 ⑤",
+      "desc": "정답·선택답·오답노트·문제 Tip",
+      "tags": [
+        "틀린문제",
+        "오답노트",
+        "문제팁"
+      ],
+      "thumb": "assets/thumbs/guide-wrong-5.webp",
+      "full": "assets/guide-wrong-5.jpg",
+      "file": "메리츠-틀린문제확인-5.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "notice-mission",
+      "cat": "notice",
+      "title": "미션 완료 조건 두 가지",
+      "desc": "동영상 끝까지 + 모의고사 15분",
+      "tags": [
+        "미션",
+        "동영상",
+        "모의고사",
+        "15분",
+        "공지"
+      ],
+      "thumb": "assets/thumbs/notice-mission.webp",
+      "full": "assets/notice-mission.jpg",
+      "file": "메리츠-미션완료조건-두가지약속.jpg",
+      "date": "2026-12-01"
+    },
     {
       "id": "quiz-6",
       "cat": "quiz",
