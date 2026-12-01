@@ -155,6 +155,7 @@
       case "dday": return cardDday(c);
       case "kpis": return cardKpis(c);
       case "gallery": return cardGallery(c);
+      case "linkcard": return cardLinkCard(c);
       case "list": return cardList(c);
       case "timeline": return cardTimeline(c);
       case "sheet": return cardSheet(c);
@@ -366,6 +367,23 @@
       card.appendChild(a);
     }
     return card;
+  }
+
+  /* 메리츠 이미지 보관함처럼 다른 앱으로 넘기는 바로가기 카드 */
+  function cardLinkCard(c) {
+    var a = el("a", "card lc");
+    a.href = c.url || "#";
+    a.target = "_blank";
+    a.rel = "noopener";
+    if (c.emoji) a.appendChild(el("span", "lc-ico", c.emoji));
+    var body = el("div", "lc-body");
+    body.appendChild(el("div", "lc-title", c.title || ""));
+    if (c.sub) body.appendChild(el("div", "lc-sub", c.sub));
+    if (c.note) body.appendChild(el("div", "lc-note", c.note));
+    if (c.cta) body.appendChild(el("div", "lc-cta", c.cta + "  →"));
+    a.appendChild(body);
+    a.appendChild(el("span", "lc-arrow", "›"));
+    return a;
   }
 
   function cardGallery(c) {

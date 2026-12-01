@@ -256,6 +256,28 @@ body{
 }
 .card-link:active{transform:scale(.99)}
 
+/* 바로가기 카드 (다른 앱 연결) */
+.card.lc{
+  display:flex;align-items:center;gap:12px;
+  padding:14px;text-decoration:none;
+  background:linear-gradient(135deg,#FFF7F5 0%,#FFEDE9 100%);
+  border:1px solid #FFD9D2;
+  transition:transform .12s ease, box-shadow .2s ease;
+}
+.card.lc:active{transform:scale(.99)}
+.lc-ico{
+  flex:0 0 auto;width:46px;height:46px;border-radius:14px;
+  display:flex;align-items:center;justify-content:center;font-size:22px;line-height:1;
+  background:linear-gradient(135deg,#D6223C 0%,#AE1730 100%);
+  box-shadow:0 5px 14px rgba(214,34,60,.28);
+}
+.lc-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.lc-title{font-size:15px;font-weight:800;letter-spacing:-.4px;color:var(--ink)}
+.lc-sub{font-size:11.5px;font-weight:600;color:var(--ink-2);line-height:1.45;word-break:keep-all}
+.lc-note{font-size:11px;font-weight:600;color:var(--muted);line-height:1.45;word-break:keep-all}
+.lc-cta{margin-top:6px;font-size:12px;font-weight:800;color:var(--red-deep);letter-spacing:-.2px}
+.lc-arrow{flex:0 0 auto;font-size:22px;line-height:1;color:#D9AFAA;font-weight:700}
+
 /* gallery */
 .gal{display:grid;gap:9px}
 .gal.two{grid-template-columns:1fr 1fr}

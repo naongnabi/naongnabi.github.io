@@ -35,7 +35,7 @@
       "id": "meritz",
       "emoji": "💼",
       "title": "메리츠 업무",
-      "sub": "12/3 시험까지 이틀",
+      "sub": "12/3 시험까지 이틀 · 이미지 보관함 분리 완료",
       "cards": [
         {
           "type": "dday",
@@ -76,155 +76,13 @@
           ]
         },
         {
-          "type": "gallery",
-          "title": "🎯 매일 1분 퀴즈 1~6탄",
-          "sub": "시험장 직행! 하루 한 장 · 정답은 댓글로",
-          "items": [
-            {
-              "thumb": "assets/meritz/thumbs/daily-quiz-1.webp",
-              "full": "assets/meritz/daily-quiz-1.png",
-              "title": "1탄 · 청약철회·부활",
-              "caption": "O/X 3문제 · 자·청·약"
-            },
-            {
-              "thumb": "assets/meritz/thumbs/daily-quiz-2.webp",
-              "full": "assets/meritz/daily-quiz-2.png",
-              "title": "2탄 · 숫자 빈칸",
-              "caption": "2개월 · 14일 · 3년"
-            },
-            {
-              "thumb": "assets/meritz/thumbs/daily-quiz-3.webp",
-              "full": "assets/meritz/daily-quiz-3.png",
-              "title": "3탄 · 청약철회 3숫자",
-              "caption": "15일 · 30일 · 3영업일"
-            },
-            {
-              "thumb": "assets/meritz/thumbs/daily-quiz-4.webp",
-              "full": "assets/meritz/daily-quiz-4.png",
-              "title": "4탄 · 5세대 실손",
-              "caption": "4지선다 · 자기부담 20/30/50%"
-            },
-            {
-              "thumb": "assets/meritz/thumbs/daily-quiz-20261130.webp",
-              "full": "assets/meritz/daily-quiz-20261130.png",
-              "title": "5탄 · 고지의무",
-              "caption": "계약 전 알릴의무 O/X 3문제"
-            },
-            {
-              "thumb": "assets/meritz/thumbs/meritz-daily-quiz-20261201.webp",
-              "full": "assets/meritz/meritz-daily-quiz-20261201.png",
-              "title": "6탄 · 화재 의무보험 3종",
-              "caption": "4지선다 · 11층·26개·20개"
-            }
-          ]
-        },
-        {
-          "type": "gallery",
-          "title": "🔥 시험장 함정 포인트 1~5탄",
-          "sub": "시험 전 1분 컷 · 헷갈리는 숫자만 한 장에",
-          "items": [
-            {
-              "thumb": "assets/meritz/thumbs/tips-1to5-1.webp",
-              "full": "assets/meritz/tips-1to5-1.png",
-              "title": "1~3탄 · 숫자·O/X",
-              "caption": "청약철회·미납·3숫자"
-            },
-            {
-              "thumb": "assets/meritz/thumbs/tips-1to5-2.webp",
-              "full": "assets/meritz/tips-1to5-2.png",
-              "title": "4~5탄 · 실손·알릴의무",
-              "caption": "5세대 실손·고지의무"
-            }
-          ]
-        },
-        {
-          "type": "gallery",
-          "title": "🎁 12월 선행 리워드 안내",
-          "sub": "미션 1~12 완주 시 총 27만원 + 배민 2만원",
-          "items": [
-            {
-              "thumb": "assets/meritz/thumbs/reward-guide-20261130.webp",
-              "full": "assets/meritz/reward-guide-20261130.png",
-              "title": "리워드 공지",
-              "caption": "11단계 14만원 · 12단계 합격 3만원"
-            }
-          ]
-        },
-        {
-          "type": "gallery",
-          "title": "📍 전국 17개 시험장 지도",
-          "sub": "서울 시험장 변경 반영 · A4는 인쇄해서 책상에",
-          "items": [
-            {
-              "thumb": "assets/meritz/thumbs/exam-venues-map-20261130.webp",
-              "full": "assets/meritz/exam-venues-map-20261130.png",
-              "title": "17개 시험장 위치",
-              "caption": "확대해서 내 시험장 확인"
-            },
-            {
-              "thumb": "assets/meritz/thumbs/exam-map-a4-20261130.webp",
-              "full": "assets/meritz/exam-map-a4-20261130.png",
-              "title": "A4 인쇄용 · 대표 도시",
-              "caption": "300dpi · 프린트해서 붙이기"
-            }
-          ]
-        },
-        {
-          "type": "gallery",
-          "title": "💡 실전 팁 · 챌린지 안내",
-          "sub": "읽는 법부터 참여 방법까지",
-          "items": [
-            {
-              "thumb": "assets/meritz/thumbs/ox-reading-tip.webp",
-              "full": "assets/meritz/ox-reading-tip.png",
-              "title": "합격 실전 팁",
-              "caption": "O/X·숫자·4지선다 읽는 법"
-            },
-            {
-              "thumb": "assets/meritz/thumbs/challenge-guide.webp",
-              "full": "assets/meritz/challenge-guide.png",
-              "title": "매일 학습 챌린지",
-              "caption": "하루 1단계 UP · 5,000원"
-            },
-            {
-              "thumb": "assets/meritz/thumbs/video-quiz-guide.webp",
-              "full": "assets/meritz/video-quiz-guide.png",
-              "title": "동영상·퀴즈 미션",
-              "caption": "퀴즈까지 풀어야 완료"
-            }
-          ]
-        },
-        {
-          "type": "gallery",
-          "title": "🌅 아침 응원 이미지",
-          "sub": "단톡방에 매일 아침 올린 카드",
-          "items": [
-            {
-              "thumb": "assets/meritz/thumbs/morning-20261126.webp",
-              "full": "assets/meritz/morning-20261126.png",
-              "title": "11/26 아침",
-              "caption": "토요일 · 2단계만"
-            },
-            {
-              "thumb": "assets/meritz/thumbs/morning-20261127.webp",
-              "full": "assets/meritz/morning-20261127.png",
-              "title": "11/27 아침",
-              "caption": "주말 골든타임 · 11단계"
-            }
-          ]
-        },
-        {
-          "type": "gallery",
-          "title": "🧸 걱정인형 6종",
-          "sub": "메리·에코·라라·인디·타타·찌지리",
-          "items": [
-            {
-              "thumb": "assets/meritz/thumbs/worrydoll-6.webp",
-              "full": "assets/meritz/worrydoll-6.png",
-              "title": "걱정인형 6종 소개",
-              "caption": "사내 교육·응원 카드용"
-            }
-          ]
+          "type": "linkcard",
+          "emoji": "🗂️",
+          "title": "메리츠 이미지 보관함",
+          "sub": "퀴즈·함정 팁·시험장 지도·리워드·아침응원 17장 · 카테고리별로 골라 쓰기",
+          "note": "카드를 누르면 크게 보고 💬 카톡으로 바로 보내기 · ⬇ 원본 저장",
+          "url": "https://naongnabi.github.io/meritz-box/",
+          "cta": "보관함 열기"
         }
       ]
     },
