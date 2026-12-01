@@ -8,14 +8,14 @@
 <meta name="robots" content="noindex, nofollow" />
 <meta name="theme-color" content="#D6223C" />
 <meta name="format-detection" content="telephone=no" />
-<link rel="manifest" href="manifest.json?v=20261201n" />
-<link rel="icon" href="icons/favicon.png?v=20261201n" />
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=20261201n" />
+<link rel="manifest" href="manifest.json?v=20261201p" />
+<link rel="icon" href="icons/favicon.png?v=20261201p" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=20261201p" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 <meta name="apple-mobile-web-app-title" content="메리츠 보관함" />
-<link rel="stylesheet" href="style.css?v=20261201n" />
+<link rel="stylesheet" href="style.css?v=20261201p" />
 </head>
 <body>
 <header class="topbar">
@@ -27,7 +27,7 @@
     <div class="search-field">
       <span class="search-ico" aria-hidden="true">🔍</span>
       <input id="q" class="search-input" type="search" inputmode="search" autocomplete="off"
-             placeholder="제목·키워드로 찾기 (예: 실손, 시험장)" aria-label="이미지 검색" />
+             placeholder="제목·키워드로 찾기" aria-label="이미지 검색" />
       <button class="search-clear" id="qClear" type="button" aria-label="검색어 지우기" hidden>✕</button>
     </div>
     <button class="upload-open" id="uploadOpen" type="button">
@@ -129,11 +129,11 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="app.js?v=20261201n"></script>
+<script src="app.js?v=20261201p"></script>
 <script>
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register("sw.js?v=20261201n").catch(function () {});
+      navigator.serviceWorker.register("sw.js?v=20261201p").catch(function () {});
     });
   }
 </script>
