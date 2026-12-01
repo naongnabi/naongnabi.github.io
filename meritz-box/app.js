@@ -176,7 +176,7 @@
     var save = el("a", "save-btn", "⬇ 저장");
     save.href = it.full;
     save.setAttribute("download", it.file || fileName(it));
-    save.addEventListener("click", function () { toast("저장 중… 사진첩에서 확인해줘"); });
+    save.addEventListener("click", function () { toast("저장을 시작했어 · 필요할 때 또 받으면 돼"); });
     body.appendChild(save);
 
     art.appendChild(body);
