@@ -8,8 +8,54 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-01T12:42:00+09:00",
+  "updatedAt": "2026-12-01T18:45:00+09:00",
   "items": [
+    {
+      "id": "deal-toss-myeonsarang-jjamppong-sujeobi-6",
+      "cat": "deal",
+      "hot": null,
+      "platform": "토스",
+      "pkey": "toss",
+      "tag": "간편식",
+      "title": "면사랑 얼큰짬뽕수제비 197g × 6개",
+      "highlight": "13,900원",
+      "highlightSub": "정가 24,900원 → 44% · 1팩당 2,317원 · 무료배송",
+      "deadline": null,
+      "deadlineText": "오늘 자정까지 선착순특가 · 지금 주문하면 내일(수) 12/2 도착",
+      "meta": [
+        "197g × 6팩 · 1팩당 2,317원 · 끓는 물에 넣고 끓이면 끝나는 국물 수제비",
+        "평점 4.6 · 리뷰 561개 · 짬뽕 부문 1위",
+        "무료배송 · 내일도착(늦으면 보상) · 판매자 면사랑 공식"
+      ],
+      "note": "12/1 18:40 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순 수량이라 조기 마감될 수 있어요 · 가격은 수시로 바뀔 수 있어요",
+      "image": "assets/thumbs/deal-toss-myeonsarang-jjamppong-sujeobi-6.webp",
+      "url": "https://toss.shopping/_m/l9pzSrVs",
+      "cta": "토스에서 보기",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "deal-toss-boneless-sousvide-jokbal-650g-2",
+      "cat": "deal",
+      "hot": null,
+      "platform": "토스",
+      "pkey": "toss",
+      "tag": "식품",
+      "title": "뼈 없는 수비드 순살 통족발 650g × 2개 (총 1.3kg)",
+      "highlight": "19,110원",
+      "highlightSub": "정가 27,900원 → 31% · 100g당 1,470원 · 무료배송",
+      "deadline": null,
+      "deadlineText": "오늘 자정까지 선착순특가 · 내일(수) 출발",
+      "meta": [
+        "650g × 2팩(총 1.3kg) · 100g당 1,470원 · 뼈 없는 순살이라 그냥 먹으면 됨",
+        "평점 4.5 · 리뷰 1,916개 · 족발 부문 1위",
+        "무료배송 · 내일출발 · 판매자 아침빛바다 공식·베스트판매자"
+      ],
+      "note": "12/1 18:41 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순 수량이라 조기 마감될 수 있어요 · 가격은 수시로 바뀔 수 있어요",
+      "image": "assets/thumbs/deal-toss-boneless-sousvide-jokbal-650g-2.webp",
+      "url": "https://toss.shopping/_m/VrkhOArl",
+      "cta": "토스에서 보기",
+      "verifiedAt": "2026-12-01"
+    },
     {
       "id": "deal-coupang-alddri-triple-onetouch-tent",
       "cat": "deal",
