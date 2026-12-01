@@ -159,7 +159,7 @@
     var thumbBtn = el("button", "thumb-btn");
     thumbBtn.type = "button";
     thumbBtn.setAttribute("aria-label", (it.title || "") + " 크게 보기");
-    var img = el("img", "thumb" + (it.fit === "wide" ? " wide" : ""));
+    var img = el("img", "thumb" + (it.fit ? " " + it.fit : ""));
     img.src = it.thumb || it.full;
     img.alt = it.title || "";
     img.loading = i < 4 ? "eager" : "lazy";

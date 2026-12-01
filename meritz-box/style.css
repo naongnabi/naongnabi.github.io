@@ -177,7 +177,8 @@ body{
   background:linear-gradient(135deg,#FF7A45,#D6223C);
   box-shadow:0 2px 6px rgba(214,34,60,.22);
 }
-.thumb.wide{object-fit:contain;object-position:center;background:#FFF6F3}
+.thumb.wide{aspect-ratio:16/10;object-fit:contain;object-position:center;background:#FFF6F3}
+.thumb.tall{object-fit:contain;object-position:center top;background:#FFF6F3}
 .card-body{
   padding:9px 10px 10px;
   display:flex;flex-direction:column;gap:2px;flex:1;
