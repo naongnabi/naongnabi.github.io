@@ -1,7 +1,7 @@
 {
   "title": "메리츠 이미지 보관함",
   "updated": "2026-12-01",
-  "updatedLabel": "12월 1일 · 97장",
+  "updatedLabel": "12월 1일 · 130장",
   "categories": [
     {
       "id": "all",
@@ -377,6 +377,54 @@
       "date": "2026-12-01"
     },
     {
+      "id": "dday-11-3rules",
+      "cat": "dday",
+      "title": "시험 D-11 오늘의 공부 3원칙",
+      "desc": "D-11 · 오늘 챙길 3가지",
+      "tags": [
+        "D-11",
+        "11일전",
+        "디데이",
+        "공부법"
+      ],
+      "thumb": "assets/thumbs/dday-11-3rules.webp",
+      "full": "assets/dday-11-3rules.jpg",
+      "file": "메리츠-D11-오늘의공부3원칙.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-10-start",
+      "cat": "dday",
+      "title": "시험 D-10 지금 시작해도 늦지 않았습니다",
+      "desc": "D-10 · 늦지 않았다",
+      "tags": [
+        "D-10",
+        "10일전",
+        "디데이",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/dday-10-start.webp",
+      "full": "assets/dday-10-start.jpg",
+      "file": "메리츠-D10-지금시작해도늦지않았습니다.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-10-alarm",
+      "cat": "dday",
+      "title": "시험 D-10 알람 (하루 1~2시간)",
+      "desc": "D-10 · 하루 1~2시간 루틴",
+      "tags": [
+        "D-10",
+        "10일전",
+        "알람",
+        "루틴"
+      ],
+      "thumb": "assets/thumbs/dday-10-alarm.webp",
+      "full": "assets/dday-10-alarm.jpg",
+      "file": "메리츠-D10-알람.jpg",
+      "date": "2026-12-01"
+    },
+    {
       "id": "dday-9",
       "cat": "dday",
       "title": "시험 9일 전",
@@ -409,6 +457,38 @@
       "date": "2026-12-01"
     },
     {
+      "id": "dday-7-ok",
+      "cat": "dday",
+      "title": "시험 D-7 문제풀이 OK? (중꺾마)",
+      "desc": "D-7 · 중요한 건 꺾여도 강한 마음",
+      "tags": [
+        "D-7",
+        "7일전",
+        "문제풀이",
+        "중꺾마"
+      ],
+      "thumb": "assets/thumbs/dday-7-ok.webp",
+      "full": "assets/dday-7-ok.jpg",
+      "file": "메리츠-D7-문제풀이OK.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-7-quiz-time",
+      "cat": "dday",
+      "title": "시험 D-7 모의고사 풀이시간",
+      "desc": "D-7 · 될거야!",
+      "tags": [
+        "D-7",
+        "7일전",
+        "모의고사",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/dday-7-quiz-time.webp",
+      "full": "assets/dday-7-quiz-time.jpg",
+      "file": "메리츠-D7-모의고사풀이시간.jpg",
+      "date": "2026-12-01"
+    },
+    {
       "id": "dday-6",
       "cat": "dday",
       "title": "시험 6일 전",
@@ -422,6 +502,38 @@
       "thumb": "assets/thumbs/dday-6.webp",
       "full": "assets/dday-6.jpg",
       "file": "메리츠-D6-시험6일전.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-6-hurry",
+      "cat": "dday",
+      "title": "시험 D-6 얼른 들어와 문제풀어",
+      "desc": "D-6 · 모의고사 어디까지 풀었니?",
+      "tags": [
+        "D-6",
+        "6일전",
+        "모의고사",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/dday-6-hurry.webp",
+      "full": "assets/dday-6-hurry.jpg",
+      "file": "메리츠-D6-얼른들어와문제풀어.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-6-ability",
+      "cat": "dday",
+      "title": "시험 D-6 너의 능력을 보여줘",
+      "desc": "D-6 · 메리M스쿨 접속!",
+      "tags": [
+        "D-6",
+        "6일전",
+        "응원",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/dday-6-ability.webp",
+      "full": "assets/dday-6-ability.jpg",
+      "file": "메리츠-D6-너의능력을보여줘.jpg",
       "date": "2026-12-01"
     },
     {
@@ -441,6 +553,22 @@
       "date": "2026-12-01"
     },
     {
+      "id": "dday-5-study",
+      "cat": "dday",
+      "title": "시험 D-5 오늘도 공부 하실꺼죠",
+      "desc": "D-5 · 오늘도 공부하실 거죠?",
+      "tags": [
+        "D-5",
+        "5일전",
+        "독려",
+        "공부"
+      ],
+      "thumb": "assets/thumbs/dday-5-study.webp",
+      "full": "assets/dday-5-study.jpg",
+      "file": "메리츠-D5-오늘도공부하실꺼죠.jpg",
+      "date": "2026-12-01"
+    },
+    {
       "id": "dday-4",
       "cat": "dday",
       "title": "시험 4일 전",
@@ -454,6 +582,22 @@
       "thumb": "assets/thumbs/dday-4.webp",
       "full": "assets/dday-4.jpg",
       "file": "메리츠-D4-시험4일전.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-4-dino",
+      "cat": "dday",
+      "title": "시험 D-4 공부하고 합격대박 (공룡)",
+      "desc": "D-4 · 공부하고 합격 대박",
+      "tags": [
+        "D-4",
+        "4일전",
+        "공룡",
+        "합격"
+      ],
+      "thumb": "assets/thumbs/dday-4-dino.webp",
+      "full": "assets/dday-4-dino.jpg",
+      "file": "메리츠-D4-공부하고합격대박.jpg",
       "date": "2026-12-01"
     },
     {
@@ -473,6 +617,22 @@
       "date": "2026-12-01"
     },
     {
+      "id": "dday-3-hurry",
+      "cat": "dday",
+      "title": "시험 D-3 얼른 들어와 문제풀어",
+      "desc": "D-3 · 얼른 들어와!",
+      "tags": [
+        "D-3",
+        "3일전",
+        "모의고사",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/dday-3-hurry.webp",
+      "full": "assets/dday-3-hurry.jpg",
+      "file": "메리츠-D3-얼른들어와문제풀어.jpg",
+      "date": "2026-12-01"
+    },
+    {
       "id": "dday-2",
       "cat": "dday",
       "title": "시험 2일 전",
@@ -489,6 +649,54 @@
       "date": "2026-12-01"
     },
     {
+      "id": "dday-2-school",
+      "cat": "dday",
+      "title": "시험 D-2 메리M스쿨 접속 안내",
+      "desc": "D-2 · 메리M스쿨 접속",
+      "tags": [
+        "D-2",
+        "2일전",
+        "메리M스쿨",
+        "접속"
+      ],
+      "thumb": "assets/thumbs/dday-2-school.webp",
+      "full": "assets/dday-2-school.jpg",
+      "file": "메리츠-D2-메리M스쿨접속.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-2days-left",
+      "cat": "dday",
+      "title": "남은 기간은 2일! 합격 할꺼야",
+      "desc": "모의고사 다 풀거야 · 2일 전",
+      "tags": [
+        "D-2",
+        "2일",
+        "합격",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/dday-2days-left.webp",
+      "full": "assets/dday-2days-left.jpg",
+      "file": "메리츠-D2-남은기간2일.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "dday-1-final",
+      "cat": "dday",
+      "title": "시험 D-1 마무리 모의고사·오답정리",
+      "desc": "D-1 · 마무리 모의고사 + 오답정리",
+      "tags": [
+        "D-1",
+        "1일전",
+        "오답정리",
+        "마무리"
+      ],
+      "thumb": "assets/thumbs/dday-1-final.webp",
+      "full": "assets/dday-1-final.jpg",
+      "file": "메리츠-D1-마무리모의고사.jpg",
+      "date": "2026-12-01"
+    },
+    {
       "id": "cheer-quiz-time",
       "cat": "dday",
       "title": "점심시간엔 모의고사 풀이",
@@ -502,6 +710,22 @@
       "thumb": "assets/thumbs/cheer-quiz-time.webp",
       "full": "assets/cheer-quiz-time.jpg",
       "file": "메리츠-독려-모의고사풀이타임.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-lunch-nap",
+      "cat": "dday",
+      "title": "점심 졸릴 시간 영상1+모의고사1 (고양이)",
+      "desc": "D-10 점심 · 영상 1 + 모의고사 1",
+      "tags": [
+        "점심",
+        "고양이",
+        "모의고사",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/cheer-lunch-nap.webp",
+      "full": "assets/cheer-lunch-nap.jpg",
+      "file": "메리츠-독려-점심졸릴시간.jpg",
       "date": "2026-12-01"
     },
     {
@@ -548,6 +772,21 @@
       "thumb": "assets/thumbs/cheer-penguin-hot.webp",
       "full": "assets/cheer-penguin-hot.jpg",
       "file": "메리츠-독려-아덥다공부나할까.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-sleepy-cat",
+      "cat": "dday",
+      "title": "아 졸려~ 공부나 할까? (고양이)",
+      "desc": "하품하는 고양이 · 잠깨기 짤",
+      "tags": [
+        "고양이",
+        "졸려",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/cheer-sleepy-cat.webp",
+      "full": "assets/cheer-sleepy-cat.jpg",
+      "file": "메리츠-독려-아졸려공부나할까.jpg",
       "date": "2026-12-01"
     },
     {
@@ -658,21 +897,6 @@
       "date": "2026-12-01"
     },
     {
-      "id": "cheer-sleepy-cat",
-      "cat": "dday",
-      "title": "아 졸려~ 공부나 할까? (고양이)",
-      "desc": "하품하는 고양이 · 잠깨기 짤",
-      "tags": [
-        "고양이",
-        "졸려",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/cheer-sleepy-cat.webp",
-      "full": "assets/cheer-sleepy-cat.jpg",
-      "file": "메리츠-독려-아졸려공부나할까.jpg",
-      "date": "2026-12-01"
-    },
-    {
       "id": "cheer-keep-going",
       "cat": "dday",
       "title": "중꺾마 · Keep Going (고양이)",
@@ -702,6 +926,157 @@
       "thumb": "assets/thumbs/cheer-fingerprint.webp",
       "full": "assets/cheer-fingerprint.jpg",
       "file": "메리츠-독려-지금문제풀고계신거죠.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-lucky-bear",
+      "cat": "dday",
+      "title": "행운을 빌어요 파트너스님 (네잎클로버 곰돌이)",
+      "desc": "네잎클로버 든 곰돌이",
+      "tags": [
+        "행운",
+        "곰돌이",
+        "응원"
+      ],
+      "thumb": "assets/thumbs/cheer-lucky-bear.webp",
+      "full": "assets/cheer-lucky-bear.jpg",
+      "file": "메리츠-독려-행운을빌어요곰돌이.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-detective-01",
+      "cat": "dday",
+      "title": "모의고사 풀이 하고 계시나요? (탐정)",
+      "desc": "9월 1·2·3차 시험방 · 탐정",
+      "tags": [
+        "탐정",
+        "모의고사",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/cheer-detective-01.webp",
+      "full": "assets/cheer-detective-01.jpg",
+      "file": "메리츠-독려-탐정모의고사.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-detective-blue",
+      "cat": "dday",
+      "title": "모의고사 풀이 하고 계시나요? (탐정 블루)",
+      "desc": "탐정 · 파란 제목판",
+      "tags": [
+        "탐정",
+        "모의고사",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/cheer-detective-blue.webp",
+      "full": "assets/cheer-detective-blue.jpg",
+      "file": "메리츠-독려-탐정모의고사-블루.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-detective-full",
+      "cat": "dday",
+      "title": "모의고사 풀이 하고 계시나요? (탐정 전신)",
+      "desc": "탐정 · 전신 컷",
+      "tags": [
+        "탐정",
+        "모의고사",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/cheer-detective-full.webp",
+      "full": "assets/cheer-detective-full.jpg",
+      "file": "메리츠-독려-탐정모의고사-전신.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-detective-red",
+      "cat": "dday",
+      "title": "모의고사 풀이 하고 계시나요? (탐정 레드)",
+      "desc": "탐정 · 빨간 제목판",
+      "tags": [
+        "탐정",
+        "모의고사",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/cheer-detective-red.webp",
+      "full": "assets/cheer-detective-red.jpg",
+      "file": "메리츠-독려-탐정모의고사-레드.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-video-start",
+      "cat": "dday",
+      "title": "동영상학습 오늘부터 시작",
+      "desc": "메리M스쿨 · 스타트 라인",
+      "tags": [
+        "동영상",
+        "학습시작",
+        "메리M스쿨"
+      ],
+      "thumb": "assets/thumbs/cheer-video-start.webp",
+      "full": "assets/cheer-video-start.jpg",
+      "file": "메리츠-독려-동영상학습시작.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-video-weekend",
+      "cat": "dday",
+      "title": "동영상 완료 주말까지 약속",
+      "desc": "약속해요 · 주말까지",
+      "tags": [
+        "동영상",
+        "주말",
+        "약속"
+      ],
+      "thumb": "assets/thumbs/cheer-video-weekend.webp",
+      "full": "assets/cheer-video-weekend.jpg",
+      "file": "메리츠-독려-동영상완료주말까지.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-video-answer",
+      "cat": "dday",
+      "title": "영상을 보면 답이 보인다 (메리M스쿨)",
+      "desc": "돋보기 든 캐릭터",
+      "tags": [
+        "동영상",
+        "메리M스쿨",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/cheer-video-answer.webp",
+      "full": "assets/cheer-video-answer.jpg",
+      "file": "메리츠-독려-영상을보면답이보인다.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "cheer-today-study",
+      "cat": "dday",
+      "title": "오늘학습 다 끝내셨나요?",
+      "desc": "망원경으로 찾는 중 · I am looking for you",
+      "tags": [
+        "오늘학습",
+        "독려",
+        "메리M스쿨"
+      ],
+      "thumb": "assets/thumbs/cheer-today-study.webp",
+      "full": "assets/cheer-today-study.jpg",
+      "file": "메리츠-독려-오늘학습끝내셨나요.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cheer-weekend-wake",
+      "cat": "dday",
+      "title": "주말인데 일어나 공부해야지 (만화 짤)",
+      "desc": "일어나 · 공부해야지",
+      "tags": [
+        "주말",
+        "만화",
+        "독려"
+      ],
+      "thumb": "assets/thumbs/cheer-weekend-wake.webp",
+      "full": "assets/cheer-weekend-wake.jpg",
+      "file": "메리츠-독려-주말에공부해야지.jpg",
       "date": "2026-12-01"
     },
     {
@@ -762,22 +1137,6 @@
       "thumb": "assets/thumbs/dday-pass-cat.webp",
       "full": "assets/dday-pass-cat.jpg",
       "file": "메리츠-독려-당연히합격이다옹.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-2days-left",
-      "cat": "dday",
-      "title": "남은 기간은 2일! 합격 할꺼야",
-      "desc": "모의고사 다 풀거야 · 2일 전",
-      "tags": [
-        "D-2",
-        "2일",
-        "합격",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/dday-2days-left.webp",
-      "full": "assets/dday-2days-left.jpg",
-      "file": "메리츠-D2-남은기간2일.jpg",
       "date": "2026-12-01"
     },
     {
@@ -1179,6 +1538,98 @@
       "fit": "wide"
     },
     {
+      "id": "guide-roadmap-4step",
+      "cat": "guide",
+      "title": "4단계 합격 로드맵 (학습멘토판)",
+      "desc": "동영상→연습모의→필수모의→합격 · 리워드",
+      "tags": [
+        "로드맵",
+        "4단계",
+        "리워드",
+        "가이드"
+      ],
+      "thumb": "assets/thumbs/guide-roadmap-4step.webp",
+      "full": "assets/guide-roadmap-4step.jpg",
+      "file": "메리츠-합격로드맵-학습멘토판.jpg",
+      "date": "2026-12-01",
+      "fit": "wide"
+    },
+    {
+      "id": "guide-mission-3",
+      "cat": "guide",
+      "title": "지금 해야 할 3가지",
+      "desc": "미션4 이하·5~10·11 완료자별",
+      "tags": [
+        "미션",
+        "가이드",
+        "3가지"
+      ],
+      "thumb": "assets/thumbs/guide-mission-3.webp",
+      "full": "assets/guide-mission-3.jpg",
+      "file": "메리츠-가이드-지금해야할3가지.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "guide-why-mission11",
+      "cat": "guide",
+      "title": "왜 미션 11까지 빨리 완료할까?",
+      "desc": "복습·반복이 이해도를 높인다",
+      "tags": [
+        "미션11",
+        "복습",
+        "가이드"
+      ],
+      "thumb": "assets/thumbs/guide-why-mission11.webp",
+      "full": "assets/guide-why-mission11.jpg",
+      "file": "메리츠-가이드-미션11왜빨리.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "guide-mock-transition",
+      "cat": "guide",
+      "title": "모의고사 학습 전환 안내",
+      "desc": "영상만 보면 합격은 멀어진다",
+      "tags": [
+        "모의고사",
+        "전환",
+        "가이드"
+      ],
+      "thumb": "assets/thumbs/guide-mock-transition.webp",
+      "full": "assets/guide-mock-transition.jpg",
+      "file": "메리츠-가이드-모의고사학습전환.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "guide-step11-latest",
+      "cat": "guide",
+      "title": "11단계는 최신기출유형",
+      "desc": "필수풀이 + 최종점검 · 최대 리워드",
+      "tags": [
+        "11단계",
+        "최신기출",
+        "리워드"
+      ],
+      "thumb": "assets/thumbs/guide-step11-latest.webp",
+      "full": "assets/guide-step11-latest.jpg",
+      "file": "메리츠-가이드-11단계최신기출.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "guide-wrong-note",
+      "cat": "guide",
+      "title": "틀린문제 확인·오답정리 필수 (인디)",
+      "desc": "다시 풀 때 실수를 줄이는 방법",
+      "tags": [
+        "틀린문제",
+        "오답노트",
+        "인디"
+      ],
+      "thumb": "assets/thumbs/guide-wrong-note.webp",
+      "full": "assets/guide-wrong-note.jpg",
+      "file": "메리츠-가이드-틀린문제오답정리.jpg",
+      "date": "2026-12-01"
+    },
+    {
       "id": "guide-retry-1",
       "cat": "guide",
       "title": "모의고사 다시풀기 ①",
@@ -1305,6 +1756,68 @@
       "file": "메리츠-틀린문제확인-5.jpg",
       "date": "2026-12-01",
       "fit": "wide"
+    },
+    {
+      "id": "guide-error-android",
+      "cat": "guide",
+      "title": "메리M스쿨 접속오류 (안드로이드)",
+      "desc": "인터넷 기록 삭제 5단계",
+      "tags": [
+        "접속오류",
+        "안드로이드",
+        "인터넷기록"
+      ],
+      "thumb": "assets/thumbs/guide-error-android.webp",
+      "full": "assets/guide-error-android.jpg",
+      "file": "메리츠-가이드-접속오류-안드로이드.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "guide-error-iphone",
+      "cat": "guide",
+      "title": "메리M스쿨 접속오류 (아이폰)",
+      "desc": "방문 기록·웹사이트 데이터 지우기",
+      "tags": [
+        "접속오류",
+        "아이폰",
+        "사파리"
+      ],
+      "thumb": "assets/thumbs/guide-error-iphone.webp",
+      "full": "assets/guide-error-iphone.jpg",
+      "file": "메리츠-가이드-접속오류-아이폰.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "notice-pass-start",
+      "cat": "notice",
+      "title": "합격은 시작! 학습멘토·지점장 안내",
+      "desc": "합격 후 사이버연수 → 소득 시작",
+      "tags": [
+        "합격",
+        "지점장",
+        "사이버연수",
+        "공지"
+      ],
+      "thumb": "assets/thumbs/notice-pass-start.webp",
+      "full": "assets/notice-pass-start.jpg",
+      "file": "메리츠-공지-합격은시작.jpg",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "notice-reward-cond",
+      "cat": "notice",
+      "title": "리워드 조건 안내",
+      "desc": "연습 15분+70점 · 필수 10분+70점",
+      "tags": [
+        "리워드",
+        "조건",
+        "모의고사",
+        "공지"
+      ],
+      "thumb": "assets/thumbs/notice-reward-cond.webp",
+      "full": "assets/notice-reward-cond.jpg",
+      "file": "메리츠-공지-리워드조건.jpg",
+      "date": "2026-12-01"
     },
     {
       "id": "notice-mission",
