@@ -546,7 +546,7 @@
   }
 
   /* ---------- 업로드 ---------- */
-  var picked = { file: null, cat: "", preview: "" };
+  var picked = { file: null, cat: "", preview: "", pdf: false, autoTitle: "" };
 
   function buildCatPicks() {
     var box = $("#catPicks");
@@ -586,7 +586,7 @@
   }
 
   function resetUpload() {
-    picked = { file: null, cat: "", preview: "", pdf: false };
+    picked = { file: null, cat: "", preview: "", pdf: false, autoTitle: "" };
     $("#fileInput").value = "";
     $("#pickBox").classList.remove("has");
     $("#pickBox").classList.remove("is-pdf");
@@ -651,7 +651,12 @@
     $("#pickPh").hidden = true;
     $("#pickChange").hidden = false;
     hideErr();
-    if (!$("#upTitle").value) $("#upTitle").value = baseName(file.name);
+    /* 제목은 파일에서 자동으로만 채우고, 직접 고친 제목은 건드리지 않는다 */
+    var cur = $("#upTitle").value || "";
+    if (!cur || cur === (picked.autoTitle || "")) {
+      $("#upTitle").value = baseName(file.name);
+      picked.autoTitle = $("#upTitle").value;
+    }
   }
 
   function baseName(name) {
