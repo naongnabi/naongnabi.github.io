@@ -66,6 +66,11 @@
         if (want && state.catLabel[want]) state.cat = want;
         render();
         $("#countLabel").textContent = label;
+        var deep = new URLSearchParams(location.search).get("item");
+        if (deep) {
+          var found = state.items.filter(function (x) { return x.id === deep; })[0];
+          if (found) openLightbox(found);
+        }
       })
       .catch(function (e) {
         $("#grid").innerHTML = "";
@@ -161,7 +166,6 @@
     var badge = el("span", "badge", (cat.emoji ? cat.emoji + " " : "") + (cat.label || ""));
     thumbBtn.appendChild(badge);
     if (isNew(it)) thumbBtn.appendChild(el("span", "badge new", "NEW"));
-    thumbBtn.appendChild(el("span", "zoom-ico", "⤢"));
     thumbBtn.onclick = function () { openLightbox(it); };
     art.appendChild(thumbBtn);
 
@@ -187,6 +191,14 @@
   /* ---------- lightbox ---------- */
   var lbOpenEl = null;
 
+  function itemPath(it) {
+    return "?item=" + encodeURIComponent(it.id);
+  }
+
+  function itemUrl(it) {
+    return location.origin + location.pathname + itemPath(it);
+  }
+
   function openLightbox(it) {
     var lb = $("#lightbox");
     lbOpenEl = it;
@@ -202,6 +214,7 @@
     save.setAttribute("download", it.file || fileName(it));
     lb.hidden = false;
     document.body.style.overflow = "hidden";
+    if (history.replaceState) history.replaceState(null, "", itemPath(it));
     prefetch(it.full);
   }
 
@@ -211,6 +224,9 @@
     $("#lbImg").removeAttribute("src");
     document.body.style.overflow = "";
     lbOpenEl = null;
+    if (history.replaceState) {
+      history.replaceState(null, "", state.cat === "all" ? location.pathname : "#" + state.cat);
+    }
   }
 
   function prefetch(url) {
@@ -240,7 +256,7 @@
           return navigator.share({
             title: title,
             text: title + " · 메리츠 이미지 보관함",
-            url: location.href.split("#")[0]
+            url: itemUrl(it)
           }).then(function () { toast("공유 창에서 카톡을 골라줘"); });
         }
         throw new Error("no-share");
