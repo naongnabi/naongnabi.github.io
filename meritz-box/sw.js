@@ -6,9 +6,9 @@ const CACHE = "meritz-box-v16";
 const SHELL = [
   "./",
   "./index.html",
-  "./style.css?v=20261201r",
-  "./app.js?v=20261201r",
-  "./manifest.json?v=20261201r",
+  "./style.css?v=20261201s",
+  "./app.js?v=20261201s",
+  "./manifest.json?v=20261201s",
   "./data/items.json",
   "./icons/icon-192.png",
   "./icons/apple-touch-icon.png"
