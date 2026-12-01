@@ -265,7 +265,7 @@
   function matches(it) {
     var q = norm(state.q);
     if (!q) return state.cat === "all" || it.cat === state.cat;
-    var hay = norm([it.title, it.desc, (it.tags || []).join(" "), it.uploader, catOf(it.cat).label].join(" "));
+    var hay = norm([it.title, it.desc, it.answer, (it.tags || []).join(" "), it.uploader, catOf(it.cat).label].join(" "));
     var words = String(state.q).toLowerCase().split(/\s+/).filter(Boolean);
     return words.every(function (w) { return hay.indexOf(norm(w)) >= 0; });
   }
@@ -341,6 +341,7 @@
     var cat = catOf(it.cat);
     var meta = el("div", "card-meta");
     meta.appendChild(el("span", "badge", (cat.emoji ? cat.emoji + " " : "") + (cat.label || "")));
+    if (it.answer) meta.appendChild(el("span", "badge ans", "📝 해설"));
     if (isNew(it)) meta.appendChild(el("span", "badge new", "NEW"));
     body.appendChild(meta);
     body.appendChild(el("h3", "card-title", it.title || ""));
@@ -417,6 +418,8 @@
     $("#lbTitle").textContent = it.title || "";
     $("#lbDesc").textContent = [it.desc, it.uploader ? "🤝 " + it.uploader : "", it.date].filter(Boolean).join(" · ");
 
+    renderAnswer(it);
+
     var img = $("#lbImg");
     var pdfView = $("#lbPdf");
     var open = $("#lbOpen");
@@ -458,6 +461,27 @@
     if (!pdf) prefetch(it.full);
   }
 
+  /* 정답·해설 박스 — item.answer 가 있는 항목만 보여 줍니다 */
+  var ansTimer = null;
+
+  function renderAnswer(it) {
+    var box = $("#lbAnswer");
+    var body = $("#lbAnswerBody");
+    var btn = $("#lbAnswerCopy");
+    clearTimeout(ansTimer);
+    btn.classList.remove("done");
+    btn.textContent = "📋 해설 복사";
+    var text = it && it.answer ? String(it.answer) : "";
+    if (!text) {
+      box.hidden = true;
+      body.textContent = "";
+      return;
+    }
+    body.textContent = text;
+    body.scrollTop = 0;
+    box.hidden = false;
+  }
+
   function probePdfSize(it) {
     fetch(it.full, { method: "HEAD", cache: "no-store" })
       .then(function (r) {
@@ -474,6 +498,7 @@
     $("#lbImg").hidden = false;
     $("#lbImg").removeAttribute("src");
     $("#lbPdf").hidden = true;
+    renderAnswer(null);
     document.body.style.overflow = document.body.classList.contains("sheet-open") ? "hidden" : "";
     lbOpenEl = null;
     if (history.replaceState) {
@@ -488,30 +513,33 @@
       .catch(function () { return null; });
   }
 
-  /* 링크 공유 — 공유 창이 없으면 클립보드로 */
-  function copyText(text) {
-    var done = function () { toast("링크를 복사했어 · 단톡방에 붙여줘"); };
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(done).catch(fallback);
-      return;
-    }
-    fallback();
-    function fallback() {
-      try {
-        var t = document.createElement("textarea");
-        t.value = text;
-        t.setAttribute("readonly", "");
-        t.style.position = "fixed";
-        t.style.opacity = "0";
-        document.body.appendChild(t);
-        t.select();
-        document.execCommand("copy");
-        document.body.removeChild(t);
-        done();
-      } catch (e) {
-        toast("링크를 길게 눌러 복사해 줘 · " + text);
+  /* 링크·해설 복사 — 클립보드가 막히면 예전 방식으로 한 번 더 */
+  function copyText(text, okMsg, failMsg) {
+    return new Promise(function (resolve) {
+      function done() { toast(okMsg || "링크를 복사했어 · 단톡방에 붙여줘"); resolve(true); }
+      function fail() { toast(failMsg || ("링크를 길게 눌러 복사해 줘 · " + text)); resolve(false); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(fallback);
+        return;
       }
-    }
+      fallback();
+      function fallback() {
+        try {
+          var t = document.createElement("textarea");
+          t.value = text;
+          t.setAttribute("readonly", "");
+          t.style.position = "fixed";
+          t.style.opacity = "0";
+          document.body.appendChild(t);
+          t.select();
+          var ok = document.execCommand("copy");
+          document.body.removeChild(t);
+          if (ok) done(); else fail();
+        } catch (e) {
+          fail();
+        }
+      }
+    });
   }
 
   function shareItem(it) {
@@ -872,6 +900,24 @@
   });
   $("#lbShare").addEventListener("click", function () {
     if (lbOpenEl) shareItem(lbOpenEl);
+  });
+  $("#lbAnswerCopy").addEventListener("click", function () {
+    if (!lbOpenEl || !lbOpenEl.answer) return;
+    var btn = this;
+    copyText(
+      lbOpenEl.answer,
+      "해설을 복사했어 · 단톡방에 붙여넣어 줘",
+      "복사가 막혔어 · 해설을 길게 눌러 복사해 줘"
+    ).then(function (ok) {
+      if (!ok) return;
+      btn.classList.add("done");
+      btn.textContent = "복사됨 ✓";
+      clearTimeout(ansTimer);
+      ansTimer = setTimeout(function () {
+        btn.classList.remove("done");
+        btn.textContent = "📋 해설 복사";
+      }, 2200);
+    });
   });
   $("#lbSave").addEventListener("click", function (e) {
     if (lbOpenEl) {

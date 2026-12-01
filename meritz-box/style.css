@@ -195,6 +195,7 @@ body{
   background:linear-gradient(135deg,#FF7A45,#D6223C);
   box-shadow:0 2px 6px rgba(214,34,60,.22);
 }
+.badge.ans{color:#7A5A00;background:#FFF6CC;border-color:#F7E59A}
 .thumb.wide{aspect-ratio:16/10;object-fit:contain;object-position:center;background:#FFF6F3}
 .thumb.tall{object-fit:contain;object-position:center top;background:#FFF6F3}
 .card-body{
@@ -339,6 +340,40 @@ body{
 .lb-hint{
   margin-top:9px;text-align:center;max-width:560px;margin-left:auto;margin-right:auto;
   font-size:11px;font-weight:600;color:rgba(255,255,255,.45);letter-spacing:-.2px;
+}
+
+/* ---------- 정답·해설 (카톡 말풍선) ---------- */
+.lb-answer{
+  flex:0 0 auto;
+  margin:0 14px 2px;max-height:36vh;
+  display:flex;flex-direction:column;
+  background:#FEE500;border-radius:16px;
+  box-shadow:0 10px 26px rgba(0,0,0,.34);
+  overflow:hidden;
+  animation:fade .16s ease both;
+}
+.lb-answer[hidden]{display:none}
+.la-head{
+  flex:0 0 auto;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:9px 10px 8px 14px;
+  border-bottom:1px solid rgba(60,30,30,.13);
+}
+.la-label{font-size:11.5px;font-weight:900;color:#5B3A00;letter-spacing:-.2px}
+.la-copy{
+  flex:0 0 auto;border:0;cursor:pointer;
+  padding:7px 12px;border-radius:999px;line-height:1;white-space:nowrap;
+  background:rgba(60,30,30,.88);color:#FFE24D;
+  font-size:11.5px;font-weight:800;letter-spacing:-.2px;
+  transition:background .16s ease,color .16s ease;
+}
+.la-copy.done{background:#1B7F3B;color:#fff}
+.la-body{
+  overflow:auto;-webkit-overflow-scrolling:touch;
+  padding:12px 14px 14px;
+  font-size:12.5px;font-weight:600;line-height:1.62;
+  color:#3C1E1E;letter-spacing:-.2px;
+  white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;
 }
 
 /* ---------- PDF 카드 · PDF 보기 ---------- */
