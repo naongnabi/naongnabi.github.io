@@ -468,18 +468,30 @@
     var box = $("#lbAnswer");
     var body = $("#lbAnswerBody");
     var btn = $("#lbAnswerCopy");
+    var toggle = $("#lbAnswerToggle");
     clearTimeout(ansTimer);
     btn.classList.remove("done");
     btn.textContent = "📋 해설 복사";
     var text = it && it.answer ? String(it.answer) : "";
     if (!text) {
       box.hidden = true;
+      box.classList.remove("folded");
       body.textContent = "";
       return;
     }
     body.textContent = text;
     body.scrollTop = 0;
     box.hidden = false;
+    box.classList.remove("folded");
+    toggle.setAttribute("aria-expanded", "true");
+    requestAnimationFrame(refreshAnswerFade);
+  }
+
+  /* 해설이 더 있으면 아래쪽을 살짝 흐리게 (스크롤 힌트) */
+  function refreshAnswerFade() {
+    var body = $("#lbAnswerBody");
+    var more = body.scrollHeight - body.scrollTop - body.clientHeight > 4;
+    body.classList.toggle("more", more);
   }
 
   function probePdfSize(it) {
@@ -901,6 +913,13 @@
   $("#lbShare").addEventListener("click", function () {
     if (lbOpenEl) shareItem(lbOpenEl);
   });
+  $("#lbAnswerToggle").addEventListener("click", function () {
+    var box = $("#lbAnswer");
+    var folded = box.classList.toggle("folded");
+    this.setAttribute("aria-expanded", folded ? "false" : "true");
+    if (!folded) requestAnimationFrame(refreshAnswerFade);
+  });
+  $("#lbAnswerBody").addEventListener("scroll", refreshAnswerFade);
   $("#lbAnswerCopy").addEventListener("click", function () {
     if (!lbOpenEl || !lbOpenEl.answer) return;
     var btn = this;

@@ -1469,12 +1469,13 @@
       "id": "notice-mission",
       "cat": "notice",
       "title": "미션 완료 조건 두 가지",
-      "desc": "동영상 끝까지 + 모의고사 15분",
+      "desc": "동영상 끝까지 + 모의고사 15분·70점 이상",
       "tags": [
         "미션",
         "동영상",
         "모의고사",
         "15분",
+        "70점",
         "공지"
       ],
       "thumb": "assets/thumbs/notice-mission.webp",
