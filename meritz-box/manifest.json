@@ -1,0 +1,27 @@
+{
+  "name": "메리츠 이미지 보관함",
+  "short_name": "메리츠 보관함",
+  "description": "메리츠 파트너스 단톡방에 바로 꺼내 쓰는 퀴즈·팁·시험장·리워드·응원 이미지",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF7F4",
+  "theme_color": "#D6223C",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

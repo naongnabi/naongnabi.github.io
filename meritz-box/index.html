@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>메리츠 이미지 보관함</title>
+<meta name="description" content="메리츠 파트너스 단톡방에 바로 꺼내 쓰는 이미지 보관함" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#D6223C" />
+<meta name="format-detection" content="telephone=no" />
+<link rel="manifest" href="manifest.json?v=20261201" />
+<link rel="icon" href="icons/favicon.png?v=20261201" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=20261201" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="메리츠 보관함" />
+<link rel="stylesheet" href="style.css?v=20261201" />
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><span class="brand-ico">🗂️</span> 메리츠 이미지 보관함</div>
+    <div class="brand-meta" id="countLabel">불러오는 중…</div>
+  </div>
+  <div class="searchbar">
+    <span class="search-ico" aria-hidden="true">🔍</span>
+    <input id="q" class="search-input" type="search" inputmode="search" autocomplete="off"
+           placeholder="제목·키워드로 찾기 (예: 실손, 시험장)" aria-label="이미지 검색" />
+    <button class="search-clear" id="qClear" type="button" aria-label="검색어 지우기" hidden>✕</button>
+  </div>
+  <nav class="chips" id="chips" aria-label="카테고리"></nav>
+</header>
+
+<main class="wrap">
+  <p class="hint" id="hint">카드를 누르면 크게 보고 · <b>카톡 보내기</b>로 단톡방에 바로</p>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" hidden>
+    <div class="empty-emoji">🔎</div>
+    <div class="empty-title">찾는 이미지가 없어</div>
+    <div class="empty-sub">다른 키워드로 찾아보거나 <b>전체</b>로 돌아가 봐</div>
+    <button class="btn ghost" id="emptyReset" type="button">전체 보기</button>
+  </div>
+  <footer class="foot">
+    <div>바라님 전용 이미지 보관함 · 새 이미지는 계속 여기에 쌓여</div>
+    <div>크롬 ⋮ → <b>홈 화면에 추가</b> 하면 앱처럼 열려</div>
+    <div class="foot-updated" id="updatedLabel"></div>
+  </footer>
+</main>
+
+<div class="lightbox" id="lightbox" hidden>
+  <div class="lb-bar">
+    <div class="lb-head">
+      <span class="lb-badge" id="lbBadge"></span>
+      <span class="lb-title" id="lbTitle"></span>
+    </div>
+    <button class="lb-close" id="lbClose" type="button" aria-label="닫기">✕</button>
+  </div>
+  <div class="lb-stage" id="lbStage">
+    <img id="lbImg" alt="" />
+  </div>
+  <div class="lb-actions">
+    <div class="lb-desc" id="lbDesc"></div>
+    <div class="lb-btns">
+      <button class="btn primary" id="lbShare" type="button">💬 카톡으로 보내기</button>
+      <a class="btn ghost" id="lbSave" download>⬇ 원본 저장</a>
+    </div>
+    <div class="lb-hint">버튼이 안 되면 이미지를 길게 눌러 저장해도 돼</div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="app.js?v=20261201"></script>
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("sw.js?v=20261201").catch(function () {});
+    });
+  }
+</script>
+</body>
+</html>

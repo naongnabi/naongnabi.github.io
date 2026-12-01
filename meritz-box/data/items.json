@@ -1,0 +1,318 @@
+{
+  "title": "메리츠 이미지 보관함",
+  "updated": "2026-12-01",
+  "updatedLabel": "12월 1일 · 17장",
+  "categories": [
+    {
+      "id": "all",
+      "label": "전체",
+      "emoji": "🗂️"
+    },
+    {
+      "id": "quiz",
+      "label": "매일 1분 퀴즈",
+      "emoji": "🎯"
+    },
+    {
+      "id": "tips",
+      "label": "함정·실전 팁",
+      "emoji": "🔥"
+    },
+    {
+      "id": "exam",
+      "label": "시험장·지도",
+      "emoji": "📍"
+    },
+    {
+      "id": "notice",
+      "label": "리워드·공지",
+      "emoji": "🎁"
+    },
+    {
+      "id": "morning",
+      "label": "아침응원·캐릭터",
+      "emoji": "🌅"
+    }
+  ],
+  "items": [
+    {
+      "id": "quiz-6",
+      "cat": "quiz",
+      "title": "6탄 · 화재 의무보험 3종",
+      "desc": "4지선다 · 11층 · 26개 · 20개",
+      "tags": [
+        "화재",
+        "의무보험",
+        "4지선다",
+        "특수건물",
+        "6탄"
+      ],
+      "thumb": "assets/thumbs/meritz-daily-quiz-20261201.webp",
+      "full": "assets/meritz-daily-quiz-20261201.png",
+      "file": "메리츠-1분퀴즈-6탄-화재의무보험.png",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "quiz-5",
+      "cat": "quiz",
+      "title": "5탄 · 계약 전 알릴의무",
+      "desc": "O/X 3문제 · 고지의무",
+      "tags": [
+        "알릴의무",
+        "고지의무",
+        "O/X",
+        "5탄"
+      ],
+      "thumb": "assets/thumbs/daily-quiz-20261130.webp",
+      "full": "assets/daily-quiz-20261130.png",
+      "file": "메리츠-1분퀴즈-5탄-계약전알릴의무.png",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "quiz-4",
+      "cat": "quiz",
+      "title": "4탄 · 5세대 실손",
+      "desc": "4지선다 · 특약1 자기부담 20→30%",
+      "tags": [
+        "실손",
+        "5세대",
+        "4지선다",
+        "자기부담",
+        "4탄"
+      ],
+      "thumb": "assets/thumbs/daily-quiz-4.webp",
+      "full": "assets/daily-quiz-4.png",
+      "file": "메리츠-1분퀴즈-4탄-5세대실손.png",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "quiz-3",
+      "cat": "quiz",
+      "title": "3탄 · 청약철회 3숫자",
+      "desc": "15일 · 30일 · 3영업일",
+      "tags": [
+        "청약철회",
+        "숫자",
+        "3영업일",
+        "3탄"
+      ],
+      "thumb": "assets/thumbs/daily-quiz-3.webp",
+      "full": "assets/daily-quiz-3.png",
+      "file": "메리츠-1분퀴즈-3탄-청약철회-3숫자.png",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "quiz-2",
+      "cat": "quiz",
+      "title": "2탄 · 숫자 빈칸",
+      "desc": "2개월 · 14일 · 3년",
+      "tags": [
+        "숫자",
+        "빈칸",
+        "2개월",
+        "14일",
+        "3년",
+        "2탄"
+      ],
+      "thumb": "assets/thumbs/daily-quiz-2.webp",
+      "full": "assets/daily-quiz-2.png",
+      "file": "메리츠-1분퀴즈-2탄-숫자빈칸.png",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "quiz-1",
+      "cat": "quiz",
+      "title": "1탄 · 청약철회·부활",
+      "desc": "O/X 3문제 · 자·청·약",
+      "tags": [
+        "청약철회",
+        "부활",
+        "O/X",
+        "1탄"
+      ],
+      "thumb": "assets/thumbs/daily-quiz-1.webp",
+      "full": "assets/daily-quiz-1.png",
+      "file": "메리츠-1분퀴즈-1탄-청약철회-부활.png",
+      "date": "2026-11-26"
+    },
+    {
+      "id": "tips-1",
+      "cat": "tips",
+      "title": "1~3탄 함정 포인트",
+      "desc": "숫자·O/X 한 장에 정리",
+      "tags": [
+        "함정",
+        "숫자",
+        "O/X",
+        "시험장",
+        "팁"
+      ],
+      "thumb": "assets/thumbs/tips-1to5-1.webp",
+      "full": "assets/tips-1to5-1.png",
+      "file": "메리츠-함정포인트-1~3탄.png",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "tips-2",
+      "cat": "tips",
+      "title": "4~5탄 함정 포인트",
+      "desc": "5세대 실손·알릴의무 + 1분 암기",
+      "tags": [
+        "함정",
+        "실손",
+        "알릴의무",
+        "암기",
+        "팁"
+      ],
+      "thumb": "assets/thumbs/tips-1to5-2.webp",
+      "full": "assets/tips-1to5-2.png",
+      "file": "메리츠-함정포인트-4~5탄.png",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "tip-reading",
+      "cat": "tips",
+      "title": "합격 실전 팁",
+      "desc": "O/X·숫자·4지선다 읽는 법",
+      "tags": [
+        "실전",
+        "팁",
+        "4지선다",
+        "읽는법"
+      ],
+      "thumb": "assets/thumbs/ox-reading-tip.webp",
+      "full": "assets/ox-reading-tip.png",
+      "file": "메리츠-합격실전팁.png",
+      "date": "2026-11-26"
+    },
+    {
+      "id": "exam-venues",
+      "cat": "exam",
+      "title": "전국 17개 시험장 지도",
+      "desc": "확대해서 내 시험장 확인",
+      "tags": [
+        "시험장",
+        "지도",
+        "17곳",
+        "위치"
+      ],
+      "thumb": "assets/thumbs/exam-venues-map-20261130.webp",
+      "full": "assets/exam-venues-map-20261130.png",
+      "file": "메리츠-전국17개시험장-지도.png",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "exam-a4",
+      "cat": "exam",
+      "title": "A4 인쇄용 시험장 지도",
+      "desc": "300dpi · 대표 도시까지 추가",
+      "tags": [
+        "시험장",
+        "A4",
+        "인쇄",
+        "300dpi"
+      ],
+      "thumb": "assets/thumbs/exam-map-a4-20261130.webp",
+      "full": "assets/exam-map-a4-20261130.png",
+      "file": "메리츠-A4-인쇄용-시험장지도.png",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "reward",
+      "cat": "notice",
+      "title": "12월 선행 리워드 안내",
+      "desc": "현금 27만 + 배민 2만",
+      "tags": [
+        "리워드",
+        "12월",
+        "선행",
+        "배민",
+        "공지"
+      ],
+      "thumb": "assets/thumbs/reward-guide-20261130.webp",
+      "full": "assets/reward-guide-20261130.png",
+      "file": "메리츠-12월-선행리워드-안내.png",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "challenge",
+      "cat": "notice",
+      "title": "매일 학습 챌린지",
+      "desc": "하루 1단계 UP · 최대 1.5만원",
+      "tags": [
+        "챌린지",
+        "학습",
+        "배민",
+        "공지"
+      ],
+      "thumb": "assets/thumbs/challenge-guide.webp",
+      "full": "assets/challenge-guide.png",
+      "file": "메리츠-매일학습-챌린지.png",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "video-quiz",
+      "cat": "notice",
+      "title": "동영상·퀴즈 미션 안내",
+      "desc": "퀴즈까지 풀어야 완료",
+      "tags": [
+        "미션",
+        "동영상",
+        "퀴즈",
+        "공지"
+      ],
+      "thumb": "assets/thumbs/video-quiz-guide.webp",
+      "full": "assets/video-quiz-guide.png",
+      "file": "메리츠-동영상퀴즈-미션안내.png",
+      "date": "2026-11-26"
+    },
+    {
+      "id": "morning-1126",
+      "cat": "morning",
+      "title": "11/26 아침 응원",
+      "desc": "2단계만 해도 충분해",
+      "tags": [
+        "아침",
+        "응원",
+        "단톡",
+        "11월"
+      ],
+      "thumb": "assets/thumbs/morning-20261126.webp",
+      "full": "assets/morning-20261126.png",
+      "file": "메리츠-아침응원-1126.png",
+      "date": "2026-11-26"
+    },
+    {
+      "id": "morning-1127",
+      "cat": "morning",
+      "title": "11/27 아침 응원",
+      "desc": "주말 골든타임 · 11단계",
+      "tags": [
+        "아침",
+        "응원",
+        "주말",
+        "11단계"
+      ],
+      "thumb": "assets/thumbs/morning-20261127.webp",
+      "full": "assets/morning-20261127.png",
+      "file": "메리츠-아침응원-1127.png",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "worrydoll",
+      "cat": "morning",
+      "title": "걱정인형 6종",
+      "desc": "메리·에코·라라·인디·타타·찌지리",
+      "tags": [
+        "캐릭터",
+        "걱정인형",
+        "동물나라",
+        "6종"
+      ],
+      "thumb": "assets/thumbs/worrydoll-6.webp",
+      "full": "assets/worrydoll-6.png",
+      "file": "메리츠-걱정인형-6종.png",
+      "date": "2026-11-26"
+    }
+  ]
+}
