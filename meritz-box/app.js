@@ -863,18 +863,7 @@
   $("#lbClose").addEventListener("click", closeLightbox);
   $("#lbLink").addEventListener("click", function () {
     if (!lbOpenEl) return;
-    var url = itemUrl(lbOpenEl);
-    var title = lbOpenEl.title || "메리츠 PDF";
-    if (navigator.share) {
-      navigator.share({ title: title, text: title + " · 메리츠 이미지 보관함", url: url })
-        .then(function () { toast("공유 창에서 단톡방을 골라줘"); })
-        .catch(function (e) {
-          if (e && e.name === "AbortError") return;
-          copyText(url);
-        });
-      return;
-    }
-    copyText(url);
+    copyText(itemUrl(lbOpenEl));
   });
   $("#lbShare").addEventListener("click", function () {
     if (lbOpenEl) shareItem(lbOpenEl);
