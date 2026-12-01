@@ -271,11 +271,11 @@ body{
   background:linear-gradient(135deg,#D6223C 0%,#AE1730 100%);
   box-shadow:0 5px 14px rgba(214,34,60,.28);
 }
-.lc-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.lc-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
 .lc-title{font-size:15px;font-weight:800;letter-spacing:-.4px;color:var(--ink)}
-.lc-sub{font-size:11.5px;font-weight:600;color:var(--ink-2);line-height:1.6;word-break:keep-all}
+.lc-sub{font-size:11.5px;font-weight:600;color:var(--ink-2);line-height:1.7;word-break:keep-all}
 .lc-note{font-size:11px;font-weight:600;color:var(--muted);line-height:1.6;word-break:keep-all}
-.lc-cta{margin-top:6px;font-size:12px;font-weight:800;color:var(--red-deep);letter-spacing:-.2px}
+.lc-cta{margin-top:2px;font-size:12px;font-weight:800;color:var(--red-deep);letter-spacing:-.2px}
 .lc-arrow{flex:0 0 auto;font-size:22px;line-height:1;color:#D9AFAA;font-weight:700}
 
 /* gallery */
