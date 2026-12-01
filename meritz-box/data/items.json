@@ -280,7 +280,8 @@
       "thumb": "assets/thumbs/morning-20261126.webp",
       "full": "assets/morning-20261126.png",
       "file": "메리츠-아침응원-1126.png",
-      "date": "2026-11-26"
+      "date": "2026-11-26",
+      "fit": "wide"
     },
     {
       "id": "morning-1127",
@@ -296,7 +297,8 @@
       "thumb": "assets/thumbs/morning-20261127.webp",
       "full": "assets/morning-20261127.png",
       "file": "메리츠-아침응원-1127.png",
-      "date": "2026-11-27"
+      "date": "2026-11-27",
+      "fit": "wide"
     },
     {
       "id": "worrydoll",

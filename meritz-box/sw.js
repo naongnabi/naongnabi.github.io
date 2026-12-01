@@ -1,13 +1,13 @@
 /* 메리츠 이미지 보관함 서비스 워커
    껍데기만 미리 캐시하고, 이미지·데이터는 네트워크를 먼저 보다가 실패할 때 캐시를 씁니다.
    이미지가 늘어나면 CACHE 버전만 올려 주세요. */
-const CACHE = "meritz-box-v3";
+const CACHE = "meritz-box-v4";
 const SHELL = [
   "./",
   "./index.html",
-  "./style.css?v=20261201c",
-  "./app.js?v=20261201c",
-  "./manifest.json?v=20261201c",
+  "./style.css?v=20261201d",
+  "./app.js?v=20261201d",
+  "./manifest.json?v=20261201d",
   "./data/items.json",
   "./icons/icon-192.png",
   "./icons/apple-touch-icon.png"

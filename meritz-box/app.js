@@ -63,9 +63,13 @@
         $("#hint").innerHTML = "카드를 누르면 크게 보고 · <b>카톡 보내기</b>로 단톡방에 바로";
         buildChips();
         var want = (location.hash || "").replace("#", "");
-        if (want && state.catLabel[want]) state.cat = want;
+        if (want && state.catLabel[want]) {
+          state.cat = want;
+          Array.prototype.forEach.call(document.querySelectorAll(".chip"), function (c) {
+            c.setAttribute("aria-selected", c.dataset.cat === want ? "true" : "false");
+          });
+        }
         render();
-        $("#countLabel").textContent = label;
         var deep = new URLSearchParams(location.search).get("item");
         if (deep) {
           var found = state.items.filter(function (x) { return x.id === deep; })[0];
@@ -155,21 +159,21 @@
     var thumbBtn = el("button", "thumb-btn");
     thumbBtn.type = "button";
     thumbBtn.setAttribute("aria-label", (it.title || "") + " 크게 보기");
-    var img = el("img", "thumb");
+    var img = el("img", "thumb" + (it.fit === "wide" ? " wide" : ""));
     img.src = it.thumb || it.full;
     img.alt = it.title || "";
     img.loading = i < 4 ? "eager" : "lazy";
     img.decoding = "async";
     thumbBtn.appendChild(img);
-
-    var cat = state.catLabel[it.cat] || {};
-    var badge = el("span", "badge", (cat.emoji ? cat.emoji + " " : "") + (cat.label || ""));
-    thumbBtn.appendChild(badge);
-    if (isNew(it)) thumbBtn.appendChild(el("span", "badge new", "NEW"));
     thumbBtn.onclick = function () { openLightbox(it); };
     art.appendChild(thumbBtn);
 
     var body = el("div", "card-body");
+    var cat = state.catLabel[it.cat] || {};
+    var meta = el("div", "card-meta");
+    meta.appendChild(el("span", "badge", (cat.emoji ? cat.emoji + " " : "") + (cat.label || "")));
+    if (isNew(it)) meta.appendChild(el("span", "badge new", "NEW"));
+    body.appendChild(meta);
     body.appendChild(el("h3", "card-title", it.title || ""));
     if (it.desc) body.appendChild(el("p", "card-desc", it.desc));
 
