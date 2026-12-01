@@ -130,9 +130,8 @@
 
   /* ---------- filter + grid ---------- */
   function matches(it) {
-    if (state.cat !== "all" && it.cat !== state.cat) return false;
     var q = norm(state.q);
-    if (!q) return true;
+    if (!q) return state.cat === "all" || it.cat === state.cat;
     var hay = norm([it.title, it.desc, (it.tags || []).join(" "), (state.catLabel[it.cat] || {}).label].join(" "));
     var words = String(state.q).toLowerCase().split(/\s+/).filter(Boolean);
     return words.every(function (w) { return hay.indexOf(norm(w)) >= 0; });
