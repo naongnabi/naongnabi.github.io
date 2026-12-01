@@ -1,7 +1,7 @@
 {
   "title": "메리츠 이미지 보관함",
   "updated": "2026-12-01",
-  "updatedLabel": "12월 1일 · 130장",
+  "updatedLabel": "12월 1일 · 126장",
   "categories": [
     {
       "id": "all",
@@ -48,19 +48,21 @@
     {
       "id": "exam-venue-list",
       "cat": "exam",
-      "title": "전국 시험장 주소 안내표",
-      "desc": "서울·수원·부산·제주까지 18곳 한 장에",
+      "title": "전국 시험장 17곳 안내표 (서울 독산역 통합)",
+      "desc": "서울 독산역 금천롯데타워 포함 · 전국 17곳 한 장에",
       "tags": [
         "시험장",
         "주소",
         "전국",
         "안내표",
-        "18곳"
+        "17곳",
+        "독산역"
       ],
       "thumb": "assets/thumbs/exam-venue-list.webp",
       "full": "assets/exam-venue-list.jpg",
       "file": "메리츠-전국시험장-주소안내표.jpg",
-      "date": "2026-12-01"
+      "date": "2026-12-01",
+      "fit": "tall"
     },
     {
       "id": "exam-venue-seoul-doksan",
@@ -365,7 +367,7 @@
       "id": "exam-id-card",
       "cat": "exam",
       "title": "시험장 필수품 · 신분증",
-      "desc": "신분증 없으면 응시 불가",
+      "desc": "주민등록증·운전면허증·여권·모바일 신분증 기준",
       "tags": [
         "신분증",
         "준비물",
@@ -668,7 +670,7 @@
       "id": "dday-2days-left",
       "cat": "dday",
       "title": "남은 기간은 2일! 합격 할꺼야",
-      "desc": "모의고사 다 풀거야 · 2일 전",
+      "desc": "D-2 · 남은 기간은 2일! 합격 할꺼야",
       "tags": [
         "D-2",
         "2일",
@@ -941,66 +943,6 @@
       "thumb": "assets/thumbs/cheer-lucky-bear.webp",
       "full": "assets/cheer-lucky-bear.jpg",
       "file": "메리츠-독려-행운을빌어요곰돌이.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-detective-01",
-      "cat": "dday",
-      "title": "모의고사 풀이 하고 계시나요? (탐정)",
-      "desc": "9월 1·2·3차 시험방 · 탐정",
-      "tags": [
-        "탐정",
-        "모의고사",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/cheer-detective-01.webp",
-      "full": "assets/cheer-detective-01.jpg",
-      "file": "메리츠-독려-탐정모의고사.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-detective-blue",
-      "cat": "dday",
-      "title": "모의고사 풀이 하고 계시나요? (탐정 블루)",
-      "desc": "탐정 · 파란 제목판",
-      "tags": [
-        "탐정",
-        "모의고사",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/cheer-detective-blue.webp",
-      "full": "assets/cheer-detective-blue.jpg",
-      "file": "메리츠-독려-탐정모의고사-블루.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-detective-full",
-      "cat": "dday",
-      "title": "모의고사 풀이 하고 계시나요? (탐정 전신)",
-      "desc": "탐정 · 전신 컷",
-      "tags": [
-        "탐정",
-        "모의고사",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/cheer-detective-full.webp",
-      "full": "assets/cheer-detective-full.jpg",
-      "file": "메리츠-독려-탐정모의고사-전신.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-detective-red",
-      "cat": "dday",
-      "title": "모의고사 풀이 하고 계시나요? (탐정 레드)",
-      "desc": "탐정 · 빨간 제목판",
-      "tags": [
-        "탐정",
-        "모의고사",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/cheer-detective-red.webp",
-      "full": "assets/cheer-detective-red.jpg",
-      "file": "메리츠-독려-탐정모의고사-레드.jpg",
       "date": "2026-12-01"
     },
     {
