@@ -8,8 +8,54 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-01T18:45:00+09:00",
+  "updatedAt": "2026-12-01T22:50:00+09:00",
   "items": [
+    {
+      "id": "deal-toss-ozland-crispyroll-660g",
+      "cat": "deal",
+      "hot": null,
+      "platform": "토스",
+      "pkey": "toss",
+      "tag": "식품",
+      "title": "오즈랜드 우리곡물 크리스피롤 23곡 660g 1박스 (23곡 우리곡물 과자)",
+      "highlight": "8,300원",
+      "highlightSub": "선착순특가 · 30일 내 최저가 · 660g 한 박스에 낱개 23봉입",
+      "deadline": null,
+      "deadlineText": "오늘 자정까지 선착순특가 · 지금 주문하면 내일(수) 12/2 도착 예정",
+      "meta": [
+        "국산 23곡 우리곡물로 만든 크리스피롤 · 660g 1박스(낱개 포장)",
+        "평점 4.8 · 리뷰 15,487개 · 베스트판매자",
+        "무료배송 · 내일도착(늦으면 보상) · 과자라 밤에 출출할 때 하나씩"
+      ],
+      "note": "12/1 22:45 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순 수량이라 조기 마감될 수 있어요 · 가격은 수시로 바뀔 수 있어요",
+      "image": "assets/thumbs/deal-toss-ozland-crispyroll-660g.webp",
+      "url": "https://toss.shopping/_m/Tsc3O4i4",
+      "cta": "토스에서 보기",
+      "verifiedAt": "2026-12-01"
+    },
+    {
+      "id": "deal-toss-hanmi-blackbean-soymilk-190ml-32",
+      "cat": "deal",
+      "hot": null,
+      "platform": "토스",
+      "pkey": "toss",
+      "tag": "음료",
+      "title": "한미 완전두유 뼈건강엔 검은콩 고칼슘 190ml × 32팩",
+      "highlight": "10,980원",
+      "highlightSub": "선착순특가 · 30일 내 최저가 · 1팩당 343원",
+      "deadline": null,
+      "deadlineText": "오늘 자정까지 선착순특가 · 지금 주문하면 내일(수) 12/2 도착 예정",
+      "meta": [
+        "190ml × 32팩 · 1팩당 343원 · 검은콩 고칼슘 두유",
+        "평점 4.8 · 리뷰 344개 · 베스트판매자",
+        "무료배송 · 내일도착(늦으면 보상) · 전자레인지에 데워 마시기 좋은 겨울 아침용"
+      ],
+      "note": "12/1 22:45 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순 수량이라 조기 마감될 수 있어요 · 가격은 수시로 바뀔 수 있어요",
+      "image": "assets/thumbs/deal-toss-hanmi-blackbean-soymilk-190ml-32.webp",
+      "url": "https://toss.shopping/_m/bJbPxsv",
+      "cta": "토스에서 보기",
+      "verifiedAt": "2026-12-01"
+    },
     {
       "id": "deal-toss-myeonsarang-jjamppong-sujeobi-6",
       "cat": "deal",
