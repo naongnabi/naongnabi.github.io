@@ -1675,7 +1675,7 @@
       "id": "reward",
       "cat": "notice",
       "title": "12월 선행 리워드 안내",
-      "desc": "현금 27만 + 배민 2만",
+      "desc": "미션 1~12 완주 · 현금 27만+배민 2만",
       "tags": [
         "리워드",
         "12월",
@@ -1683,10 +1683,11 @@
         "배민",
         "공지"
       ],
-      "thumb": "assets/thumbs/reward-guide-20261130.webp",
-      "full": "assets/reward-guide-20261130.png",
-      "file": "메리츠-12월-선행리워드-안내.png",
-      "date": "2026-11-30"
+      "thumb": "assets/thumbs/reward-guide-20261201.webp",
+      "full": "assets/reward-guide-20261201.jpg",
+      "file": "메리츠-12월-선행리워드-안내.jpg",
+      "date": "2026-12-01",
+      "fit": "tall"
     },
     {
       "id": "challenge",
