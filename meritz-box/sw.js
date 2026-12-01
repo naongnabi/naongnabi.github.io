@@ -2,13 +2,13 @@
    껍데기만 미리 캐시하고, 이미지·데이터는 네트워크를 먼저 보다가 실패할 때 캐시를 씁니다.
    Supabase(공유 업로드 서버) 요청은 절대 가로채거나 캐시하지 않고 그대로 네트워크로 보냅니다.
    이미지가 늘어나면 CACHE 버전만 올려 주세요. */
-const CACHE = "meritz-box-v20";
+const CACHE = "meritz-box-v21";
 const SHELL = [
   "./",
   "./index.html",
-  "./style.css?v=20261201v",
-  "./app.js?v=20261201v",
-  "./manifest.json?v=20261201v",
+  "./style.css?v=20261202v",
+  "./app.js?v=20261202v",
+  "./manifest.json?v=20261202v",
   "./data/items.json",
   "./icons/icon-192.png",
   "./icons/apple-touch-icon.png"
