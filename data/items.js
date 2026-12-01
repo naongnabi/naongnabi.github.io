@@ -8,8 +8,156 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-01T22:50:00+09:00",
+  "updatedAt": "2026-12-02T07:05:00+09:00",
   "items": [
+    {
+      "id": "exp-revu-drhandy-knee-massager",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "가전·디지털",
+      "title": "[닥터핸디] 튠와이드 무릎마사지기",
+      "highlight": "0원 배송형",
+      "highlightSub": "모집 10명 · 신청 957명",
+      "deadline": "2026-12-03",
+      "deadlineText": null,
+      "meta": [
+        "레뷰 배송형",
+        "블로그 1,000자 + 사진 15장 + 영상 1개",
+        "발표 12/07 · 리뷰 12/08~12/15"
+      ],
+      "note": "12/02 확인 · 신청 완료. 저주파 무릎 마사지기로 무릎에 착용한 모습과 작동 장면을 담으면 돼요(얼굴은 안 나와도 됩니다). 의료 효과 표현은 금지 조건이에요.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1446344",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "exp-tqueens-onhue-humidifier",
+      "cat": "exp",
+      "hot": null,
+      "platform": "택배의여왕",
+      "pkey": "etc",
+      "tag": "가전·디지털",
+      "title": "[온휴] 가습기 히터 0차",
+      "highlight": "0원 배송형",
+      "highlightSub": "모집 10명 · 신청 319명",
+      "deadline": "2026-12-07",
+      "deadlineText": null,
+      "meta": [
+        "택배의여왕",
+        "블로그 800자 + 사진 15장 + 영상 1개",
+        "발표 12/08 · 리뷰 12/09~12/23"
+      ],
+      "note": "12/02 확인 · 신청 완료. 건조한 겨울철 방에 두는 가습기 겸 히터예요. 본문 영상 1개까지 첨부하면 됩니다.",
+      "image": null,
+      "url": "https://tqueens.net/taste/1674374",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "quiz-gpprmc-dust-ox",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "커피",
+      "title": "제8차 미세먼지 계절관리제 OX 퀴즈",
+      "highlight": "모바일 커피 쿠폰 100명",
+      "highlightSub": "OX 3문항 · 로그인 없음",
+      "answer": [
+        "O — 계절관리제는 12월부터 이듬해 3월까지 시행해요",
+        "X — 영농부산물 소각도 미세먼지 발생의 주요 원인이라 금지 대상이에요",
+        "O — 8차부터 초미세먼지 예보 전망이 월별로 세분화돼 시범 제공돼요"
+      ],
+      "deadline": "2026-12-03",
+      "deadlineText": "응모 마감 12/02 밤 12시 · 발표 12/04",
+      "meta": [
+        "강원권 미세먼지연구·관리센터",
+        "발표 12/04 · 네이버폼"
+      ],
+      "note": "12/02 확인 · 응모 완료. 정답만 체크하고 이름·연락처 넣으면 1분이면 끝나요.",
+      "image": null,
+      "url": "https://form.naver.com/response/5U6LWtyM3FB",
+      "cta": "퀴즈 참여하기",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "quiz-mfds-tutun-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "편의점",
+      "title": "식약처 튼튼먹거리 매장 설문 이벤트",
+      "highlight": "편의점 모바일 쿠폰 5천원 600명",
+      "highlightSub": "3문항 · 인스타 ID 입력",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-04",
+      "deadlineText": "응모 마감 12/04 · 발표 12/09",
+      "meta": [
+        "식품의약품안전처",
+        "발표 12/09 · 네이버폼"
+      ],
+      "note": "12/02 확인 · 응모 완료. 세 문항 고르고 이름·번호·인스타 ID만 넣으면 끝나요. 600명이라 당첨 확률이 높은 편이에요.",
+      "image": null,
+      "url": "https://form.naver.com/response/KcfvdpYpFID",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "quiz-nckm-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "커피·문화",
+      "title": "2026년 국가한의임상정보포털(NCKM) 만족도 조사",
+      "highlight": "디지털온누리상품권 5천원 100명",
+      "highlightSub": "설문 · 로그인 없음",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-02",
+      "deadlineText": "응모 마감 12/02 · 발표 추후 공지",
+      "meta": [
+        "한국한의약진흥원",
+        "구글폼"
+      ],
+      "note": "12/02 확인 · 응모 완료. 한의약 임상정보를 한 곳에 모은 포털 만족도 조사예요. 5분 안쪽으로 끝납니다.",
+      "image": null,
+      "url": "https://forms.gle/zZxjg5ZKZYHrKMsW7",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "quiz-jangseong-pilam-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "문화",
+      "title": "세계유산 필암서원 프로그램 만족도·선호도 조사",
+      "highlight": "참여자 추첨 경품",
+      "highlightSub": "설문 11문항 · 로그인 없음",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-02",
+      "deadlineText": "응모 마감 12/02 · 발표 추후 공지",
+      "meta": [
+        "장성군 필암서원",
+        "네이버폼"
+      ],
+      "note": "12/02 확인 · 응모 완료. 프로그램별 만족도 표에 한 줄씩 고르고, 듣고 싶은 공연을 고르면 됩니다.",
+      "image": null,
+      "url": "https://form.naver.com/response/3dbwHAAQTjJ",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-02"
+    },
     {
       "id": "deal-toss-ozland-crispyroll-660g",
       "cat": "deal",
@@ -3496,28 +3644,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-11-24"
     },
     {
-      "id": "exp-rplace-clouman-towel",
-      "cat": "exp",
-      "hot": null,
-      "platform": "리뷰플레이스",
-      "pkey": "etc",
-      "tag": "생활용품",
-      "title": "[블로그] 클라우망 그라데이션 오션 호텔수건 1P",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 5명 · 신청 75명",
-      "deadline": "2026-12-01",
-      "deadlineText": null,
-      "meta": [
-        "리뷰플레이스 제품 캠페인",
-        "블로그 1,000자 + 사진 15장",
-        "발표 12/02"
-      ],
-      "note": "11/24 확인 · 신청 완료. 영상 미션이 없는 0원 배송형이라 부담이 적어요.",
-      "url": "https://www.reviewplace.co.kr/pr/?id=323221",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-11-24"
-    },
-    {
       "id": "exp-rplace-singingbowl",
       "cat": "exp",
       "hot": null,
@@ -3722,31 +3848,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-11-30"
     },
     {
-      "id": "quiz-kocca-data-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "배달·커피",
-      "title": "2026년 한국콘텐츠진흥원 공공데이터 수요조사",
-      "highlight": "배달의민족 1만원 200명",
-      "highlightSub": "설문 17문항 · 로그인 없음",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-01",
-      "deadlineText": "응모 마감 12/01 · 발표 12/03",
-      "meta": [
-        "한국콘텐츠진흥원",
-        "발표 12/03 · 네이버폼"
-      ],
-      "note": "11/30 확인 · 응모 완료. 콘텐츠 분야 공공데이터 의견 17문항, 3분이면 끝나요.",
-      "image": null,
-      "url": "https://form.naver.com/response/9P7CNgQ1QWl",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-11-30"
-    },
-    {
       "id": "exp-revu-coms-6w-speaker",
       "cat": "exp",
       "hot": null,
@@ -3767,31 +3868,6 @@ window.DEUKTEM_DATA = {
       "image": null,
       "url": "https://www.revu.net/campaign/1441832",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-01"
-    },
-    {
-      "id": "quiz-okcheon-tourbrand-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "커피",
-      "title": "옥천군 관광브랜드 의견 수렴 설문",
-      "highlight": "아메리카노 200명",
-      "highlightSub": "설문 4분 · 오늘 23:30 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-01",
-      "deadlineText": null,
-      "meta": [
-        "옥천군",
-        "아메리카노 1잔 교환권 200명",
-        "발표일 미공지 · 로그인 불필요"
-      ],
-      "note": "12/01 확인 · 응모 완료. 옥천 대표 관광자원 3개와 도시 이미지 2개를 고르고 연락처만 적으면 끝나요.",
-      "url": "https://form.naver.com/response/5rcc0UvbIhV",
-      "cta": "설문 참여하기",
       "verifiedAt": "2026-12-01"
     },
     {
