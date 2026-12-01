@@ -8,14 +8,14 @@
 <meta name="robots" content="noindex, nofollow" />
 <meta name="theme-color" content="#D6223C" />
 <meta name="format-detection" content="telephone=no" />
-<link rel="manifest" href="manifest.json?v=20261201l" />
-<link rel="icon" href="icons/favicon.png?v=20261201l" />
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=20261201l" />
+<link rel="manifest" href="manifest.json?v=20261201n" />
+<link rel="icon" href="icons/favicon.png?v=20261201n" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=20261201n" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 <meta name="apple-mobile-web-app-title" content="메리츠 보관함" />
-<link rel="stylesheet" href="style.css?v=20261201l" />
+<link rel="stylesheet" href="style.css?v=20261201n" />
 </head>
 <body>
 <header class="topbar">
@@ -24,10 +24,15 @@
     <div class="brand-meta" id="countLabel">불러오는 중…</div>
   </div>
   <div class="searchbar">
-    <span class="search-ico" aria-hidden="true">🔍</span>
-    <input id="q" class="search-input" type="search" inputmode="search" autocomplete="off"
-           placeholder="제목·키워드로 찾기 (예: 실손, 시험장)" aria-label="이미지 검색" />
-    <button class="search-clear" id="qClear" type="button" aria-label="검색어 지우기" hidden>✕</button>
+    <div class="search-field">
+      <span class="search-ico" aria-hidden="true">🔍</span>
+      <input id="q" class="search-input" type="search" inputmode="search" autocomplete="off"
+             placeholder="제목·키워드로 찾기 (예: 실손, 시험장)" aria-label="이미지 검색" />
+      <button class="search-clear" id="qClear" type="button" aria-label="검색어 지우기" hidden>✕</button>
+    </div>
+    <button class="upload-open" id="uploadOpen" type="button">
+      <span class="u-plus" aria-hidden="true">＋</span><span class="u-txt">올리기</span>
+    </button>
   </div>
   <nav class="chips" id="chips" aria-label="카테고리"></nav>
 </header>
@@ -43,6 +48,7 @@
   </div>
   <footer class="foot">
     <div>바라님 전용 이미지 보관함 · 새 이미지는 계속 여기에 쌓여</div>
+    <div><b>＋ 올리기</b>는 누구나 가능 · 지워지는 건 바라님만</div>
     <div>크롬 ⋮ → <b>홈 화면에 추가</b> 하면 앱처럼 열려</div>
     <div class="foot-updated" id="updatedLabel"></div>
   </footer>
@@ -69,13 +75,65 @@
   </div>
 </div>
 
+<div class="sheet" id="uploadModal" hidden>
+  <div class="sheet-back" id="sheetBack"></div>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-head">
+      <h2 class="sheet-title" id="sheetTitle">이미지 올리기</h2>
+      <button class="sheet-close" id="sheetClose" type="button" aria-label="닫기">✕</button>
+    </div>
+    <div class="sheet-body">
+      <label class="pick" id="pickBox" for="fileInput">
+        <input type="file" id="fileInput" accept="image/*" hidden />
+        <span class="pick-ph" id="pickPh">
+          <span class="pick-emoji">📷</span>
+          <span class="pick-main">사진 고르기</span>
+          <span class="pick-sub">갤러리·카메라에서 선택</span>
+        </span>
+        <img class="pick-prev" id="pickPrev" alt="고른 이미지 미리보기" hidden />
+        <span class="pick-change" id="pickChange" hidden>다른 사진으로 바꾸기</span>
+      </label>
+
+      <div class="field">
+        <label class="field-label" for="upTitle">제목 <span class="req">*</span></label>
+        <input class="field-input" id="upTitle" type="text" maxlength="60" autocomplete="off"
+               placeholder="예: 7탄 · 소멸시효 O/X" />
+      </div>
+
+      <div class="field">
+        <span class="field-label">카테고리 <span class="req">*</span></span>
+        <div class="cat-picks" id="catPicks" role="radiogroup" aria-label="카테고리"></div>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="upNote">한 줄 설명 <span class="opt">선택</span></label>
+        <input class="field-input" id="upNote" type="text" maxlength="80" autocomplete="off"
+               placeholder="예: 2년·3년 헷갈리는 것만" />
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="upPerson">올린 사람 <span class="opt">선택</span></label>
+        <input class="field-input" id="upPerson" type="text" maxlength="20" autocomplete="off"
+               placeholder="예: 홍길동 EM" />
+      </div>
+
+      <p class="up-err" id="upErr" hidden></p>
+      <p class="up-guide">올리면 바로 모두에게 보여 · 자동으로 가볍게 압축돼</p>
+    </div>
+    <div class="sheet-foot">
+      <button class="sbtn ghost" id="upCancel" type="button">취소</button>
+      <button class="sbtn primary" id="upSubmit" type="button">올리기</button>
+    </div>
+  </div>
+</div>
+
 <div class="toast" id="toast" role="status"></div>
 
-<script src="app.js?v=20261201l"></script>
+<script src="app.js?v=20261201n"></script>
 <script>
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register("sw.js?v=20261201l").catch(function () {});
+      navigator.serviceWorker.register("sw.js?v=20261201n").catch(function () {});
     });
   }
 </script>

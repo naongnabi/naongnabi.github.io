@@ -376,7 +376,8 @@
       "thumb": "assets/thumbs/exam-id-card.webp",
       "full": "assets/exam-id-card.jpg",
       "file": "메리츠-시험장-신분증.jpg",
-      "date": "2026-12-01"
+      "date": "2026-12-01",
+      "fit": "tall"
     },
     {
       "id": "dday-11-3rules",
@@ -680,7 +681,8 @@
       "thumb": "assets/thumbs/dday-2days-left.webp",
       "full": "assets/dday-2days-left.jpg",
       "file": "메리츠-D2-남은기간2일.jpg",
-      "date": "2026-12-01"
+      "date": "2026-12-01",
+      "fit": "tall"
     },
     {
       "id": "dday-1-final",
