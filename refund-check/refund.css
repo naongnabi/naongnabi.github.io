@@ -158,6 +158,21 @@
   font-size:11.5px;font-weight:800;letter-spacing:-.3px;
 }
 .rf-go .ic{width:12px;height:12px;color:#fff}
+/* 연말정산 환급액 계산기 진입 카드 — 민트 톤 유지, 버튼(rf-go)보단 부드럽게 (2026-12-02) */
+.rf-calc{
+  display:flex;align-items:center;gap:9px;margin:0 13px 12px;padding:9px 11px;
+  border-radius:12px;background:var(--mint-soft);border:1px solid var(--mint-line);
+}
+.rf-calc:active{background:#DFF2EA}
+.rf-calc-ic{
+  flex:none;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;
+  background:#fff;border:1px solid var(--mint-line);font-size:14px;line-height:1;
+}
+.rf-calc-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.rf-calc-t b{font-size:12px;font-weight:800;color:var(--mint-deep);letter-spacing:-.35px;line-height:1.4}
+.rf-calc-t span{font-size:10.5px;color:#4F7A6B;letter-spacing:-.2px;line-height:1.45}
+.rf-calc .ic{flex:none;width:13px;height:13px;color:var(--mint)}
+.rf-inline{color:var(--mint-deep);font-weight:800;text-decoration:underline;text-underline-offset:2px}
 
 /* ───────── 읽을거리 ───────── */
 .rf-article{

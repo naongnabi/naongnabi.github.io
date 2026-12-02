@@ -222,6 +222,36 @@ h1,h2,h3,p{margin:0}
 }
 .tb-go .ic{width:12px;height:12px;color:#3A2A12}
 
+/* ───────── 💰 연말정산 환급액 계산기 진입 배너 (2026-12-02)
+   12월에만 몰리는 '내 환급액' 수요를 계산기 허브(/year-end-tax/)로 보냅니다.
+   타로 배너와 겹쳐 보이지 않도록 보라 대신 사이트 기본 코랄 톤의 1단(약 58px) 슬림 배너로 둡니다. */
+.calc-banner{
+  display:flex;align-items:center;gap:9px;
+  margin:7px 16px 0;padding:9px 10px 9px 9px;
+  border-radius:15px;
+  background:linear-gradient(118deg,#FFF7F2 0%,#FFFDFB 58%,#FFF0E7 100%);
+  border:1px solid #FFD3C2;
+  box-shadow:0 10px 20px -20px rgba(180,70,30,.55);
+  color:var(--ink);
+}
+.calc-banner:active{transform:scale(.995)}
+.cb-icon{
+  flex:none;width:34px;height:34px;border-radius:11px;
+  display:grid;place-items:center;font-size:17px;line-height:1;
+  background:linear-gradient(140deg,#FFEEE3,#FFD9C7);border:1px solid #FFD1BE;
+}
+.cb-text{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.cb-kicker{font-size:9.5px;font-weight:700;color:#B4715A;letter-spacing:-.15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cb-text strong{font-size:13px;font-weight:900;letter-spacing:-.5px;color:#3A2418;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cb-go{
+  flex:none;display:flex;align-items:center;gap:2px;
+  height:28px;padding:0 9px;border-radius:999px;
+  background:linear-gradient(135deg,#FF7C57,#EE3C16);color:#fff;
+  font-size:11px;font-weight:900;letter-spacing:-.25px;
+  box-shadow:0 4px 10px -6px rgba(238,60,22,.9);
+}
+.cb-go .ic{width:12px;height:12px;color:#fff}
+
 /* 🔮 금전운 타로 · 💸 숨은 돈 체크 · 🧠 소비 성향 테스트 의 색은 아래 '세 메뉴 보라 알약' 한 곳에서만 정합니다.
    (.tab-link--tarot / --refund / --spend 는 이름표로만 남기고 색 규칙은 두지 않습니다 — 예전엔 색이 제각각이었고,
     뒤에 오는 .tab-link 기본 규칙에 덮여 홈에서는 셋 다 주황으로 보였습니다) */
