@@ -303,8 +303,9 @@
       "</article>";
   }
 
-  function sectionHead(icon, label, n) {
-    return '<div class="section-h"><span>' + (icon ? icon + " " : "") + esc(label) + "</span>" +
+  function sectionHead(icon, label, n, cat) {
+    return '<div class="section-h"' + (cat ? ' data-cat="' + esc(cat) + '"' : "") + '><span>' +
+      (icon ? icon + " " : "") + esc(label) + "</span>" +
       '<span class="section-n">' + n + '</span><span class="section-line"></span></div>';
   }
 
@@ -412,7 +413,7 @@
       ["deal", "exp", "quiz", "contest", "apptech"].forEach(function (cat) {
         var sub = items.filter(function (it) { return it.cat === cat; });
         if (!sub.length) return;
-        groups.push({ icon: CAT[cat].icon, label: CAT[cat].label, items: sub, head: true });
+        groups.push({ icon: CAT[cat].icon, label: CAT[cat].label, items: sub, head: true, cat: cat });
       });
     } else if (state.tab === "exp") {
       // 체험단 탭: 가전·IT 를 위로 (혜영 님 요청)
@@ -429,7 +430,7 @@
     var lead = "", rest = "", cardN = 0;
     groups.forEach(function (g) {
       if (g.head) {
-        var head = sectionHead(g.icon, g.label, g.items.length);
+        var head = sectionHead(g.icon, g.label, g.items.length, g.cat);
         if (cardN < plan.a) lead += head; else rest += head;
       }
       g.items.forEach(function (it) {
