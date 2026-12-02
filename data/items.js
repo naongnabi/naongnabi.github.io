@@ -8,8 +8,31 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-02T13:05:00+09:00",
+  "updatedAt": "2026-12-02T19:00:00+09:00",
   "items": [
+    {
+      "id": "deal-toss-janginkimchi-baechu-10kg",
+      "cat": "deal",
+      "hot": null,
+      "platform": "토스",
+      "pkey": "toss",
+      "tag": "식품",
+      "title": "20년 장인김치 전라도식 배추김치 10kg (1박스)",
+      "highlight": "25,080원",
+      "highlightSub": "지금 30일 내 최저가 · 100g당 251원 · 12월 9일 도착 예정",
+      "deadline": null,
+      "deadlineText": "지금 30일 내 최저가 · 12월 9일 도착 예정",
+      "meta": [
+        "전라도식 배추김치 10kg · 1박스 · 100g당 251원",
+        "평점 4.4 · 리뷰 19,377개 · 판매자 주식회사 제트언스",
+        "12월 9일 도착 예정 · 배송비는 결제 화면에서 확인"
+      ],
+      "note": "12/2 18:55 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순 수량이라 조기 마감될 수 있어요 · 토스 웹에 배송비가 표시되지 않아 결제 화면에서 확인해야 해요 · 가격은 수시로 바뀔 수 있어요",
+      "image": "assets/thumbs/deal-toss-janginkimchi-baechu-10kg.webp",
+      "url": "https://toss.shopping/_m/3c6iIG9t",
+      "cta": "토스에서 보기",
+      "verifiedAt": "2026-12-02"
+    },
     {
       "id": "deal-toss-mexicana-dakgangjeong-1500g",
       "cat": "deal",
