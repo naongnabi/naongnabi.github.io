@@ -584,3 +584,8 @@ body{
 body.works-mode .hero,
 body.works-mode .badges{display:none}
 body.works-mode .wrap{padding-top:12px}
+
+@media (min-width:640px){
+  /* 데스크톱은 가로 스크롤 대신 칩을 줄바꿈해 전부 보이게 */
+  .wchips{flex-wrap:wrap;overflow:visible}
+}
