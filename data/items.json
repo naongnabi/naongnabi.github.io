@@ -6,8 +6,31 @@
   "threads": "https://www.threads.com/@naong_nabi",
   "youtube": "https://www.youtube.com/@naong_nabi_cat"
  },
- "updatedAt": "2026-12-02T19:00:00+09:00",
+ "updatedAt": "2026-12-02T23:05:00+09:00",
  "items": [
+  {
+   "id": "deal-toss-blueuna-wipes-100-10",
+   "cat": "deal",
+   "hot": null,
+   "platform": "토스",
+   "pkey": "toss",
+   "tag": "생필품",
+   "title": "블루나 본 물티슈 퓨어 캡형 저자극 대용량 100매 × 10팩 (1박스)",
+   "highlight": "8,590원",
+   "highlightSub": "45% 특가 · 100매당 859원 · 물티슈 1위 · 내일도착",
+   "deadline": null,
+   "deadlineText": "45% 특가 · 내일도착 · 늦으면보상",
+   "meta": [
+    "캡형 100매 × 10팩 · 총 1,000매 · 저자극 대용량",
+    "평점 4.3 · 리뷰 2,933개 · 판매자 주식회사 제이웨이브 공식",
+    "무료배송 · 내일도착 · 늦으면보상"
+   ],
+   "note": "12/2 22:58 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 정가 15,900원에서 45% 내려간 최대할인가예요 · 10팩이라 보관 자리를 먼저 확인하세요 · 가격은 수시로 바뀔 수 있어요",
+   "image": "assets/thumbs/deal-toss-blueuna-wipes-100-10.webp",
+   "url": "https://toss.shopping/_m/382arYob",
+   "cta": "토스에서 보기",
+   "verifiedAt": "2026-12-02"
+  },
   {
    "id": "deal-toss-janginkimchi-baechu-10kg",
    "cat": "deal",
@@ -2841,20 +2864,20 @@
    "pkey": "toss",
    "tag": "간편식",
    "title": "맛꾼 구운란 대란 30구",
-   "highlight": "10,000원",
-   "highlightSub": "1구당 333원",
+   "highlight": "10,900원",
+   "highlightSub": "45% 특가 · 1구당 363원 · 내일도착",
    "deadline": null,
-   "deadlineText": "가격 변동",
+   "deadlineText": "45% 특가 · 내일도착 · 늦으면보상",
    "meta": [
-    "구운계란·훈제란 1위",
-    "평점 4.6 (15,840)",
-    "무료배송"
+    "구운계란·훈제란 1위 · 베스트판매자 · 판매자 맛꾼 공식",
+    "평점 4.7 · 리뷰 18,893개",
+    "무료배송 · 내일도착 · 늦으면보상"
    ],
-   "note": "11/20 18:00 토스 링크 관리 표시가 (8,200 → 10,000원) · 가격은 언제든 바뀔 수 있어요",
+   "note": "12/2 22:55 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 정가 19,900원에서 45% 내려간 최대할인가예요 · 30구라 유통기한과 냉장고 칸을 먼저 확인하세요 · 가격은 수시로 바뀔 수 있어요",
    "image": "assets/thumbs/deal-matkkun-eggs.webp",
    "url": "https://toss.shopping/_m/zFdJpvSp",
    "cta": "토스쇼핑에서 보기",
-   "verifiedAt": "2026-11-20"
+   "verifiedAt": "2026-12-02"
   },
   {
    "id": "deal-listerine-3pack",
