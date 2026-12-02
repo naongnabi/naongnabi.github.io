@@ -201,56 +201,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-12-02"
     },
     {
-      "id": "quiz-nckm-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "커피·문화",
-      "title": "2026년 국가한의임상정보포털(NCKM) 만족도 조사",
-      "highlight": "디지털온누리상품권 5천원 100명",
-      "highlightSub": "설문 · 로그인 없음",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-02",
-      "deadlineText": "응모 마감 12/02 · 발표 추후 공지",
-      "meta": [
-        "한국한의약진흥원",
-        "구글폼"
-      ],
-      "note": "12/02 확인 · 응모 완료. 한의약 임상정보를 한 곳에 모은 포털 만족도 조사예요. 5분 안쪽으로 끝납니다.",
-      "image": null,
-      "url": "https://forms.gle/zZxjg5ZKZYHrKMsW7",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-02"
-    },
-    {
-      "id": "quiz-jangseong-pilam-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "문화",
-      "title": "세계유산 필암서원 프로그램 만족도·선호도 조사",
-      "highlight": "참여자 추첨 경품",
-      "highlightSub": "설문 11문항 · 로그인 없음",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-02",
-      "deadlineText": "응모 마감 12/02 · 발표 추후 공지",
-      "meta": [
-        "장성군 필암서원",
-        "네이버폼"
-      ],
-      "note": "12/02 확인 · 응모 완료. 프로그램별 만족도 표에 한 줄씩 고르고, 듣고 싶은 공연을 고르면 됩니다.",
-      "image": null,
-      "url": "https://form.naver.com/response/3dbwHAAQTjJ",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-02"
-    },
-    {
       "id": "deal-toss-ozland-crispyroll-660g",
       "cat": "deal",
       "hot": null,
@@ -3203,28 +3153,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-11-18"
     },
     {
-      "id": "exp-brewery-class",
-      "cat": "exp",
-      "hot": null,
-      "platform": "리뷰노트",
-      "pkey": "rnote",
-      "tag": "체험·클래스",
-      "title": "[브루어리쏨] 우리술 빚기 원데이클래스 (최대 5인)",
-      "highlight": "원데이클래스 무료 · 최대 5인",
-      "highlightSub": "부산 금정 · 12/2 마감",
-      "deadline": "2026-12-02",
-      "deadlineText": null,
-      "meta": [
-        "리뷰노트 방문형",
-        "블로그·클립 리뷰",
-        "5,000P 지급"
-      ],
-      "note": "11/18 확인 · 술 빚기 클래스를 최대 5명까지 무료로 체험하는 캠페인이에요. 가족·친구랑 같이 가도 됩니다.",
-      "url": "https://www.reviewnote.co.kr/campaigns/1544513",
-      "cta": "체험단 신청하기",
-      "verifiedAt": "2026-11-18"
-    },
-    {
       "id": "quiz-labor21-nov",
       "cat": "quiz",
       "hot": null,
@@ -3736,28 +3664,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-11-24"
     },
     {
-      "id": "exp-rplace-singingbowl",
-      "cat": "exp",
-      "hot": null,
-      "platform": "리뷰플레이스",
-      "pkey": "etc",
-      "tag": "생활용품",
-      "title": "[블로그] 네팔 싱잉볼 프리미엄S 풀문 9.5cm 세트",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 7명 · 신청 87명",
-      "deadline": "2026-12-02",
-      "deadlineText": null,
-      "meta": [
-        "리뷰플레이스 제품 캠페인",
-        "블로그 1,000자 + 사진 15장 + 영상 1개",
-        "발표 12/03 · 리뷰 12/04~12/20"
-      ],
-      "note": "11/25 확인 · 신청 완료. 명상·요가용 싱잉볼로, 연주 소리가 담긴 5초 영상 1개가 필수예요.",
-      "url": "https://www.reviewplace.co.kr/pr/?id=323231",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-11-25"
-    },
-    {
       "id": "deal-coupang-snack24-gift-set-22p",
       "cat": "deal",
       "hot": null,
@@ -3849,28 +3755,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-11-27"
     },
     {
-      "id": "exp-tqueens-haring-keycap",
-      "cat": "exp",
-      "hot": null,
-      "platform": "택배의여왕",
-      "pkey": "etc",
-      "tag": "가전·디지털",
-      "title": "[더하링] 크리스마스 키캡 9구 세트",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 10명 · 신청 39명",
-      "deadline": "2026-12-02",
-      "deadlineText": null,
-      "meta": [
-        "택배의여왕",
-        "블로그 800자 + 사진 15장 + 영상 1개",
-        "발표 12/03 · 리뷰 12/04~12/18"
-      ],
-      "note": "11/27 확인 · 신청 완료. 기계식 키보드에 끼우는 크리스마스 테마 키캡 세트예요.",
-      "url": "https://tqueens.net/taste/1672046",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-11-27"
-    },
-    {
       "id": "deal-coupang-ilwol-water-mat-double-150x200",
       "cat": "deal",
       "hot": null,
@@ -3915,29 +3799,6 @@ window.DEUKTEM_DATA = {
       "url": "https://link.coupang.com/a/i34sp8TABw",
       "cta": "쿠팡에서 보기",
       "verifiedAt": "2026-11-29"
-    },
-    {
-      "id": "exp-revu-jupajip-travel-multitap",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "가전·디지털",
-      "title": "[주파집] 해외여행용 멀티탭 어댑터 AD500S",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 20명 · 신청 1,303명",
-      "deadline": "2026-12-02",
-      "deadlineText": null,
-      "meta": [
-        "레뷰 제품 캠페인",
-        "블로그 1,000자 + 사진 15장 + 영상 1개",
-        "발표 12/04 · 리뷰 12/07~12/15"
-      ],
-      "note": "11/30 확인 · 신청 완료. 멀티탭+해외 어댑터 일체형, 색상 랜덤 발송이에요.",
-      "image": null,
-      "url": "https://www.revu.net/campaign/1444601",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-11-30"
     },
     {
       "id": "exp-revu-coms-6w-speaker",
