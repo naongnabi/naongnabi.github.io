@@ -44,7 +44,7 @@
   - `id`, `cat`(emoji·webtoon·book·stock·contest), `title`, `desc`, `platform`, `status`, `tone`(win·wait·run), `date`, `tags[]`
   - `thumb`·`cover`: 1:1 카드 썸네일 경로(`assets/works/<id>/…webp`)
   - `images[]`: `{src, thumb, caption}` — 모달에서 큰 이미지 + 썸네일 띠로 넘겨 봄
-  - `pdfs[]`: `{label, href, size}` — 모달에서 새 창 열기·저장
+  - `pdfs[]`: `{label, href, size}` — 모달에서 새 창 열기·저장. 유료 책 4종(KDP 학습플래너 32p·시니어 퍼즐 내지 108p·크몽 학습플래너 32p·크몽 워크시트 136p)도 **전체 PDF 원본**을 그대로 올린다(2026-12-03 바라님 선택). 공개 주소라 URL만 알면 받아갈 수 있다는 점은 알고 진행한 결정이니, 빌드 스크립트에서 `"sample"`(4장 미리보기)을 다시 붙이지 말 것.
   - `link`: `{label, href}` — 상품·스토어 바로가기, `note` — 한 줄 메모
 - 이미지 규칙: 카드 썸네일 360px·큰 이미지 820px WebP(q78), 세트물 커버는 1,400px 격자 시트. 원본 원본은 만들지 않는다(공개 주소라 용량·개인정보 주의).
 - 다시 만들 때: `work/bara-works/build_works.py`가 원본 경로 목록을 갖고 `assets/works/`와 `data/works.json`을 통째로 다시 씁니다. 원본을 옮기면 이 스크립트의 경로만 고치면 됩니다.
