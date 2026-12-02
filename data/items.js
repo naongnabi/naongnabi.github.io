@@ -8,8 +8,54 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-02T07:05:00+09:00",
+  "updatedAt": "2026-12-02T13:05:00+09:00",
   "items": [
+    {
+      "id": "deal-toss-mexicana-dakgangjeong-1500g",
+      "cat": "deal",
+      "hot": null,
+      "platform": "토스",
+      "pkey": "toss",
+      "tag": "간편식",
+      "title": "멕시카나 닭강정 매콤달콤 500g×2 + 마늘간장 500g×1 (총 1.5kg)",
+      "highlight": "16,420원",
+      "highlightSub": "지금 30일 내 최저가 · 100g당 1,095원 · 내일 출발·모레 도착 예정",
+      "deadline": null,
+      "deadlineText": "지금 30일 내 최저가 · 내일 출발하면 모레 도착 예정",
+      "meta": [
+        "매콤달콤 500g 2팩 + 마늘간장 500g 1팩 = 총 1.5kg",
+        "평점 4.7 · 리뷰 1,033개 · 판매자 씨마트",
+        "내일 출발 · 모레 도착 예정 · 배송비는 결제 화면에서 확인"
+      ],
+      "note": "12/2 12:55 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순 수량이라 조기 마감될 수 있어요 · 토스 웹에는 배송비가 표시되지 않아 결제 화면에서 확인해야 해요 · 가격은 수시로 바뀔 수 있어요",
+      "image": "assets/thumbs/deal-toss-mexicana-dakgangjeong-1500g.webp",
+      "url": "https://toss.shopping/_m/rcRbcgx7",
+      "cta": "토스에서 보기",
+      "verifiedAt": "2026-12-02"
+    },
+    {
+      "id": "deal-toss-sparkle-water-500ml-40",
+      "cat": "deal",
+      "hot": null,
+      "platform": "토스",
+      "pkey": "toss",
+      "tag": "생필품",
+      "title": "스파클 생수 무라벨 500ml × 40병",
+      "highlight": "6,890원",
+      "highlightSub": "42% 특가 · 1병당 172원 · 오늘 출발·내일 도착 예정",
+      "deadline": null,
+      "deadlineText": "42% 특가 · 오늘 출발하면 내일 도착 예정",
+      "meta": [
+        "500ml 40병 · 무라벨이라 분리수거가 편해요 · 1병당 172원",
+        "평점 4.8 · 리뷰 14,789개 · 판매자 스파클 공식(베스트판매자) · 국산생수 1위 표기",
+        "오늘 출발 · 내일 도착 예정 · 배송비는 결제 화면에서 확인"
+      ],
+      "note": "12/2 12:55 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 토스 웹에는 배송비가 표시되지 않아 결제 화면에서 확인해야 해요 · 가격은 수시로 바뀔 수 있어요",
+      "image": "assets/thumbs/deal-toss-sparkle-water-500ml-40.webp",
+      "url": "https://toss.shopping/_m/34cgnvBf",
+      "cta": "토스에서 보기",
+      "verifiedAt": "2026-12-02"
+    },
     {
       "id": "exp-revu-drhandy-knee-massager",
       "cat": "exp",
