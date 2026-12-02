@@ -203,6 +203,29 @@
       <span class="cb-go">계산하기<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
     </a>
 
+    <!-- ⚡ 리츠인(@gang54) 계산기 허브의 새 계산기 2종 (2026-12-03 바라님 승인)
+         · 2026 전기요금 누진제·난방기기 비교: /electricity-bill/
+         · 스마트스토어·쿠팡 셀러 실마진: /seller-margin/
+         바로 위 연말정산 배너와 같은 허브(smart-calc-kr-cvv.pages.dev)라 '무료 계산기' 세트로 붙여 둡니다.
+         카카오 애드핏 심사 기준(외부 <a> 비중 10% 이하) 때문에 <a href> 대신 <button data-ext> 로 만듭니다 —
+         app.js 가 새 탭으로 엽니다. (연말정산 배너는 <a> 로 남겨 둡니다) -->
+    <div class="calc-more" aria-label="무료 계산기 더 보기">
+      <button class="calc-tile" type="button" data-ext="https://smart-calc-kr-cvv.pages.dev/electricity-bill/">
+        <span class="ct-ic" aria-hidden="true">⚡</span>
+        <span class="ct-txt">
+          <strong>전기요금 계산</strong>
+          <span class="ct-sub">누진제·난방비 비교</span>
+        </span>
+      </button>
+      <button class="calc-tile" type="button" data-ext="https://smart-calc-kr-cvv.pages.dev/seller-margin/">
+        <span class="ct-ic" aria-hidden="true">🧾</span>
+        <span class="ct-txt">
+          <strong>셀러 실마진 계산</strong>
+          <span class="ct-sub">수수료·배송·부가세</span>
+        </span>
+      </button>
+    </div>
+
     <!-- 카테고리 탭 (스크롤해도 상단 고정) -->
     <div class="tabbar">
       <nav class="tabs" id="tabs" aria-label="카테고리">

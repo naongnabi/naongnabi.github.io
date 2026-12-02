@@ -274,6 +274,34 @@ h1,h2,h3,p{margin:0}
 }
 .cb-go .ic{width:12px;height:12px;color:#BE185D}
 
+/* ⚡ 무료 계산기 2종 타일 (2026-12-03 · 리츠인 계산기 허브)
+   연말정산 배너 바로 아래 한 줄. 배너(로즈 그라데이션)가 주인공이고,
+   이 타일들은 흰 바탕 + 연한 핑크 테두리로 조용히 붙습니다(높이 약 44px).
+   좁은 화면(320px)에서는 한 줄에 둘이면 글자가 깔려 두 줄로 쌓습니다. */
+.calc-more{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:7px 16px 0}
+.calc-tile{
+  display:flex;align-items:center;gap:7px;min-width:0;
+  padding:7px 9px;border-radius:13px;
+  background:#fff;border:1px solid #FBD5E3;
+  font:inherit;color:inherit;text-align:left;cursor:pointer;
+  box-shadow:0 6px 14px -12px rgba(190,24,93,.75);
+  transition:background .15s ease;
+}
+.calc-tile:active{background:#FFF5F8}
+.ct-ic{
+  flex:none;width:26px;height:26px;border-radius:9px;display:grid;place-items:center;
+  font-size:14px;line-height:1;
+  background:linear-gradient(135deg,#FFE9F1,#FFD9E6);border:1px solid #FBD5E3;
+}
+.ct-txt{min-width:0;display:flex;flex-direction:column}
+.ct-txt strong{font-size:12px;font-weight:900;letter-spacing:-.45px;color:var(--ink);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ct-sub{font-size:10px;font-weight:700;color:#BE185D;letter-spacing:-.3px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:340px){
+  .calc-more{grid-template-columns:1fr}
+}
+
 /* 🔮 금전운 타로 · 💸 숨은 돈 체크 · 🧠 소비 성향 테스트 의 색은 아래 '세 메뉴 보라 알약' 한 곳에서만 정합니다.
    (.tab-link--tarot / --refund / --spend 는 이름표로만 남기고 색 규칙은 두지 않습니다 — 예전엔 색이 제각각이었고,
     뒤에 오는 .tab-link 기본 규칙에 덮여 홈에서는 셋 다 주황으로 보였습니다) */
