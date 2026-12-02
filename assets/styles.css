@@ -605,6 +605,26 @@ h1,h2,h3,p{margin:0}
 .main.is-cat > #adfitBottom{order:30}
 .main.is-cat > .foot{order:40}
 
+/* ───────── 좌우 스와이프로 카테고리 넘기기 (2026-12-03) ─────────
+   app.js 가 탭을 바꿀 때 #list·#empty 에 붙이는 짧은 슬라이드입니다.
+   · swipe-in-*  : 새 카테고리 카드가 밀려 들어오는 느낌 (오른쪽/왼쪽에서)
+   · swipe-edge-*: 첫·끝 탭에서 더 밀었을 때 12px 밀렸다 돌아오는 신호
+   애니메이션이 끝나면 app.js 가 클래스를 뗍니다(fill-mode 를 쓰지 않습니다). */
+@keyframes swipeInNext{from{opacity:.35;transform:translateX(26px)}to{opacity:1;transform:none}}
+@keyframes swipeInPrev{from{opacity:.35;transform:translateX(-26px)}to{opacity:1;transform:none}}
+@keyframes swipeEdgeNext{0%{transform:none}30%{transform:translateX(-12px)}100%{transform:none}}
+@keyframes swipeEdgePrev{0%{transform:none}30%{transform:translateX(12px)}100%{transform:none}}
+#list.swipe-in-next,#empty.swipe-in-next{animation:swipeInNext .24s cubic-bezier(.22,.7,.3,1)}
+#list.swipe-in-prev,#empty.swipe-in-prev{animation:swipeInPrev .24s cubic-bezier(.22,.7,.3,1)}
+#list.swipe-edge-next,#empty.swipe-edge-next{animation:swipeEdgeNext .3s ease-out}
+#list.swipe-edge-prev,#empty.swipe-edge-prev{animation:swipeEdgePrev .3s ease-out}
+@media (prefers-reduced-motion:reduce){
+  #list.swipe-in-next,#empty.swipe-in-next,
+  #list.swipe-in-prev,#empty.swipe-in-prev,
+  #list.swipe-edge-next,#empty.swipe-edge-next,
+  #list.swipe-edge-prev,#empty.swipe-edge-prev{animation:none}
+}
+
 .adslot-adfit{width:100%;display:flex;justify-content:center;overflow:hidden}
 .adslot-adfit .kakao_ad_area{max-width:100%}
 

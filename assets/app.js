@@ -777,6 +777,34 @@
     }
   });
 
+  /* ───────── 탭 넘길 때 짧은 슬라이드 ─────────
+     탭을 바꾸면 카드 목록(#list)과 '결과 없음' 안내(#empty)만 살짝 밀려 들어오게 합니다.
+     상단 배너·광고 자리는 건드리지 않습니다 — 광고(iframe)를 transform 으로 흔들지 않으려고요.
+     dir > 0 이면 오른쪽(다음 탭)에서, dir < 0 이면 왼쪽(이전 탭)에서 들어옵니다. */
+  var SLIDE_MS = 240;
+
+  function playSlide(dir) {
+    if (!dir) return;
+    [$("#list"), $("#empty")].forEach(function (el) {
+      if (!el || el.hidden) return;
+      el.classList.remove("swipe-in-next", "swipe-in-prev");
+      void el.offsetWidth;                      /* 같은 애니메이션을 다시 처음부터 */
+      el.classList.add(dir > 0 ? "swipe-in-next" : "swipe-in-prev");
+      setTimeout(function () { el.classList.remove("swipe-in-next", "swipe-in-prev"); }, SLIDE_MS + 120);
+    });
+  }
+
+  /* 끝 탭에서 더 밀었을 때 — 10px쯤 밀렸다 제자리로 돌아오는 신호 */
+  function playEdge(dir) {
+    var el = $("#list");
+    if (!el || el.hidden) el = $("#empty");
+    if (!el || el.hidden) return;
+    el.classList.remove("swipe-edge-next", "swipe-edge-prev");
+    void el.offsetWidth;
+    el.classList.add(dir > 0 ? "swipe-edge-next" : "swipe-edge-prev");
+    setTimeout(function () { el.classList.remove("swipe-edge-next", "swipe-edge-prev"); }, SLIDE_MS + 120);
+  }
+
   /* ───────── 이벤트 ───────── */
   function setTab(tab) {
     /* 탭별 페이지에서는 주소가 곧 카테고리입니다.
@@ -788,6 +816,9 @@
       return;
     }
     var changed = state.tab !== tab;
+    /* 새 탭이 탭 줄에서 어느 쪽에 있는지 — 슬라이드가 그 방향에서 들어오게 */
+    var order = tabOrder();
+    var dir = order.indexOf(tab) - order.indexOf(state.tab);
     state.tab = tab;
     render();
     try {
@@ -798,7 +829,7 @@
       }
     } catch (e) {}
     /* 카테고리마다 스크롤을 따로 — 탭을 바꾸면 그 탭의 1번 카드부터 보이게 맨 위로 */
-    if (changed) window.scrollTo(0, 0);
+    if (changed) { window.scrollTo(0, 0); playSlide(dir); }
     var active = $('.tab[data-tab="' + tab + '"]');
     if (active && active.scrollIntoView) active.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
   }
@@ -806,6 +837,89 @@
   $$(".tab").forEach(function (btn) {
     btn.addEventListener("click", function () { setTab(btn.getAttribute("data-tab")); });
   });
+
+  /* ───────── 좌우 스와이프로 카테고리 넘기기 ─────────
+     본문을 손가락으로 좌우로 끌면 탭 줄 순서(전체 → 오늘의 특가 → … → 앱테크)대로
+     이전/다음 카테고리로 넘어갑니다. (2026-12-03 바라님 요청)
+
+     · 세로 스크롤을 방해하지 않습니다 — 처음 10px 로 가로/세로를 가르고,
+       손을 뗄 때 가로 이동이 50px 이상이면서 세로의 1.5배보다 클 때만 넘깁니다.
+       터치 기본 동작은 막지 않습니다(preventDefault 없음) — 스크롤·누르기가 그대로 살아 있습니다.
+     · 상단 탭 줄(.tab/.tab-link)과 가로로 넘기는 영역(.hot-track·.gstrip-track 같은
+       overflow-x:auto 상자)에서 시작한 터치는 옆으로 넘기지 않습니다.
+     · 상세 시트·바로가기 안내가 떠 있을 때는 동작하지 않습니다. */
+  var SWIPE_MIN = 50;      /* 넘기기로 인정하는 가로 이동(px) */
+  var SWIPE_RATIO = 1.5;   /* 가로가 세로의 1.5배보다 커야 */
+  var SWIPE_SLOP = 10;     /* 가로/세로를 가르는 처음 움직임(px) */
+
+  function tabOrder() {
+    return $$(".tab[data-tab]").map(function (b) { return b.getAttribute("data-tab"); });
+  }
+
+  /* 이 요소가 가로로 넘길 수 있는 상자 안에 있는지 */
+  function scrollsSideways(el) {
+    for (var n = el; n && n.nodeType === 1 && n !== document.body; n = n.parentElement) {
+      var ox = getComputedStyle(n).overflowX;
+      if ((ox === "auto" || ox === "scroll" || ox === "overlay") && n.scrollWidth - n.clientWidth > 4) return true;
+    }
+    return false;
+  }
+
+  function swipeBlocked(target) {
+    if (!target || !target.closest) return true;
+    if (!tabOrder().length) return true;                                     /* 탭이 없는 페이지 */
+    if ($(".sheet:not([hidden])")) return true;                             /* 상세·안내 창이 떠 있음 */
+    if (target.closest(".tabs, .tabbar, .tab, .tab-link")) return true;      /* 탭 줄은 탭 누르기 전용 */
+    if (target.closest("input, textarea, select, [contenteditable]")) return true;
+    return scrollsSideways(target);                                          /* 가로 스크롤 상자 */
+  }
+
+  /* 왼쪽으로 밀면(dir=1) 다음 탭, 오른쪽으로 밀면(dir=-1) 이전 탭 */
+  function swipeTab(dir) {
+    var order = tabOrder();
+    var i = order.indexOf(state.tab);
+    if (i < 0) return;
+    var next = i + dir;
+    if (next < 0 || next >= order.length) { playEdge(dir); return; }         /* 첫·끝 탭은 끝 처리 */
+    setTab(order[next]);
+  }
+
+  var swipeStart = null;
+
+  document.addEventListener("touchstart", function (e) {
+    swipeStart = null;
+    if (e.touches.length !== 1) return;                                      /* 두 손가락은 무시 */
+    var t = e.touches[0];
+    swipeStart = { x: t.clientX, y: t.clientY, dx: 0, dy: 0, mode: "" };
+    if (swipeBlocked(e.target)) swipeStart.mode = "off";
+  }, { passive: true });
+
+  document.addEventListener("touchmove", function (e) {
+    if (!swipeStart || swipeStart.mode === "off" || e.touches.length !== 1) return;
+    var t = e.touches[0];
+    var dx = t.clientX - swipeStart.x;
+    var dy = t.clientY - swipeStart.y;
+    swipeStart.dx = dx;
+    swipeStart.dy = dy;
+    if (!swipeStart.mode) {
+      if (Math.abs(dx) < SWIPE_SLOP && Math.abs(dy) < SWIPE_SLOP) return;    /* 아직 방향 미정 */
+      swipeStart.mode = Math.abs(dx) > Math.abs(dy) ? "x" : "off";           /* 세로 스크롤이면 끝까지 무시 */
+    }
+  }, { passive: true });
+
+  document.addEventListener("touchend", function (e) {
+    var s = swipeStart;
+    swipeStart = null;
+    if (!s || s.mode !== "x") return;
+    var t = e.changedTouches && e.changedTouches[0];
+    var dx = t ? t.clientX - s.x : s.dx;
+    var dy = t ? t.clientY - s.y : s.dy;
+    if (Math.abs(dx) < SWIPE_MIN) return;                                    /* 너무 짧으면 그냥 누르기 */
+    if (Math.abs(dx) <= Math.abs(dy) * SWIPE_RATIO) return;                  /* 세로로 더 움직였으면 무시 */
+    swipeTab(dx < 0 ? 1 : -1);
+  }, { passive: true });
+
+  document.addEventListener("touchcancel", function () { swipeStart = null; }, { passive: true });
 
   $$(".sort-chip").forEach(function (btn) {
     btn.addEventListener("click", function () {
