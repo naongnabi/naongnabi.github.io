@@ -3,7 +3,8 @@
 
   var DATA_URL = "data/dashboard.json";
   var ACCOUNTS_URL = "data/accounts.json";
-  var state = { data: null, tab: null, accounts: null };
+  var WORKS_URL = "data/works.json";
+  var state = { data: null, tab: null, accounts: null, works: null };
 
   /* ---------- helpers ---------- */
   function $(sel, root) { return (root || document).querySelector(sel); }
@@ -52,16 +53,26 @@
       }),
       fetch(ACCOUNTS_URL + stamp, { cache: "no-store" })
         .then(function (r) { return r.ok ? r.json() : null; })
+        .catch(function () { return null; }),
+      fetch(WORKS_URL + stamp, { cache: "no-store" })
+        .then(function (r) { return r.ok ? r.json() : null; })
         .catch(function () { return null; })
     ])
       .then(function (res) {
         var data = res[0];
         var accounts = res[1];
+        var works = res[2];
         state.data = data;
         state.accounts = accounts;
-        if (accounts && accounts.groups) {
-          data.sections = (data.sections || []).concat([accountsSection(accounts)]);
+        state.works = works;
+        var sections = data.sections || [];
+        if (works && works.items && works.items.length) {
+          sections = sections.concat([worksSection(works)]);
         }
+        if (accounts && accounts.groups) {
+          sections = sections.concat([accountsSection(accounts)]);
+        }
+        data.sections = sections;
         render(data);
       })
       .catch(function (e) {
@@ -119,6 +130,11 @@
       panel.id = "panel-" + sec.id;
       panel.dataset.id = sec.id;
 
+      if (sec.custom === "works") {
+        panels.appendChild(worksPanel(sec));
+        return;
+      }
+
       var head = el("div", "section-head");
       head.appendChild(el("div", "section-title", (sec.emoji ? sec.emoji + " " : "") + (sec.title || "")));
       if (sec.sub) head.appendChild(el("div", "section-sub", sec.sub));
@@ -136,6 +152,7 @@
   function selectTab(id, scrollTop) {
     if (!id) return;
     state.tab = id;
+    document.body.classList.toggle("works-mode", id === "works");
     Array.prototype.forEach.call(document.querySelectorAll(".tab"), function (t) {
       t.setAttribute("aria-selected", t.dataset.id === id ? "true" : "false");
     });
@@ -465,6 +482,317 @@
     if (c.text) card.appendChild(el("div", "card-note", c.text));
     return card;
   }
+
+  /* ---------- 🎨 작업물 보관함 ---------- */
+  var worksState = { cat: "all", q: "", list: [], cats: {}, cur: null, idx: 0 };
+
+  function worksSection(w) {
+    return {
+      id: "works",
+      emoji: "🎨",
+      title: "작업물 보관함",
+      tabLabel: "작업물",
+      sub: (w.items || []).length + "개 · 이모티콘·인스타툰·책·스톡",
+      custom: "works",
+      works: w
+    };
+  }
+
+  function worksPanel(sec) {
+    var w = sec.works || {};
+    var panel = el("section", "panel");
+    panel.id = "panel-works";
+    panel.dataset.id = "works";
+
+    worksState.list = w.items || [];
+    worksState.cats = {};
+    (w.categories || []).forEach(function (c) { worksState.cats[c.id] = c; });
+
+    var head = el("div", "section-head");
+    head.appendChild(el("div", "section-title", "🎨 작업물 보관함"));
+    head.appendChild(el("div", "section-sub", "카테고리로 골라보고 눌러서 크게 보기"));
+    panel.appendChild(head);
+
+    if (w.intro) panel.appendChild(el("div", "works-intro", w.intro));
+
+    var bar = el("div", "works-search");
+    bar.appendChild(el("span", "ws-ico", "🔍"));
+    var inp = el("input", "ws-input");
+    inp.type = "search";
+    inp.placeholder = "제목 · 플랫폼 · 태그로 찾기";
+    inp.setAttribute("aria-label", "작업물 검색");
+    inp.oninput = function () { worksState.q = inp.value; renderWorksGrid(); };
+    bar.appendChild(inp);
+    panel.appendChild(bar);
+
+    var chips = el("div", "wchips");
+    (w.categories || [{ id: "all", label: "전체" }]).forEach(function (c) {
+      var n = c.id === "all" ? worksState.list.length : countCat(c.id);
+      var b = el("button", "wchip" + (c.id === worksState.cat ? " on" : ""));
+      b.type = "button";
+      b.dataset.cat = c.id;
+      b.appendChild(el("span", "wc-label", (c.emoji ? c.emoji + " " : "") + c.label));
+      b.appendChild(el("span", "wc-n", String(n)));
+      b.onclick = function () {
+        worksState.cat = c.id;
+        Array.prototype.forEach.call(chips.querySelectorAll(".wchip"), function (x) {
+          x.classList.toggle("on", x === b);
+        });
+        renderWorksGrid(grid, count, empty);
+      };
+      chips.appendChild(b);
+    });
+    panel.appendChild(chips);
+
+    var count = el("div", "works-count");
+    count.id = "worksCount";
+    panel.appendChild(count);
+
+    var grid = el("div", "wgrid");
+    grid.id = "wgrid";
+    panel.appendChild(grid);
+
+    var empty = el("div", "wempty", "찾는 작업물이 없어. 다른 말로 찾아봐!");
+    empty.id = "wempty";
+    empty.hidden = true;
+    panel.appendChild(empty);
+
+    renderWorksGrid(grid, count, empty);
+    return panel;
+  }
+
+  function countCat(id) {
+    return worksState.list.filter(function (i) { return i.cat === id; }).length;
+  }
+
+  function catLabel(id) {
+    var c = worksState.cats[id];
+    return c ? c.label : "";
+  }
+
+  function catEmoji(id) {
+    var c = worksState.cats[id];
+    return c && c.emoji ? c.emoji : "🎨";
+  }
+
+  function renderWorksGrid(gridEl, countEl, emptyEl) {
+    var grid = gridEl || $("#wgrid");
+    if (!grid) return;
+    var q = String(worksState.q || "").trim().toLowerCase();
+    var list = worksState.list.filter(function (it) {
+      if (worksState.cat !== "all" && it.cat !== worksState.cat) return false;
+      if (!q) return true;
+      var hay = [it.title, it.desc, it.platform, it.status, (it.tags || []).join(" "), catLabel(it.cat)].join(" ").toLowerCase();
+      return hay.indexOf(q) >= 0;
+    });
+
+    var count = countEl || $("#worksCount");
+    if (count) count.textContent = list.length + "개 작업물" + (worksState.cat !== "all" || q ? " (전체 " + worksState.list.length + "개)" : "");
+
+    grid.innerHTML = "";
+    list.forEach(function (it) {
+      var card = el("button", "wcard");
+      card.type = "button";
+      card.dataset.id = it.id;
+      card.onclick = function () { openWork(it); };
+
+      var th = el("div", "wthumb");
+      var img = el("img");
+      img.src = it.thumb;
+      img.alt = it.title;
+      img.loading = "lazy";
+      img.decoding = "async";
+      th.appendChild(img);
+      if ((it.images || []).length > 1) th.appendChild(el("span", "wcount", String(it.images.length)));
+      card.appendChild(th);
+
+      var body = el("div", "wbody");
+      body.appendChild(el("div", "wtitle", it.title));
+      var badges = el("div", "wbadges");
+      badges.appendChild(el("span", "wbadge cat", catLabel(it.cat)));
+      if (it.status) badges.appendChild(el("span", "wbadge " + (it.tone || ""), it.status));
+      body.appendChild(badges);
+      if (it.desc) body.appendChild(el("div", "wdesc", it.desc));
+      var meta = it.platform || "";
+      if (meta) body.appendChild(el("div", "wmeta", meta));
+      card.appendChild(body);
+      grid.appendChild(card);
+    });
+
+    var empty = emptyEl || $("#wempty");
+    if (empty) empty.hidden = list.length > 0;
+  }
+
+  /* ---------- 작업물 상세 모달 ---------- */
+  function openWork(it) {
+    var m = $("#wmodal");
+    if (!m) return;
+    worksState.cur = it;
+    worksState.idx = 0;
+    $("#wmTitle").textContent = it.title;
+    $("#wmCat").textContent = catEmoji(it.cat) + " " + catLabel(it.cat);
+
+    var body = $("#wmBody");
+    body.innerHTML = "";
+
+    var badges = el("div", "wm-badges");
+    if (it.platform) badges.appendChild(el("span", "wbadge plat", it.platform));
+    if (it.status) badges.appendChild(el("span", "wbadge " + (it.tone || ""), it.status));
+    if (it.date) badges.appendChild(el("span", "wbadge date", it.date));
+    body.appendChild(badges);
+
+    if (it.desc) body.appendChild(el("p", "wm-desc", it.desc));
+
+    var images = it.images || [];
+    if (images.length) {
+      var stage = el("div", "wm-stage");
+      stage.id = "wmStage";
+      var im = el("img");
+      im.id = "wmImg";
+      im.alt = it.title;
+      stage.appendChild(im);
+      var prev = el("button", "wm-nav prev", "‹");
+      prev.type = "button"; prev.setAttribute("aria-label", "이전 이미지");
+      prev.onclick = function (e) { e.stopPropagation(); stepWork(-1); };
+      var next = el("button", "wm-nav next", "›");
+      next.type = "button"; next.setAttribute("aria-label", "다음 이미지");
+      next.onclick = function (e) { e.stopPropagation(); stepWork(1); };
+      stage.appendChild(prev);
+      stage.appendChild(next);
+      stage.appendChild(el("div", "wm-num"));
+      body.appendChild(stage);
+
+      if (images.length > 1) {
+        var strip = el("div", "wm-strip");
+        images.forEach(function (x, i) {
+          var b = el("button", "wm-thumb");
+          b.type = "button";
+          b.setAttribute("aria-label", (x.caption || "") + " " + (i + 1) + "번째 이미지");
+          var tim = el("img");
+          tim.src = x.thumb;
+          tim.alt = "";
+          tim.loading = "lazy";
+          b.appendChild(tim);
+          b.onclick = function () { setWorkImage(i); };
+          strip.appendChild(b);
+        });
+        body.appendChild(strip);
+      }
+
+      var cap = el("div", "wm-cap");
+      cap.id = "wmCap";
+      body.appendChild(cap);
+
+      var acts = el("div", "wm-imgacts");
+      var open = el("a", "btn ghost dark", "새 탭에서 원본 보기");
+      open.target = "_blank"; open.rel = "noopener";
+      open.id = "wmOpen";
+      var dl = el("a", "btn ghost dark", "이미지 저장");
+      dl.id = "wmSave";
+      acts.appendChild(open);
+      acts.appendChild(dl);
+      body.appendChild(acts);
+
+      var swipeX = null;
+      stage.addEventListener("touchstart", function (e) {
+        swipeX = e.touches[0].clientX;
+      }, { passive: true });
+      stage.addEventListener("touchend", function (e) {
+        if (swipeX === null) return;
+        var dx = e.changedTouches[0].clientX - swipeX;
+        swipeX = null;
+        if (Math.abs(dx) > 40) stepWork(dx < 0 ? 1 : -1);
+      });
+
+      setWorkImage(0);
+    }
+
+    if (it.pdfs && it.pdfs.length) {
+      var pb = el("div", "wm-section");
+      pb.appendChild(el("div", "wm-sec-title", "📄 PDF"));
+      it.pdfs.forEach(function (p) {
+        var row = el("div", "wm-pdf");
+        var a = el("a", "wm-pdf-link");
+        a.href = p.href;
+        a.target = "_blank";
+        a.rel = "noopener";
+        a.appendChild(el("span", "wm-pdf-name", p.label));
+        a.appendChild(el("span", "wm-pdf-size", p.size || ""));
+        row.appendChild(a);
+        var d = el("a", "wm-pdf-dl", "저장");
+        d.href = p.href;
+        d.setAttribute("download", "");
+        row.appendChild(d);
+        pb.appendChild(row);
+      });
+      body.appendChild(pb);
+    }
+
+    if (it.link) {
+      var b = el("a", "card-link", it.link.label + "  →");
+      b.href = it.link.href;
+      b.target = "_blank";
+      b.rel = "noopener";
+      body.appendChild(b);
+    }
+
+    if (it.note) body.appendChild(el("div", "wm-note", "ℹ️ " + it.note));
+
+    m.hidden = false;
+    document.body.style.overflow = "hidden";
+    var sheet = $(".wm-sheet");
+    if (sheet) sheet.scrollTop = 0;
+  }
+
+  function setWorkImage(i) {
+    var it = worksState.cur;
+    if (!it || !it.images || !it.images.length) return;
+    var n = it.images.length;
+    i = (i + n) % n;
+    worksState.idx = i;
+    var x = it.images[i];
+    var im = $("#wmImg");
+    if (im) { im.src = x.src; im.alt = it.title + " " + (i + 1); }
+    var num = $(".wm-num");
+    if (num) num.textContent = (i + 1) + " / " + n;
+    var cap = $("#wmCap");
+    if (cap) cap.textContent = x.caption || "";
+    var op = $("#wmOpen");
+    if (op) op.href = x.src;
+    var sv = $("#wmSave");
+    if (sv) {
+      sv.href = x.src;
+      sv.setAttribute("download", x.src.split("/").pop());
+    }
+    Array.prototype.forEach.call(document.querySelectorAll(".wm-thumb"), function (t, ti) {
+      t.classList.toggle("on", ti === i);
+    });
+  }
+
+  function stepWork(d) { setWorkImage(worksState.idx + d); }
+
+  function closeWork() {
+    var m = $("#wmodal");
+    if (!m) return;
+    m.hidden = true;
+    document.body.style.overflow = "";
+    var im = $("#wmImg");
+    if (im) im.removeAttribute("src");
+  }
+
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    if (t.id === "wmClose") { closeWork(); return; }
+    if (t.id === "wmodal") { closeWork(); }
+  });
+
+  document.addEventListener("keydown", function (e) {
+    var m = $("#wmodal");
+    if (!m || m.hidden) return;
+    if (e.key === "Escape") closeWork();
+    if (e.key === "ArrowLeft") stepWork(-1);
+    if (e.key === "ArrowRight") stepWork(1);
+  });
 
   /* ---------- lightbox ---------- */
   var lb, lbImg, lbStage, lbSave, lbOpen, lbTitle;

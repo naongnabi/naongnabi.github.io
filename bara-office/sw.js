@@ -1,11 +1,11 @@
 /* 바라 비서실 서비스 워커 — 홈 화면 앱처럼 열리도록 껍데기만 가볍게 캐시.
    데이터(dashboard.json)는 항상 네트워크를 먼저 보고 실패할 때만 캐시를 씁니다. */
-const CACHE = "bara-office-v5";
+const CACHE = "bara-office-v6";
 const SHELL = [
   "./",
   "./index.html",
-  "./style.css?v=20261201c",
-  "./app.js?v=20261201c",
+  "./style.css?v=20261203a",
+  "./app.js?v=20261203a",
   "./manifest.json?v=20261201c",
   "./icons/icon-192.png?v=20261201c",
   "./assets/office-hero-720.webp?v=20261201c"

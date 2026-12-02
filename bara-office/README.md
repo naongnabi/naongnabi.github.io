@@ -37,3 +37,15 @@
 - 항목: `{name, host, id, note}`. 간편로그인처럼 실제 입력값이 다른 경우 `copy`에 복사할 값을 넣고 `method: true`를 준다(예: G마켓 = 네이버 간편로그인, `copy: "allmine1981"`).
 - 화면: 아이디를 누르거나 `복사` 버튼을 누르면 클립보드에 복사되고 하단 토스트가 뜬다. 맨 위 검색창은 사이트명·도메인·아이디로 실시간 필터.
 - **보안**: 사이트명·로그인 아이디·연결 방식·용도 메모·시트 링크만 넣는다. **비밀번호·TOTP·카드·전화번호·주소·실명은 절대 넣지 않는다** (공개 주소임). 아이디를 추가·삭제하면 `count`도 함께 맞춘다.
+
+## 🎨 작업물 보관함 탭 (`data/works.json`, 2026-12-03 추가)
+- 지금까지 만든 이모티콘·인스타툰·책·스톡·굿즈·공모전 작업물을 한 화면에서 보고 크게 보는 탭. `dashboard.json`·`accounts.json`과 **별도 파일**이라 아침 브리핑이 매일 갱신돼도 그대로 남습니다.
+- 구조: `categories[]`(칩) + `items[]`. 항목 하나가 카드 하나이고, 값은 아래와 같습니다.
+  - `id`, `cat`(emoji·webtoon·book·stock·contest), `title`, `desc`, `platform`, `status`, `tone`(win·wait·run), `date`, `tags[]`
+  - `thumb`·`cover`: 1:1 카드 썸네일 경로(`assets/works/<id>/…webp`)
+  - `images[]`: `{src, thumb, caption}` — 모달에서 큰 이미지 + 썸네일 띠로 넘겨 봄
+  - `pdfs[]`: `{label, href, size}` — 모달에서 새 창 열기·저장
+  - `link`: `{label, href}` — 상품·스토어 바로가기, `note` — 한 줄 메모
+- 이미지 규칙: 카드 썸네일 360px·큰 이미지 820px WebP(q78), 세트물 커버는 1,400px 격자 시트. 원본 원본은 만들지 않는다(공개 주소라 용량·개인정보 주의).
+- 다시 만들 때: `work/bara-works/build_works.py`가 원본 경로 목록을 갖고 `assets/works/`와 `data/works.json`을 통째로 다시 씁니다. 원본을 옮기면 이 스크립트의 경로만 고치면 됩니다.
+- 개인정보(주민번호·계좌·주소·전화번호·비밀번호)가 들어간 파일은 올리지 않습니다. 메리츠 학습자료는 `meritz-box`로 분리되어 여기에 넣지 않습니다.
