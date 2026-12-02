@@ -419,9 +419,10 @@ body{
 .wchips::-webkit-scrollbar{display:none}
 .wchip{
   flex:0 0 auto;display:flex;align-items:center;gap:5px;
-  font-family:inherit;font-size:12.5px;font-weight:800;letter-spacing:-.2px;
+  font-family:inherit;font-size:12px;font-weight:800;letter-spacing:-.3px;
   color:var(--ink-2);background:#fff;border:1px solid var(--line);
-  border-radius:999px;padding:8px 12px;cursor:pointer;
+  border-radius:999px;padding:7px 11px;cursor:pointer;
+  scroll-snap-align:start;
   transition:transform .12s ease, background .18s ease, color .18s ease;
 }
 .wchip:active{transform:scale(.97)}
@@ -577,7 +578,6 @@ body{
 @media (min-width:640px){
   .wmodal{align-items:center;padding:20px}
   .wm-sheet{border-radius:22px;max-width:640px;max-height:88vh;padding:0 20px 20px}
-  .wgrid{grid-template-columns:repeat(3,1fr)}
 }
 
 /* 작업물 탭에서는 히어로·배지를 접어 보관함을 바로 보여준다 */
