@@ -141,6 +141,10 @@
   <main class="main">
     <nav class="rf-crumb" aria-label="위치"><a href="../index.html">오늘도득템</a><span aria-hidden="true">›</span><span>💸 숨은 돈 체크</span></nav>
 
+    <!-- 👀 친구가 보낸 공유 링크로 들어왔을 때: '친구는 12개 중 5개 챙겼대요 · 너는?' 비교 배너
+         (문구·시작 지점은 assets/share-result.js 가 채웁니다) -->
+    <div class="share-landing" data-sl-kind="refund-check" data-sl-start=".rf-prog" hidden></div>
+
     <!-- ── 히어로 ── -->
     <section class="rf-hero" aria-labelledby="rfTitle">
       <p class="rf-kicker">💸 청구권은 5년 · <span id="rfToday">오늘</span></p>
@@ -190,11 +194,12 @@
         <button class="rf-reset" id="rfReset" type="button">전체 해제</button>
       </div>
 
-      <!-- 💬 결과 공유 (2026-12-03) — '몇 개 챙겼는지'가 결과 화면 역할을 하는 패널 아래에 붙입니다.
+      <!-- 💬 결과 공유 (2026-12-04 '비교 훅' 개편) — '몇 개 챙겼는지'가 결과 화면 역할을 하는 패널 아래에 붙입니다.
+           '너는 몇 개 나올까?' 문장 + 시작 주소가 복사되고,
            휴대폰은 공유 창(navigator.share), 데스크톱은 복사 + 토스트 — assets/share-result.js -->
       <div class="rf-share">
-        <button class="share-btn" id="rfShare" type="button" data-share-result="refund-check">💬 카톡·쓰레드에 결과 공유하기</button>
-        <p class="share-note" id="rfShareNote">지금 몇 개 챙겼는지가 한 줄로 복사돼요. 받은 사람은 첫 점검부터 시작해요.</p>
+        <button class="share-btn" id="rfShare" type="button" data-share-result="refund-check">💬 카톡에 보내고 친구랑 비교하기</button>
+        <p class="share-note" id="rfShareNote">지금 몇 개 챙겼는지가 한 줄로 복사돼요. 받은 친구는 '친구가 보낸 결과' 배너를 보고 자기 점검을 시작해요.</p>
       </div>
     </section>
 

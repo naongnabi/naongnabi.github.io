@@ -1172,7 +1172,43 @@ h1,h2,h3,p{margin:0}
   box-shadow:0 16px 30px -18px rgba(0,0,0,.7);
 }
 .share-toast.is-on{opacity:1;transform:translate(-50%,0)}
+/* 👀 공유 링크로 들어온 사람에게 보이는 '친구 결과 비교 배너' (2026-12-04)
+   친구가 보낸 결과 라벨만 보여 주고, 버튼은 그 페이지의 시작 지점으로 보냅니다.
+   색은 각 페이지의 공유 버튼과 같은 --sr1·--sr2·--sr-ink 를 그대로 씁니다. */
+.share-landing{margin:10px 16px 0}
+.sl-card{
+  position:relative;padding:11px 12px 12px 15px;border-radius:16px;
+  border:1px solid var(--line-2);
+  background:linear-gradient(180deg,#FFFFFF 0%,#FFFCF7 100%);
+  box-shadow:0 12px 24px -20px rgba(32,24,16,.6);overflow:hidden;
+}
+.sl-card::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+  background:linear-gradient(180deg,var(--sr1,#FF5A36) 0%,var(--sr2,#E8451F) 100%);
+}
+.sl-head{display:flex;align-items:center}
+.sl-kicker{display:flex;align-items:center;gap:5px;font-size:10.5px;font-weight:900;
+  letter-spacing:-.2px;color:var(--ink-3)}
+.sl-emoji{font-size:12px;line-height:1}
+.sl-x{margin-left:auto;width:26px;height:26px;display:grid;place-items:center;
+  border:0;border-radius:50%;background:transparent;color:var(--ink-4);
+  font-size:12px;line-height:1;cursor:pointer}
+.sl-x:active{background:var(--line)}
+.sl-story{margin-top:3px;font-size:13.5px;font-weight:800;line-height:1.45;
+  letter-spacing:-.4px;color:var(--ink)}
+.sl-story b{font-weight:900;text-decoration:underline;text-decoration-thickness:2px;
+  text-decoration-color:var(--sr2,#E8451F);text-underline-offset:3px}
+.sl-ask{margin-top:4px;font-size:11.5px;line-height:1.5;letter-spacing:-.2px;color:var(--ink-2)}
+.sl-cta{
+  display:flex;align-items:center;justify-content:center;gap:5px;
+  width:100%;min-height:40px;margin-top:9px;padding:0 12px;border:0;border-radius:12px;
+  background:linear-gradient(135deg,var(--sr1,#FF5A36) 0%,var(--sr2,#E8451F) 100%);
+  color:var(--sr-ink,#fff);font-size:12.5px;font-weight:900;letter-spacing:-.3px;
+  cursor:pointer;transition:filter .12s ease;
+}
+.sl-cta:active{filter:brightness(.98)}
 @media (prefers-reduced-motion:reduce){
   .share-toast{transition:none}
   .share-btn{transition:none}
+  .sl-cta{transition:none}
 }

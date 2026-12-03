@@ -378,24 +378,28 @@
     return best;
   }
 
-  var SHARE_URL = "https://naongnabi.github.io/spending-test/?utm_source=share&utm_medium=social&utm_campaign=spending-test";
-  var SHARE_HOOK = "5문항이면 내 유형이 나와요. 너는 어떤 유형일까?";
+  /* ── 💬 결과 공유 (2026-12-04 '카톡 비교 훅' 개편) ──
+     내 유형 한 줄 + '너는 무슨 유형 나와?' 비교를 부르는 한 줄.
+     링크를 받은 사람은 5문항 첫 문항부터 시작하고, 비교 배너가 먼저 뜹니다. */
 
   function shortLeak(leak) {
     var s = String(leak || "");
-    return s.length > 54 ? s.slice(0, 54).replace(/[\s,·]+$/, "") + "…" : s;
+    return s.length > 46 ? s.slice(0, 46).replace(/[\s,·]+$/, "") + "…" : s;
   }
 
   function sharePayload(type) {
     return {
       page: "spending-test",
       title: "🧠 내 소비 성향 5문항 테스트",
-      text: "🧠 내 소비 성향 테스트 — 나는 '" + type.name + "' " + type.emoji + "\n" +
-        "돈 새는 구멍: " + shortLeak(type.leak) + "\n" + SHARE_HOOK,
-      url: SHARE_URL + "&utm_content=" + encodeURIComponent(type.id),
+      text: "🧠 내 소비 유형은 '" + type.name + "' " + type.emoji + " 나왔는데, 너는 무슨 유형 나와?\n" +
+        "돈 새는 구멍: " + shortLeak(type.leak) + "\n" +
+        "5문항 1분이면 비교 끝 👀 너 결과도 알려줘",
+      url: window.DeuktemShare.shareUrl("spending-test", {
+        campaign: "spending-test", content: type.id, ref: type.name
+      }),
       onDone: function (ok, method) {
-        if (method === "web_share") setShareNote("공유 창에서 카톡이나 쓰레드를 골라 보내면 돼요.");
-        else if (method === "clipboard" && ok) setShareNote("✅ 복사했어요. 카톡이나 쓰레드에 붙여 넣어 보세요.");
+        if (method === "web_share") setShareNote("공유 창에서 카톡을 고르면 돼요. 받은 친구는 비교 배너부터 봐요.");
+        else if (method === "clipboard" && ok) setShareNote("✅ 복사했어요. 카톡에 붙여 넣으면 친구가 비교 배너를 보고 5문항을 시작해요.");
         else if (method === "clipboard") setShareNote("복사가 막힌 브라우저예요. 버튼을 길게 눌러 직접 복사해 주세요.");
       }
     };
@@ -427,7 +431,7 @@
     stage.hidden = true;
     resultSec.hidden = false;
     renderItems(type);
-    setShareNote("내 유형 한 줄과 링크가 함께 복사돼요. 받은 사람은 5문항부터 새로 시작해요.");
+    setShareNote("내 유형 한 줄이 복사돼요. 받은 친구는 비교 배너를 보고 5문항을 시작해요.");
 
     try { resultSec.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { /* 구형 브라우저 */ }
   }

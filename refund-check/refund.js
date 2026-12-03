@@ -95,34 +95,60 @@
     }
   }
 
-  /* ── 💬 결과 공유 (2026-12-03) ──
-     이 체크리스트의 '결과'는 몇 개 챙겼는지입니다. 누를 때마다 그 숫자로 문장을 새로 만듭니다.
-     링크를 받은 사람은 결과가 아니라 첫 점검(시작) 화면으로 들어옵니다. */
-  var SHARE_URL = "https://naongnabi.github.io/refund-check/?utm_source=share&utm_medium=social&utm_campaign=refund-check";
+  /* ── 💬 결과 공유 (2026-12-04 '카톡 비교 훅' 개편) ──
+     이 체크리스트의 '결과'는 몇 개 챙겼는지입니다. 누를 때마다 그 숫자와 지금까지 챙긴 항목 이름으로
+     '너는 몇 개 나올까?' 문장을 새로 만듭니다. 링크를 받은 사람은 첫 점검 화면 + 비교 배너로 들어옵니다. */
+
+  /* 체크한 항목 이름 (앞에서 limit개) — .rf-card 의 .rf-h 에서 이모지만 뗍니다 */
+  function checkedNames(limit) {
+    var out = [];
+    boxes.forEach(function (b) {
+      if (!b.checked || out.length >= limit) return;
+      var card = b.closest ? b.closest(".rf-card") : null;
+      var h = card ? card.querySelector(".rf-h") : null;
+      if (!h) return;
+      var em = h.querySelector(".rf-emoji");
+      var name = (em ? h.textContent.replace(em.textContent, "") : h.textContent).trim();
+      if (name) out.push(name);
+    });
+    return out;
+  }
 
   function sharePayload() {
     var done = boxes.filter(function (b) { return b.checked; }).length;
-    var left = Math.max(TOTAL - done, 0);
-    var pct = TOTAL ? Math.round((done / TOTAL) * 100) : 0;
-    var head;
+    var names = checkedNames(2);
+    var head, mid, ask, ref = "";
+
     if (done === 0) {
-      head = "💸 숨은 돈 체크리스트 — 12개 중 아직 0개\n카드포인트·통신비 미환급금부터 1분이면 확인돼요. 나는 몇 개나 챙겼을까?";
-    } else if (left === 0) {
-      head = "💸 숨은 돈 체크리스트 — 12개 전부 챙겼어요 🎉\n카드포인트·통신비·휴면예금처럼 놓치기 쉬운 돈을 1분씩 확인하는 목록이에요.";
+      head = "💸 숨은 돈·환급금 체크리스트 12개, 이제 시작해 👀";
+      mid = "카드포인트·통신비 미환급금부터 항목당 1분이면 확인돼";
+      ask = "너는 12개 중 몇 개나 챙길 수 있을까?";
+    } else if (done >= TOTAL) {
+      head = "💸 숨은 돈 12개 전부 챙겼어 🎉";
+      mid = "카드포인트·통신비·휴면예금까지, 항목당 1분이면 됐어";
+      ask = "너도 놓친 환급금 있는지 한 번 훑어봐 👀";
+      ref = "12개 전부";
     } else {
-      head = "💸 숨은 돈 체크리스트 — 12개 중 " + done + "개 찾았어요 (" + pct + "%)\n" +
-        "카드포인트·통신비 미환급금부터 1분이면 돼요. 아직 " + left + "개 남았어요.";
+      head = "💸 숨은 돈 체크해 보니 12개 중 " + done + "개 챙겼어!";
+      mid = names.length
+        ? "지금까지 " + names.join("·") + " 챙겼어"
+        : "카드포인트·통신비 미환급금부터 항목당 1분이면 확인돼";
+      ask = "너는 12개 중 몇 개 나올까? 항목당 1분이면 확인돼 👀";
+      ref = "12개 중 " + done + "개";
     }
+
     return {
       page: "refund-check",
       title: "💸 숨은 돈·환급금 체크리스트 12",
-      text: head + "\n놓치면 그대로 사라지는 돈, 너도 1분이면 확인할 수 있어요.",
-      url: SHARE_URL,
+      text: head + "\n" + mid + "\n" + ask,
+      url: window.DeuktemShare.shareUrl("refund-check", {
+        campaign: "refund-check", content: done + "of" + TOTAL, ref: ref
+      }),
       onDone: function (ok, method) {
         var note = $("#rfShareNote");
         if (!note) return;
-        if (method === "web_share") note.textContent = "공유 창에서 카톡이나 쓰레드를 골라 보내면 돼요.";
-        else if (method === "clipboard" && ok) note.textContent = "복사했어요. 카톡·쓰레드에 붙여넣기만 하면 돼요.";
+        if (method === "web_share") note.textContent = "공유 창에서 카톡을 고르면 돼요. 받은 친구는 비교 배너부터 봐요.";
+        else if (method === "clipboard" && ok) note.textContent = "복사했어요. 카톡에 붙여넣으면 친구가 비교 배너를 보고 자기 점검을 시작해요.";
         else if (method === "clipboard") note.textContent = "복사가 막힌 브라우저예요. 버튼을 길게 눌러 직접 복사해 주세요.";
       }
     };

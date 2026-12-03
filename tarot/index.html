@@ -135,6 +135,10 @@
   <main class="main">
     <nav class="t-crumb" aria-label="위치"><a href="../index.html">오늘도득템</a><span aria-hidden="true">›</span><span>🔮 금전운 타로</span></nav>
 
+    <!-- 👀 친구가 보낸 공유 링크로 들어왔을 때: '친구는 이 카드 나왔대요 · 너는?' 비교 배너
+         (문구·시작 지점은 assets/share-result.js 가 채웁니다) -->
+    <div class="share-landing" data-sl-kind="tarot" data-sl-start="#tSpread" hidden></div>
+
     <!-- ── 히어로 ── -->
     <section class="t-hero" aria-labelledby="tTitle">
       <p class="t-kicker">🔮 카드 3장 중 한 장 · <span id="tDate">오늘</span></p>
@@ -196,12 +200,12 @@
         <a class="t-btn t-btn--ghost" href="../deal/">🔥 오늘의 특가</a>
       </div>
 
-      <!-- 💬 결과 공유 (2026-12-03) — 카톡·쓰레드에 '내 카드 한 줄 + 시작 주소'를 보냅니다.
-           받은 사람은 결과가 아니라 '카드 뽑기' 화면으로 들어옵니다.
+      <!-- 💬 결과 공유 (2026-12-04 '비교 훅' 개편) — 카톡·쓰레드에 '내 카드 한 줄 + 너도 뽑아봐' 문장을 보냅니다.
+           받은 사람은 결과가 아니라 '카드 뽑기' 화면으로 들어오고, 위 비교 배너가 먼저 그를 맞이합니다.
            휴대폰은 공유 창(navigator.share), 데스크톱은 복사 + 토스트 — assets/share-result.js -->
       <div class="share-result">
-        <button class="share-btn" id="tShare" type="button" data-share-result="tarot">💬 카톡·쓰레드에 결과 공유하기</button>
-        <p class="share-note" id="tShareNote">내 카드 한 줄과 링크가 함께 복사돼요. 받은 사람은 자기 카드를 새로 뽑습니다.</p>
+        <button class="share-btn" id="tShare" type="button" data-share-result="tarot">💬 카톡에 보내고 친구랑 비교하기</button>
+        <p class="share-note" id="tShareNote">내 카드 한 줄이 복사돼요. 받은 친구는 '친구가 보낸 결과' 배너를 보고 자기 카드를 뽑아요.</p>
       </div>
     </section>
 

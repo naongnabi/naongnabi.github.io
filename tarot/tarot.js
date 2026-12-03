@@ -656,24 +656,24 @@
     try { sec.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { /* noop */ }
   }
 
-  /* ── 💬 결과 공유 (2026-12-03) ──
-     내 카드 한 줄 + 호기심 한 줄을 카톡·쓰레드로 보내고, 링크는 '카드 뽑기' 화면으로 갑니다.
-     (받은 사람 브라우저에는 저장된 카드가 없으니 자연히 시작 화면부터 시작해요) */
-  var SHARE_URL = "https://naongnabi.github.io/tarot/?utm_source=share&utm_medium=social&utm_campaign=tarot";
+  /* ── 💬 결과 공유 (2026-12-04 '카톡 비교 훅' 개편) ──
+     내 카드 한 줄 + '너도 뽑아봐' 비교를 부르는 한 줄을 카톡·쓰레드로 보내고,
+     링크는 '카드 뽑기' 화면으로 갑니다. 받은 사람은 비교 배너를 먼저 보고 자기 카드를 뽑아요.
+     주소 규격(utm_source=kakao_share·utm_medium=viral·ref=카드명)은 assets/share-result.js shareUrl() 이 만듭니다. */
 
   function sharePayload(card) {
     return {
       page: "tarot",
       title: "🔮 오늘의 금전운·득템 타로",
-      text: "🔮 오늘의 금전운 타로 — 내 카드는 '" + card.name + " " + card.num + "'\n" +
+      text: "🔮 오늘 내 금전운 타로 뽑았는데 '" + card.name + "' 떴어 ✨\n" +
         card.one + " · 행운의 숫자 " + card.lucky.n + " · " + card.lucky.color + "\n" +
-        "16장 중 한 장, 너는 어떤 카드 나올까?",
-      url: SHARE_URL + "&utm_content=" + encodeURIComponent(card.id),
+        "너도 오늘 운세 뭐 나오는지 뽑아봐! 👀 16장 중 한 장만 고르면 돼",
+      url: window.DeuktemShare.shareUrl("tarot", { campaign: "tarot", content: card.id, ref: card.name }),
       onDone: function (ok, method) {
         var note = $("#tShareNote");
         if (!note) return;
-        if (method === "web_share") note.textContent = "공유 창에서 카톡이나 쓰레드를 골라 보내면 돼요.";
-        else if (method === "clipboard" && ok) note.textContent = "복사했어요. 카톡·쓰레드에 붙여넣기만 하면 돼요.";
+        if (method === "web_share") note.textContent = "공유 창에서 카톡을 고르면 돼요. 받은 친구는 비교 배너부터 봐요.";
+        else if (method === "clipboard" && ok) note.textContent = "복사했어요. 카톡에 붙여넣으면 친구가 비교 배너를 보고 바로 뽑아요.";
         else if (method === "clipboard") note.textContent = "복사가 막힌 브라우저예요. 버튼을 길게 눌러 직접 복사해 주세요.";
       }
     };
