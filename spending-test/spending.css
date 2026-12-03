@@ -8,6 +8,11 @@
   --peach-soft:#FFF2EA;
   --peach-line:#FFD8C6;
   --night:#2A2036;
+  /* 💬 결과 공유 버튼 — 살구 그라데이션(이 페이지 기본 강조색) */
+  --sr1:#F0855A;
+  --sr2:#D9542A;
+  --sr-ink:#FFF9F4;
+  --sr-line:#C94A20;
 }
 
 /* ───────── 상단 메뉴 ───────── */
@@ -166,7 +171,7 @@
 .sp-btn:active{transform:scale(.99)}
 .sp-btn--main{background:linear-gradient(135deg,#F0855A,#D9542A);border-color:#C94A20;color:#FFF9F4}
 .sp-btn--ghost{background:#FFF6F1;border-color:#FFDCCB;color:#B4441E}
-.sp-share-note{margin:8px 16px 0;font-size:10.5px;color:var(--ink-3);letter-spacing:-.2px;text-align:center;line-height:1.5}
+/* 결과 공유 버튼(.share-btn · .share-note)은 assets/styles.css 의 공통 규칙을 씁니다. */
 
 /* ───────── 읽을거리 ───────── */
 .sp-article{

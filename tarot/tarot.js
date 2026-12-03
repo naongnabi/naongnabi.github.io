@@ -488,6 +488,7 @@
   function showToday(card, opts) {
     opts = opts || {};
     var sec = $("#todaySection");
+    state.card = card.id;          /* 공유 버튼이 '오늘의 카드'를 읽을 수 있게 */
     $("#todayName").innerHTML = esc(card.name) + ' <em>' + esc(card.num) + '</em>';
     $("#todayKw").innerHTML = card.key.map(function (k) { return "<span>" + esc(k) + "</span>"; }).join("");
     $("#todayRead").innerHTML = card.money.map(function (m) { return "<li>" + esc(m) + "</li>"; }).join("");
@@ -655,6 +656,40 @@
     try { sec.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { /* noop */ }
   }
 
+  /* ── 💬 결과 공유 (2026-12-03) ──
+     내 카드 한 줄 + 호기심 한 줄을 카톡·쓰레드로 보내고, 링크는 '카드 뽑기' 화면으로 갑니다.
+     (받은 사람 브라우저에는 저장된 카드가 없으니 자연히 시작 화면부터 시작해요) */
+  var SHARE_URL = "https://naongnabi.github.io/tarot/?utm_source=share&utm_medium=social&utm_campaign=tarot";
+
+  function sharePayload(card) {
+    return {
+      page: "tarot",
+      title: "🔮 오늘의 금전운·득템 타로",
+      text: "🔮 오늘의 금전운 타로 — 내 카드는 '" + card.name + " " + card.num + "'\n" +
+        card.one + " · 행운의 숫자 " + card.lucky.n + " · " + card.lucky.color + "\n" +
+        "16장 중 한 장, 너는 어떤 카드 나올까?",
+      url: SHARE_URL + "&utm_content=" + encodeURIComponent(card.id),
+      onDone: function (ok, method) {
+        var note = $("#tShareNote");
+        if (!note) return;
+        if (method === "web_share") note.textContent = "공유 창에서 카톡이나 쓰레드를 골라 보내면 돼요.";
+        else if (method === "clipboard" && ok) note.textContent = "복사했어요. 카톡·쓰레드에 붙여넣기만 하면 돼요.";
+        else if (method === "clipboard") note.textContent = "복사가 막힌 브라우저예요. 버튼을 길게 눌러 직접 복사해 주세요.";
+      }
+    };
+  }
+
+  function bindShare() {
+    var btn = $("#tShare");
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      var card = state.card ? cardById(state.card) : null;
+      if (!card) return;
+      if (!window.DeuktemShare) return;
+      window.DeuktemShare.shareResult(sharePayload(card));
+    });
+  }
+
   /* ── 시작 ── */
   function init() {
     var dateEl = $("#tDate");
@@ -673,6 +708,7 @@
 
     var more = $("#moreBtn");
     if (more) more.addEventListener("click", openExtra);
+    bindShare();
     var closeExtra = $("#extraClose");
     if (closeExtra) closeExtra.addEventListener("click", function () {
       $("#extraSection").hidden = true;

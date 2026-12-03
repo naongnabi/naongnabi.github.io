@@ -20,13 +20,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="오늘도득템" />
 <meta property="og:url" content="https://naongnabi.github.io/tarot/" />
-<meta property="og:title" content="🔮 오늘의 금전운·득템 타로 — 카드 한 장 뽑기 | 오늘도득템" />
-<meta property="og:description" content="카드 한 장으로 보는 오늘의 금전운과 소비운, 짠테크 조언, 행운의 숫자·색. 오늘 확인된 실제 특가·체험단 행운템까지 함께." />
+<meta property="og:title" content="🔮 오늘의 금전운 타로 — 카드 한 장으로 소비운·행운템 보기" />
+<meta property="og:description" content="16장 중 마음이 가는 한 장만 고르면 끝. 오늘의 소비운과 바로 해볼 짠테크, 행운의 숫자·색까지 1분이면 나와요. 오늘 확인된 실제 특가·체험단 '행운템'도 함께." />
 <meta property="og:image" content="https://naongnabi.github.io/icons/icon-512.png" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="🔮 오늘의 금전운·득템 타로 | 오늘도득템" />
-<meta name="twitter:description" content="카드 한 장으로 보는 오늘의 금전운·소비운과 행운템. 오늘 뽑은 카드는 하루 동안 기억해요." />
+<meta name="twitter:title" content="🔮 오늘의 금전운 타로 — 카드 한 장이면 끝" />
+<meta name="twitter:description" content="16장 중 한 장만 고르면 오늘의 소비운·짠테크·행운의 숫자가 바로 나와요. 너는 어떤 카드 나올까?" />
 <link rel="stylesheet" href="../assets/styles.css" />
 <link rel="stylesheet" href="tarot.css" />
 <script type="application/ld+json">
@@ -194,6 +194,14 @@
       <div class="t-actions" style="margin:12px 16px 0">
         <button class="t-btn t-btn--main" id="moreBtn" type="button">🔁 다른 운세 한 번 더 뽑기</button>
         <a class="t-btn t-btn--ghost" href="../deal/">🔥 오늘의 특가</a>
+      </div>
+
+      <!-- 💬 결과 공유 (2026-12-03) — 카톡·쓰레드에 '내 카드 한 줄 + 시작 주소'를 보냅니다.
+           받은 사람은 결과가 아니라 '카드 뽑기' 화면으로 들어옵니다.
+           휴대폰은 공유 창(navigator.share), 데스크톱은 복사 + 토스트 — assets/share-result.js -->
+      <div class="share-result">
+        <button class="share-btn" id="tShare" type="button" data-share-result="tarot">💬 카톡·쓰레드에 결과 공유하기</button>
+        <p class="share-note" id="tShareNote">내 카드 한 줄과 링크가 함께 복사돼요. 받은 사람은 자기 카드를 새로 뽑습니다.</p>
       </div>
     </section>
 
@@ -365,6 +373,7 @@
 </div>
 
 <script src="../data/items.js"></script>
+<script src="../assets/share-result.js"></script>
 <script src="tarot.js"></script>
 </body>
 </html>

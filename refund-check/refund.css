@@ -8,6 +8,11 @@
   --mint-soft:#E9F6F1;
   --mint-line:#BFE5D7;
   --paper:#FFFDF8;
+  /* 💬 결과 공유 버튼 — 민트 그라데이션(이 페이지 기본 강조색) */
+  --sr1:#2AA37C;
+  --sr2:#0F5C45;
+  --sr-ink:#F4FFFA;
+  --sr-line:#0F5C45;
 }
 
 /* ───────── 상단 메뉴(가이드·타로 페이지와 같은 모양) ───────── */
@@ -71,6 +76,8 @@
 }
 .rf-prog-note{margin-top:9px;font-size:11px;line-height:1.55;color:var(--ink-3);letter-spacing:-.25px}
 .rf-prog-note b{color:var(--mint-deep);font-weight:800}
+/* 💬 결과 공유 — 진행률 패널 맨 아래(공유 버튼·안내는 assets/styles.css 공통 규칙) */
+.rf-share{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line-2)}
 .rf-tools{display:flex;align-items:center;gap:8px;margin-top:12px;padding-top:11px;border-top:1px dashed var(--line-2)}
 .rf-filter{position:relative;display:flex;align-items:center;gap:7px;cursor:pointer;flex:1;min-width:0}
 .rf-filter input{position:absolute;left:0;top:50%;width:34px;height:22px;margin:0;transform:translateY(-50%);opacity:0;z-index:2;cursor:pointer}

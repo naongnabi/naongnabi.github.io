@@ -20,13 +20,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="오늘도득템" />
 <meta property="og:url" content="https://naongnabi.github.io/spending-test/" />
-<meta property="og:title" content="🧠 내 소비 성향 5문항 테스트 | 오늘도득템" />
-<meta property="og:description" content="5문항으로 내 소비 유형을 찾고, 유형별로 돈이 새는 구멍과 처방전을 확인하세요. 지금 뜨는 특가·체험단 추천도 함께." />
+<meta property="og:title" content="🧠 내 소비 성향 5문항 테스트 — 돈이 새는 구멍 찾기" />
+<meta property="og:description" content="5문항·1분이면 끝. 6가지 유형 중 내 소비 습관이 어디서 돈을 흘리는지 보여 드려요. 유형별 처방전 3가지와 맞는 특가·무료 체험단 추천도 함께." />
 <meta property="og:image" content="https://naongnabi.github.io/icons/icon-512.png" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="🧠 내 소비 성향 5문항 테스트 | 오늘도득템" />
-<meta name="twitter:description" content="5문항이면 끝. 내 소비 유형과 새는 돈 처방전, 맞춤 특가 2건까지." />
+<meta name="twitter:title" content="🧠 내 소비 성향 5문항 테스트 — 너는 어떤 유형?" />
+<meta name="twitter:description" content="5문항·1분. 내 소비 유형과 돈 새는 구멍, 오늘부터의 처방전까지 바로 나와요." />
 <link rel="stylesheet" href="../assets/styles.css" />
 <link rel="stylesheet" href="spending.css" />
 <script type="application/ld+json">
@@ -206,10 +206,16 @@
       </div>
 
       <div class="sp-acts">
-        <button class="sp-btn sp-btn--main" id="spShare" type="button">📋 결과 복사하기</button>
         <button class="sp-btn sp-btn--ghost" id="spAgain" type="button">🔁 다시 하기</button>
       </div>
-      <p class="sp-share-note" id="spShareNote">복사한 문장을 카톡·인스타에 붙여 넣으면 돼요.</p>
+
+      <!-- 💬 결과 공유 (2026-12-03) — 결과 화면 맨 아래.
+           ①유형 한 줄 + ②호기심 한 줄 + ③시작 주소(utm)가 복사되고,
+           휴대폰은 공유 창(navigator.share)을 먼저 엽니다 — assets/share-result.js -->
+      <div class="share-result">
+        <button class="share-btn" id="spShare" type="button" data-share-result="spending-test">💬 카톡·쓰레드에 결과 공유하기</button>
+        <p class="share-note" id="spShareNote">내 유형 한 줄과 링크가 함께 복사돼요. 받은 사람은 5문항부터 새로 시작해요.</p>
+      </div>
     </section>
 
     <!-- ── 유형 도감 ── -->
@@ -379,6 +385,7 @@
 </div>
 
 <script src="../data/items.js"></script>
+<script src="../assets/share-result.js"></script>
 <script src="spending.js"></script>
 </body>
 </html>

@@ -226,6 +226,25 @@
       </button>
     </div>
 
+    <!-- 🔥 지금 많이 찾는 시즌 TOP 3 (2026-12-03)
+         정적 사이트라 '오늘 조회수' 같은 실시간 숫자는 지어낼 수 없습니다.
+         그래서 숫자를 만들지 않고, 12월에 확인이 몰리는 것 3개만 고정해 두었습니다.
+          ① 연말정산 환급액 계산기(리츠인 계산기 허브 · 새 탭)
+          ② 오늘의 경품퀴즈 정답 모음(/quiz/)
+          ③ 지금 마감이 가장 가까운 시즌 체험단(천안 풀빌라 등 — items.json 실데이터)
+         칸 안의 건수·D-day 는 tools/prerender.py 가 data/items.json 으로 채우고,
+         매일 저녁 --sync 때 실제 값으로 다시 그립니다. (직접 고치지 마세요) -->
+    <section class="season" id="seasonStrip" aria-labelledby="seasonTitle">
+      <div class="season-head">
+        <h2 id="seasonTitle"><span aria-hidden="true">🔥</span> 지금 많이 찾는 시즌 TOP 3</h2>
+        <span class="season-top" aria-hidden="true">12월</span>
+      </div>
+      <p class="season-lead">요즘 확인이 몰리는 것만 골랐어요. 누르면 바로 열립니다.</p>
+      <div class="season-grid"><!--prerender:season--><button class="season-tile" type="button" data-ext="https://smart-calc-kr-cvv.pages.dev/year-end-tax/" aria-label="연말정산 환급액 계산기 — 30초 계산, 새 탭에서 열림"><span class="st-rank">1</span><span class="st-emoji" aria-hidden="true">💰</span><strong class="st-title">연말정산 환급액</strong><span class="st-meta">30초 계산</span></button>
+<a class="season-tile" href="../quiz/" aria-label="오늘의 경품퀴즈 정답 모음 보기"><span class="st-rank">2</span><span class="st-emoji" aria-hidden="true">🎯</span><strong class="st-title">경품퀴즈 정답</strong><span class="st-meta">20건 응모 중</span></a>
+<button class="season-tile" type="button" data-detail="exp-revu-cocone-poolvilla" aria-label="[천안] 코코넨네 풀빌라 1박 숙박이용권 — 자세히 보기"><span class="st-rank">3</span><span class="st-emoji" aria-hidden="true">🧳</span><strong class="st-title">천안 풀빌라 1박</strong><span class="st-meta">0원 체험단 · D-3</span></button><!--/prerender:season--></div>
+    </section>
+
     <!-- 카테고리 탭 (스크롤해도 상단 고정) -->
     <div class="tabbar">
       <nav class="tabs" id="tabs" aria-label="카테고리">

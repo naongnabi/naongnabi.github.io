@@ -378,12 +378,27 @@
     return best;
   }
 
-  function shareText(type) {
-    return [
-      "내 소비 성향은 '" + type.name + "' " + type.emoji,
-      "돈 새는 구멍: " + type.leak,
-      "오늘도득템 소비 성향 5문항 테스트 → https://naongnabi.github.io/spending-test/"
-    ].join("\n");
+  var SHARE_URL = "https://naongnabi.github.io/spending-test/?utm_source=share&utm_medium=social&utm_campaign=spending-test";
+  var SHARE_HOOK = "5문항이면 내 유형이 나와요. 너는 어떤 유형일까?";
+
+  function shortLeak(leak) {
+    var s = String(leak || "");
+    return s.length > 54 ? s.slice(0, 54).replace(/[\s,·]+$/, "") + "…" : s;
+  }
+
+  function sharePayload(type) {
+    return {
+      page: "spending-test",
+      title: "🧠 내 소비 성향 5문항 테스트",
+      text: "🧠 내 소비 성향 테스트 — 나는 '" + type.name + "' " + type.emoji + "\n" +
+        "돈 새는 구멍: " + shortLeak(type.leak) + "\n" + SHARE_HOOK,
+      url: SHARE_URL + "&utm_content=" + encodeURIComponent(type.id),
+      onDone: function (ok, method) {
+        if (method === "web_share") setShareNote("공유 창에서 카톡이나 쓰레드를 골라 보내면 돼요.");
+        else if (method === "clipboard" && ok) setShareNote("✅ 복사했어요. 카톡이나 쓰레드에 붙여 넣어 보세요.");
+        else if (method === "clipboard") setShareNote("복사가 막힌 브라우저예요. 버튼을 길게 눌러 직접 복사해 주세요.");
+      }
+    };
   }
 
   function showResult() {
@@ -412,7 +427,7 @@
     stage.hidden = true;
     resultSec.hidden = false;
     renderItems(type);
-    setShareNote("복사한 문장을 카톡·인스타에 붙여 넣으면 돼요.");
+    setShareNote("내 유형 한 줄과 링크가 함께 복사돼요. 받은 사람은 5문항부터 새로 시작해요.");
 
     try { resultSec.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { /* 구형 브라우저 */ }
   }
@@ -420,29 +435,6 @@
   function setShareNote(msg) {
     var n = $("#spShareNote");
     if (n) n.textContent = msg;
-  }
-
-  function copyText(text) {
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      return navigator.clipboard.writeText(text).then(function () { return true; }).catch(function () { return legacyCopy(text); });
-    }
-    return Promise.resolve(legacyCopy(text));
-  }
-  function legacyCopy(text) {
-    try {
-      var ta = document.createElement("textarea");
-      ta.value = text;
-      ta.setAttribute("readonly", "");
-      ta.style.position = "fixed";
-      ta.style.top = "-1000px";
-      ta.style.opacity = "0";
-      document.body.appendChild(ta);
-      ta.select();
-      ta.setSelectionRange(0, text.length);
-      var ok = document.execCommand("copy");
-      document.body.removeChild(ta);
-      return ok;
-    } catch (e) { return false; }
   }
 
   function restart() {
@@ -474,10 +466,8 @@
 
     var share = $("#spShare");
     if (share) share.addEventListener("click", function () {
-      if (!currentType) return;
-      copyText(shareText(currentType)).then(function (ok) {
-        setShareNote(ok ? "✅ 복사했어요. 카톡이나 인스타에 붙여 넣어 보세요." : "복사가 막힌 브라우저예요. 결과를 길게 눌러 직접 복사해 주세요.");
-      });
+      if (!currentType || !window.DeuktemShare) return;
+      window.DeuktemShare.shareResult(sharePayload(currentType));
     });
   }
 

@@ -20,13 +20,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="오늘도득템" />
 <meta property="og:url" content="https://naongnabi.github.io/refund-check/" />
-<meta property="og:title" content="💸 놓치면 손해! 숨은 돈·환급금 체크리스트 12가지 | 오늘도득템" />
-<meta property="og:description" content="카드포인트부터 휴면예금·숨은 보험금·연말정산 미리보기까지. 공식 조회처와 1분 조회 방법으로 12개를 한 번에 점검하세요." />
+<meta property="og:title" content="💸 숨은 돈·환급금 체크리스트 12 — 1개당 1분이면 확인" />
+<meta property="og:description" content="카드포인트·통신비 미환급금·휴면예금·숨은 보험금·연말정산 미리보기까지 12개. 공식 조회처와 1분 조회 방법으로 한 번에 점검하고, 챙긴 개수를 기록해 두세요." />
 <meta property="og:image" content="https://naongnabi.github.io/icons/icon-512.png" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="💸 숨은 돈·환급금 체크리스트 12 | 오늘도득템" />
-<meta name="twitter:description" content="놓치기 쉬운 환급금 12개를 공식 조회처와 함께. 체크한 항목은 이 브라우저에 저장돼요." />
+<meta name="twitter:title" content="💸 숨은 돈 체크리스트 12 — 너는 몇 개나 챙겼어?" />
+<meta name="twitter:description" content="카드포인트·통신비·휴면예금·숨은 보험금… 1개당 1분이면 확인되는 돈 12개. 체크한 항목은 브라우저에 저장돼요." />
 <link rel="stylesheet" href="../assets/styles.css" />
 <link rel="stylesheet" href="refund.css" />
 <script type="application/ld+json">
@@ -185,6 +185,13 @@
           <span class="rf-filter-t">아직 안 챙긴 항목만 보기</span>
         </label>
         <button class="rf-reset" id="rfReset" type="button">전체 해제</button>
+      </div>
+
+      <!-- 💬 결과 공유 (2026-12-03) — '몇 개 챙겼는지'가 결과 화면 역할을 하는 패널 아래에 붙입니다.
+           휴대폰은 공유 창(navigator.share), 데스크톱은 복사 + 토스트 — assets/share-result.js -->
+      <div class="rf-share">
+        <button class="share-btn" id="rfShare" type="button" data-share-result="refund-check">💬 카톡·쓰레드에 결과 공유하기</button>
+        <p class="share-note" id="rfShareNote">지금 몇 개 챙겼는지가 한 줄로 복사돼요. 받은 사람은 첫 점검부터 시작해요.</p>
       </div>
     </section>
 
@@ -675,6 +682,7 @@
   </main>
 </div>
 
+<script src="../assets/share-result.js"></script>
 <script src="refund.js"></script>
 </body>
 </html>
