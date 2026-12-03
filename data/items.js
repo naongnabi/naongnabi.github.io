@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-03T18:55:00+09:00",
+  "updatedAt": "2026-12-04",
   "items": [
     {
       "id": "deal-naver-kuksosu-budaejjigae-1",
@@ -149,29 +149,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-12-02"
     },
     {
-      "id": "exp-revu-drhandy-knee-massager",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "가전·디지털",
-      "title": "[닥터핸디] 튠와이드 무릎마사지기",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 10명 · 신청 957명",
-      "deadline": "2026-12-03",
-      "deadlineText": null,
-      "meta": [
-        "레뷰 배송형",
-        "블로그 1,000자 + 사진 15장 + 영상 1개",
-        "발표 12/07 · 리뷰 12/08~12/15"
-      ],
-      "note": "12/02 확인 · 신청 완료. 저주파 무릎 마사지기로 무릎에 착용한 모습과 작동 장면을 담으면 돼요(얼굴은 안 나와도 됩니다). 의료 효과 표현은 금지 조건이에요.",
-      "image": null,
-      "url": "https://www.revu.net/campaign/1446344",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-02"
-    },
-    {
       "id": "exp-tqueens-onhue-humidifier",
       "cat": "exp",
       "hot": null,
@@ -192,33 +169,6 @@ window.DEUKTEM_DATA = {
       "image": null,
       "url": "https://tqueens.net/taste/1674374",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-02"
-    },
-    {
-      "id": "quiz-gpprmc-dust-ox",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "커피",
-      "title": "제8차 미세먼지 계절관리제 OX 퀴즈",
-      "highlight": "모바일 커피 쿠폰 100명",
-      "highlightSub": "OX 3문항 · 로그인 없음",
-      "answer": [
-        "O — 계절관리제는 12월부터 이듬해 3월까지 시행해요",
-        "X — 영농부산물 소각도 미세먼지 발생의 주요 원인이라 금지 대상이에요",
-        "O — 8차부터 초미세먼지 예보 전망이 월별로 세분화돼 시범 제공돼요"
-      ],
-      "deadline": "2026-12-03",
-      "deadlineText": "응모 마감 12/02 밤 12시 · 발표 12/04",
-      "meta": [
-        "강원권 미세먼지연구·관리센터",
-        "발표 12/04 · 네이버폼"
-      ],
-      "note": "12/02 확인 · 응모 완료. 정답만 체크하고 이름·연락처 넣으면 1분이면 끝나요.",
-      "image": null,
-      "url": "https://form.naver.com/response/5U6LWtyM3FB",
-      "cta": "퀴즈 참여하기",
       "verifiedAt": "2026-12-02"
     },
     {
@@ -992,52 +942,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-11-27"
     },
     {
-      "id": "deal-ali-clothes-dryer-1600w",
-      "cat": "deal",
-      "hot": null,
-      "platform": "알리",
-      "pkey": "ali",
-      "tag": "생활가전",
-      "title": "접이식 전기 의류건조기 1600W (3단·타이머·자동 건조)",
-      "highlight": "69,523원",
-      "highlightSub": "정가 145,958원 → 76,435원 인하 · 무료배송 · 12/2~7 도착 예정",
-      "deadline": "2026-12-03",
-      "deadlineText": "12/3 23:59 슈퍼프라이데이 종료",
-      "meta": [
-        "1600W · 3단 수납 · 타이머 · 접이식이라 안 쓸 때 접어서 보관",
-        "평점 5.0(리뷰 11) · 82개 판매 · KASYDoFF 공식 스토어(긍정 97.6%)",
-        "플러그 EU(둥근 2핀) 선택 · 상품명에 전압 표기 없음"
-      ],
-      "note": "11/26 23:15 확인 · 알리익스프레스 어필리에이트(직접 링크 7%) · 전기 제품이라 주문 전 판매자에게 220V·KC 인증 확인 권장 · 1인 1개 최저가 · 가격 변동 잦음",
-      "image": "assets/thumbs/deal-ali-clothes-dryer-1600w.webp",
-      "url": "https://s.click.aliexpress.com/e/_c36xiZgd",
-      "cta": "알리에서 보기",
-      "verifiedAt": "2026-11-26"
-    },
-    {
-      "id": "deal-ali-shoe-dryer-tinsol",
-      "cat": "deal",
-      "hot": null,
-      "platform": "알리",
-      "pkey": "ali",
-      "tag": "생활가전",
-      "title": "TINSOL 접이식 신발 건조기 130W (터치스크린·살균·타이머)",
-      "highlight": "9,300원",
-      "highlightSub": "정가 19,669원 → 10,369원 차이 · 무료배송 · 12/2~7 도착 예정",
-      "deadline": "2026-12-03",
-      "deadlineText": "12/3 23:59 슈퍼프라이데이 종료",
-      "meta": [
-        "130W · 220V · 플러그 KR/EU 선택 · 접이식",
-        "평점 4.4(리뷰 474) · 4,000개 이상 판매 · 1인 최대 20개",
-        "KC 인증정보는 판매자가 제공하지 않음"
-      ],
-      "note": "11/26 23:25 확인 · 알리익스프레스 어필리에이트(7%) · 판매자 Orange Fruit Store(긍정 87.2%) · KR 플러그를 골라도 EU 플러그가 올 수 있다는 후기가 있어요",
-      "image": "assets/thumbs/deal-ali-shoe-dryer-tinsol.webp",
-      "url": "https://s.click.aliexpress.com/e/_c3HzVR9R",
-      "cta": "알리에서 보기",
-      "verifiedAt": "2026-11-26"
-    },
-    {
       "id": "deal-toss-hongariibi-5kg",
       "cat": "deal",
       "hot": null,
@@ -1151,52 +1055,6 @@ window.DEUKTEM_DATA = {
       "url": "https://link.coupang.com/a/iYH9xDdiUK",
       "cta": "쿠팡에서 보기",
       "verifiedAt": "2026-11-26"
-    },
-    {
-      "id": "deal-ali-usb-foot-warmer",
-      "cat": "deal",
-      "hot": null,
-      "platform": "알리",
-      "pkey": "ali",
-      "tag": "생활가전",
-      "title": "USB 전기 발난로 온열 매트 (플란넬·50~60도 항온)",
-      "highlight": "4,400원",
-      "highlightSub": "정가 9,564원 → 54% · 5,164원 차이 · 무료배송",
-      "deadline": "2026-12-03",
-      "deadlineText": "12/3 23:59 슈퍼프라이데이 종료",
-      "meta": [
-        "USB 전원 · 보조배터리·노트북에 꽂아 사용 · 50~60도 항온",
-        "플란넬 겉감 · 세탁 가능 · 사무실·침실·거실 겸용",
-        "평점 4.9 · 6,000+ 판매 · 12/1~12/6 도착 예정"
-      ],
-      "note": "11/25 22:58 확인 · 알리익스프레스 어필리에이트(트래킹 threads_naongnabi) · 옵션·쿠폰에 따라 달라질 수 있어요",
-      "image": "assets/thumbs/deal-ali-usb-foot-warmer.webp",
-      "url": "https://s.click.aliexpress.com/e/_c4pP4feD",
-      "cta": "알리에서 보기",
-      "verifiedAt": "2026-11-25"
-    },
-    {
-      "id": "deal-ali-mini-heater-800w",
-      "cat": "deal",
-      "hot": null,
-      "platform": "알리",
-      "pkey": "ali",
-      "tag": "생활가전",
-      "title": "800W PTC 세라믹 미니 히터 (리모컨·벽걸이/콘센트형, EU 플러그)",
-      "highlight": "9,200원",
-      "highlightSub": "정가 20,409원 → 55% · 11,209원 차이 · 무료배송",
-      "deadline": "2026-12-03",
-      "deadlineText": "12/3 23:59 슈퍼프라이데이 종료",
-      "meta": [
-        "800W PTC 세라믹 · 3초 발열 · 과열 보호 · LCD 온도 표시",
-        "리모컨 포함 · 벽걸이/콘센트형 · 220V 둥근 2핀(EU) 옵션",
-        "평점 4.0 · 리뷰 1,183 · 5,000+ 판매 · 11/30~12/6 도착 예정"
-      ],
-      "note": "11/25 22:45 확인 · 알리익스프레스 어필리에이트(트래킹 threads_naongnabi) · EU(둥근 2핀) 옵션으로 골라야 함 · 가격 변동 잦음",
-      "image": "assets/thumbs/deal-ali-mini-heater-800w.webp",
-      "url": "https://s.click.aliexpress.com/e/_c4OmO7It",
-      "cta": "알리에서 보기",
-      "verifiedAt": "2026-11-25"
     },
     {
       "id": "deal-toss-maetsaeng-doenjangjjigae-5pack",
@@ -1360,29 +1218,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-11-25"
     },
     {
-      "id": "deal-ali-camping-lantern-13500mah",
-      "cat": "deal",
-      "hot": null,
-      "platform": "알리",
-      "pkey": "ali",
-      "tag": "캠핑·레저",
-      "title": "충전식 캠핑 랜턴 13500mAh 자석 LED 텐트 라이트 (USB-C·무단계 조광)",
-      "highlight": "15,300원",
-      "highlightSub": "정가 33,440원 → 54% · 18,140원 차이 · 무료배송",
-      "deadline": "2026-12-03",
-      "deadlineText": "12/3 23:59 종료",
-      "meta": [
-        "텐트에 붙이는 자석 마운트 + 손잡이 · 13500mAh 대용량",
-        "평점 4.9 · 리뷰 4,375 · 10,000+ 판매",
-        "무료배송 · 11/30~12/5 도착 예정 · 수수료 7%"
-      ],
-      "note": "11/24 22:37 확인 · 알리익스프레스 어필리에이트(트래킹 threads_naongnabi) · 옵션·쿠폰에 따라 달라질 수 있어요",
-      "image": "assets/thumbs/deal-ali-camping-lantern-13500mah.webp",
-      "url": "https://s.click.aliexpress.com/e/_c30SPE0l",
-      "cta": "알리에서 보기",
-      "verifiedAt": "2026-11-24"
-    },
-    {
       "id": "deal-toss-gogijungdok-samgyeopsal-2kg",
       "cat": "deal",
       "hot": null,
@@ -1472,29 +1307,6 @@ window.DEUKTEM_DATA = {
       "image": "assets/thumbs/deal-toss-ilwon-carbon-mat-single.webp",
       "url": "https://toss.shopping/_m/JfzQO8Or",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-11-23"
-    },
-    {
-      "id": "deal-ali-oatsbasf-clamp-stand",
-      "cat": "deal",
-      "hot": null,
-      "platform": "알리",
-      "pkey": "ali",
-      "tag": "생활가전",
-      "title": "Oatsbasf 클램프 로봇암 노트북·태블릿 거치대 (360도 회전)",
-      "highlight": "40,400원",
-      "highlightSub": "정가 87,824원 → 54% · 47,424원 차이 · 무료배송",
-      "deadline": "2026-12-03",
-      "deadlineText": "12/3 23:59 종료",
-      "meta": [
-        "책상에 물려 고정하는 클램프형 · 로봇암 360도 회전",
-        "평점 4.9 · 리뷰 205 · 1,000+ 판매",
-        "무료배송 · 11/28~12/4 도착 예정 · 수수료 7%"
-      ],
-      "note": "11/23 21:39 확인 · 알리익스프레스 어필리에이트(트래킹 threads_naongnabi) · 옵션(3관절 그레이그린 등)에 따라 달라짐 · 가격은 언제든 바뀔 수 있어요",
-      "image": "assets/thumbs/deal-ali-oatsbasf-clamp-stand.webp",
-      "url": "https://s.click.aliexpress.com/e/_c4sNVT7n",
-      "cta": "알리에서 보기",
       "verifiedAt": "2026-11-23"
     },
     {
@@ -3845,29 +3657,6 @@ window.DEUKTEM_DATA = {
       "url": "https://link.coupang.com/a/i34sp8TABw",
       "cta": "쿠팡에서 보기",
       "verifiedAt": "2026-11-29"
-    },
-    {
-      "id": "exp-revu-coms-6w-speaker",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "가전·디지털",
-      "title": "[Coms] 6W 블루투스 스피커",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 10명 · 신청 701명",
-      "deadline": "2026-12-03",
-      "deadlineText": null,
-      "meta": [
-        "레뷰 배송형",
-        "블로그 1,000자 + 사진 15장 + 영상 1개",
-        "발표 12/07 · 리뷰 12/08~12/14"
-      ],
-      "note": "12/01 확인 · 신청 완료. 책상 위에 두기 좋은 미니 스피커예요. 얼굴 없이 제품과 사용 장면만 찍으면 됩니다.",
-      "image": null,
-      "url": "https://www.revu.net/campaign/1441832",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-01"
     },
     {
       "id": "quiz-seamuseum-sns-survey",
