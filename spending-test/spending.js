@@ -380,19 +380,15 @@
 
   /* ── 💬 결과 공유 (2026-12-04 '카톡 비교 훅' 개편) ──
      내 유형 한 줄 + '너는 무슨 유형 나와?' 비교를 부르는 한 줄.
+     '돈 새는 구멍' 문장은 길어서 잘리면 말이 끊기므로, 키워드·무드로 짧고 실제 값만 담습니다.
      링크를 받은 사람은 5문항 첫 문항부터 시작하고, 비교 배너가 먼저 뜹니다. */
-
-  function shortLeak(leak) {
-    var s = String(leak || "");
-    return s.length > 46 ? s.slice(0, 46).replace(/[\s,·]+$/, "") + "…" : s;
-  }
 
   function sharePayload(type) {
     return {
       page: "spending-test",
       title: "🧠 내 소비 성향 5문항 테스트",
       text: "🧠 내 소비 유형은 '" + type.name + "' " + type.emoji + " 나왔는데, 너는 무슨 유형 나와?\n" +
-        "돈 새는 구멍: " + shortLeak(type.leak) + "\n" +
+        type.kw.join(" · ") + " — " + type.mood + "\n" +
         "5문항 1분이면 비교 끝 👀 너 결과도 알려줘",
       url: window.DeuktemShare.shareUrl("spending-test", {
         campaign: "spending-test", content: type.id, ref: type.name
