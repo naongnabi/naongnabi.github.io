@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-04T06:30:21+09:00",
   "items": [
     {
       "id": "deal-naver-kuksosu-budaejjigae-1",
@@ -3893,6 +3893,104 @@ window.DEUKTEM_DATA = {
       "url": "https://form.naver.com/response/LKPj13cdjyv",
       "cta": "이벤트 참여하기",
       "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "exp-rplace-unihotel-paju",
+      "cat": "exp",
+      "hot": null,
+      "platform": "리뷰플레이스",
+      "pkey": "etc",
+      "tag": "여행·숙박",
+      "title": "[경기/파주] 유엔아이호텔 1박 숙박권 (블로그)",
+      "highlight": "0원 무료 숙박",
+      "highlightSub": "모집 5명 · 신청 1명",
+      "deadline": "2026-12-10",
+      "deadlineText": "모집 12/04~12/10 · 발표 12/11",
+      "meta": [
+        "리뷰플레이스",
+        "1박 숙박권 랜덤 배정 · 주차 가능",
+        "리뷰 12/12~12/27"
+      ],
+      "note": "12/04 확인 · 숙박비 0원(제공 내역 초과분만 본인 부담). 일~금 방문 가능하고 미션은 네이버 예약 리뷰 + 블로그 1,000자·사진 20장·짧은 동영상·지도 삽입이에요.",
+      "image": null,
+      "url": "https://www.reviewplace.co.kr/pr/?id=325094",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-04"
+    },
+    {
+      "id": "quiz-rcf-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "커피",
+      "title": "2026 지역문화진흥원 누리집·뉴스레터 만족도 조사",
+      "highlight": "커피 기프티콘 500명",
+      "highlightSub": "21문항 · 5분 · 로그인 없이",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-06",
+      "deadlineText": "응모 마감 12/06 · 발표 12/09 개별 문자",
+      "meta": [
+        "지역문화진흥원",
+        "네이버폼 · 이름·휴대폰만 입력"
+      ],
+      "note": "12/04 확인 · 응모 완료. 누리집·뉴스레터 이용 경험을 묻는 21문항이고 대부분 4지선다라 5분이면 끝나요. 500명이라 확률이 높은 편입니다.",
+      "image": null,
+      "url": "https://form.naver.com/response/E2wbUS1KLIg",
+      "cta": "이벤트 참여하기",
+      "verifiedAt": "2026-12-04"
+    },
+    {
+      "id": "quiz-semaul-sns-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "커피",
+      "title": "2026 새마을운동중앙회 SNS 만족도 설문",
+      "highlight": "투썸 스초생 5명·올리브영 5천원 20명·아메리카노 25명",
+      "highlightSub": "12/1~12/14 · 50명",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-14",
+      "deadlineText": "응모 마감 12/14 · 발표 12/17",
+      "meta": [
+        "새마을운동중앙회",
+        "구글폼 13단계 · 5분"
+      ],
+      "note": "12/04 확인 · 채널 만족도와 개선 의견 위주라 어렵지 않아요. 경품이 세 종류로 나뉘어 커피 쪽 확률이 가장 높습니다.",
+      "image": null,
+      "url": "https://forms.gle/ZGEJiNNKAmtqoeTy8",
+      "cta": "이벤트 참여하기",
+      "verifiedAt": "2026-12-04"
+    },
+    {
+      "id": "quiz-myrealtrip-golden-ticket",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "마이리얼트립",
+      "pkey": "etc",
+      "tag": "여행·커피",
+      "title": "마이리얼트립 MY GOLDEN TICKET 무료 항공권 추첨",
+      "highlight": "폴란드항공 왕복 2매 (1명)",
+      "highlightSub": "매주 수요일 추첨 · 2매",
+      "answer": [
+        "응모형 (정답 없음)"
+      ],
+      "deadline": "2026-12-31",
+      "deadlineText": "12/1~12/31 · 매주 수요일 17시 추첨",
+      "meta": [
+        "마이리얼트립",
+        "1주차 추첨 12/09 · 유류할증료·공항세는 당첨자 부담"
+      ],
+      "note": "12/04 확인 · 12월 내내 매주 새로 응모하는 무료 항공권 추첨이에요. 항공권은 2매라 둘이 함께 쓸 수 있고, 주차별 경품 항공사가 바뀝니다.",
+      "image": null,
+      "url": "https://www.myrealtrip.com/promotions/mygoldenticket_2026",
+      "cta": "이벤트 보기",
+      "verifiedAt": "2026-12-04"
     }
   ]
 };
