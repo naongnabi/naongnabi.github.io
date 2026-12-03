@@ -8,8 +8,54 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-03T07:55:00+09:00",
+  "updatedAt": "2026-12-03T18:55:00+09:00",
   "items": [
+    {
+      "id": "deal-naver-kuksosu-budaejjigae-1",
+      "cat": "deal",
+      "hot": null,
+      "platform": "네이버",
+      "pkey": "naver",
+      "tag": "식품",
+      "title": "극소수 햄폭탄 부대찌개 밀키트 1인분 (국내산 소시지)",
+      "highlight": "3,690원",
+      "highlightSub": "정가 7,970원 → 53% · 100g당 1,419원 · 배송비 3,500원 별도",
+      "deadline": null,
+      "deadlineText": "간편식 랭킹 1위 · 모레 도착",
+      "meta": [
+        "1인분(약 260g) 전골형 밀키트 · 조리 5분 · 냉동 보관",
+        "평점 4.88 · 리뷰 22,308개 · 4점 이상 98%",
+        "오늘 519명 구매 · 모레(12/5) 도착 · 배송비 3,500원(49,000원 이상 무료)"
+      ],
+      "note": "12/3 18:50 확인 · 네이버 쇼핑 커넥트(수수료 5%) · 3,690원에 배송비 3,500원이 붙어 1팩만 사면 7,190원이에요 · 49,000원 이상이면 무료배송이라 여러 팩 묶을 때 유리해요 · 가격은 수시로 바뀔 수 있어요",
+      "image": "assets/thumbs/deal-naver-kuksosu-budaejjigae-1.webp",
+      "url": "https://naver.me/x6JFqYVM",
+      "cta": "네이버에서 보기",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "id": "deal-naver-ottogi-guktang-6",
+      "cat": "deal",
+      "hot": null,
+      "platform": "네이버",
+      "pkey": "naver",
+      "tag": "식품",
+      "title": "오뚜기 국탕찌개 2가지 맛 골라 3개씩 (총 6개, 500g)",
+      "highlight": "29,900원",
+      "highlightSub": "2세트(총 12개) 기준 · 100g당 498원 · 무료배송·내일 도착",
+      "deadline": null,
+      "deadlineText": "최소 2세트부터 · 무료배송",
+      "meta": [
+        "13종 중 2가지 맛 선택 × 3개 = 1세트 6개(500g씩) · 2인분",
+        "1세트 14,950원이지만 최소 2세트(12개)부터 주문돼요",
+        "평점 4.86 · 리뷰 3,041개 · 4점 이상 97%"
+      ],
+      "note": "12/3 18:50 확인 · 네이버 쇼핑 커넥트(수수료 5%) · 무료배송 · 밤 12시까지 결제하면 내일(12/4) 도착 · 최소 주문이 2세트라 결제 금액은 29,900원이에요(쿠폰 적용 시 27,900원) · 가격은 수시로 바뀔 수 있어요",
+      "image": "assets/thumbs/deal-naver-ottogi-guktang-6.webp",
+      "url": "https://naver.me/FwGLsmEP",
+      "cta": "네이버에서 보기",
+      "verifiedAt": "2026-12-03"
+    },
     {
       "id": "deal-toss-blueuna-wipes-100-10",
       "cat": "deal",
