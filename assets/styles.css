@@ -1001,6 +1001,24 @@ h1,h2,h3,p{margin:0}
 }
 .tab[data-tab="quiz"].is-on .tab-n{color:#5A3300}
 
+/* 1b) 서브페이지(가이드·소개·방침·문의·타로) 상단 메뉴(.hdr-guide-nav)의 '🎯 경품 퀴즈' 알약
+   홈 탭 줄과 똑같은 비비드 골드 → 시트러스 옐로 교차 점멸을 알약 하나에만 겁니다(2026-12-03).
+   · 크기(높이 30px·11.5px 글자)는 그 줄의 흰 알약·보라 알약과 같게 두어 줄 모양이 흐트러지지 않습니다.
+   · 글자는 진한 브라운(--quiz-ink) — 점멸하는 어느 순간에도 골드 위에서 대비가 유지됩니다. */
+.hdr-guide-nav a.is-quiz{
+  position:relative;overflow:hidden;isolation:isolate;
+  border:1px solid #F0A400;color:var(--quiz-ink);font-weight:900;
+  background:linear-gradient(135deg,#FFC81E 0%,#FFA200 100%);
+  box-shadow:0 3px 9px -7px rgba(214,138,0,.95);
+}
+.hdr-guide-nav a.is-quiz::before{
+  content:"";position:absolute;inset:-1px;z-index:-1;border-radius:inherit;
+  background:linear-gradient(135deg,#FFF45C 0%,#FFD51F 55%,#FFC21E 100%);
+  opacity:0;pointer-events:none;
+  animation:quiz-swap 2.8s ease-in-out infinite;
+}
+.hdr-guide-nav a.is-quiz:active{background:linear-gradient(135deg,#FFD64A 0%,#FFAE00 100%)}
+
 /* 2) '전체' 목록의 카테고리 머리글 '🎯 경품 퀴즈 20' 배지 */
 .section-h[data-cat="quiz"]{color:#7A4A00}
 .section-h[data-cat="quiz"] .section-n{
@@ -1060,6 +1078,7 @@ h1,h2,h3,p{margin:0}
 /* 6) 움직임 최소화 설정 — 점멸을 끄고 골드 한 색으로 고정 */
 @media (prefers-reduced-motion:reduce){
   .tab[data-tab="quiz"]::before,
+  .hdr-guide-nav a.is-quiz::before,
   .section-h[data-cat="quiz"] .section-n::before,
   .card-answer::before{animation:none;opacity:0}
 }
