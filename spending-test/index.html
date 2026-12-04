@@ -207,6 +207,14 @@
         </div>
       </div>
 
+      <!-- 💬 결과 공유 (2026-12-04 '비교 훅' 개편) — 결과 카드 바로 아래, 추천·'다시 하기'보다 위.
+           ①내 유형 한 줄 + ②'너는 무슨 유형 나올까?' 한 줄 + ③시작 주소(utm)가 복사되고,
+           휴대폰은 공유 창(navigator.share)을 먼저 엽니다 — assets/share-result.js -->
+      <div class="share-result">
+        <button class="share-btn" id="spShare" type="button" data-share-result="spending-test">💬 카톡에 보내고 친구랑 비교하기</button>
+        <p class="share-note" id="spShareNote">내 유형 한 줄이 복사돼요. 받은 친구는 '친구가 보낸 결과' 배너를 보고 5문항을 시작해요.</p>
+      </div>
+
       <div class="sp-card">
         <h3 class="sp-h3">🛍 이 유형에 맞는 오늘의 득템 <span class="sp-h3-tag">실제 특가·체험단</span></h3>
         <div class="sp-items" id="spItems"></div>
@@ -214,14 +222,6 @@
 
       <div class="sp-acts">
         <button class="sp-btn sp-btn--ghost" id="spAgain" type="button">🔁 다시 하기</button>
-      </div>
-
-      <!-- 💬 결과 공유 (2026-12-04 '비교 훅' 개편) — 결과 화면 맨 아래.
-           ①내 유형 한 줄 + ②'너는 무슨 유형 나와?' 한 줄 + ③시작 주소(utm)가 복사되고,
-           휴대폰은 공유 창(navigator.share)을 먼저 엽니다 — assets/share-result.js -->
-      <div class="share-result">
-        <button class="share-btn" id="spShare" type="button" data-share-result="spending-test">💬 카톡에 보내고 친구랑 비교하기</button>
-        <p class="share-note" id="spShareNote">내 유형 한 줄이 복사돼요. 받은 친구는 '친구가 보낸 결과' 배너를 보고 5문항을 시작해요.</p>
       </div>
     </section>
 

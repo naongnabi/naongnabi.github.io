@@ -128,7 +128,7 @@
       story: function (ref) { return ["친구는 오늘 '", ref, "' 카드가 나왔대요"]; },
       ask: "너는 오늘 어떤 카드가 나올까? 16장 중 한 장만 고르면 돼요",
       cta: "나도 카드 뽑아보기",
-      start: "#tSpread"
+      start: ".t-stage"
     },
     "spending-test": {
       noRef: "친구가 소비 성향 테스트를 해봤어요",
@@ -140,11 +140,35 @@
     "refund-check": {
       noRef: "친구가 숨은 돈 체크리스트를 시작했어요",
       story: function (ref) { return ["친구는 숨은 돈 ", ref, " 챙겼대요"]; },
-      ask: "너도 놓친 환급금 있는지 항목당 1분이면 확인돼요",
+      ask: "너도 놓친 환급금이 있는지 항목당 1분이면 확인돼요",
       cta: "나도 숨은 돈 체크하기",
       start: ".rf-prog"
     }
   };
+
+  /* ───────── 상단 고정 헤더(약 206px) 뒤로 가려지지 않는 스크롤 (2026-12-04 P0) ─────────
+     .sticky-top 은 스크롤해도 화면 위에 붙어 있으므로, 목표 요소를 그 높이만큼 아래로 내려
+     "헤더 바로 아래"에 놓이게 합니다. 헤더 높이는 화면 폭·글자 크기에 따라 달라질 수 있어
+     매번 실측합니다(요소에 걸어 둔 scroll-margin-top 은 JS 없이 scrollIntoView 될 때의 안전판). */
+  var SCROLL_PAD = 10;
+
+  function headerHeight() {
+    var hdr = document.querySelector(".sticky-top") || document.querySelector(".hdr");
+    if (!hdr) return 0;
+    var r = hdr.getBoundingClientRect();
+    // sticky 로 위에 붙어 있으면 bottom 이 실제 가리는 높이입니다
+    return Math.max(0, Math.min(r.height, r.bottom));
+  }
+
+  function scrollBelow(el, pad) {
+    if (!el || !el.getBoundingClientRect) return false;
+    var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+    var top = el.getBoundingClientRect().top + y - headerHeight() - (pad == null ? SCROLL_PAD : pad);
+    if (top < 0) top = 0;
+    try { window.scrollTo({ top: top, behavior: "smooth" }); }
+    catch (e) { window.scrollTo(0, top); }
+    return true;
+  }
 
   function queryParams() {
     var out = {};
@@ -160,12 +184,18 @@
     return out;
   }
 
-  /* 공유 링크로 들어왔는지 — 2026-12-04 새 규격(kakao_share/viral)과 예전 규격(share) 모두 인식 */
-  function landingInfo() {
+  /* 공유 링크로 들어왔는지 — 2026-12-04 새 규격(kakao_share/viral)과 예전 규격(share) 모두 인식.
+     UTM 이 메신저·축약 과정에서 지워져도 ref(친구 결과 라벨)만 남아 있으면 배너를 띄웁니다.
+     단, 다른 코너 링크가 잘못 섞이지 않도록 utm_campaign 이 있으면 이 페이지 캠페인과 일치해야 합니다. */
+  function landingInfo(kind) {
     var q = queryParams();
     var src = String(q.utm_source || "");
     var med = String(q.utm_medium || "");
-    if (src !== "kakao_share" && src !== "share" && med !== "viral") return null;
+    var camp = String(q.utm_campaign || "");
+    var ref = String(q.ref || "").replace(/\s+/g, " ").trim().slice(0, 28);
+    var byUtm = src === "kakao_share" || src === "share" || med === "viral";
+    var byRef = !!ref && (!camp || camp === kind);
+    if (!byUtm && !byRef) return null;
     return {
       ref: String(q.ref || "").replace(/\s+/g, " ").trim().slice(0, 28),
       campaign: String(q.utm_campaign || "")
@@ -176,8 +206,7 @@
     var target = null;
     try { target = sel ? document.querySelector(sel) : null; } catch (e) { target = null; }
     if (target) {
-      try { target.scrollIntoView({ behavior: "smooth", block: "start" }); }
-      catch (e) { target.scrollIntoView(); }
+      scrollBelow(target, SCROLL_PAD);
       return;
     }
     try { window.scrollTo({ top: 0, behavior: "smooth" }); } catch (e) { window.scrollTo(0, 0); }
@@ -200,6 +229,8 @@
     em.textContent = "👀";
     kicker.appendChild(em);
     kicker.appendChild(document.createTextNode("친구가 보낸 결과"));
+    box.setAttribute("role", "region");
+    box.setAttribute("aria-label", "친구가 보낸 결과");
 
     var x = document.createElement("button");
     x.type = "button";
@@ -266,7 +297,7 @@
     var kind = box.getAttribute("data-sl-kind") || "";
     if (!LANDING[kind]) return;
     try { if (sessionStorage.getItem("deuktem-sl-" + kind)) return; } catch (e) { /* noop */ }
-    var info = landingInfo();
+    var info = landingInfo(kind);
     if (!info) return;
     buildLanding(box, kind, info);
   }
@@ -278,6 +309,8 @@
     shareResult: shareResult,
     shareUrl: shareUrl,
     copy: copy,
-    toast: toast
+    toast: toast,
+    scrollBelow: scrollBelow,
+    headerHeight: headerHeight
   };
 })();

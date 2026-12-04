@@ -8,8 +8,9 @@
   --mint-soft:#E9F6F1;
   --mint-line:#BFE5D7;
   --paper:#FFFDF8;
-  /* 💬 결과 공유 버튼 — 민트 그라데이션(이 페이지 기본 강조색) */
-  --sr1:#2AA37C;
+  /* 💬 결과 공유 버튼 — 민트 그라데이션(이 페이지 기본 강조색)
+     2026-12-04: 밝은 끝(#2AA37C)은 흰 글자 대비 3.4:1 이라 AA 미달 → 5:1 이상으로 진하게 */
+  --sr1:#16725A;
   --sr2:#0F5C45;
   --sr-ink:#F4FFFA;
   --sr-line:#0F5C45;
@@ -112,7 +113,8 @@
   transition:border-color .18s ease,background .18s ease;
 }
 .rf-card.is-done{background:#FCFDFB;border-color:var(--mint-line)}
-.rf-row{display:flex;align-items:flex-start;gap:10px;padding:12px 13px 11px}
+.rf-row{display:flex;align-items:flex-start;gap:10px;padding:12px 13px 11px;cursor:pointer}
+.rf-main{flex:1;min-width:0;cursor:pointer}
 .rf-check{position:relative;flex:none;display:block;padding-top:1px;cursor:pointer}
 .rf-check input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;z-index:2;cursor:pointer}
 .rf-box{
@@ -124,7 +126,6 @@
 .rf-check input:checked + .rf-box{background:var(--mint);border-color:var(--mint);color:#fff}
 .rf-check input:focus-visible + .rf-box{outline:2px solid var(--mint);outline-offset:2px}
 .rf-check:active .rf-box{transform:scale(.94)}
-.rf-main{flex:1;min-width:0}
 .rf-h{font-size:13.5px;font-weight:900;letter-spacing:-.45px;line-height:1.35;color:var(--ink);display:flex;gap:5px;align-items:flex-start}
 .rf-card.is-done .rf-h{color:var(--ink-3)}
 .rf-emoji{flex:none;font-size:14px;line-height:1.3}

@@ -131,7 +131,7 @@
     } else {
       head = "💸 숨은 돈 체크해 보니 12개 중 " + done + "개 챙겼어!";
       mid = names.length
-        ? "지금까지 " + names.join("·") + " 챙겼어"
+        ? "지금까지 " + names.join("·") + (done > names.length ? " 등" : "") + " 챙겼어"
         : "카드포인트·통신비 미환급금부터 항목당 1분이면 확인돼";
       ask = "너는 12개 중 몇 개 나올까? 항목당 1분이면 확인돼 👀";
       ref = "12개 중 " + done + "개";
@@ -177,6 +177,23 @@
     });
 
     if (filterEl) filterEl.addEventListener("change", refresh);
+
+    /* ── 카드 본문을 눌러도 체크 (2026-12-04 P1-2) ──
+       체크 동그라미가 26×26px 뿐이라 손가락으로 누르기 어려웠습니다.
+       카드 제목·요약(.rf-main)을 눌러도 체크가 토글되게 하고,
+       안의 링크(<a>)·아코디언(summary)·버튼·라벨은 자기 일만 하도록 건너뜁니다.
+       목록이 #rfList · #rfList2 로 나뉘어 있어 문서 전체에 걸어 둡니다. */
+    document.addEventListener("click", function (e) {
+      var t = e.target;
+      if (!t || !t.closest) return;
+      var row = t.closest(".rf-row");
+      if (!row) return;
+      if (t.closest("a, summary, button, input, label, select, textarea")) return;
+      var box = row.querySelector("input[type=checkbox]");
+      if (!box) return;
+      box.checked = !box.checked;
+      box.dispatchEvent(new Event("change", { bubbles: true }));
+    });
 
     var reset = $("#rfReset");
     if (reset) reset.addEventListener("click", function () {

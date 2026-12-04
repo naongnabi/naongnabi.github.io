@@ -349,6 +349,13 @@
     });
   };
 
+  /* 고정 헤더(약 206px) 뒤로 가리지 않는 이동 (2026-12-04 P0) — 공통 모듈이 없을 때만 기본 동작 */
+  function goTo(el) {
+    if (!el) return;
+    if (window.DeuktemShare && window.DeuktemShare.scrollBelow) { window.DeuktemShare.scrollBelow(el, 10); return; }
+    try { el.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { /* noop */ }
+  }
+
   /* ── 서울 기준 오늘 날짜 ── */
   function ymd(d) {
     d = d || new Date();
@@ -508,7 +515,7 @@
     try {
       var r = sec.getBoundingClientRect();
       if (r.top > window.innerHeight - 120) {
-        window.setTimeout(function () { sec.scrollIntoView({ behavior: "smooth", block: "start" }); }, 160);
+        window.setTimeout(function () { goTo(sec); }, 160);
       }
     } catch (e) { /* 구형 브라우저 */ }
   }
@@ -646,14 +653,14 @@
   /* ── 한 장 더 뽑기 ── */
   function openExtra() {
     var sec = $("#extraSection");
-    if (!sec.hidden) { sec.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+    if (!sec.hidden) { goTo(sec); return; }
     var pool = pickCards(3, [state.card]);
     renderSpread($("#extraSpread"), pool);
     $("#extraSpread").setAttribute("data-mode", "extra");
     $("#extraCard").hidden = true;
     $("#extraCard").innerHTML = "";
     sec.hidden = false;
-    try { sec.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { /* noop */ }
+    goTo(sec);
   }
 
   /* ── 💬 결과 공유 (2026-12-04 '카톡 비교 훅' 개편) ──

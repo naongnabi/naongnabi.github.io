@@ -387,9 +387,9 @@
     return {
       page: "spending-test",
       title: "🧠 내 소비 성향 5문항 테스트",
-      text: "🧠 내 소비 유형은 '" + type.name + "' " + type.emoji + " 나왔는데, 너는 무슨 유형 나와?\n" +
-        type.kw.join(" · ") + " — " + type.mood + "\n" +
-        "5문항 1분이면 비교 끝 👀 너 결과도 알려줘",
+      text: "🧠 내 소비 유형은 '" + type.name + "' 나왔는데 " + type.emoji + "\n" +
+        "너는 무슨 유형 나와? " + type.kw.join(" · ") + " — " + type.mood + "\n" +
+        "5문항 1분이면 비교 끝",
       url: window.DeuktemShare.shareUrl("spending-test", {
         campaign: "spending-test", content: type.id, ref: type.name
       }),
@@ -429,7 +429,14 @@
     renderItems(type);
     setShareNote("내 유형 한 줄이 복사돼요. 받은 친구는 비교 배너를 보고 5문항을 시작해요.");
 
-    try { resultSec.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { /* 구형 브라우저 */ }
+    try {
+      // 고정 헤더(약 206px) 뒤로 유형명이 가리지 않도록 헤더 높이를 재어 이동 (2026-12-04 P0-2)
+      var go = function () {
+        if (window.DeuktemShare && window.DeuktemShare.scrollBelow) window.DeuktemShare.scrollBelow(resultSec, 10);
+        else resultSec.scrollIntoView({ behavior: "smooth", block: "start" });
+      };
+      if (window.requestAnimationFrame) window.requestAnimationFrame(go); else go();
+    } catch (e) { /* 구형 브라우저 */ }
   }
 
   function setShareNote(msg) {
@@ -445,7 +452,10 @@
     if (fillEl) fillEl.style.width = "0%";
     if (barEl) barEl.setAttribute("aria-valuenow", "0");
     renderQuestion(0);
-    try { stage.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { /* noop */ }
+    try {
+      if (window.DeuktemShare && window.DeuktemShare.scrollBelow) window.DeuktemShare.scrollBelow(stage, 10);
+      else stage.scrollIntoView({ behavior: "smooth", block: "start" });
+    } catch (e) { /* noop */ }
   }
 
   function init() {
