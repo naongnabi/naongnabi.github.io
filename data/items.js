@@ -8,8 +8,83 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-05T06:42:00+09:00",
+  "updatedAt": "2026-12-05T06:35:00+09:00",
   "items": [
+    {
+      "id": "quiz-mogef-homepage-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "커피·제과",
+      "title": "2026년도 성평등가족부 대표 누리집 이용 만족도 조사",
+      "highlight": "커피·제과 1만원 300명",
+      "highlightSub": "설문 13문항 · 2분",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-20",
+      "deadlineText": null,
+      "meta": [
+        "성평등가족부",
+        "커피·제과상품권 1만원권 상당 · 300명 추첨",
+        "발표 12/24 · 로그인 없음"
+      ],
+      "note": "12/05 확인 · 응모 완료. 구글폼이라 로그인 없이 바로 참여되고, 마지막에 이름·휴대전화만 적으면 추첨 대상이 돼요.",
+      "image": null,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ/viewform",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-05"
+    },
+    {
+      "id": "quiz-mois-homepage-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "커피",
+      "title": "2026년 행정안전부 대표 홈페이지 이용자 만족도 조사",
+      "highlight": "커피 1만원 200명",
+      "highlightSub": "설문 7문항 · 2분",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-06",
+      "deadlineText": null,
+      "meta": [
+        "행정안전부",
+        "모바일 커피 교환권 1만원 · 200명 추첨",
+        "로그인 없음"
+      ],
+      "note": "12/05 확인 · 응모 완료. 구글폼 4페이지짜리 짧은 설문이고, 휴대폰 번호는 하이픈 없이 넣어야 제출돼요.",
+      "image": null,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd4LMJm1UhaoGEOT1J1NcxtWZKHQwBj0FHIHZljujNxkJgoVQ/viewform",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-05"
+    },
+    {
+      "id": "exp-revu-paju-mizu",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "여행·숙박",
+      "title": "[파주] 미즈 숙박권 또는 대실권 (2인)",
+      "highlight": "0원 배송형",
+      "highlightSub": "모집 4명 · 신청 6명",
+      "deadline": "2026-12-10",
+      "deadlineText": null,
+      "meta": [
+        "레뷰 배송형",
+        "2인 기준 · 월~목 숙박권 / 월~금 대실권",
+        "발표 12/14 · 리뷰 12/15~12/29"
+      ],
+      "note": "12/05 확인 · 경쟁률 1.5:1로 이번 주 숙박 체험단 중 가장 낮아요. 블로그 1,000자+사진 15장+15초 영상 미션이고, 월~목 숙박 또는 월~금 대실만 가능해요.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1448447",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-05"
+    },
     {
       "id": "deal-naver-kuksosu-budaejjigae-1",
       "cat": "deal",
