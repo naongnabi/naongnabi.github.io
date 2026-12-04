@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-04T06:30:21+09:00",
+  "updatedAt": "2026-12-05T06:42:00+09:00",
   "items": [
     {
       "id": "deal-naver-kuksosu-budaejjigae-1",
@@ -21,11 +21,11 @@ window.DEUKTEM_DATA = {
       "highlight": "3,690원",
       "highlightSub": "정가 7,970원 → 53% · 100g당 1,419원 · 배송비 3,500원 별도",
       "deadline": null,
-      "deadlineText": "간편식 랭킹 1위 · 모레 도착",
+      "deadlineText": "간편식 랭킹 1위 · 도착일은 결제 화면 확인",
       "meta": [
         "1인분(약 260g) 전골형 밀키트 · 조리 5분 · 냉동 보관",
         "평점 4.88 · 리뷰 22,308개 · 4점 이상 98%",
-        "오늘 519명 구매 · 모레(12/5) 도착 · 배송비 3,500원(49,000원 이상 무료)"
+        "오늘 519명 구매 · 도착일은 결제 화면 확인 · 배송비 3,500원(49,000원 이상 무료)"
       ],
       "note": "12/3 18:50 확인 · 네이버 쇼핑 커넥트(수수료 5%) · 3,690원에 배송비 3,500원이 붙어 1팩만 사면 7,190원이에요 · 49,000원 이상이면 무료배송이라 여러 팩 묶을 때 유리해요 · 가격은 수시로 바뀔 수 있어요",
       "image": "assets/thumbs/deal-naver-kuksosu-budaejjigae-1.webp",
@@ -50,7 +50,7 @@ window.DEUKTEM_DATA = {
         "1세트 14,950원이지만 최소 2세트(12개)부터 주문돼요",
         "평점 4.86 · 리뷰 3,041개 · 4점 이상 97%"
       ],
-      "note": "12/3 18:50 확인 · 네이버 쇼핑 커넥트(수수료 5%) · 무료배송 · 밤 12시까지 결제하면 내일(12/4) 도착 · 최소 주문이 2세트라 결제 금액은 29,900원이에요(쿠폰 적용 시 27,900원) · 가격은 수시로 바뀔 수 있어요",
+      "note": "12/3 18:50 확인 · 네이버 쇼핑 커넥트(수수료 5%) · 무료배송 · 도착일은 결제 화면에서 확인 · 최소 주문이 2세트라 결제 금액은 29,900원이에요(쿠폰 적용 시 27,900원) · 가격은 수시로 바뀔 수 있어요",
       "image": "assets/thumbs/deal-naver-ottogi-guktang-6.webp",
       "url": "https://naver.me/FwGLsmEP",
       "cta": "네이버에서 보기",
@@ -172,31 +172,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-12-02"
     },
     {
-      "id": "quiz-mfds-tutun-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "편의점",
-      "title": "식약처 튼튼먹거리 매장 설문 이벤트",
-      "highlight": "편의점 모바일 쿠폰 5천원 600명",
-      "highlightSub": "3문항 · 인스타 ID 입력",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-04",
-      "deadlineText": "응모 마감 12/04 · 발표 12/09",
-      "meta": [
-        "식품의약품안전처",
-        "발표 12/09 · 네이버폼"
-      ],
-      "note": "12/02 확인 · 응모 완료. 세 문항 고르고 이름·번호·인스타 ID만 넣으면 끝나요. 600명이라 당첨 확률이 높은 편이에요.",
-      "image": null,
-      "url": "https://form.naver.com/response/KcfvdpYpFID",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-02"
-    },
-    {
       "id": "deal-toss-ozland-crispyroll-660g",
       "cat": "deal",
       "hot": null,
@@ -207,7 +182,7 @@ window.DEUKTEM_DATA = {
       "highlight": "8,300원",
       "highlightSub": "선착순특가 · 30일 내 최저가 · 660g 한 박스에 낱개 23봉입",
       "deadline": null,
-      "deadlineText": "오늘 자정까지 선착순특가 · 지금 주문하면 내일(수) 12/2 도착 예정",
+      "deadlineText": "선착순특가 · 도착일은 결제 화면에서 확인",
       "meta": [
         "국산 23곡 우리곡물로 만든 크리스피롤 · 660g 1박스(낱개 포장)",
         "평점 4.8 · 리뷰 15,487개 · 베스트판매자",
@@ -230,7 +205,7 @@ window.DEUKTEM_DATA = {
       "highlight": "10,980원",
       "highlightSub": "선착순특가 · 30일 내 최저가 · 1팩당 343원",
       "deadline": null,
-      "deadlineText": "오늘 자정까지 선착순특가 · 지금 주문하면 내일(수) 12/2 도착 예정",
+      "deadlineText": "선착순특가 · 도착일은 결제 화면에서 확인",
       "meta": [
         "190ml × 32팩 · 1팩당 343원 · 검은콩 고칼슘 두유",
         "평점 4.8 · 리뷰 344개 · 베스트판매자",
@@ -253,7 +228,7 @@ window.DEUKTEM_DATA = {
       "highlight": "13,900원",
       "highlightSub": "정가 24,900원 → 44% · 1팩당 2,317원 · 무료배송",
       "deadline": null,
-      "deadlineText": "오늘 자정까지 선착순특가 · 지금 주문하면 내일(수) 12/2 도착",
+      "deadlineText": "선착순특가 · 도착일은 결제 화면에서 확인",
       "meta": [
         "197g × 6팩 · 1팩당 2,317원 · 끓는 물에 넣고 끓이면 끝나는 국물 수제비",
         "평점 4.6 · 리뷰 561개 · 짬뽕 부문 1위",
@@ -276,7 +251,7 @@ window.DEUKTEM_DATA = {
       "highlight": "19,110원",
       "highlightSub": "정가 27,900원 → 31% · 100g당 1,470원 · 무료배송",
       "deadline": null,
-      "deadlineText": "오늘 자정까지 선착순특가 · 내일(수) 출발",
+      "deadlineText": "선착순특가 · 출발일은 결제 화면에서 확인",
       "meta": [
         "650g × 2팩(총 1.3kg) · 100g당 1,470원 · 뼈 없는 순살이라 그냥 먹으면 됨",
         "평점 4.5 · 리뷰 1,916개 · 족발 부문 1위",
@@ -299,7 +274,7 @@ window.DEUKTEM_DATA = {
       "highlight": "23,900원",
       "highlightSub": "정가 31,460원 → 24% · 원터치 설치 · 무료배송·무료반품",
       "deadline": null,
-      "deadlineText": "자정 전 주문 시 내일(수) 12/2 도착",
+      "deadlineText": "도착일은 결제 화면에서 확인",
       "meta": [
         "싱글 120×200×145cm · 베이지 · 침대·매트 위에 씌우는 바닥 없는 타입",
         "상품평 3,235개 · 만족도 '최고' 73% · 한 달간 600명 이상 구매",
@@ -322,7 +297,7 @@ window.DEUKTEM_DATA = {
       "highlight": "8,890원",
       "highlightSub": "정가 10,900원 → 18% · 가위로 재단 · 무료배송·무료반품",
       "deadline": null,
-      "deadlineText": "자정 전 주문 시 내일(수) 12/2 도착",
+      "deadlineText": "도착일은 결제 화면에서 확인",
       "meta": [
         "폭 100cm × 길이 10m · 3중 구조(약 4mm) · 국내생산(신한합성)",
         "상품평 25,492개 · 만족도 '최고' 80% · 한 달간 1만 명 이상 구매",
@@ -345,11 +320,11 @@ window.DEUKTEM_DATA = {
       "highlight": "14,990원",
       "highlightSub": "정가 31,900원 → 53% · 2장 세트 · 무료배송·무료반품",
       "deadline": null,
-      "deadlineText": "밤 12시 전 주문 시 내일(화) 12/1 도착",
+      "deadlineText": "도착일은 결제 화면에서 확인",
       "meta": [
         "커튼 2장 + 커튼 끈 2개 · 폴리에스터 100%",
         "상품평 18,954개 · 만족도 '최고' 82% · 한 달간 1,000명 이상 구매",
-        "비침 없음 77% · 크기 일정 81% · 내일(화) 도착"
+        "비침 없음 77% · 크기 일정 81% · 도착일은 결제 화면 확인"
       ],
       "note": "11/30 22:48 확인 · 쿠팡 파트너스 · 145×170cm 기준가, 색상·사이즈에 따라 가격이 달라집니다 · 겨울 외풍·한파 대비 단열 암막 커튼",
       "image": "assets/thumbs/deal-coupang-comet-thermal-blackout-curtain-2p.webp",
@@ -412,7 +387,7 @@ window.DEUKTEM_DATA = {
       "tag": "생활가전",
       "title": "한경희생활과학 초저소음 물멍 무드등 초음파 가습기 4L (HAAN-HD700M)",
       "highlight": "29,900원",
-      "highlightSub": "정가 44,750원 → 33% · 무료배송·무료반품 · 내일(화) 12/1 도착",
+      "highlightSub": "정가 44,750원 → 33% · 무료배송·무료반품 · 도착일은 결제 화면 확인",
       "deadline": null,
       "deadlineText": "가격 변동",
       "meta": [
@@ -435,7 +410,7 @@ window.DEUKTEM_DATA = {
       "tag": "뷰티",
       "title": "일리윤 세라마이드 아토 집중크림 230ml (겨울 건조 보습)",
       "highlight": "13,300원",
-      "highlightSub": "정가 22,900원 → 41% · 100ml당 5,783원 · 무료배송·무료반품 · 내일(화) 새벽 도착",
+      "highlightSub": "정가 22,900원 → 41% · 100ml당 5,783원 · 무료배송·무료반품 · 도착일은 결제 화면 확인",
       "deadline": null,
       "deadlineText": "가격 변동",
       "meta": [
@@ -443,7 +418,7 @@ window.DEUKTEM_DATA = {
         "상품평 29,422개 · 만족도 '최고' 87% · 한 달간 8,000명 이상 구매",
         "보습력 '아주 만족' 83% · 발림성 '부드럽게 발라져요' 84%"
       ],
-      "note": "11/30 12:40 확인 · 쿠팡 파트너스 링크 · 밤 12시 전 주문 시 내일(화) 12/1 새벽 7시 전 도착 · 난방 켜는 겨울철 얼굴·팔 다리 보습용 · 가격은 수시로 바뀔 수 있어요",
+      "note": "11/30 12:40 확인 · 쿠팡 파트너스 링크 · 도착일은 결제 화면에서 확인 · 난방 켜는 겨울철 얼굴·팔 다리 보습용 · 가격은 수시로 바뀔 수 있어요",
       "image": "assets/thumbs/deal-coupang-illiyoon-ceramide-ato-cream-230ml.webp",
       "url": "https://link.coupang.com/a/i5JmVj0RB6",
       "cta": "쿠팡에서 보기",
@@ -458,7 +433,7 @@ window.DEUKTEM_DATA = {
       "tag": "욕실",
       "title": "코멧 홈 파워수압 필터 샤워기 본품 + 필터 2개입",
       "highlight": "6,290원",
-      "highlightSub": "정가 10,000원 → 37% · 무료배송·무료반품 · 내일(월) 11/30 도착 · 필터 2개 포함",
+      "highlightSub": "정가 10,000원 → 37% · 무료배송·무료반품 · 도착일은 결제 화면 확인 · 필터 2개 포함",
       "deadline": null,
       "deadlineText": "가격 변동",
       "meta": [
@@ -481,7 +456,7 @@ window.DEUKTEM_DATA = {
       "tag": "생필품",
       "title": "코멧 순백 3겹 라벤더 바닐라 롤화장지 30m 30롤 × 2개 (총 60롤)",
       "highlight": "21,990원",
-      "highlightSub": "정가 39,900원 → 44%(10m당 122원·1롤당 366원) · 무료배송·무료반품 · 내일(월) 11/30 도착",
+      "highlightSub": "정가 39,900원 → 44%(10m당 122원·1롤당 366원) · 무료배송·무료반품 · 도착일은 결제 화면 확인",
       "deadline": null,
       "deadlineText": "가격 변동",
       "meta": [
@@ -560,7 +535,7 @@ window.DEUKTEM_DATA = {
       "meta": [
         "남도청년 썰은김치 맛김치 5kg 1통 · 김치통에 바로 담는 자른김치",
         "토스쇼핑 맛김치 1위 · 평점 4.4 · 리뷰 2,817개",
-        "내일 출발 · 모레(화) 도착 예정"
+        "출발·도착일은 결제 화면 확인"
       ],
       "note": "11/29 18:34 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순특가라 가격이 언제든 바뀔 수 있어요 · 도착일은 상세페이지 기준",
       "image": "assets/thumbs/deal-toss-namdo-kimchi-5kg.webp",
@@ -600,7 +575,7 @@ window.DEUKTEM_DATA = {
       "tag": "뷰티",
       "title": "바세린 데일리 모이스처 핸드크림 500ml 2개 (펌프형 대용량)",
       "highlight": "8,900원",
-      "highlightSub": "1개 8,250원 → 2개 8,900원(10ml당 89원) · 무료배송·무료반품 · 내일(일) 새벽 7시 전 도착",
+      "highlightSub": "1개 8,250원 → 2개 8,900원(10ml당 89원) · 무료배송·무료반품 · 도착일은 결제 화면 확인",
       "deadline": null,
       "deadlineText": "가격 변동",
       "meta": [
@@ -623,7 +598,7 @@ window.DEUKTEM_DATA = {
       "tag": "뷰티",
       "title": "고운발 명품 크림 110g (발뒤꿈치 보습·각질 관리)",
       "highlight": "5,690원",
-      "highlightSub": "정가 10,000원 → 43% · 10g당 517원 · 무료배송 · 12/1(화) 도착 예정",
+      "highlightSub": "정가 10,000원 → 43% · 10g당 517원 · 무료배송 · 도착일은 결제 화면에서 확인",
       "deadline": null,
       "deadlineText": "가격 변동",
       "meta": [
@@ -631,7 +606,7 @@ window.DEUKTEM_DATA = {
         "상품평 55,309개 · 한 달간 1만 명 이상 구매",
         "판매자 바이코(구매평가 98%) · 한진택배 배송"
       ],
-      "note": "11/28 22:50 확인 · 쿠팡 파트너스 · 로켓배송 아님(12/1 도착 예정) · 가격은 수시로 바뀔 수 있어요",
+      "note": "11/28 22:50 확인 · 쿠팡 파트너스 · 로켓배송 아님(도착일은 결제 화면에서 확인) · 가격은 수시로 바뀔 수 있어요",
       "image": "assets/thumbs/deal-coupang-gounbal-foot-cream-110g.webp",
       "url": "https://link.coupang.com/a/i26I1iOFIO",
       "cta": "쿠팡에서 보기",
@@ -646,7 +621,7 @@ window.DEUKTEM_DATA = {
       "tag": "식품",
       "title": "고기중독 양념 LA갈비 1kg 1팩",
       "highlight": "16,240원",
-      "highlightSub": "정가 51,000원 → 68% · 100g당 1,624원 · 무료배송 · 내일(일) 도착",
+      "highlightSub": "정가 51,000원 → 68% · 100g당 1,624원 · 무료배송 · 도착일은 결제 화면 확인",
       "deadline": null,
       "deadlineText": "가격 변동",
       "meta": [
@@ -692,7 +667,7 @@ window.DEUKTEM_DATA = {
       "tag": "생활가전",
       "title": "홈플래닛 저소음 드라이핏 제습기 12L 대용량 화이트 (FDD6-5184V4R2)",
       "highlight": "119,990원",
-      "highlightSub": "정가 210,000원 → 42% · 무료배송·무료반품 · 내일(일) 11/29 도착",
+      "highlightSub": "정가 210,000원 → 42% · 무료배송·무료반품 · 도착일은 결제 화면 확인",
       "deadline": null,
       "deadlineText": "가격 변동",
       "meta": [
@@ -866,7 +841,7 @@ window.DEUKTEM_DATA = {
         "상품평 6,153개 · 한 달간 1,000명 이상 구매",
         "폴리에스터 100% · 핑크·블루·차콜그레이, 퀸(4kg)까지 선택"
       ],
-      "note": "11/27 22:45 확인 · 쿠팡 파트너스 링크 · 내일(11/28) 도착 · 가격은 언제든 바뀔 수 있어요",
+      "note": "11/27 22:45 확인 · 쿠팡 파트너스 링크 · 도착일은 결제 화면 확인 · 가격은 언제든 바뀔 수 있어요",
       "image": "assets/thumbs/deal-coupang-komet-micofiber-duvet.webp",
       "url": "https://link.coupang.com/a/i1r3WYqPgi",
       "cta": "쿠팡에서 보기",
@@ -904,7 +879,7 @@ window.DEUKTEM_DATA = {
       "tag": "생활가전",
       "title": "한경희생활과학 스탠드형 스팀다리미 HSI-D1601A1 (아이보리)",
       "highlight": "99,000원",
-      "highlightSub": "정가 109,000원 → 9% · 무료배송·무료반품 · 내일(토) 11/28 도착",
+      "highlightSub": "정가 109,000원 → 9% · 무료배송·무료반품 · 도착일은 결제 화면 확인",
       "deadline": null,
       "deadlineText": "가격 변동",
       "meta": [
@@ -1116,7 +1091,7 @@ window.DEUKTEM_DATA = {
       "deadlineText": "가격 변동",
       "meta": [
         "5L 대용량 · UV살균 + 자동건조",
-        "위쪽 손잡이 · 리뷰 576개 · 내일(목) 도착",
+        "위쪽 손잡이 · 리뷰 576개 · 도착일은 결제 화면 확인",
         "겨울 건조·정전기철 방에 두기 좋은 초음파식"
       ],
       "note": "11/25 12:50 확인 · 쿠팡 판매가 기준 · 쿠폰·가격은 언제든 바뀔 수 있어요",
@@ -1300,7 +1275,7 @@ window.DEUKTEM_DATA = {
       "deadlineText": "가격 변동",
       "meta": [
         "카본매트 싱글(1인용) · 일월 공식 판매",
-        "무료배송 · 11/24 도착 예정(늦으면 보상)",
+        "무료배송 · 도착일은 결제 화면 확인(늦으면 보상)",
         "토스쇼핑 베스트 랭킹 상위 · 수수료 5%"
       ],
       "note": "11/23 21:34 확인 · 토스쇼핑 쉐어링크 · 가격은 언제든 바뀔 수 있어요",
@@ -1341,13 +1316,13 @@ window.DEUKTEM_DATA = {
       "tag": "생활가전",
       "title": "쿠쿠 파워클론 Slim 무선청소기 CVC-G820NWM (노블화이트)",
       "highlight": "199,000원",
-      "highlightSub": "정가 379,000원 → 47% · 무료배송 · 내일(11/24) 도착",
+      "highlightSub": "정가 379,000원 → 47% · 무료배송 · 도착일은 결제 화면 확인",
       "deadline": null,
       "deadlineText": "가격 변동",
       "meta": [
         "핸디스틱형 무선청소기 · 흡입력 305W",
         "평점 4.77 · 리뷰 7,462 · 4점 이상 96%",
-        "무료배송 · 내일(11/24) 도착 · 최대구매 3개"
+        "무료배송 · 도착일은 결제 화면 확인 · 최대구매 3개"
       ],
       "note": "11/23 15:40 확인 · 네이버 쇼핑 커넥트(수수료 10%) · 쿠폰 적용 시 198,000원 · 가격은 언제든 바뀔 수 있어요",
       "image": "assets/thumbs/deal-naver-cuckoo-powerclean-slim-cvc-g820nwm.webp",
@@ -1370,7 +1345,7 @@ window.DEUKTEM_DATA = {
       "meta": [
         "45cm 미니트리 + 지네전구 + 오너먼트 풀세트 · 골드",
         "평점 4.82 (560) · 4점 이상 97% · 최근 1주 53명 구매",
-        "무료배송 · 11/24(화) 도착(16시 전 결제) · 사은품 AA건전지 3개"
+        "무료배송 · 도착일은 결제 화면 확인(16시 전 결제 시) · 사은품 AA건전지 3개"
       ],
       "note": "11/23 08:35 확인 · 네이버 쇼핑 커넥트(수수료 5%) · 1인가구·원룸 선반용 45cm · 가격은 언제든 바뀔 수 있어요",
       "image": "assets/thumbs/deal-naver-christmas-mini-tree-set-45.webp",
@@ -1393,7 +1368,7 @@ window.DEUKTEM_DATA = {
       "meta": [
         "400구 웜 + 8가지 모드 어댑터 세트 · 리모컨 4단계 밝기",
         "평점 4.87 (1,532) · 4점 이상 98% · KC 전기용품 안전인증",
-        "무료배송 · 11/24(화) 도착 · 150cm 트리엔 2~3세트 추천"
+        "무료배송 · 도착일은 결제 화면 확인 · 150cm 트리엔 2~3세트 추천"
       ],
       "note": "11/23 08:40 확인 · 네이버 쇼핑 커넥트(수수료 16%) · 5만원 이상 구매 시 1,980원 쿠폰 · 가격은 언제든 바뀔 수 있어요",
       "image": "assets/thumbs/deal-naver-christmas-worm-light-400.webp",
@@ -1410,13 +1385,13 @@ window.DEUKTEM_DATA = {
       "tag": "생활가전",
       "title": "사운독스 노이즈 캔슬링 무선 이어폰 Y-07 (화이트)",
       "highlight": "19,700원",
-      "highlightSub": "평점 4.6 (6,184) · 11/24 도착 예정",
+      "highlightSub": "평점 4.6 (6,184) · 도착일은 결제 화면 확인",
       "deadline": null,
       "deadlineText": "가격 변동",
       "meta": [
         "노이즈 캔슬링 · 주변음 허용 모드 · 화이트 1개",
         "평점 4.6 (6,184) · 블루투스이어폰 1위",
-        "11/24 도착 예정 · 배송비는 결제 화면 확인"
+        "도착일·배송비는 결제 화면 확인"
       ],
       "note": "11/22 21:35 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 가격은 언제든 바뀔 수 있어요",
       "image": "assets/thumbs/deal-toss-soundocks-earbuds-y07.webp",
@@ -1435,11 +1410,11 @@ window.DEUKTEM_DATA = {
       "highlight": "9,830원",
       "highlightSub": "정가 21,480원 → 54% · 무료배송",
       "deadline": null,
-      "deadlineText": "12/3 23:59 종료",
+      "deadlineText": "Choice 한정딜 · 가격은 수시 변동",
       "meta": [
         "찍붙이는 암막·단열 시트 · 145×100/200/300cm",
         "평점 4.9 · 4,000+ 판매(알리 유사상품 집계 표시)",
-        "무료배송 · 11/27~12/2 도착 예정"
+        "무료배송 · 도착일은 결제 화면 확인"
       ],
       "note": "11/22 21:40 확인 · 알리 Choice 한정딜 기준(옵션·쿠폰에 따라 달라짐) · 평점·판매량은 알리 유사상품 집계 표시 · 가격은 언제든 바뀔 수 있어요",
       "image": "assets/thumbs/deal-ali-thermal-blackout-curtain.webp",
@@ -1508,7 +1483,7 @@ window.DEUKTEM_DATA = {
       "meta": [
         "AA 20입 + AAA 20입 = 총 40입",
         "평점 4.88 (2,894) · 4점 이상 98%",
-        "무료배송 · 11/23(월) 07시 전 도착 · 최대할인가 14,450원(쿠폰)"
+        "무료배송 · 도착일은 결제 화면 확인 · 최대할인가 14,450원(쿠폰)"
       ],
       "note": "11/22 15:36 확인 · 네이버 쇼핑 커넥트(수수료 6%) · 쿠폰 적용 시 14,450원 · 가격은 언제든 바뀔 수 있어요",
       "image": "assets/thumbs/deal-energizer-eveready-battery-40.webp",
@@ -1527,7 +1502,7 @@ window.DEUKTEM_DATA = {
       "highlight": "8,375원",
       "highlightSub": "Choice 한정딜 7,607원 · 무료배송",
       "deadline": null,
-      "deadlineText": "11/26~12/2 도착",
+      "deadlineText": "Choice 한정딜 · 도착일은 결제 화면 확인",
       "meta": [
         "텐트형 동굴 방석 · S/M/L · 라이트그레이·블랙",
         "평점 4.7 · 1만+ 판매",
@@ -1550,7 +1525,7 @@ window.DEUKTEM_DATA = {
       "highlight": "6,900원",
       "highlightSub": "Choice 한정딜 · 무료배송",
       "deadline": null,
-      "deadlineText": "11/26~12/2 도착",
+      "deadlineText": "Choice 한정딜 · 도착일은 결제 화면 확인",
       "meta": [
         "컵라면·라면봉지 적재형 · S/L 2가지",
         "평점 4.9 (34) · 1,000+ 판매",
@@ -1577,7 +1552,7 @@ window.DEUKTEM_DATA = {
       "meta": [
         "해남 꿀고구마 한입 3kg · 베니하루카 · 세척 손질",
         "평점 4.58 (407,631) · 4점 이상 90%",
-        "무료배송 · 11/24(화) 도착 · 최대할인가 6,830원(쿠폰)"
+        "무료배송 · 도착일은 결제 화면 확인 · 최대할인가 6,830원(쿠폰)"
       ],
       "note": "11/21 15:35 확인 · 네이버 쇼핑 커넥트(수수료 5%) · 100g당 330원 · 쿠폰 적용 시 6,830원 · 가격은 언제든 바뀔 수 있어요",
       "image": "assets/thumbs/deal-haenam-sweet-potato-3kg.webp",
@@ -1600,7 +1575,7 @@ window.DEUKTEM_DATA = {
       "meta": [
         "통영 산지직송 · 당일 채취 · 자체 3중 세척",
         "평점 4.83 (38,866) · 4점 이상 97%",
-        "배송비 3,000원 · 1만원 이상 무료(N배송) · 11/24(화) 도착"
+        "배송비 3,000원 · 1만원 이상 무료(N배송) · 도착일은 결제 화면 확인"
       ],
       "note": "11/21 15:40 확인 · 네이버 쇼핑 커넥트(수수료 5%) · 최대할인가 5,930원(쿠폰 D-3) · 수령 후 선도 확인, 익혀 드시는 걸 권장(판매자 안내) · 제주·도서 배송 불가 · 가격은 언제든 바뀔 수 있어요",
       "image": "assets/thumbs/deal-tongyeong-oyster-500g.webp",
@@ -2014,7 +1989,7 @@ window.DEUKTEM_DATA = {
       "meta": [
         "액상세제 4위 · 평점 4.7 (1,096)",
         "애경산업 공식 · 베스트판매자",
-        "실내건조용 · 11/25 도착 예정"
+        "실내건조용 · 도착일은 결제 화면 확인"
       ],
       "note": "11/20 18:00 토스 링크 관리 표시가 (9,780 → 10,080원) · 배송은 11/25 예정으로 느린 편이에요 · 가격은 언제든 바뀔 수 있어요",
       "image": "assets/thumbs/deal-ryuqe-fresh-detergent-4.webp",
@@ -2171,7 +2146,7 @@ window.DEUKTEM_DATA = {
       "highlight": "15,941원",
       "highlightSub": "정가 59,274원 → 73% · 무료배송",
       "deadline": null,
-      "deadlineText": "11/24~30 도착",
+      "deadlineText": "Choice 한정딜 · 도착일은 결제 화면 확인",
       "meta": [
         "2.2L 스테인리스 · 무소음 모터",
         "평점 4.7 (1,842) · 1만+ 판매",
@@ -2194,7 +2169,7 @@ window.DEUKTEM_DATA = {
       "highlight": "8,700원",
       "highlightSub": "정가 19,118원 → 54% · 무료배송",
       "deadline": null,
-      "deadlineText": "11/24~30 도착",
+      "deadlineText": "Choice 한정딜 · 도착일은 결제 화면 확인",
       "meta": [
         "150,000RPM · USB-C 충전",
         "평점 4.9 (16,915) · 10만+ 판매",
@@ -2430,7 +2405,7 @@ window.DEUKTEM_DATA = {
         "350g 경량 · UV차단",
         "배송비 3,000원"
       ],
-      "note": "11/17 확인 · 배송비 3,000원 별도(300,000원 이상 무료) · 11/19 도착 예상 · 색상 옵션 선택 필요 · 가격은 언제든 바뀔 수 있어요",
+      "note": "11/17 확인 · 배송비 3,000원 별도(300,000원 이상 무료) · 도착일은 결제 화면 확인 · 색상 옵션 선택 필요 · 가격은 언제든 바뀔 수 있어요",
       "image": "assets/thumbs/deal-dailylab-umbrella-3fold.webp",
       "url": "https://naver.me/FuN2KlDa",
       "cta": "네이버에서 보기",
@@ -2961,28 +2936,6 @@ window.DEUKTEM_DATA = {
       ]
     },
     {
-      "id": "contest-chungnam-healing-idea",
-      "cat": "contest",
-      "hot": null,
-      "platform": "충청남도",
-      "pkey": "gov",
-      "tag": "아이디어",
-      "title": "2026 힐링충남 관광 정책 아이디어 공모전",
-      "highlight": "총 1,300만원 · 대상 300만원",
-      "highlightSub": "전 국민 · 1인 1건",
-      "deadline": "2026-12-04",
-      "deadlineText": null,
-      "meta": [
-        "힐링·야간 관광",
-        "제안서 A4 3쪽 이내",
-        "발표 12/15"
-      ],
-      "note": "11/18 확인 · 충남 여행에서 아쉬웠던 점을 힐링 또는 야간 관광 아이디어로 A4 3쪽에 정리해 온라인 접수하면 됩니다. 12/4 18시 마감!",
-      "url": "https://www.chungnam.go.kr/contest/competition/codeManage/view.do?menuNo=2600003&pssrpDspyCd=10020",
-      "cta": "충남 공모전 안내 보기",
-      "verifiedAt": "2026-11-18"
-    },
-    {
       "id": "contest-siheung-bike-photo",
       "cat": "contest",
       "hot": null,
@@ -3252,31 +3205,6 @@ window.DEUKTEM_DATA = {
       ]
     },
     {
-      "id": "quiz-ggnews-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "생필품",
-      "title": "경기도뉴스포털 홈페이지 만족도 조사",
-      "highlight": "네이버페이 5,000원 400명",
-      "highlightSub": "문항별 페이지 진행 · 로그인 없이 참여",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-04",
-      "deadlineText": null,
-      "meta": [
-        "경기도",
-        "설문 23문항",
-        "발표 12/18"
-      ],
-      "note": "11/21 응모 · 휴대폰 번호만 넣고 답하면 되고, 방문 경험이 없으면 중간에 문항이 줄어 10분 안쪽이에요.",
-      "url": "https://survey.gg.go.kr/app/onvy/qestnnm.do?onvySn=548",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-11-21"
-    },
-    {
       "id": "quiz-gwcf-survey",
       "cat": "quiz",
       "hot": null,
@@ -3338,7 +3266,7 @@ window.DEUKTEM_DATA = {
       "deadlineText": "가격 변동",
       "meta": [
         "초음파식 4L · 연속가습 16시간 · 상부급수(위에서 붓는 방식)",
-        "리뷰 51,617개 · 한 달간 1만 명 이상 구매 · 내일(토) 도착",
+        "리뷰 51,617개 · 한 달간 1만 명 이상 구매 · 도착일은 결제 화면 확인",
         "무드등·분무량 조절 · 리뷰 요약 \"소음 조용한 편 56%·세척 편리 59%\""
       ],
       "note": "11/27 19:40 확인 · 11/24 23,900원 → 22,490원으로 내려감 · 쿠팡 파트너스 링크 · 가격은 언제든 바뀔 수 있어요",
@@ -3470,7 +3398,7 @@ window.DEUKTEM_DATA = {
       "tag": "계절가전",
       "title": "일월 숲속애 온수매트 더블 (150×200cm)",
       "highlight": "135,590원",
-      "highlightSub": "정가 237,700원 → 41% → 139,000원 · 쿠폰 받으면 135,590원 · 무료배송 · 내일(월) 도착",
+      "highlightSub": "정가 237,700원 → 41% → 139,000원 · 쿠폰 받으면 135,590원 · 무료배송 · 도착일은 결제 화면 확인",
       "deadline": null,
       "deadlineText": "가격 변동",
       "meta": [
@@ -3493,7 +3421,7 @@ window.DEUKTEM_DATA = {
       "tag": "침구",
       "title": "보몽드 극세사 고정밴드 누빔패드 (슈퍼싱글·크림민트)",
       "highlight": "17,900원",
-      "highlightSub": "극세사 누빔 · 고정밴드형 · 무료배송·무료반품 · 내일(월) 도착",
+      "highlightSub": "극세사 누빔 · 고정밴드형 · 무료배송·무료반품 · 도착일은 결제 화면 확인",
       "deadline": null,
       "deadlineText": "가격 변동",
       "meta": [
@@ -3691,31 +3619,6 @@ window.DEUKTEM_DATA = {
       "image": null,
       "url": "https://www.revu.net/campaign/1447226",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-03"
-    },
-    {
-      "id": "quiz-ehtis-portal-event",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "아이스크림",
-      "title": "환경보건포털 이벤트 (콘텐츠 추천)",
-      "highlight": "배스킨라빈스 파인트 100명",
-      "highlightSub": "콘텐츠 2개 고르고 이유 한 줄",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-04",
-      "deadlineText": "응모 마감 12/04 · 발표 12/07",
-      "meta": [
-        "한국환경산업기술원",
-        "발표 12/07 · 휴대폰 번호만 입력"
-      ],
-      "note": "12/03 확인 · 응모 완료. 환경유해인자 정보와 영상자료에서 마음에 드는 콘텐츠를 하나씩 고르고 이유를 적으면 끝나요.",
-      "image": null,
-      "url": "https://www.vrware.world/survey/ehtis-event/",
-      "cta": "이벤트 참여하기",
       "verifiedAt": "2026-12-03"
     },
     {
