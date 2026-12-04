@@ -161,9 +161,10 @@
 }
 .rf-tip b{color:var(--mint-deep);font-weight:800}
 .rf-go{
-  display:inline-flex;align-items:center;gap:3px;margin-top:10px;height:32px;padding:0 11px;
-  border-radius:10px;background:var(--mint);color:#fff;
-  font-size:11.5px;font-weight:800;letter-spacing:-.3px;
+  /* 2026-12-04: 32px → 40px — 손가락 탭 영역 확보(아코디언 안 보조 버튼) */
+  display:inline-flex;align-items:center;gap:3px;margin-top:10px;height:40px;padding:0 13px;
+  border-radius:11px;background:var(--mint);color:#fff;
+  font-size:12px;font-weight:800;letter-spacing:-.3px;
 }
 .rf-go .ic{width:12px;height:12px;color:#fff}
 /* 연말정산 환급액 계산기 진입 카드 — 민트 톤 유지, 버튼(rf-go)보단 부드럽게 (2026-12-02) */
