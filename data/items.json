@@ -6,8 +6,34 @@
   "threads": "https://www.threads.com/@naong_nabi",
   "youtube": "https://www.youtube.com/@naong_nabi_cat"
  },
- "updatedAt": "2026-12-06T06:50:00+09:00",
+ "updatedAt": "2026-12-06T08:00:00+09:00",
  "items": [
+  {
+   "id": "quiz-kdca-health-talk",
+   "cat": "quiz",
+   "hot": null,
+   "platform": "공공",
+   "pkey": "gov",
+   "tag": "커피·제과",
+   "title": "일상 속 건강 궁금증, 톡(Talk) 터놓고 이야기해 주세요!",
+   "highlight": "커피 2만원 50명",
+   "highlightSub": "3문항 · 3분",
+   "answer": [
+    "설문 참여형 (정답 없음)"
+   ],
+   "deadline": "2026-12-09",
+   "deadlineText": null,
+   "meta": [
+    "질병관리청",
+    "모바일 커피 쿠폰 2만원 · 50명 추첨",
+    "발표 12/16 · 이메일 안내"
+   ],
+   "note": "12/06 확인 · 응모 완료. 궁금한 건강정보를 구체적으로 적을수록 당첨 확률이 높아지고, 로그인 없이 이메일만 입력하면 돼요.",
+   "image": null,
+   "url": "https://form.naver.com/response/A9ez79gXKd2",
+   "cta": "설문 참여하기",
+   "verifiedAt": "2026-12-06"
+  },
   {
    "id": "exp-revu-casio-fx991cw",
    "cat": "exp",
