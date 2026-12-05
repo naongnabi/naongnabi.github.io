@@ -8,8 +8,132 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-05T06:35:00+09:00",
+  "updatedAt": "2026-12-06T06:50:00+09:00",
   "items": [
+    {
+      "id": "exp-revu-casio-fx991cw",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "가전·디지털",
+      "title": "[카시오] 공학용계산기 FX-991CW",
+      "highlight": "0원 배송형",
+      "highlightSub": "모집 10명 · 신청 243명",
+      "deadline": "2026-12-09",
+      "deadlineText": null,
+      "meta": [
+        "레뷰 배송형",
+        "블로그 1,000자+사진 15장+영상 1개",
+        "발표 12/11 · 리뷰 12/14~12/21"
+      ],
+      "note": "12/06 확인 · 신청하려면 네이버 스토어 알림 받기와 상품 찜하기가 먼저 필요해요.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1448975",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "exp-revu-uijeongbu-hotelstar",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "여행·숙박",
+      "title": "[의정부] 호텔스타 1박 숙박권 (2인)",
+      "highlight": "0원 배송형",
+      "highlightSub": "모집 3명 · 신청 13명",
+      "deadline": "2026-12-09",
+      "deadlineText": null,
+      "meta": [
+        "레뷰 배송형",
+        "2인 기준 · 월~목 숙박",
+        "발표 12/10 · 리뷰 12/11~12/25"
+      ],
+      "note": "12/06 확인 · 경쟁률 4.3:1로 낮은 편이에요. 서울에서 가깝고 블로그 1,000자+사진 15장+영상 1개 미션이며, 예약 후 취소는 불가해요.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1446719",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "quiz-chulpan-n-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "커피·제과",
+      "title": "2026년 <출판N> 독자 만족도 조사",
+      "highlight": "투썸 기프티콘 30명",
+      "highlightSub": "11쪽 설문 · 3분",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-06",
+      "deadlineText": null,
+      "meta": [
+        "한국출판문화산업진흥원",
+        "투썸플레이스 기프티콘 30명 추첨",
+        "로그인 없음 · 마지막에 연락처 입력"
+      ],
+      "note": "12/06 확인 · 응모 완료. 한 쪽에 한 문항씩 넘어가는 11쪽 설문이고, 로그인 없이 참여할 수 있어요.",
+      "image": null,
+      "url": "https://form.naver.com/response/A8BaJ0ZZlk4",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "quiz-ggtour-platform-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "여행·숙박",
+      "title": "2026 경기관광 플랫폼 이용 만족도 조사",
+      "highlight": "여기어때 5만원 50명",
+      "highlightSub": "컴포즈 500명 · 16문항",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-06",
+      "deadlineText": null,
+      "meta": [
+        "경기관광공사",
+        "여기어때 5만원 50명 · 컴포즈 돌체라떼 500명",
+        "발표 12/09 · 구글폼"
+      ],
+      "note": "12/06 확인 · 응모 완료. 이용 경험이 적어도 '연 1~2회'로 답하면 되고, 항목별로 눌러야 응답이 저장돼요.",
+      "image": null,
+      "url": "https://forms.gle/1pSJVrAbJTwHSvbC9",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-06"
+    },
+    {
+      "id": "quiz-bucheon-pr-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "커피·제과",
+      "title": "2026년 부천시 시정홍보 인지도 설문 조사",
+      "highlight": "메가커피 세트 30명",
+      "highlightSub": "설문 4문항 · 2분",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-06",
+      "deadlineText": null,
+      "meta": [
+        "부천시",
+        "메가MGC커피 메가 꿀조합 세트 · 30명 추첨",
+        "발표 12/11 · 로그인 없음"
+      ],
+      "note": "12/06 확인 · 응모 완료. 네이버폼이라 로그인 없이 참여되고, 마지막에 이름·연락처만 적으면 추첨 대상이 돼요.",
+      "image": null,
+      "url": "https://form.naver.com/response/5FBR9fHJY0E",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-06"
+    },
     {
       "id": "quiz-mogef-homepage-survey",
       "cat": "quiz",
