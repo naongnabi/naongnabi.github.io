@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-06T08:00:00+09:00",
+  "updatedAt": "2026-12-07T08:10:00+09:00",
   "items": [
     {
       "id": "quiz-kdca-health-talk",
@@ -83,84 +83,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-12-06"
     },
     {
-      "id": "quiz-chulpan-n-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "커피·제과",
-      "title": "2026년 <출판N> 독자 만족도 조사",
-      "highlight": "투썸 기프티콘 30명",
-      "highlightSub": "11쪽 설문 · 3분",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-06",
-      "deadlineText": null,
-      "meta": [
-        "한국출판문화산업진흥원",
-        "투썸플레이스 기프티콘 30명 추첨",
-        "로그인 없음 · 마지막에 연락처 입력"
-      ],
-      "note": "12/06 확인 · 응모 완료. 한 쪽에 한 문항씩 넘어가는 11쪽 설문이고, 로그인 없이 참여할 수 있어요.",
-      "image": null,
-      "url": "https://form.naver.com/response/A8BaJ0ZZlk4",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-06"
-    },
-    {
-      "id": "quiz-ggtour-platform-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "여행·숙박",
-      "title": "2026 경기관광 플랫폼 이용 만족도 조사",
-      "highlight": "여기어때 5만원 50명",
-      "highlightSub": "컴포즈 500명 · 16문항",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-06",
-      "deadlineText": null,
-      "meta": [
-        "경기관광공사",
-        "여기어때 5만원 50명 · 컴포즈 돌체라떼 500명",
-        "발표 12/09 · 구글폼"
-      ],
-      "note": "12/06 확인 · 응모 완료. 이용 경험이 적어도 '연 1~2회'로 답하면 되고, 항목별로 눌러야 응답이 저장돼요.",
-      "image": null,
-      "url": "https://forms.gle/1pSJVrAbJTwHSvbC9",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-06"
-    },
-    {
-      "id": "quiz-bucheon-pr-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "커피·제과",
-      "title": "2026년 부천시 시정홍보 인지도 설문 조사",
-      "highlight": "메가커피 세트 30명",
-      "highlightSub": "설문 4문항 · 2분",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-06",
-      "deadlineText": null,
-      "meta": [
-        "부천시",
-        "메가MGC커피 메가 꿀조합 세트 · 30명 추첨",
-        "발표 12/11 · 로그인 없음"
-      ],
-      "note": "12/06 확인 · 응모 완료. 네이버폼이라 로그인 없이 참여되고, 마지막에 이름·연락처만 적으면 추첨 대상이 돼요.",
-      "image": null,
-      "url": "https://form.naver.com/response/5FBR9fHJY0E",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-06"
-    },
-    {
       "id": "quiz-mogef-homepage-survey",
       "cat": "quiz",
       "hot": null,
@@ -183,32 +105,6 @@ window.DEUKTEM_DATA = {
       "note": "12/05 확인 · 응모 완료. 구글폼이라 로그인 없이 바로 참여되고, 마지막에 이름·휴대전화만 적으면 추첨 대상이 돼요.",
       "image": null,
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ/viewform",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-05"
-    },
-    {
-      "id": "quiz-mois-homepage-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "커피",
-      "title": "2026년 행정안전부 대표 홈페이지 이용자 만족도 조사",
-      "highlight": "커피 1만원 200명",
-      "highlightSub": "설문 7문항 · 2분",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-06",
-      "deadlineText": null,
-      "meta": [
-        "행정안전부",
-        "모바일 커피 교환권 1만원 · 200명 추첨",
-        "로그인 없음"
-      ],
-      "note": "12/05 확인 · 응모 완료. 구글폼 4페이지짜리 짧은 설문이고, 휴대폰 번호는 하이픈 없이 넣어야 제출돼요.",
-      "image": null,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd4LMJm1UhaoGEOT1J1NcxtWZKHQwBj0FHIHZljujNxkJgoVQ/viewform",
       "cta": "설문 참여하기",
       "verifiedAt": "2026-12-05"
     },
@@ -696,31 +592,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-11-29"
     },
     {
-      "id": "quiz-kh-heritage-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "편의점 상품권",
-      "title": "2026년 국가유산진흥원 홈페이지 만족도 조사",
-      "highlight": "편의점 1만원권 100명",
-      "highlightSub": "설문 15문항 · 4분",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-06",
-      "deadlineText": null,
-      "meta": [
-        "국가유산진흥원",
-        "모바일 편의점 상품권 1만원권 · 100명 추첨",
-        "발표 12/11 · 로그인 없음"
-      ],
-      "note": "11/29 확인 · 응모 완료. 이름과 휴대폰 번호만 입력하면 추첨 대상이 돼요.",
-      "url": "https://survey.metrix.co.kr/?2026kha",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-11-29"
-    },
-    {
       "id": "quiz-mois-goodprice-survey",
       "cat": "quiz",
       "hot": null,
@@ -930,28 +801,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-11-28"
     },
     {
-      "id": "exp-tqueens-italico-coffee45",
-      "cat": "exp",
-      "hot": null,
-      "platform": "택배의여왕",
-      "pkey": "etc",
-      "tag": "가전·디지털",
-      "title": "[이탈리코] 캡슐커피머신+캡슐커피 45차 1차",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 10명 · 신청 25명",
-      "deadline": "2026-12-06",
-      "deadlineText": null,
-      "meta": [
-        "택배의여왕 체험단",
-        "블로그 800자 + 사진 15장 + 영상 1개",
-        "발표 12/07 · 리뷰 12/08~12/22"
-      ],
-      "note": "11/28 확인 · 신청 완료. 18만 원 상당 캡슐커피머신 + 캡슐 45개 구성, 경쟁률이 낮아요.",
-      "url": "https://tqueens.net/taste/1661071",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-11-28"
-    },
-    {
       "id": "quiz-kstamp-survey",
       "cat": "quiz",
       "hot": null,
@@ -975,33 +824,6 @@ window.DEUKTEM_DATA = {
       "url": "https://form.naver.com/response/GCp2zo64P7F",
       "cta": "설문 참여하기",
       "verifiedAt": "2026-11-28"
-    },
-    {
-      "id": "quiz-sjcu-ai-bulse-weekly",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "세종사이버대",
-      "pkey": "etc",
-      "tag": "기프티콘",
-      "title": "세종사이버대 「AI 불씨」 AI 눈뜸 퀴즈 2주차",
-      "highlight": "매주 기프티콘 추첨 · 3문항 1분",
-      "highlightSub": "정답자 중 매주 월요일 추첨 · 주 1회 응모",
-      "answer": [
-        "Q1 할루시네이션(환각)",
-        "Q2 질문하는 힘",
-        "Q3 나의 수강 이력 데이터"
-      ],
-      "deadline": "2026-12-06",
-      "deadlineText": null,
-      "meta": [
-        "세종사이버대 AI 불씨 공모전",
-        "매주 월요일 새 퀴즈 3문항 · 지난주 정답자 기프티콘 추첨",
-        "발표 매주 월요일 · 휴대폰 문자 인증 필요"
-      ],
-      "note": "11/30 확인. 3문항 다 맞히면 자동 응모돼요. 응모는 휴대폰 번호 기준 주 1회만 유효해요.",
-      "url": "https://www.sjcu.ac.kr/aispark/quiz/quiz.asp",
-      "cta": "퀴즈 풀러 가기",
-      "verifiedAt": "2026-11-30"
     },
     {
       "id": "deal-coupang-comet-pipe-insulation-cover-25mm-5p",
@@ -2982,28 +2804,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-11-17"
     },
     {
-      "id": "contest-krace-2026",
-      "cat": "contest",
-      "hot": null,
-      "platform": "국민체육진흥공단",
-      "pkey": "gov",
-      "tag": "슬로건·숏폼",
-      "title": "2026 대국민 경륜·경정 건전화 공모전",
-      "highlight": "총 930만원",
-      "highlightSub": "슬로건 20자만 내도 OK · 참가상 30명",
-      "deadline": "2026-12-06",
-      "deadlineText": null,
-      "meta": [
-        "숏폼·포스터·슬로건",
-        "분야별 1인 2점",
-        "발표 12/18"
-      ],
-      "note": "11/18 확인 · 띄어쓰기 빼고 20자 안쪽 슬로건만 내도 되고, 참가상(추첨 30명 네이버페이 3만원)만 노려도 본전이에요. AI로 만든 숏폼도 됩니다.",
-      "url": "https://kracecontest.co.kr/",
-      "cta": "공모전 홈페이지에서 보기",
-      "verifiedAt": "2026-11-18"
-    },
-    {
       "id": "contest-chungnam-traffic",
       "cat": "contest",
       "hot": null,
@@ -3454,30 +3254,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-11-21"
     },
     {
-      "id": "quiz-ggtour-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "여행·커피",
-      "title": "경기관광 플랫폼 이용 만족도 설문조사",
-      "highlight": "여기어때 5만원 50명 · 컴포즈 돌체라떼 500명",
-      "highlightSub": "설문 16문항 · 550명 추첨",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-06",
-      "deadlineText": "응모 마감 12/06 · 발표 12/09",
-      "meta": [
-        "경기관광공사",
-        "발표 12/09 · 구글폼"
-      ],
-      "note": "11/21 응모 완료 · 로그인 없이 참여 · 확인 시점 기준",
-      "url": "https://forms.gle/1pSJVrAbJTwHSvbC9",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-11-21"
-    },
-    {
       "id": "deal-coupang-homeplanet-humidifier-4l",
       "cat": "deal",
       "hot": null,
@@ -3593,28 +3369,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-11-29"
     },
     {
-      "id": "exp-rplace-hohem-gimbal",
-      "cat": "exp",
-      "hot": null,
-      "platform": "리뷰플레이스",
-      "pkey": "etc",
-      "tag": "가전·디지털",
-      "title": "[블로그] 호헴 1축 스마트폰 짐벌 셀카봉",
-      "highlight": "0원 무료배송",
-      "highlightSub": "모집 10명 · 신청 110명",
-      "deadline": "2026-12-06",
-      "deadlineText": null,
-      "meta": [
-        "리뷰플레이스",
-        "블로그 1,000자 + 사진 15장 + 움짤 1건",
-        "발표 12/07 · 리뷰 12/08~12/22"
-      ],
-      "note": "11/27 확인 · 신청 완료. 접이식 1축 짐벌 셀카봉으로 브이로그 촬영용이에요.",
-      "url": "https://www.reviewplace.co.kr/pr/?id=323787",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-11-27"
-    },
-    {
       "id": "deal-coupang-ilwol-water-mat-double-150x200",
       "cat": "deal",
       "hot": null,
@@ -3684,29 +3438,6 @@ window.DEUKTEM_DATA = {
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSeKubMiPyOxp5IuHZ34MgHrk9Ll3_OfPcGmegdemxCMGgWGNg/viewform",
       "cta": "설문 참여하기",
       "verifiedAt": "2026-12-01"
-    },
-    {
-      "id": "exp-revu-cocone-poolvilla",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "여행·숙박",
-      "title": "[천안] 코코넨네 풀빌라 1박 숙박이용권",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 5명 · 신청 252명",
-      "deadline": "2026-12-06",
-      "deadlineText": null,
-      "meta": [
-        "레뷰 배송형",
-        "독채 풀빌라 40만원 상당 · 온수풀·전기바베큐",
-        "발표 12/07 · 리뷰 12/08~12/21"
-      ],
-      "note": "12/03 확인 · 숙박비 0원(교통비는 본인 부담) · 온수풀·전기바베큐 그릴 이용무료. 월~목·일요일만 입실되고 금·토는 안 됩니다. 2~8인이라 가족과 함께 쓰기 좋아요.",
-      "image": null,
-      "url": "https://www.revu.net/campaign/1445288",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-03"
     },
     {
       "id": "exp-revu-euphoria-glamping",
@@ -3895,31 +3626,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-12-04"
     },
     {
-      "id": "quiz-rcf-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "커피",
-      "title": "2026 지역문화진흥원 누리집·뉴스레터 만족도 조사",
-      "highlight": "커피 기프티콘 500명",
-      "highlightSub": "21문항 · 5분 · 로그인 없이",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-06",
-      "deadlineText": "응모 마감 12/06 · 발표 12/09 개별 문자",
-      "meta": [
-        "지역문화진흥원",
-        "네이버폼 · 이름·휴대폰만 입력"
-      ],
-      "note": "12/04 확인 · 응모 완료. 누리집·뉴스레터 이용 경험을 묻는 21문항이고 대부분 4지선다라 5분이면 끝나요. 500명이라 확률이 높은 편입니다.",
-      "image": null,
-      "url": "https://form.naver.com/response/E2wbUS1KLIg",
-      "cta": "이벤트 참여하기",
-      "verifiedAt": "2026-12-04"
-    },
-    {
       "id": "quiz-semaul-sns-survey",
       "cat": "quiz",
       "hot": null,
@@ -3968,6 +3674,81 @@ window.DEUKTEM_DATA = {
       "url": "https://www.myrealtrip.com/promotions/mygoldenticket_2026",
       "cta": "이벤트 보기",
       "verifiedAt": "2026-12-04"
+    },
+    {
+      "id": "exp-rplace-eomgong-heater",
+      "cat": "exp",
+      "hot": null,
+      "platform": "리뷰플레이스",
+      "pkey": "etc",
+      "tag": "가전·디지털",
+      "title": "[블로그] 엄공 하이라이트 전기히터 (15만원 상당)",
+      "highlight": "0원 무료배송",
+      "highlightSub": "모집 5명 · 신청 948명",
+      "deadline": "2026-12-10",
+      "deadlineText": null,
+      "meta": [
+        "리뷰플레이스",
+        "블로그 1,000자 + 사진 15장 + 동영상 1개",
+        "발표 12/11 · 리뷰 12/12~12/22"
+      ],
+      "note": "12/07 확인 · 신청 완료. 겨울철 보조난방용 하이라이트 히터로, 본문에 짧은 영상 1개를 넣어야 해요. 경쟁률이 높은 편이에요.",
+      "image": null,
+      "url": "https://www.reviewplace.co.kr/pr/?id=325062",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "quiz-drought-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "가전·디지털",
+      "title": "국가가뭄정보포털 만족도조사 이벤트",
+      "highlight": "갤럭시 버즈4 프로·에어팟5 등 103명",
+      "highlightSub": "14문항 · 3분",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-09",
+      "deadlineText": null,
+      "meta": [
+        "기후에너지환경부·한국가뭄정보분석센터",
+        "갤럭시 버즈4 프로·에어팟5·스타벅스 1만원 · 103명 추첨",
+        "마감 12/09"
+      ],
+      "note": "12/07 확인 · 응모 완료. 국가가뭄정보포털(drought.go.kr) 메뉴·용어·디자인 만족도 8문항 + 이용 정보 5문항이고, 개인정보 동의 후 휴대폰 번호만 넣으면 끝나요.",
+      "image": null,
+      "url": "https://www.drought.go.kr/menu/surv/satisfactionSurv.do",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "quiz-energy-e2u-campaign",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "가전·디지털",
+      "title": "에너지정보문화재단 웹사이트·E2U 홍보캠페인 이벤트",
+      "highlight": "맥북 네오·에어팟 프로3 등 313명",
+      "highlightSub": "5단계 · 5분",
+      "answer": [
+        "에너지정책소통센터"
+      ],
+      "deadline": "2026-12-17",
+      "deadlineText": null,
+      "meta": [
+        "한국에너지정보문화재단",
+        "맥북 네오·에어팟 프로3·올리브영 3만원·메가커피 · 313명 추첨",
+        "퀴즈 1문항 + 만족도 조사"
+      ],
+      "note": "12/07 확인 · 구글폼 5단계예요. 사이트 안내의 '에너지정책소통센터'가 정답이고, 3페이지부터 만족도 문항이 많아 5분쯤 걸려요.",
+      "image": null,
+      "url": "https://forms.gle/H2HsF2KXPA2Kn7Z8A",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-07"
     }
   ]
 };
