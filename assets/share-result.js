@@ -23,6 +23,18 @@
   var TOAST_MS = 2600;
   var toastEl = null, timer = null;
 
+  /* ── 공유 문구 마지막 한 줄 (2026-12-06 추가) ──
+     결과 한 줄 + 비교를 부르는 한 줄 + 시작 주소 아래에 선봄 AI 부업 박람회 출품작 부스를 한 줄 붙입니다.
+     (세 페이지가 같은 모듈을 쓰므로 여기 한 곳만 고치면 타로·숨은 돈·소비 성향 모두 반영됩니다) */
+  var SEONBOM_URL = "https://seonbom.com/b/ondo-deukteem-year-end-tax-ele-8721p";
+  var SEONBOM_LINE = "🏆 선봄 AI 박람회 출품작 구경하기 → " + SEONBOM_URL;
+
+  function withBooth(text) {
+    var body = String(text || "");
+    if (body.indexOf(SEONBOM_URL) >= 0) return body;
+    return body ? body + "\n" + SEONBOM_LINE : SEONBOM_LINE;
+  }
+
   /* ── 공유 주소 만들기 (세 페이지 공통 규격) ── */
   function shareUrl(page, opts) {
     opts = opts || {};
@@ -106,7 +118,7 @@
   function shareResult(p) {
     p = p || {};
     var url = p.url || location.href;
-    var body = p.text || "";
+    var body = withBooth(p.text || "");
 
     if (navigator.share) {
       return navigator.share({ title: p.title || document.title, text: body, url: url })

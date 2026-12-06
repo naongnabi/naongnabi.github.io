@@ -16,7 +16,7 @@
 | 상단 고정 헤더 | 로고 · 검색창 · 찜 개수 · **블로그 / 쓰레드 / 유튜브 바로가기**(아이콘 버튼 4개, 320px까지 한 줄) |
 | 대가성 안내 | 공정위 문구를 **스크롤해도 항상 상단에 고정** (계정 정지 리스크 방지) |
 | 🔮 금전운 타로 배너 | **2026-11-29부터** 기존 '지금 제일 핫한 특가' 자리를 대신하는 **1단 슬림 배너**(약 72px, `.tarot-banner`) → `/tarot/`. 목록과 겹치던 핫 TOP 카드를 내리고 진입·체류를 높이기 위한 교체입니다(`#hotBlock` 은 HTML 에서 제거, `tools/prerender.py` 의 hot 구역은 optional) |
-| 🔥 시즌 TOP 3 | **2026-12-03부터** 계산기 타일 아래·탭 줄 위에 3칸 스트립(`.season`) — ① 연말정산 환급액 계산기(리츠인 계산기 허브·새 탭) ② 경품퀴즈 정답 `/quiz/` ③ 마감이 가장 가까운 시즌 체험단(사이트 안 상세 시트). **가짜 조회수는 쓰지 않습니다** — 칸 안의 건수·D-day 는 `data/items.json` 실제 값(`tools/prerender.py` 의 `season` 구역), 320·390px 모두 3칸 유지 |
+| 🏆 선봄 출품작 배지 | **2026-12-06부터** 계산기 타일 아래·탭 줄 위(옛 '시즌 TOP 3' 자리)에 한 칸(`.seonbom`, 높이 약 76px) — 선봄이 발급한 공식 SVG 배지(180×40) + `부스 구경하기` 칩 + `선봄 AI 부업 박람회 출품작 · 본선 투표 12/15~21` 한 줄. 부스 링크는 **페이지당 이 하나뿐**(푸터 중복 링크 제거). 목록이 없는 안내·참여 페이지는 크럼 아래 같은 모양으로 한 칸 |
 | 카테고리 탭 | 전체 / 🔥 오늘의 특가 / 🎁 무료 체험단 / 🎯 경품 퀴즈 / 🏆 공모전 / 💸 앱테크 / **📖 꿀팁 가이드** / **🔮 금전운 타로** / **💸 숨은 돈 체크** / **🧠 소비 성향 테스트** — **가로 스크롤 없이 2~4줄로 줄바꿈**(`flex-wrap:wrap`, 390·360·320px 모두 넘침 0)되어 10개가 한눈에 보입니다 · 스크롤 시 상단 고정 |
 | 카드 | 플랫폼 배지 · **NEW**(오늘·어제 올린 항목) · D-day · **상품 사진 80×80 썸네일** · 제목 · 가격/경품 · 마감·확인일 · 메모 · **보기 / 블로그 / 찜 / 공유** |
 | 정렬 | 목록 바로 위 **`최신순`(기본) / `마감임박순`** 칩 — 기본은 `verifiedAt` 내림차순(같은 날은 `items.json` 순서), 고른 정렬은 `localStorage`(`deuktem.sort`)에 기억 |
@@ -79,7 +79,7 @@ apps/oneul-deuktem/
 │  ├─ deploy.sh             # 검증 → 커밋 → GitHub Pages 푸시 (매일 갱신용)
 │  ├─ qa_tarot.py           # 🔮 타로 페이지 점검(390·320 렌더링·카드 뽑기·기억·행운템)
 │  ├─ qa_features.py        # 💸 숨은 돈 체크·🧠 소비 성향 테스트 점검(진행률·저장·필터·5문항·추천·공유·320px)
-│  ├─ qa_share_season.py    # 🔥 시즌 TOP 3·💬 카톡 비교 훅 공유 점검(홈 390·320, 세 페이지 공유·클립보드·토스트, 공유 링크 착지 + 비교 배너)
+│  ├─ qa_share_season.py    # 🏆 선봄 배지·💬 카톡 비교 훅 공유 점검(홈 390·320 배지 두께·첫 화면 여부, 세 페이지 공유·클립보드·토스트, 공유 링크 착지 + 비교 배너)
 │  ├─ qa_live.py            # 배포된 실제 URL 점검 + 스크린샷
 │  ├─ qa_prerender.py       # 프리렌더 점검 — JS 끈 HTML 원문 + JS 켠 화면·콘솔 에러·탭/검색/찜
 │  ├─ qa_pages_path.py      # 서브패스(/onen1-deuktem/) 배포 환경 재현 점검
@@ -409,7 +409,7 @@ cd icons && python3 make_icons.py    # 512·192·maskable·apple-touch 전부 �
 
 ---
 
-## 12. 결과 공유 버튼 · 카톡 비교 훅 · 시즌 TOP 3 — 2026-12-03 · 공유 개편 2026-12-04
+## 12. 결과 공유 버튼 · 카톡 비교 훅 · 홈 상단 배지 — 2026-12-03 · 공유 개편 2026-12-04 · 배지 개편 2026-12-06
 
 3인 토의 합의 2순위. **체류 콘텐츠 결과를 카톡으로 퍼뜨리는 고리**와, 홈 첫 화면에서 12월 수요가 큰 것 3개를 바로 여는 스트립입니다.
 2026-12-04에는 공유 문장을 '내 결과 소개'에서 **친구의 비교를 부르는 문장**으로 바꾸고, 링크를 받은 사람에게 **비교 배너**를 띄웠습니다(쓰레드 유입 공백을 카톡 공유로 메우는 목적).
@@ -424,7 +424,7 @@ cd icons && python3 make_icons.py    # 512·192·maskable·apple-touch 전부 �
 | 착지 | 링크를 받은 사람은 결과 화면이 아니라 **시작 화면**(카드 뽑기 3장·1번 문항·0/12)으로 들어오고, 위에 **비교 배너**가 먼저 뜹니다 |
 | 통계 | `gtag('event','share_result',{page, method:'web_share'\|'clipboard'})` · 착지 배너 `share_landing` · 배너 버튼 `share_landing_cta` |
 | OG | 세 페이지 `og:title`·`og:description`·`twitter:*` 를 공유용 문구로 다듬음(결과·1분·호기심) |
-| 점검 | `python3 tools/qa_share_season.py` — 390·320 렌더, 버튼 클릭 → 클립보드 문장(비교 훅·kakao_share 규격)·토스트, 공유 링크 착지 + 비교 배너, 홈 시즌 3칸(넘침 0) |
+| 점검 | `python3 tools/qa_share_season.py` — 390·320 렌더, 버튼 클릭 → 클립보드 문장(비교 훅·kakao_share 규격·선봄 배지 한 줄)·토스트, 공유 링크 착지 + 비교 배너, 홈 배지 두께·첫 화면 여부 |
 
 ### 👀 착지 비교 배너 (`[data-sl-kind]`)
 - 각 페이지 크럼 아래 `<div class="share-landing" data-sl-kind="…" data-sl-start="…" hidden>` 자리에 `share-result.js` 가 채웁니다.
@@ -433,8 +433,10 @@ cd icons && python3 make_icons.py    # 512·192·maskable·apple-touch 전부 �
 - 닫기(✕)를 누르면 `sessionStorage(deuktem-sl-<kind>)` 로 그 탭에서는 다시 뜨지 않습니다.
 - `ref` 가 없거나 예전 규격 링크면 `친구가 …를 뽑았어요` 같은 일반 문구로 대신합니다.
 
-### 🔥 지금 많이 찾는 시즌 TOP 3 (`#seasonStrip`)
-- 정적 사이트라 **실시간 '오늘 조회수'를 지어낼 수 없습니다.** 그래서 숫자를 만들지 않고 문구를 `지금 많이 찾는 시즌 TOP 3` 로 두고, 칸 안의 값(퀴즈 20건·D-3)만 `items.json` 실제 값으로 채웁니다.
-- ① 연말정산 환급액 계산기 = `<button data-ext>`(새 탭, 아웃링크 비중 유지) · ② `/quiz/` 내부 링크 · ③ `season_item()` 이 고른 시즌 체험단(우선 `exp-revu-cocone-poolvilla`, 없으면 여행·숙박 → 체험단 → 특가 순) → 사이트 안 상세 시트.
-- 칸의 `12월` 칩은 `--sync` 때 기준일 달로 다시 씁니다.
-- 구역 표시: `index.html` 의 `<!--prerender:season-->…<!--/prerender:season-->` — 손으로 채우지 말고 `python3 tools/validate.py --sync` 로 다시 만드세요.
+### 🏆 선봄 AI 부업 박람회 출품작 배지 (`.seonbom`)
+- **2026-12-06 바라님 지시로 '지금 많이 찾는 시즌 TOP 3'(2026-12-03)를 없애고 그 자리에 놓았습니다.** 시즌 3칸(약 153px) → 배지 한 칸(약 76px)이라 목록이 오히려 조금 올라옵니다.
+- 구성: 선봄이 발급한 공식 SVG 배지(180×40 · `https://seonbom.com/badge.svg`, 안 뜨면 `onerror` 로 `.is-noimg` → 글자만) + `부스 구경하기` 칩 + 한 줄 `선봄 AI 부업 박람회 출품작 · 본선 투표 12/15~21`. 320px 에서는 배지를 150×33 으로 줄입니다.
+- 링크는 `https://seonbom.com/b/ondo-deukteem-year-end-tax-ele-8721p?f=badge` **페이지당 하나**입니다. 같은 링크가 있던 푸터 칸은 지웠습니다(중복·아웃링크 비중).
+- 위치: 홈·탭 5장(`/quiz/` 등)은 `index.html` 의 이 구역 하나를 `tools/build_tabs.py` 가 복사하고, 목록이 없는 `about·privacy·contact`(생성기 `tools/build_pages.py` → `bg.SEONBOM_TOP`)·`tarot·refund-check·spending-test`(직접 HTML)는 크럼 아래에 같은 모양으로 둡니다. 가이드 글 30편은 외부 링크 0 조건(`validate.check_guide`)이라 넣지 않습니다.
+- 결과 공유 문구: `assets/share-result.js` 가 세 페이지 공유 문구 맨 아래에 `🏆 선봄 AI 박람회 출품작 구경하기 → https://seonbom.com/b/ondo-deukteem-year-end-tax-ele-8721p` 한 줄을 붙입니다.
+- 점검: `python3 tools/qa_share_season.py` — 홈 390·320 에서 배지 1칸·두께 90px 이하·첫 화면 안·옛 시즌 칸 0·푸터 중복 0, 타로 클립보드에 배지 한 줄.
