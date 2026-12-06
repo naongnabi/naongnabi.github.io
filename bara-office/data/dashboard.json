@@ -229,6 +229,13 @@
             {
               "state": "win",
               "dateLabel": "12/6 접수완료",
+              "title": "국토부 국가시범도시 Track 01 (AI26-I-2245)",
+              "sub": "부산 · 5-2 미리온 (구성도·목업 첨부) · 12/14 마감 전 수정 가능",
+              "url": "https://smartcity-ai.kr/confirm"
+            },
+            {
+              "state": "win",
+              "dateLabel": "12/6 접수완료",
               "title": "국토안전관리원 AI 공모전 (F260386)",
               "sub": "서류 3종 제출 완료 · 12/18(금) 발표"
             },
@@ -237,7 +244,7 @@
               "date": "2026-12-06",
               "dateLabel": "12/6 부스 오픈",
               "title": "선봄 AI 부업 박람회 (오늘도득템)",
-              "sub": "전시장 노출·소개·이미지 정상 확인 · 본선 투표 12/15~21",
+              "sub": "전시장 노출·소개·이미지 정상 확인 · 매주 월요일 리셋(최종 12/15~21)",
               "url": "https://seonbom.com/b/ondo-deukteem-year-end-tax-ele-8721p"
             },
             {
@@ -261,9 +268,9 @@
             },
             {
               "state": "wait",
-              "dateLabel": "12/13·14·29",
-              "title": "VIVID · 국토부 Track 01 · KVIC",
-              "sub": "오늘 14시 3인 회의에서 다음 타자 착수"
+              "dateLabel": "12/13·29",
+              "title": "VIVID · KVIC",
+              "sub": "다음 공모전 대기"
             }
           ]
         },
