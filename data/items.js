@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-07T09:00:00+09:00",
+  "updatedAt": "2026-12-07T06:50:00+09:00",
   "items": [
     {
       "id": "quiz-kdca-health-talk",
