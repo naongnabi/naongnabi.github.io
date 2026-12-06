@@ -233,11 +233,12 @@
               "sub": "서류 3종 제출 완료 · 12/18(금) 발표"
             },
             {
-              "state": "run",
+              "state": "win",
               "date": "2026-12-06",
-              "dateLabel": "오늘 11:40 확인",
+              "dateLabel": "12/6 부스 오픈",
               "title": "선봄 AI 부업 박람회 (오늘도득템)",
-              "sub": "부스 조기 공개 확인 · 본선 투표 12/15~21"
+              "sub": "전시장 노출·소개·이미지 정상 확인 · 본선 투표 12/15~21",
+              "url": "https://seonbom.com/b/ondo-deukteem-year-end-tax-ele-8721p"
             },
             {
               "state": "done",
