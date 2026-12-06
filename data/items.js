@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-07T08:10:00+09:00",
+  "updatedAt": "2026-12-07T09:00:00+09:00",
   "items": [
     {
       "id": "quiz-kdca-health-talk",
@@ -3747,6 +3747,32 @@ window.DEUKTEM_DATA = {
       "note": "12/07 확인 · 구글폼 5단계예요. 사이트 안내의 '에너지정책소통센터'가 정답이고, 3페이지부터 만족도 문항이 많아 5분쯤 걸려요.",
       "image": null,
       "url": "https://forms.gle/H2HsF2KXPA2Kn7Z8A",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "quiz-ggac-sns-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "커피·제과",
+      "title": "2026년도 경기아트센터 SNS 채널 이용자 만족도 조사",
+      "highlight": "치킨·아이스아메리카노 200명",
+      "highlightSub": "18문항 · 4분",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-09",
+      "deadlineText": null,
+      "meta": [
+        "경기아트센터",
+        "치킨·아이스 아메리카노 교환권 · 200명 추첨",
+        "마감 12/09"
+      ],
+      "note": "12/07 확인 · 응모 완료. 네이버폼 4단계(성별·연령·채널 이용 7문항 + 만족도 7문항 + 연락처)로 4분이면 끝나요.",
+      "image": null,
+      "url": "https://form.naver.com/response/K03kpNT3INE",
       "cta": "설문 참여하기",
       "verifiedAt": "2026-12-07"
     }
