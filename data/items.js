@@ -270,29 +270,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-12-02"
     },
     {
-      "id": "exp-tqueens-onhue-humidifier",
-      "cat": "exp",
-      "hot": null,
-      "platform": "택배의여왕",
-      "pkey": "etc",
-      "tag": "가전·디지털",
-      "title": "[온휴] 가습기 히터 0차",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 10명 · 신청 319명",
-      "deadline": "2026-12-07",
-      "deadlineText": null,
-      "meta": [
-        "택배의여왕",
-        "블로그 800자 + 사진 15장 + 영상 1개",
-        "발표 12/08 · 리뷰 12/09~12/23"
-      ],
-      "note": "12/02 확인 · 신청 완료. 건조한 겨울철 방에 두는 가습기 겸 히터예요. 본문 영상 1개까지 첨부하면 됩니다.",
-      "image": null,
-      "url": "https://tqueens.net/taste/1674374",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-02"
-    },
-    {
       "id": "deal-toss-ozland-crispyroll-660g",
       "cat": "deal",
       "hot": null,
@@ -3463,29 +3440,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-12-03"
     },
     {
-      "id": "exp-revu-morninghill-pension",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "여행·숙박",
-      "title": "[가평] 모닝힐펜션 평일 1박숙박권+아메리카노",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 3명 · 신청 24명",
-      "deadline": "2026-12-07",
-      "deadlineText": null,
-      "meta": [
-        "레뷰 배송형",
-        "성인 2인 1박 + 아메리카노 2잔",
-        "발표 12/08 · 리뷰 12/09~12/22"
-      ],
-      "note": "12/03 확인 · 일~목 체크인만 되고 금·토·공휴일은 제외예요. 숯불 그릴은 2만원 추가. 가평 대성리라 ITX 청춘열차로도 갈 수 있습니다.",
-      "image": null,
-      "url": "https://www.revu.net/campaign/1446192",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-03"
-    },
-    {
       "id": "exp-revu-seokmodo-pension",
       "cat": "exp",
       "hot": null,
@@ -3506,100 +3460,6 @@ window.DEUKTEM_DATA = {
       "image": null,
       "url": "https://www.revu.net/campaign/1445613",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-03"
-    },
-    {
-      "id": "exp-revu-luceville-jeju",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "여행·숙박",
-      "title": "[제주] 루체빌 호텔 숙박+조식+온천·수영장",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 6명 · 신청 62명",
-      "deadline": "2026-12-07",
-      "deadlineText": null,
-      "meta": [
-        "레뷰 배송형",
-        "디럭스·패밀리 1박 + 조식 2인 + 온천·수영장 2인",
-        "발표 12/08 · 리뷰 12/09~12/22"
-      ],
-      "note": "12/03 확인 · 숙박·조식·온천이 모두 포함돼 알찬 구성이에요. 월~목 입실만 되고 온천장은 차로 5분(렌터카 필요), 추가 인원은 1.1만원입니다. 항공권은 본인 부담이에요.",
-      "image": null,
-      "url": "https://www.revu.net/campaign/1430632",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-03"
-    },
-    {
-      "id": "exp-rplace-daebudo-marina",
-      "cat": "exp",
-      "hot": null,
-      "platform": "리뷰플레이스",
-      "pkey": "etc",
-      "tag": "여행·숙박",
-      "title": "[안산] 대부도 마리나 관광호텔 더블룸 2인 1박",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 10명 · 신청 12명",
-      "deadline": "2026-12-07",
-      "deadlineText": null,
-      "meta": [
-        "리뷰플레이스 배송형",
-        "더블룸 2인 · 무료 주차 · 조식 없음",
-        "발표 12/08 · 리뷰 12/09~12/22"
-      ],
-      "note": "12/03 확인 · 신청 12명에 10명을 뽑아 사실상 가장 확률이 높아요. 일~목 15~23시 입실, 금·토 불가. 네이버 예약 방문자 리뷰까지 남겨야 해서 네이버 로그인이 필요합니다.",
-      "image": null,
-      "url": "https://www.reviewplace.co.kr/pr/?id=324287",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-03"
-    },
-    {
-      "id": "exp-revu-gdevil-keyboard",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "가전·디지털",
-      "title": "[지데빌] 손목이 편한 인체공학키보드",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 10명 · 신청 929명",
-      "deadline": "2026-12-07",
-      "deadlineText": null,
-      "meta": [
-        "레뷰 배송형",
-        "블로그 1,000자 + 사진 15장 + 타이핑 영상 1개",
-        "발표 12/09 · 리뷰 12/10~12/16"
-      ],
-      "note": "12/03 확인 · 신청 완료. 손목이 꺾이지 않는 배열의 키보드예요. 얼굴 없이 책상 위 사용 장면만 찍으면 됩니다.",
-      "image": null,
-      "url": "https://www.revu.net/campaign/1447226",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-03"
-    },
-    {
-      "id": "quiz-namyangju-yearend-event",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "상품권",
-      "title": "2026 남양주시 연말 정산 EVENT",
-      "highlight": "네이버페이 5천원 40명",
-      "highlightSub": "키워드 5개 고르기 · 1분",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-07",
-      "deadlineText": "응모 마감 12/07 · 발표 12/09",
-      "meta": [
-        "남양주시",
-        "발표 12/09 · 네이버폼"
-      ],
-      "note": "12/03 확인 · 응모 완료. 올해 남양주시 키워드 10개 중 5개만 고르고 이름·번호를 넣으면 됩니다.",
-      "image": null,
-      "url": "https://form.naver.com/response/LKPj13cdjyv",
-      "cta": "이벤트 참여하기",
       "verifiedAt": "2026-12-03"
     },
     {
