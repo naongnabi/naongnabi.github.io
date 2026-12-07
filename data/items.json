@@ -6,8 +6,129 @@
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-07T06:50:00+09:00",
+  "updatedAt": "2026-12-08T06:51:00+09:00",
   "items": [
+    {
+      "id": "quiz-rice-power-exam",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "네이버페이",
+      "title": "2026 쌀력고사 듣기평가 — 우리 쌀 상식 퀴즈",
+      "highlight": "네이버페이 5,000원 1,000명",
+      "highlightSub": "4문항 · 3분",
+      "answer": [
+        "② 여러 쌀 음식을 보여 주려고",
+        "① 쌀밥·쌀떡·쌀케이크",
+        "④ 나이·장소 상관없이 누구나",
+        "한국쌀산업연합회"
+      ],
+      "deadline": "2026-12-14",
+      "deadlineText": null,
+      "meta": [
+        "한국쌀산업연합회",
+        "네이버페이 5,000원 · 1,000명 추첨",
+        "발표 12/17 개별 기프티콘"
+      ],
+      "note": "12/08 확인 · 응모 완료. 랩 영상 가사에서 정답을 찾는 듣기평가예요.",
+      "image": null,
+      "url": "https://vo.la/qCeD78L",
+      "cta": "퀴즈 풀기",
+      "verifiedAt": "2026-12-08"
+    },
+    {
+      "id": "exp-revu-hotelone-innocity",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "여행·숙박",
+      "title": "[전주/완주] 호텔원 이노시티 일요일 1박",
+      "highlight": "0원 숙박",
+      "highlightSub": "모집 5명 · 신청 10명",
+      "deadline": "2026-12-14",
+      "deadlineText": null,
+      "meta": [
+        "전북 완주 이서면 (전북 혁신도시)",
+        "성인 2인 · 일요일만, 객실 지정 불가",
+        "발표 12/15 · 콘텐츠 12/16~12/28"
+      ],
+      "note": "12/08 확인 · 경쟁률 1:2로 이번 주 숙박 캠페인 중 가장 낮아요. 서울에서 2시간 거리.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1449073",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-08"
+    },
+    {
+      "id": "exp-revu-taean-thesum491",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "여행·숙박",
+      "title": "[태안] 더쉼491 독채 펜션 2인 1박",
+      "highlight": "0원 숙박",
+      "highlightSub": "모집 3명 · 신청 32명",
+      "deadline": "2026-12-09",
+      "deadlineText": null,
+      "meta": [
+        "충남 태안 독채 펜션 (35~41만원 상당)",
+        "성인 2인 · 일~목 입실",
+        "발표 12/11 · 콘텐츠 12/12~12/29"
+      ],
+      "note": "12/08 확인 · 바비큐 5만원 선택, 8세 이하 자녀 2인 무료, 해루질 체험 소개가 미션이에요.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1449285",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-08"
+    },
+    {
+      "id": "exp-revu-japan-hanageshiki",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "여행·숙박",
+      "title": "[일본] 호텔 하나게시키 2인 1박 (후쿠오카 우키하 온천)",
+      "highlight": "0원 숙박",
+      "highlightSub": "모집 5명 · 신청 9명",
+      "deadline": "2026-12-13",
+      "deadlineText": null,
+      "meta": [
+        "후쿠오카 근교 우키하 온천 료칸",
+        "2인 1박 + 석식·조식 포함 (25만원 상당)",
+        "발표 12/15 · 콘텐츠 12/16~12/30"
+      ],
+      "note": "12/08 확인 · 항공권은 본인 부담, 온천 여행 좋아하면 경쟁률 1:1.8로 가장 유리해요.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1449570",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-08"
+    },
+    {
+      "id": "exp-revu-dinus-heating-cushion",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "생활가전",
+      "title": "[디누스] 탄소방석 그레이 2인용 전기방석",
+      "highlight": "0원 배송형",
+      "highlightSub": "모집 10명 · 신청 576명",
+      "deadline": "2026-12-10",
+      "deadlineText": null,
+      "meta": [
+        "레뷰 배송형",
+        "블로그 1,000자+사진 15장 (영상 미션 없음)",
+        "발표 12/14 · 리뷰 12/15~12/23"
+      ],
+      "note": "12/08 확인 · 신청 완료. 겨울철 소파·침대에 까는 2인용 온열 방석이에요.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1449428",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-08"
+    },
     {
       "id": "quiz-kdca-health-talk",
       "cat": "quiz",
