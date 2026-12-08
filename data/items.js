@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-08T06:51:00+09:00",
+  "updatedAt": "2026-12-09T07:15:00+09:00",
   "items": [
     {
       "id": "quiz-rice-power-exam",
@@ -896,31 +896,6 @@ window.DEUKTEM_DATA = {
       "image": "assets/thumbs/deal-coupang-comet-wide-moisture-absorber-250g-24.webp",
       "url": "https://link.coupang.com/a/i2pwyH2gRE",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-28"
-    },
-    {
-      "id": "quiz-kstamp-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "커피·치킨",
-      "title": "2026년 한국우표포털 만족도 설문조사 이벤트",
-      "highlight": "치킨 교환권 15명 · 커피 40명",
-      "highlightSub": "설문 22문항 · 6분",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-08",
-      "deadlineText": null,
-      "meta": [
-        "한국우표포털(우정사업본부)",
-        "랜덤우표 50명 · 케이크 5명 · 치킨 15명 · 커피 40명",
-        "발표 12/10 · 주소 입력 필요"
-      ],
-      "note": "11/28 확인 · 응모 완료. 로그인 없이 네이버폼으로 참여, 개인정보 동의 후 이름·연락처·주소를 적어요.",
-      "url": "https://form.naver.com/response/GCp2zo64P7F",
-      "cta": "설문 참여하기",
       "verifiedAt": "2026-11-28"
     },
     {
@@ -3059,28 +3034,6 @@ window.DEUKTEM_DATA = {
       ]
     },
     {
-      "id": "contest-siheung-bike-photo",
-      "cat": "contest",
-      "hot": null,
-      "platform": "시흥시",
-      "pkey": "gov",
-      "tag": "사진",
-      "title": "시화방조제 자전거 디자인·태양광 사진 공모전",
-      "highlight": "1등 15만원 상당 · 총 8명",
-      "highlightSub": "누구나 · 폰 사진 OK",
-      "deadline": "2026-12-08",
-      "deadlineText": null,
-      "meta": [
-        "시화방조제 자전거길",
-        "오이도박물관 맞은편 840m",
-        "12/8 23:30 마감"
-      ],
-      "note": "11/18 확인 · 시화방조제 자전거길(시흥 구간)의 디자인 태양광을 직접 찍은 사진이 주제예요. 오이도박물관 맞은편 840m 구간에서 찍으면 됩니다.",
-      "url": "https://www.siheung.go.kr/main/saeol/gosi/view.do?seCode=01&notAncmtMgtNo=86651&mId=0401040100",
-      "cta": "공모 요강 보기",
-      "verifiedAt": "2026-11-18"
-    },
-    {
       "id": "contest-smartcity-ai-idea",
       "cat": "contest",
       "hot": null,
@@ -3328,30 +3281,6 @@ window.DEUKTEM_DATA = {
       ]
     },
     {
-      "id": "quiz-gwcf-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "커피",
-      "title": "강원문화재단 2026 고객만족도조사",
-      "highlight": "커피쿠폰 100명",
-      "highlightSub": "38문항 · 추첨 100명",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-08",
-      "deadlineText": "응모 마감 12/08 · 발표 12/11",
-      "meta": [
-        "강원문화재단",
-        "발표 12/11 · 구글폼"
-      ],
-      "note": "11/21 응모 완료 · 구글폼 38문항 · 줄건너뛰기 없음",
-      "url": "https://forms.gle/YoSjWPHdbXJTMw3k6",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-11-21"
-    },
-    {
       "id": "deal-coupang-homeplanet-humidifier-4l",
       "cat": "deal",
       "hot": null,
@@ -3538,52 +3467,6 @@ window.DEUKTEM_DATA = {
       "verifiedAt": "2026-12-01"
     },
     {
-      "id": "exp-revu-euphoria-glamping",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "여행·숙박",
-      "title": "[가평] 유포리아 글램핑 1박 숙박이용권",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 10명 · 신청 30명",
-      "deadline": "2026-12-08",
-      "deadlineText": null,
-      "meta": [
-        "레뷰 배송형",
-        "성인 2인 · 1박 숙박권",
-        "발표 12/09 · 리뷰 12/10~12/23"
-      ],
-      "note": "12/03 확인 · 경쟁률 3:1로 낮은 편이에요. 월~목만 입실 가능하고 노천탕 5만원·바베큐 세트는 50% 할인가로 본인 부담입니다. 서울 근교라 교통비 부담이 적어요.",
-      "image": null,
-      "url": "https://www.revu.net/campaign/1446760",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-03"
-    },
-    {
-      "id": "exp-revu-seokmodo-pension",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "여행·숙박",
-      "title": "[인천] 석모도 박정아 펜션 2인 숙박 이용권",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 4명 · 신청 6명",
-      "deadline": "2026-12-08",
-      "deadlineText": null,
-      "meta": [
-        "레뷰 배송형",
-        "2인 기준 · 숯불 무료(재료 지참)",
-        "발표 12/09 · 리뷰 12/10~12/24"
-      ],
-      "note": "12/03 확인 · 신청 6명에 4명 뽑아 확률이 가장 높은 편이에요. 금·토·공휴일 불가, 반려견·영유아 동반 불가입니다. 강화도에서 배로 들어가는 섬이라 하루 일정으로 다녀오기 좋아요.",
-      "image": null,
-      "url": "https://www.revu.net/campaign/1445613",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-03"
-    },
-    {
       "id": "exp-rplace-unihotel-paju",
       "cat": "exp",
       "hot": null,
@@ -3756,6 +3639,173 @@ window.DEUKTEM_DATA = {
       "url": "https://form.naver.com/response/K03kpNT3INE",
       "cta": "설문 참여하기",
       "verifiedAt": "2026-12-07"
+    },
+    {
+      "id": "exp-revu-anyang-urbanboutique",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "여행·숙박",
+      "title": "[안양] 어반부티크호텔 2인 1박 + 조식",
+      "highlight": "0원 숙박",
+      "highlightSub": "모집 3명 · 신청 40명",
+      "deadline": "2026-12-13",
+      "deadlineText": null,
+      "meta": [
+        "경기 안양 (인덕원역 도보 5분)",
+        "성인 2인 · 일~금 입실 · 조식 포함",
+        "발표 12/15 · 콘텐츠 12/16~12/29"
+      ],
+      "note": "12/09 확인 · 서울에서 가깝고 조식까지 포함된 2인 숙박이에요. 경쟁률 1:13.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1450048",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-09"
+    },
+    {
+      "id": "exp-revu-busan-aneuk-gwangalli",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "여행·숙박",
+      "title": "[부산] 아늑호텔 광안리 2인 1박 + 라면",
+      "highlight": "0원 숙박",
+      "highlightSub": "모집 6명 · 신청 84명",
+      "deadline": "2026-12-14",
+      "deadlineText": null,
+      "meta": [
+        "부산 광안리 바다 전망",
+        "2인 제한(1인 방문 불가) · 일~목 입실, 일요일 20시 체크인",
+        "발표 12/15 · 콘텐츠 12/16~12/30"
+      ],
+      "note": "12/09 확인 · 숙박권에 한강라면 무료 제공, 미션에 20초 영상이 들어가요.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1449133",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-09"
+    },
+    {
+      "id": "exp-revu-pocheon-cocosoop",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "여행·숙박",
+      "title": "[포천] 코코숲 바베큐&글램핑 이용권 택1 (2인)",
+      "highlight": "0원 체험",
+      "highlightSub": "모집 5명 · 신청 44명",
+      "deadline": "2026-12-13",
+      "deadlineText": null,
+      "meta": [
+        "경기 포천 (4만원 상당)",
+        "2인 기준 · 바베큐 이용권 또는 글램핑 1박+숯불 선택",
+        "발표 12/14 · 콘텐츠 12/15~12/28"
+      ],
+      "note": "12/09 확인 · 서울 근교 당일 바베큐나 1박 글램핑 중 골라 쓸 수 있어요. 경쟁률 1:8.8.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1449903",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-09"
+    },
+    {
+      "id": "exp-revu-japan-sutton-hakata",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "여행·숙박",
+      "title": "[일본] 서튼호텔 하카타시티 2인 1박 + 조식",
+      "highlight": "0원 숙박",
+      "highlightSub": "모집 5명 · 신청 25명",
+      "deadline": "2026-12-13",
+      "deadlineText": null,
+      "meta": [
+        "후쿠오카 하카타역 인근",
+        "2인 제한 · 1박 + 조식 (정가 30만원 상당)",
+        "발표 12/15 · 콘텐츠 12/16~12/30"
+      ],
+      "note": "12/09 확인 · 항공권은 본인 부담이지만 경쟁률 1:5로 가장 유리한 해외 숙박이에요.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1450256",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-09"
+    },
+    {
+      "id": "exp-rplace-daebudo-marina-hotel",
+      "cat": "exp",
+      "hot": null,
+      "platform": "리뷰플레이스",
+      "pkey": "etc",
+      "tag": "여행·숙박",
+      "title": "[경기/안산] 대부도 마리나 관광호텔 더블룸 1박 (2인 기준)",
+      "highlight": "0원 숙박",
+      "highlightSub": "모집 10명 · 신청 4명",
+      "deadline": "2026-12-15",
+      "deadlineText": null,
+      "meta": [
+        "경기 안산 대부도",
+        "2인 기준 더블룸 · 일~목 15~23시 방문 (금·토 불가)",
+        "발표 12/16 · 리뷰 12/17~12/30"
+      ],
+      "note": "12/09 확인 · 경쟁률 1:0.4로 이번 주 숙박 중 가장 유리해요. 네이버 예약 리뷰가 필수 미션이에요.",
+      "image": null,
+      "url": "https://reviewplace.co.kr/pr/?id=325929",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-09"
+    },
+    {
+      "id": "quiz-dgo-opera-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "커피·제과",
+      "title": "2026 대구오페라하우스 SNS 채널 만족도 조사",
+      "highlight": "배민 1만원·커피 기프티콘 40명",
+      "highlightSub": "17문항 · 4분",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-13",
+      "deadlineText": null,
+      "meta": [
+        "대구오페라하우스",
+        "배달의민족 1만원권·커피 기프티콘 · 40명 추첨",
+        "마감 12/13"
+      ],
+      "note": "12/09 확인 · 응모 완료. 네이버폼 한 장으로 끝나는 SNS 만족도 조사예요.",
+      "image": null,
+      "url": "https://form.naver.com/response/FJiuGBYjWI0",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-09"
+    },
+    {
+      "id": "quiz-happyprices-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "상품권",
+      "title": "착한가격업소·홈페이지 이용자 만족도 설문조사",
+      "highlight": "소정의 경품 103명",
+      "highlightSub": "5페이지 · 5분",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-16",
+      "deadlineText": null,
+      "meta": [
+        "행정안전부",
+        "1만원 상당 외 · 103명",
+        "마감 12/16"
+      ],
+      "note": "12/09 확인 · 착한가격업소 홈페이지를 써본 사람 대상 문항이 많아 이용 경험 있는 분께 맞아요.",
+      "image": null,
+      "url": "https://forms.gle/ZUA4nJT8RPz4Vvo28",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-09"
     }
   ]
 };
