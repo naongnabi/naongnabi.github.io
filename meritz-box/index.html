@@ -16,6 +16,14 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 <meta name="apple-mobile-web-app-title" content="메리츠 보관함" />
 <link rel="stylesheet" href="style.css?v=20261202v" />
+<!-- Google 애널리틱스 4 (GA4) — 2026-12-08 설치, 측정 ID G-7X9PJ9433D (오늘도득템과 같은 속성) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7X9PJ9433D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-7X9PJ9433D');
+</script>
 </head>
 <body>
 <header class="topbar">
@@ -162,5 +170,11 @@
     });
   }
 </script>
+
+<!-- 방문자 카운터 (hits.sh) — 화면에는 보이지 않게 1px 픽셀로만 셉니다.
+     누적 https://hits.sh/naongnabi.github.io/meritz-box.svg
+     일별·누적 수치는 API로 확인: https://hits.sh/api/urns/naongnabi.github.io/meritz-box -->
+<img src="https://hits.sh/naongnabi.github.io/meritz-box.svg" alt="" width="1" height="1"
+     style="position:absolute;left:-9999px;opacity:0;" referrerpolicy="no-referrer" aria-hidden="true" />
 </body>
 </html>
