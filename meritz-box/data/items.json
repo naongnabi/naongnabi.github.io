@@ -1,1916 +1,1940 @@
 {
-  "title": "메리츠 이미지 보관함",
-  "updated": "2026-12-08",
-  "updatedLabel": "12월 8일 · 115장",
-  "categories": [
-    {
-      "id": "all",
-      "label": "전체",
-      "emoji": "🗂️"
-    },
-    {
-      "id": "exam",
-      "label": "시험장·응시 안내",
-      "emoji": "📍"
-    },
-    {
-      "id": "dday",
-      "label": "D-Day·독려·합격",
-      "emoji": "⏳"
-    },
-    {
-      "id": "tips",
-      "label": "학습 Tip·용어정리",
-      "emoji": "🔥"
-    },
-    {
-      "id": "guide",
-      "label": "앱 가이드",
-      "emoji": "🧭"
-    },
-    {
-      "id": "quiz",
-      "label": "매일 1분 퀴즈",
-      "emoji": "🎯"
-    },
-    {
-      "id": "notice",
-      "label": "리워드·공지",
-      "emoji": "🎁"
-    },
-    {
-      "id": "morning",
-      "label": "아침응원·캐릭터",
-      "emoji": "🌅"
-    }
-  ],
-  "items": [
-    {
-      "id": "quiz-13",
-      "cat": "quiz",
-      "title": "13탄 · 계약 후 알릴 의무(통지의무) O/X",
-      "desc": "O/X 3문제 · 서면 통지+증권 확인 · 30일 공실 vs 15일 수선 · 실손도 통지",
-      "tags": [
-        "계약후알릴의무",
-        "통지의무",
-        "알릴의무",
-        "승인배서",
-        "30일",
-        "15일",
-        "신체손해보험",
-        "O/X",
-        "13탄"
-      ],
-      "thumb": "assets/thumbs/meritz-daily-quiz-20261208.webp",
-      "full": "assets/meritz-daily-quiz-20261208.png",
-      "file": "메리츠-1분퀴즈-13탄-계약후알릴의무.png",
-      "date": "2026-12-08",
-      "answer": "정답은 ① O · ② O · ③ X 입니다\n\n① ⭕ 계약 후 위험이 바뀌면 '지체 없이 서면으로' 회사에 알리고 확인(승인 배서)을 받아야 해요\n· 전화·말로만 한 건 통지가 아니에요. 서면 통지 + 보험증권 확인까지가 한 세트입니다.\n\n② ⭕ 건물을 30일 이상 계속 비워두거나 휴업하면 통지 대상이에요\n· 구조 변경·개축·증축이나 '15일 이상 수선'도 통지 대상입니다. 30일(공실·휴업)과 15일(수선)을 바꿔 놓는 함정이 자주 나와요.\n\n③ ❌ 실손의료보험(신체손해보험)에도 통지할 게 있습니다\n· 피보험자의 직업·직무가 바뀌거나(자가용 → 영업용 운전자), 이륜차·원동기장치자전거를 계속 사용하면 알려야 합니다.\n\n🔹 시험 함정 한 줄\n· 알릴 의무는 '계약 전(고지)'과 '계약 후(통지)' 두 가지 — 오늘 문제는 계약 후!\n· 통지의무를 어기면 회사가 쓰는 건 '해지권'(취소권 아님). 알게 된 날부터 1개월 내 해지\n\n화요일 아침, 1분으로 계약 후 알릴 의무까지 정리하고 시작해요 🔥"
-    },
-    {
-      "id": "quiz-12",
-      "cat": "quiz",
-      "title": "12탄 · 지급기한·소멸시효 숫자 빈칸",
-      "desc": "숫자 빈칸 3문제 · 사람 3영업일 vs 재산 7일 · 보험료 청구권 2년",
-      "tags": [
-        "지급기한",
-        "소멸시효",
-        "3영업일",
-        "7일",
-        "2년",
-        "3년",
-        "숫자빈칸",
-        "12탄"
-      ],
-      "thumb": "assets/thumbs/meritz-daily-quiz-20261207.webp",
-      "full": "assets/meritz-daily-quiz-20261207.png",
-      "file": "메리츠-1분퀴즈-12탄-지급기한-소멸시효.png",
-      "date": "2026-12-07",
-      "answer": "정답은 ① 3, ② 7, ③ 2 입니다\n\n① 상해·질병(사람) 보험금: 청구서류를 접수한 날부터 3영업일 이내 지급\n· 조사·확인이 필요해 3영업일 초과가 예상되면 지연 사유와 예정일을 미리 알려줍니다.\n\n② 재산·배상책임 보험금: 지급할 보험금이 결정된 후 7일 이내 지급\n· '7영업일'이 아니라 그냥 '7일'인 점! 사람(3영업일)과 물건(7일)을 꼭 구분하세요.\n\n③ 보험회사의 보험료 청구권 소멸시효: 2년\n· 반대로 계약자·피보험자·수익자의 보험금 청구권, 보험료/해약환급금 반환청구권은 3년입니다.\n\n🔹 시험 함정 한 줄\n· '금·반환은 3년, 료는 2년'! (보험금·환급금·반환 = 3년 / 회사가 받는 보험료 = 2년)\n· 사람 3영업일 / 재산 7일 / 청약철회 보험료 반환 3영업일\n\n월요일 아침 1분 퀴즈로 숫자 3개 딱 잡고 시작해 보세요 🔥"
-    },
-    {
-      "id": "quiz-11",
-      "cat": "quiz",
-      "title": "11탄 · 제3보험(상해·질병·간병) O/X",
-      "desc": "O/X 3문제 · 그레이존 · 질병사망은 특약만(80세·2억)",
-      "tags": [
-        "제3보험",
-        "상해보험",
-        "질병보험",
-        "간병보험",
-        "그레이존",
-        "질병사망",
-        "O/X",
-        "11탄"
-      ],
-      "thumb": "assets/thumbs/meritz-daily-quiz-20261206.webp",
-      "full": "assets/meritz-daily-quiz-20261206.png",
-      "file": "메리츠-1분퀴즈-11탄-제3보험.png",
-      "date": "2026-12-06",
-      "answer": "정답은 ① X, ② O, ③ O 입니다\n\n① ❌ 제3보험은 손해보험의 한 종류가 아닙니다\n· 보험업법상 생명보험·손해보험과 나란한 '독립된 제3보험업'이고, 상법상으로는 인보험에 속합니다.\n· 손해보험회사도 제3보험을 팔 수 있어(겸영) '손해보험의 한 갈래'로 착각하기 쉬운 함정입니다.\n\n② ⭕ 제3보험은 정액보상·실손보상 모두 가능합니다\n· 손해보험(실손)과 생명보험(정액) 사이에 걸쳐 있어 '그레이존(Gray Zone)'이라고 부릅니다.\n· 실손 담보를 여러 개 가입해 실제 손해액을 넘으면 독립책임액 비례보상으로 지급합니다.\n\n③ ⭕ 제3보험 주보험에는 질병사망 보장이 없고, 특약으로만 부가할 수 있습니다\n· 손해보험회사 질병사망 특약 요건: ① 보험만기 80세 이하 ② 개인당 보험금액 2억 원 이내 ③ 만기 환급금이 납입보험료 합계 이내\n\n🔹 시험 함정 한 줄\n· 그레이존 = 정액 O + 실손 O / 질병사망 = 주계약 X, 특약만(80세·2억)\n· 제3보험 3형제 = 상해·질병·간병 (사망·생존은 생명보험, 재산손해·배상책임은 손해보험)\n· 15세 미만자·심신상실자·심신박약자의 사망을 보험사고로 한 계약은 무효(상법 제732조)\n\n오늘도 1분만 투자하고 하루 시작해 보세요 🔥"
-    },
-    {
-      "id": "quiz-10",
-      "cat": "quiz",
-      "title": "10탄 · 계약 전 알릴 의무(고지의무)",
-      "desc": "4지선다 · 고지의무자 vs 보험수익자 · 설계사 고지수령권",
-      "tags": [
-        "고지의무",
-        "계약전알릴의무",
-        "보험수익자",
-        "고지수령권",
-        "제척기간",
-        "10탄"
-      ],
-      "thumb": "assets/thumbs/meritz-daily-quiz-20261205.webp",
-      "full": "assets/meritz-daily-quiz-20261205.png",
-      "file": "메리츠-1분퀴즈-10탄-계약전알릴의무.png",
-      "date": "2026-12-05",
-      "answer": "정답은 ②번입니다\n✔️ 고지의무자는 보험계약자·피보험자 및 이들의 대리인입니다.\n❌ 보험수익자는 고지의무자에 포함되지 않습니다!\n\n✔️ 고지수령권자 확인\n· 고지수령권 있음: 보험회사, 보험대리점, 인보험의 보험의(保險醫)\n· 고지수령권 없음: 보험설계사 (계약체결대리권이 없기 때문)\n\n🔹 시험 함정\n· 위반 해지권 제척기간: 위반 사실을 안 날로부터 1개월, 계약 성립일로부터 3년 이내에만 해지 가능\n· 단, 계약 체결 당시 회사가 이미 알았거나 중과실로 알지 못한 때에는 해지할 수 없습니다.\n\n오늘도 1분만 투자해서 고지의무 핵심 딱 정리하고 시작해 보세요 🔥"
-    },
-    {
-      "id": "quiz-9",
-      "cat": "quiz",
-      "title": "9탄 · 자동차 의무보험 숫자 빈칸",
-      "desc": "숫자 빈칸 · 대인Ⅰ 1억5천만/3천만 · 대물 2천만",
-      "tags": [
-        "자동차보험",
-        "의무보험",
-        "대인배상1",
-        "대물배상",
-        "숫자빈칸",
-        "9탄"
-      ],
-      "thumb": "assets/thumbs/meritz-daily-quiz-20261204.webp",
-      "full": "assets/meritz-daily-quiz-20261204.png",
-      "file": "메리츠-1분퀴즈-9탄-자동차의무보험.png",
-      "date": "2026-12-04",
-      "answer": "1번은 1억 5천만 원입니다\n✔️ 대인배상Ⅰ 사망 최고 한도는 피해자 1인당 1억 5천만 원 (최저 2,000만 원)\n✔️ 후유장애도 1급 1억 5천만 원 ~ 14급 1,000만 원\n\n2번은 3,000만 원(3천만 원)입니다\n✔️ 대인배상Ⅰ 부상 한도는 1급 3,000만 원 ~ 14급 50만 원\n\n3번은 2천만 원입니다\n✔️ 대물배상 의무 가입 한도는 1사고당 2천만 원 이상\n\n🔹 시험 함정\n· 치료 중 사망한 경우 대인배상Ⅰ 최고 한도는 1억 8천만 원(사망 1억 5천만 + 부상 1급 3천만)\n· 대인배상Ⅰ은 피해자 1인당 유한(1사고당 한도 없음) / 대물배상은 1사고당 2천만 원 한도\n· 사업용 자동차 의무보험: 대인배상Ⅰ + 대인배상Ⅱ(1억 원 이상) + 대물배상(2천만 원 이상)\n\n오늘도 빈칸 3개만 가볍게 채우고 하루 시작해 보세요 🔥"
-    },
-    {
-      "id": "quiz-8",
-      "cat": "quiz",
-      "title": "8탄 · 보험금 지급기한·소멸시효",
-      "desc": "4지선다 · 3영업일 vs 결정 후 7일 · 시효 3년/2년",
-      "tags": [
-        "보험금 지급기한",
-        "소멸시효",
-        "3영업일",
-        "가지급금",
-        "장기손해보험",
-        "8탄"
-      ],
-      "thumb": "assets/thumbs/meritz-daily-quiz-20261203.webp",
-      "full": "assets/meritz-daily-quiz-20261203.png",
-      "file": "메리츠-1분퀴즈-8탄-보험금지급기한.png",
-      "date": "2026-12-03",
-      "answer": "정답은 ②번입니다\n\n1번 ⭕ 신체보험금(상해·질병)은 청구서류를 접수한 날부터 3영업일 이내에 지급해요\n2번 ❌ 재산손해보험금은 '접수 후 3영업일'이 아니라 '지급 보험금이 결정된 후 7일 이내'입니다. 배상책임보험금도 결정 후 7일 이내!\n3번 ⭕ 보험금 청구권 소멸시효는 3년 (보험료·환급금 반환청구권도 3년)\n4번 ⭕ 보험회사의 보험료 청구권 소멸시효는 2년\n\n🔹 오늘의 한 줄\n\"사람 3영업일 / 재산·배상은 결정 후 7일 / 금·반환 3년, 료 2년\"\n\n🔹 시험 함정\n· '화재보험도 3일 이내 지급' → X (결정 후 7일)\n· 가지급금은 추정 보험금의 50%, 청구가 있을 때\n· 지급 지연이자는 보험계약대출이율 연복리\n· 화재보험 계약 후 통지: 30일 이상 공실·휴업 / 15일 이상 구조변경·수선\n\n오늘 시험, 지금까지 푼 퀴즈만 다시 보고 자신 있게 들어가세요! 합격 응원합니다 🔥"
-    },
-    {
-      "id": "quiz-7",
-      "cat": "quiz",
-      "title": "7탄 · 모집질서 O/X",
-      "desc": "O/X 3문제 · 승환 · 특별이익 · 실명제",
-      "tags": [
-        "모집질서",
-        "O/X",
-        "승환계약",
-        "특별이익",
-        "모집자실명제",
-        "7탄"
-      ],
-      "thumb": "assets/thumbs/meritz-daily-quiz-20261202.webp",
-      "full": "assets/meritz-daily-quiz-20261202.png",
-      "file": "메리츠-1분퀴즈-7탄-모집질서OX.png",
-      "date": "2026-12-02",
-      "answer": "정답은 ① O · ② O · ③ X 입니다\n\n1번은 ⭕ 예요\n✔️ 기존 보험을 부당하게 해지시키고 새 계약을 청약하게 하거나 권유하는 것도 금지행위(승환계약)예요\n✔️ 단, 기존 계약과 보장 내용이 비슷한 경우만 해당합니다\n\n2번은 ⭕ 예요\n✔️ 최초 1년간 납입되는 보험료의 10%와 3만원 중 적은 금액은 특별이익이 아니에요\n✔️ 이걸 넘기면 3년 이하 징역 또는 3천만원 이하 벌금 — 요구해서 받은 계약자도 똑같이 처벌됩니다\n\n3번은 ❌ 예요\n✔️ 다른 모집종사자 명의로 모집하면 '모집자실명제' 위반 → 1천만원 이하 과태료\n✔️ 보험업법 제97조 금지행위는 1천만원 이하, 금소법 제21조 부당권유는 1억원 이하!\n\n🔹 오늘의 한 줄\n\"승환·특별이익·명의대여는 금지 / 10%·3만원은 예외 / 실명제 위반은 1천만원\"\n\n내일 시험, 오늘 푼 것만 다시 보고 편하게 쉬세요! 파이팅입니다 🔥"
-    },
-    {
-      "id": "exam-venue-list",
-      "cat": "exam",
-      "title": "전국 시험장 17곳 안내표 (서울 독산역 통합)",
-      "desc": "서울 독산역 금천롯데타워 포함 · 전국 17곳 한 장에",
-      "tags": [
-        "시험장",
-        "주소",
-        "전국",
-        "안내표",
-        "17곳",
-        "독산역"
-      ],
-      "thumb": "assets/thumbs/exam-venue-list.webp",
-      "full": "assets/exam-venue-list.jpg",
-      "file": "메리츠-전국시험장-주소안내표.jpg",
-      "date": "2026-12-01",
-      "fit": "tall"
-    },
-    {
-      "id": "exam-venue-seoul-doksan",
-      "cat": "exam",
-      "title": "서울 · 독산역 금천롯데타워",
-      "desc": "지도·건물 외관·오시는 길",
-      "tags": [
-        "서울",
-        "독산역",
-        "금천롯데타워",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-venue-seoul-doksan.webp",
-      "full": "assets/exam-venue-seoul-doksan.jpg",
-      "file": "메리츠-시험장-서울-독산역.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-venue-incheon-bucheon",
-      "cat": "exam",
-      "title": "인천 · 메리츠화재 부천사옥 10층",
-      "desc": "지도·건물 외관·주차 안내",
-      "tags": [
-        "인천",
-        "부천",
-        "메리츠화재",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-venue-incheon-bucheon.webp",
-      "full": "assets/exam-venue-incheon-bucheon.jpg",
-      "file": "메리츠-시험장-인천-부천사옥.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-venue-suwon-chamber",
-      "cat": "exam",
-      "title": "수원 · 수원상공회의소 지하1층",
-      "desc": "지도·건물 외관·주차 안내",
-      "tags": [
-        "수원",
-        "상공회의소",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-venue-suwon-chamber.webp",
-      "full": "assets/exam-venue-suwon-chamber.jpg",
-      "file": "메리츠-시험장-수원-상공회의소.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-venue-suwon-convention",
-      "cat": "exam",
-      "title": "수원 · 수원컨벤션센터 4층",
-      "desc": "지도·건물 외관·주차 안내",
-      "tags": [
-        "수원",
-        "컨벤션센터",
-        "광교",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-venue-suwon-convention.webp",
-      "full": "assets/exam-venue-suwon-convention.jpg",
-      "file": "메리츠-시험장-수원-컨벤션센터.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-venue-suwon-ibis",
-      "cat": "exam",
-      "title": "수원 · 이비스 앰버서더 호텔 7층",
-      "desc": "지도·건물 외관·주차 안내",
-      "tags": [
-        "수원",
-        "이비스",
-        "호텔",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-venue-suwon-ibis.webp",
-      "full": "assets/exam-venue-suwon-ibis.jpg",
-      "file": "메리츠-시험장-수원-이비스호텔.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-venue-daejeon-urideul",
-      "cat": "exam",
-      "title": "대전 · 우리들공원 앞 건물 3층",
-      "desc": "중앙로역 4번 출구 도보 2분",
-      "tags": [
-        "대전",
-        "중앙로역",
-        "우리들공원",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-venue-daejeon-urideul.webp",
-      "full": "assets/exam-venue-daejeon-urideul.jpg",
-      "file": "메리츠-시험장-대전-우리들공원.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-venue-daegu-textile",
-      "cat": "exam",
-      "title": "대구 · 텍스타일콤플렉스 2층",
-      "desc": "팔공로 227 · 지하주차 무료",
-      "tags": [
-        "대구",
-        "텍스타일콤플렉스",
-        "팔공로",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-venue-daegu-textile.webp",
-      "full": "assets/exam-venue-daegu-textile.jpg",
-      "file": "메리츠-시험장-대구-텍스타일콤플렉스.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-venue-gwangju-ocean3",
-      "cat": "exam",
-      "title": "광주 · 오션3빌딩 4층",
-      "desc": "지도·건물 외관·주차 안내",
-      "tags": [
-        "광주",
-        "오션3빌딩",
-        "상무지구",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-venue-gwangju-ocean3.webp",
-      "full": "assets/exam-venue-gwangju-ocean3.jpg",
-      "file": "메리츠-시험장-광주-오션3빌딩.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-venue-ulsan-hyundai",
-      "cat": "exam",
-      "title": "울산 · 현대해상 울산사옥 21층",
-      "desc": "지도·건물 외관·주차 안내",
-      "tags": [
-        "울산",
-        "현대해상",
-        "삼산로",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-venue-ulsan-hyundai.webp",
-      "full": "assets/exam-venue-ulsan-hyundai.jpg",
-      "file": "메리츠-시험장-울산-현대해상.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-venue-pohang-queen",
-      "cat": "exam",
-      "title": "포항 · 더퀸예식장 4층",
-      "desc": "대이로 18 · 시외버스터미널 5분",
-      "tags": [
-        "포항",
-        "더퀸예식장",
-        "대이로",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-venue-pohang-queen.webp",
-      "full": "assets/exam-venue-pohang-queen.jpg",
-      "file": "메리츠-시험장-포항-더퀸예식장.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-venue-busan-meritz",
-      "cat": "exam",
-      "title": "부산 · 메리츠화재 부산사옥 21층/2층",
-      "desc": "부산진역 4번 출구 도보 2분",
-      "tags": [
-        "부산",
-        "부산진역",
-        "메리츠화재",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-venue-busan-meritz.webp",
-      "full": "assets/exam-venue-busan-meritz.jpg",
-      "file": "메리츠-시험장-부산-부산사옥.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-venue-changwon-welfare",
-      "cat": "exam",
-      "title": "창원 · 경남종합사회복지관 3층",
-      "desc": "팔용로 272 · 인근 노상주차",
-      "tags": [
-        "창원",
-        "복지관",
-        "팔용로",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-venue-changwon-welfare.webp",
-      "full": "assets/exam-venue-changwon-welfare.jpg",
-      "file": "메리츠-시험장-창원-경남종합복지관.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-venue-jeonju-chamber",
-      "cat": "exam",
-      "title": "전주 · 전주상공회의소 7층",
-      "desc": "지도·건물 외관·주차 안내",
-      "tags": [
-        "전주",
-        "상공회의소",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-venue-jeonju-chamber.webp",
-      "full": "assets/exam-venue-jeonju-chamber.jpg",
-      "file": "메리츠-시험장-전주-상공회의소.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-venue-suncheon-chamber",
-      "cat": "exam",
-      "title": "순천 · 순천상공회의소 5층",
-      "desc": "지도·건물 외관·주차 안내",
-      "tags": [
-        "순천",
-        "상공회의소",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-venue-suncheon-chamber.webp",
-      "full": "assets/exam-venue-suncheon-chamber.jpg",
-      "file": "메리츠-시험장-순천-상공회의소.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-venue-wonju-gwea",
-      "cat": "exam",
-      "title": "원주 · 강원도경제진흥원 6층",
-      "desc": "지도·건물 외관·주차 안내",
-      "tags": [
-        "원주",
-        "강원도경제진흥원",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-venue-wonju-gwea.webp",
-      "full": "assets/exam-venue-wonju-gwea.jpg",
-      "file": "메리츠-시험장-원주-강원도경제진흥원.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-venue-gangneung-munhwa",
-      "cat": "exam",
-      "title": "강릉 · 강릉문화원 3층",
-      "desc": "지도·건물 외관·주차 안내",
-      "tags": [
-        "강릉",
-        "강릉문화원",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-venue-gangneung-munhwa.webp",
-      "full": "assets/exam-venue-gangneung-munhwa.jpg",
-      "file": "메리츠-시험장-강릉-문화원.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-venue-gangneung-knou",
-      "cat": "exam",
-      "title": "강릉 · 방통대 강릉시학습관 3층",
-      "desc": "경강로 2478 · 305호 시험장",
-      "tags": [
-        "강릉",
-        "방통대",
-        "강릉시학습관",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-venue-gangneung-knou.webp",
-      "full": "assets/exam-venue-gangneung-knou.jpg",
-      "file": "메리츠-시험장-강릉-방통대학습관.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-venue-jeju-chamber",
-      "cat": "exam",
-      "title": "제주 · 제주상공회의소 5층",
-      "desc": "청사로1길 18-4 · 주변 공영주차",
-      "tags": [
-        "제주",
-        "상공회의소",
-        "청사로",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-venue-jeju-chamber.webp",
-      "full": "assets/exam-venue-jeju-chamber.jpg",
-      "file": "메리츠-시험장-제주-상공회의소.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-pass-criteria",
-      "cat": "exam",
-      "title": "시험 합격 기준",
-      "desc": "손해·공통·제3보험 각 60점",
-      "tags": [
-        "합격기준",
-        "60점",
-        "손해보험",
-        "제3보험"
-      ],
-      "thumb": "assets/thumbs/exam-pass-criteria.webp",
-      "full": "assets/exam-pass-criteria.jpg",
-      "file": "메리츠-시험합격기준.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "exam-id-card",
-      "cat": "exam",
-      "title": "시험장 필수품 · 신분증",
-      "desc": "주민등록증·운전면허증·여권·모바일 신분증 기준",
-      "tags": [
-        "신분증",
-        "준비물",
-        "시험장"
-      ],
-      "thumb": "assets/thumbs/exam-id-card.webp",
-      "full": "assets/exam-id-card.jpg",
-      "file": "메리츠-시험장-신분증.jpg",
-      "date": "2026-12-01",
-      "fit": "tall"
-    },
-    {
-      "id": "dday-11-3rules",
-      "cat": "dday",
-      "title": "시험 D-11 오늘의 공부 3원칙",
-      "desc": "D-11 · 오늘 챙길 3가지",
-      "tags": [
-        "D-11",
-        "11일전",
-        "디데이",
-        "공부법"
-      ],
-      "thumb": "assets/thumbs/dday-11-3rules.webp",
-      "full": "assets/dday-11-3rules.jpg",
-      "file": "메리츠-D11-오늘의공부3원칙.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-10-start",
-      "cat": "dday",
-      "title": "시험 D-10 지금 시작해도 늦지 않았습니다",
-      "desc": "D-10 · 늦지 않았다",
-      "tags": [
-        "D-10",
-        "10일전",
-        "디데이",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/dday-10-start.webp",
-      "full": "assets/dday-10-start.jpg",
-      "file": "메리츠-D10-지금시작해도늦지않았습니다.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-10-alarm",
-      "cat": "dday",
-      "title": "시험 D-10 알람 (하루 1~2시간)",
-      "desc": "D-10 · 하루 1~2시간 루틴",
-      "tags": [
-        "D-10",
-        "10일전",
-        "알람",
-        "루틴"
-      ],
-      "thumb": "assets/thumbs/dday-10-alarm.webp",
-      "full": "assets/dday-10-alarm.jpg",
-      "file": "메리츠-D10-알람.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-9",
-      "cat": "dday",
-      "title": "시험 9일 전",
-      "desc": "D-9 · 남은 9일 단톡 카드",
-      "tags": [
-        "D-9",
-        "9일전",
-        "디데이",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/dday-9.webp",
-      "full": "assets/dday-9.jpg",
-      "file": "메리츠-D9-시험9일전.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-8",
-      "cat": "dday",
-      "title": "시험 8일 전",
-      "desc": "D-8 · 8일 남았다는 사실",
-      "tags": [
-        "D-8",
-        "8일전",
-        "디데이",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/dday-8.webp",
-      "full": "assets/dday-8.jpg",
-      "file": "메리츠-D8-시험8일전.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-7-ok",
-      "cat": "dday",
-      "title": "시험 D-7 문제풀이 OK? (중꺾마)",
-      "desc": "D-7 · 중요한 건 꺾여도 강한 마음",
-      "tags": [
-        "D-7",
-        "7일전",
-        "문제풀이",
-        "중꺾마"
-      ],
-      "thumb": "assets/thumbs/dday-7-ok.webp",
-      "full": "assets/dday-7-ok.jpg",
-      "file": "메리츠-D7-문제풀이OK.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-7-quiz-time",
-      "cat": "dday",
-      "title": "시험 D-7 모의고사 풀이시간",
-      "desc": "D-7 · 될거야!",
-      "tags": [
-        "D-7",
-        "7일전",
-        "모의고사",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/dday-7-quiz-time.webp",
-      "full": "assets/dday-7-quiz-time.jpg",
-      "file": "메리츠-D7-모의고사풀이시간.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-6",
-      "cat": "dday",
-      "title": "시험 6일 전",
-      "desc": "D-6 · 알고는 있겠지?",
-      "tags": [
-        "D-6",
-        "6일전",
-        "디데이",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/dday-6.webp",
-      "full": "assets/dday-6.jpg",
-      "file": "메리츠-D6-시험6일전.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-6-hurry",
-      "cat": "dday",
-      "title": "시험 D-6 얼른 들어와 문제풀어",
-      "desc": "D-6 · 모의고사 어디까지 풀었니?",
-      "tags": [
-        "D-6",
-        "6일전",
-        "모의고사",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/dday-6-hurry.webp",
-      "full": "assets/dday-6-hurry.jpg",
-      "file": "메리츠-D6-얼른들어와문제풀어.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-6-ability",
-      "cat": "dday",
-      "title": "시험 D-6 너의 능력을 보여줘",
-      "desc": "D-6 · 메리M스쿨 접속!",
-      "tags": [
-        "D-6",
-        "6일전",
-        "응원",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/dday-6-ability.webp",
-      "full": "assets/dday-6-ability.jpg",
-      "file": "메리츠-D6-너의능력을보여줘.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-5",
-      "cat": "dday",
-      "title": "시험 5일 전",
-      "desc": "D-5 · 문제풀이 약속!",
-      "tags": [
-        "D-5",
-        "5일전",
-        "디데이",
-        "문제풀이"
-      ],
-      "thumb": "assets/thumbs/dday-5.webp",
-      "full": "assets/dday-5.jpg",
-      "file": "메리츠-D5-시험5일전.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-5-study",
-      "cat": "dday",
-      "title": "시험 D-5 오늘도 공부 하실꺼죠",
-      "desc": "D-5 · 오늘도 공부하실 거죠?",
-      "tags": [
-        "D-5",
-        "5일전",
-        "독려",
-        "공부"
-      ],
-      "thumb": "assets/thumbs/dday-5-study.webp",
-      "full": "assets/dday-5-study.jpg",
-      "file": "메리츠-D5-오늘도공부하실꺼죠.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-4",
-      "cat": "dday",
-      "title": "시험 4일 전",
-      "desc": "D-4 · 지켜보고 있다",
-      "tags": [
-        "D-4",
-        "4일전",
-        "디데이",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/dday-4.webp",
-      "full": "assets/dday-4.jpg",
-      "file": "메리츠-D4-시험4일전.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-4-dino",
-      "cat": "dday",
-      "title": "시험 D-4 공부하고 합격대박 (공룡)",
-      "desc": "D-4 · 공부하고 합격 대박",
-      "tags": [
-        "D-4",
-        "4일전",
-        "공룡",
-        "합격"
-      ],
-      "thumb": "assets/thumbs/dday-4-dino.webp",
-      "full": "assets/dday-4-dino.jpg",
-      "file": "메리츠-D4-공부하고합격대박.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-3",
-      "cat": "dday",
-      "title": "시험 3일 전",
-      "desc": "D-3 · 합격전문 메리M스쿨",
-      "tags": [
-        "D-3",
-        "3일전",
-        "디데이",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/dday-3.webp",
-      "full": "assets/dday-3.jpg",
-      "file": "메리츠-D3-시험3일전.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-3-hurry",
-      "cat": "dday",
-      "title": "시험 D-3 얼른 들어와 문제풀어",
-      "desc": "D-3 · 얼른 들어와!",
-      "tags": [
-        "D-3",
-        "3일전",
-        "모의고사",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/dday-3-hurry.webp",
-      "full": "assets/dday-3-hurry.jpg",
-      "file": "메리츠-D3-얼른들어와문제풀어.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-2",
-      "cat": "dday",
-      "title": "시험 2일 전",
-      "desc": "D-2 · 파이널 점검 · 합격할 시간",
-      "tags": [
-        "D-2",
-        "2일전",
-        "디데이",
-        "파이널"
-      ],
-      "thumb": "assets/thumbs/dday-2.webp",
-      "full": "assets/dday-2.jpg",
-      "file": "메리츠-D2-시험2일전.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-2-school",
-      "cat": "dday",
-      "title": "시험 D-2 메리M스쿨 접속 안내",
-      "desc": "D-2 · 메리M스쿨 접속",
-      "tags": [
-        "D-2",
-        "2일전",
-        "메리M스쿨",
-        "접속"
-      ],
-      "thumb": "assets/thumbs/dday-2-school.webp",
-      "full": "assets/dday-2-school.jpg",
-      "file": "메리츠-D2-메리M스쿨접속.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-2days-left",
-      "cat": "dday",
-      "title": "남은 기간은 2일! 합격 할꺼야",
-      "desc": "D-2 · 남은 기간은 2일! 합격 할꺼야",
-      "tags": [
-        "D-2",
-        "2일",
-        "합격",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/dday-2days-left.webp",
-      "full": "assets/dday-2days-left.jpg",
-      "file": "메리츠-D2-남은기간2일.jpg",
-      "date": "2026-12-01",
-      "fit": "tall"
-    },
-    {
-      "id": "dday-1-final",
-      "cat": "dday",
-      "title": "시험 D-1 마무리 모의고사·오답정리",
-      "desc": "D-1 · 마무리 모의고사 + 오답정리",
-      "tags": [
-        "D-1",
-        "1일전",
-        "오답정리",
-        "마무리"
-      ],
-      "thumb": "assets/thumbs/dday-1-final.webp",
-      "full": "assets/dday-1-final.jpg",
-      "file": "메리츠-D1-마무리모의고사.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-quiz-time",
-      "cat": "dday",
-      "title": "점심시간엔 모의고사 풀이",
-      "desc": "MODE 2 · 15분이면 한 회차",
-      "tags": [
-        "모의고사",
-        "점심시간",
-        "15분",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/cheer-quiz-time.webp",
-      "full": "assets/cheer-quiz-time.jpg",
-      "file": "메리츠-독려-모의고사풀이타임.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-lunch-nap",
-      "cat": "dday",
-      "title": "점심 졸릴 시간 영상1+모의고사1 (고양이)",
-      "desc": "D-10 점심 · 영상 1 + 모의고사 1",
-      "tags": [
-        "점심",
-        "고양이",
-        "모의고사",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/cheer-lunch-nap.webp",
-      "full": "assets/cheer-lunch-nap.jpg",
-      "file": "메리츠-독려-점심졸릴시간.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-pinky-promise",
-      "cat": "dday",
-      "title": "모의고사 풀이 약속!",
-      "desc": "핑크 캐릭터 · 약속 짤",
-      "tags": [
-        "모의고사",
-        "약속",
-        "독려",
-        "캐릭터"
-      ],
-      "thumb": "assets/thumbs/cheer-pinky-promise.webp",
-      "full": "assets/cheer-pinky-promise.jpg",
-      "file": "메리츠-독려-모의고사풀이약속.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-study-timing",
-      "cat": "dday",
-      "title": "공부는 타이밍이다",
-      "desc": "지금이 그 타이밍",
-      "tags": [
-        "타이밍",
-        "독려",
-        "밈"
-      ],
-      "thumb": "assets/thumbs/cheer-study-timing.webp",
-      "full": "assets/cheer-study-timing.jpg",
-      "file": "메리츠-독려-공부는타이밍.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-penguin-hot",
-      "cat": "dday",
-      "title": "아 덥다! 공부나 할까?",
-      "desc": "펭귄 · 더위 핑계 짤",
-      "tags": [
-        "덥다",
-        "펭귄",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/cheer-penguin-hot.webp",
-      "full": "assets/cheer-penguin-hot.jpg",
-      "file": "메리츠-독려-아덥다공부나할까.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-sleepy-cat",
-      "cat": "dday",
-      "title": "아 졸려~ 공부나 할까? (고양이)",
-      "desc": "하품하는 고양이 · 잠깨기 짤",
-      "tags": [
-        "고양이",
-        "졸려",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/cheer-sleepy-cat.webp",
-      "full": "assets/cheer-sleepy-cat.jpg",
-      "file": "메리츠-독려-아졸려공부나할까.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-cat-quiz",
-      "cat": "dday",
-      "title": "모의고사 풀어주실꺼죠? (고양이)",
-      "desc": "고양이 눈빛 · 압박 짤",
-      "tags": [
-        "고양이",
-        "모의고사",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/cheer-cat-quiz.webp",
-      "full": "assets/cheer-cat-quiz.jpg",
-      "file": "메리츠-독려-고양이모의고사.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-puppy-quiz",
-      "cat": "dday",
-      "title": "모의고사 풀어주실꺼죠? (강아지)",
-      "desc": "아련한 강아지 · 부탁 짤",
-      "tags": [
-        "강아지",
-        "아련",
-        "모의고사",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/cheer-puppy-quiz.webp",
-      "full": "assets/cheer-puppy-quiz.jpg",
-      "file": "메리츠-독려-강아지모의고사.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-champion",
-      "cat": "dday",
-      "title": "지금 공부하는 당신이 챔피언",
-      "desc": "엄지척 · 응원 짤",
-      "tags": [
-        "엄지척",
-        "챔피언",
-        "응원"
-      ],
-      "thumb": "assets/thumbs/cheer-champion.webp",
-      "full": "assets/cheer-champion.jpg",
-      "file": "메리츠-독려-챔피언엄지척.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-understand",
-      "cat": "dday",
-      "title": "외우지 말고 이해하자",
-      "desc": "모의고사 풀이 · 이해 우선",
-      "tags": [
-        "이해",
-        "공부법",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/cheer-understand.webp",
-      "full": "assets/cheer-understand.jpg",
-      "file": "메리츠-독려-이해하자.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-pass-fighting",
-      "cat": "dday",
-      "title": "시험 합격 파이팅",
-      "desc": "합격 기원 · 마무리 응원",
-      "tags": [
-        "합격",
-        "파이팅",
-        "응원"
-      ],
-      "thumb": "assets/thumbs/cheer-pass-fighting.webp",
-      "full": "assets/cheer-pass-fighting.jpg",
-      "file": "메리츠-독려-시험합격파이팅.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-sushi-school",
-      "cat": "dday",
-      "title": "메리M스쿨 학습 무한리필",
-      "desc": "접속해서 오늘 미션까지",
-      "tags": [
-        "메리M스쿨",
-        "접속",
-        "무한리필",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/cheer-sushi-school.webp",
-      "full": "assets/cheer-sushi-school.jpg",
-      "file": "메리츠-독려-메리M스쿨접속.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-3days-left",
-      "cat": "dday",
-      "title": "3일 남았다 조금만 더 힘내자",
-      "desc": "수험표 든 캐릭터 · 응원 카드",
-      "tags": [
-        "3일",
-        "힘내자",
-        "응원"
-      ],
-      "thumb": "assets/thumbs/cheer-3days-left.webp",
-      "full": "assets/cheer-3days-left.jpg",
-      "file": "메리츠-독려-3일남았다.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-keep-going",
-      "cat": "dday",
-      "title": "중꺾마 · Keep Going (고양이)",
-      "desc": "중요한 건 꺾였는데도 갈 하는 마음",
-      "tags": [
-        "중꺾마",
-        "KeepGoing",
-        "고양이",
-        "밈"
-      ],
-      "thumb": "assets/thumbs/cheer-keep-going.webp",
-      "full": "assets/cheer-keep-going.jpg",
-      "file": "메리츠-독려-중꺾마.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-fingerprint",
-      "cat": "dday",
-      "title": "지금 문제 풀고 계신거죠..? (강아지)",
-      "desc": "슈나우저 4마리 · 눈치 짤",
-      "tags": [
-        "강아지",
-        "슈나우저",
-        "문제풀이",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/cheer-fingerprint.webp",
-      "full": "assets/cheer-fingerprint.jpg",
-      "file": "메리츠-독려-지금문제풀고계신거죠.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-lucky-bear",
-      "cat": "dday",
-      "title": "행운을 빌어요 파트너스님 (네잎클로버 곰돌이)",
-      "desc": "네잎클로버 든 곰돌이",
-      "tags": [
-        "행운",
-        "곰돌이",
-        "응원"
-      ],
-      "thumb": "assets/thumbs/cheer-lucky-bear.webp",
-      "full": "assets/cheer-lucky-bear.jpg",
-      "file": "메리츠-독려-행운을빌어요곰돌이.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-video-start",
-      "cat": "dday",
-      "title": "동영상학습 오늘부터 시작",
-      "desc": "메리M스쿨 · 스타트 라인",
-      "tags": [
-        "동영상",
-        "학습시작",
-        "메리M스쿨"
-      ],
-      "thumb": "assets/thumbs/cheer-video-start.webp",
-      "full": "assets/cheer-video-start.jpg",
-      "file": "메리츠-독려-동영상학습시작.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-video-weekend",
-      "cat": "dday",
-      "title": "동영상 완료 주말까지 약속",
-      "desc": "약속해요 · 주말까지",
-      "tags": [
-        "동영상",
-        "주말",
-        "약속"
-      ],
-      "thumb": "assets/thumbs/cheer-video-weekend.webp",
-      "full": "assets/cheer-video-weekend.jpg",
-      "file": "메리츠-독려-동영상완료주말까지.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-video-answer",
-      "cat": "dday",
-      "title": "영상을 보면 답이 보인다 (메리M스쿨)",
-      "desc": "돋보기 든 캐릭터",
-      "tags": [
-        "동영상",
-        "메리M스쿨",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/cheer-video-answer.webp",
-      "full": "assets/cheer-video-answer.jpg",
-      "file": "메리츠-독려-영상을보면답이보인다.jpg",
-      "date": "2026-12-01",
-      "fit": "wide"
-    },
-    {
-      "id": "cheer-today-study",
-      "cat": "dday",
-      "title": "오늘학습 다 끝내셨나요?",
-      "desc": "망원경으로 찾는 중 · I am looking for you",
-      "tags": [
-        "오늘학습",
-        "독려",
-        "메리M스쿨"
-      ],
-      "thumb": "assets/thumbs/cheer-today-study.webp",
-      "full": "assets/cheer-today-study.jpg",
-      "file": "메리츠-독려-오늘학습끝내셨나요.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "cheer-weekend-wake",
-      "cat": "dday",
-      "title": "주말인데 일어나 공부해야지 (만화 짤)",
-      "desc": "일어나 · 공부해야지",
-      "tags": [
-        "주말",
-        "만화",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/cheer-weekend-wake.webp",
-      "full": "assets/cheer-weekend-wake.jpg",
-      "file": "메리츠-독려-주말에공부해야지.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-pass-congrats",
-      "cat": "dday",
-      "title": "완전 축하해요 합격입니다",
-      "desc": "합격 축하 카드",
-      "tags": [
-        "합격",
-        "축하",
-        "응원"
-      ],
-      "thumb": "assets/thumbs/dday-pass-congrats.webp",
-      "full": "assets/dday-pass-congrats.jpg",
-      "file": "메리츠-합격축하-합격입니다.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-two-weeks",
-      "cat": "dday",
-      "title": "시험 합격까지 2주",
-      "desc": "2주 남았을 때 보내는 카드",
-      "tags": [
-        "2주",
-        "중꺾그마",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/dday-two-weeks.webp",
-      "full": "assets/dday-two-weeks.jpg",
-      "file": "메리츠-독려-합격까지2주.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-cheer-bear",
-      "cat": "dday",
-      "title": "파트너스님의 합격을 응원합니다",
-      "desc": "응원단 곰돌이",
-      "tags": [
-        "응원",
-        "곰돌이",
-        "합격"
-      ],
-      "thumb": "assets/thumbs/dday-cheer-bear.webp",
-      "full": "assets/dday-cheer-bear.jpg",
-      "file": "메리츠-독려-합격응원곰돌이.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-pass-cat",
-      "cat": "dday",
-      "title": "당연히 합격이다옹",
-      "desc": "고양이 · 합격 자기암시",
-      "tags": [
-        "합격",
-        "고양이",
-        "응원"
-      ],
-      "thumb": "assets/thumbs/dday-pass-cat.webp",
-      "full": "assets/dday-pass-cat.jpg",
-      "file": "메리츠-독려-당연히합격이다옹.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-cheer-partners",
-      "cat": "dday",
-      "title": "파트너스 여러분 힘내세요",
-      "desc": "보면 볼수록 합격이야",
-      "tags": [
-        "응원",
-        "수험표",
-        "힘내세요"
-      ],
-      "thumb": "assets/thumbs/dday-cheer-partners.webp",
-      "full": "assets/dday-cheer-partners.jpg",
-      "file": "메리츠-독려-파트너스힘내세요.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "dday-wrongnote-eve",
-      "cat": "dday",
-      "title": "내일 시험 보시는 분들 오답노트 체크",
-      "desc": "외우지 말고 이해하고 넘어가기",
-      "tags": [
-        "오답노트",
-        "시험 전날",
-        "독려"
-      ],
-      "thumb": "assets/thumbs/dday-wrongnote-eve.webp",
-      "full": "assets/dday-wrongnote-eve.jpg",
-      "file": "메리츠-독려-시험전날오답노트.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "tips-terms-1",
-      "cat": "tips",
-      "title": "보험 기초 용어정리 ①",
-      "desc": "계약자·피보험자·보험금·해지",
-      "tags": [
-        "용어",
-        "기초",
-        "계약자",
-        "피보험자",
-        "보험금",
-        "해지"
-      ],
-      "thumb": "assets/thumbs/tips-terms-1.webp",
-      "full": "assets/tips-terms-1.jpg",
-      "file": "메리츠-용어정리-1.jpg",
-      "date": "2026-12-01",
-      "fit": "wide"
-    },
-    {
-      "id": "tips-terms-2",
-      "cat": "tips",
-      "title": "보험 기초 용어정리 ②",
-      "desc": "자동차 · 의무/임의 · 보상방식",
-      "tags": [
-        "용어",
-        "자동차",
-        "의무보험",
-        "임의보험",
-        "보상"
-      ],
-      "thumb": "assets/thumbs/tips-terms-2.webp",
-      "full": "assets/tips-terms-2.jpg",
-      "file": "메리츠-용어정리-2.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "tips-terms-3",
-      "cat": "tips",
-      "title": "보험 기초 용어정리 ③",
-      "desc": "기왕증·가지급·대인Ⅰ·Ⅱ·대기기간",
-      "tags": [
-        "용어",
-        "기왕증",
-        "가지급",
-        "대인",
-        "대기기간"
-      ],
-      "thumb": "assets/thumbs/tips-terms-3.webp",
-      "full": "assets/tips-terms-3.jpg",
-      "file": "메리츠-용어정리-3.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "guide-roadmap-100",
-      "cat": "guide",
-      "title": "4단계 합격 로드맵",
-      "desc": "STEP 01~04 · 합격률 100%까지",
-      "tags": [
-        "로드맵",
-        "4단계",
-        "공부법",
-        "가이드"
-      ],
-      "thumb": "assets/thumbs/guide-roadmap-100.webp",
-      "full": "assets/guide-roadmap-100.png",
-      "file": "메리츠-합격로드맵-4단계.png",
-      "date": "2026-12-01",
-      "fit": "wide"
-    },
-    {
-      "id": "guide-roadmap-4step",
-      "cat": "guide",
-      "title": "4단계 합격 로드맵 (학습멘토판)",
-      "desc": "동영상→연습모의→필수모의→합격 · 리워드",
-      "tags": [
-        "로드맵",
-        "4단계",
-        "리워드",
-        "가이드"
-      ],
-      "thumb": "assets/thumbs/guide-roadmap-4step.webp",
-      "full": "assets/guide-roadmap-4step.jpg",
-      "file": "메리츠-합격로드맵-학습멘토판.jpg",
-      "date": "2026-12-01",
-      "fit": "wide"
-    },
-    {
-      "id": "guide-mission-3",
-      "cat": "guide",
-      "title": "지금 해야 할 3가지",
-      "desc": "미션4 이하·5~10·11 완료자별",
-      "tags": [
-        "미션",
-        "가이드",
-        "3가지"
-      ],
-      "thumb": "assets/thumbs/guide-mission-3.webp",
-      "full": "assets/guide-mission-3.jpg",
-      "file": "메리츠-가이드-지금해야할3가지.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "guide-why-mission11",
-      "cat": "guide",
-      "title": "왜 미션 11까지 빨리 완료할까?",
-      "desc": "복습·반복이 이해도를 높인다",
-      "tags": [
-        "미션11",
-        "복습",
-        "가이드"
-      ],
-      "thumb": "assets/thumbs/guide-why-mission11.webp",
-      "full": "assets/guide-why-mission11.jpg",
-      "file": "메리츠-가이드-미션11왜빨리.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "guide-mock-transition",
-      "cat": "guide",
-      "title": "모의고사 학습 전환 안내",
-      "desc": "영상만 보면 합격은 멀어진다",
-      "tags": [
-        "모의고사",
-        "전환",
-        "가이드"
-      ],
-      "thumb": "assets/thumbs/guide-mock-transition.webp",
-      "full": "assets/guide-mock-transition.jpg",
-      "file": "메리츠-가이드-모의고사학습전환.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "guide-step11-latest",
-      "cat": "guide",
-      "title": "11단계는 최신기출유형",
-      "desc": "필수풀이 + 최종점검 · 최대 리워드",
-      "tags": [
-        "11단계",
-        "최신기출",
-        "리워드"
-      ],
-      "thumb": "assets/thumbs/guide-step11-latest.webp",
-      "full": "assets/guide-step11-latest.jpg",
-      "file": "메리츠-가이드-11단계최신기출.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "guide-wrong-note",
-      "cat": "guide",
-      "title": "틀린문제 확인·오답정리 필수 (인디)",
-      "desc": "다시 풀 때 실수를 줄이는 방법",
-      "tags": [
-        "틀린문제",
-        "오답노트",
-        "인디"
-      ],
-      "thumb": "assets/thumbs/guide-wrong-note.webp",
-      "full": "assets/guide-wrong-note.jpg",
-      "file": "메리츠-가이드-틀린문제오답정리.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "guide-retry-1",
-      "cat": "guide",
-      "title": "모의고사 다시풀기 ①",
-      "desc": "회차 옆 ⋯ 눌러 메뉴 열기",
-      "tags": [
-        "모의고사",
-        "다시풀기",
-        "메리M스쿨"
-      ],
-      "thumb": "assets/thumbs/guide-retry-1.webp",
-      "full": "assets/guide-retry-1.jpg",
-      "file": "메리츠-모의고사-다시풀기-1.jpg",
-      "date": "2026-12-01",
-      "fit": "tall"
-    },
-    {
-      "id": "guide-retry-2",
-      "cat": "guide",
-      "title": "모의고사 다시풀기 ②",
-      "desc": "메뉴에서 '다시풀기' 체크",
-      "tags": [
-        "모의고사",
-        "다시풀기",
-        "메뉴"
-      ],
-      "thumb": "assets/thumbs/guide-retry-2.webp",
-      "full": "assets/guide-retry-2.jpg",
-      "file": "메리츠-모의고사-다시풀기-2.jpg",
-      "date": "2026-12-01",
-      "fit": "tall"
-    },
-    {
-      "id": "guide-retry-3",
-      "cat": "guide",
-      "title": "모의고사 다시풀기 ③",
-      "desc": "팝업에서 '다시풀기' 누르기",
-      "tags": [
-        "모의고사",
-        "다시풀기",
-        "팝업"
-      ],
-      "thumb": "assets/thumbs/guide-retry-3.webp",
-      "full": "assets/guide-retry-3.jpg",
-      "file": "메리츠-모의고사-다시풀기-3.jpg",
-      "date": "2026-12-01",
-      "fit": "tall"
-    },
-    {
-      "id": "guide-wrong-1",
-      "cat": "guide",
-      "title": "틀린문제 확인 ①",
-      "desc": "메리M스쿨 MODE 2 모의고사",
-      "tags": [
-        "틀린문제",
-        "오답",
-        "모의고사"
-      ],
-      "thumb": "assets/thumbs/guide-wrong-1.webp",
-      "full": "assets/guide-wrong-1.jpg",
-      "file": "메리츠-틀린문제확인-1.jpg",
-      "date": "2026-12-01",
-      "fit": "tall"
-    },
-    {
-      "id": "guide-wrong-2",
-      "cat": "guide",
-      "title": "틀린문제 확인 ②",
-      "desc": "'모의고사 홈'으로 이동",
-      "tags": [
-        "틀린문제",
-        "오답",
-        "모의고사"
-      ],
-      "thumb": "assets/thumbs/guide-wrong-2.webp",
-      "full": "assets/guide-wrong-2.jpg",
-      "file": "메리츠-틀린문제확인-2.jpg",
-      "date": "2026-12-01",
-      "fit": "tall"
-    },
-    {
-      "id": "guide-wrong-3",
-      "cat": "guide",
-      "title": "틀린문제 확인 ③",
-      "desc": "'해설보며 풀기' 켜기",
-      "tags": [
-        "틀린문제",
-        "해설",
-        "오답"
-      ],
-      "thumb": "assets/thumbs/guide-wrong-3.webp",
-      "full": "assets/guide-wrong-3.jpg",
-      "file": "메리츠-틀린문제확인-3.jpg",
-      "date": "2026-12-01",
-      "fit": "tall"
-    },
-    {
-      "id": "guide-wrong-4",
-      "cat": "guide",
-      "title": "틀린문제 확인 ④",
-      "desc": "결과 화면에서 '틀린문제 확인'",
-      "tags": [
-        "틀린문제",
-        "결과",
-        "오답"
-      ],
-      "thumb": "assets/thumbs/guide-wrong-4.webp",
-      "full": "assets/guide-wrong-4.jpg",
-      "file": "메리츠-틀린문제확인-4.jpg",
-      "date": "2026-12-01",
-      "fit": "tall"
-    },
-    {
-      "id": "guide-wrong-5",
-      "cat": "guide",
-      "title": "틀린문제 확인 ⑤",
-      "desc": "정답·선택답·오답노트·문제 Tip",
-      "tags": [
-        "틀린문제",
-        "오답노트",
-        "문제팁"
-      ],
-      "thumb": "assets/thumbs/guide-wrong-5.webp",
-      "full": "assets/guide-wrong-5.jpg",
-      "file": "메리츠-틀린문제확인-5.jpg",
-      "date": "2026-12-01",
-      "fit": "tall"
-    },
-    {
-      "id": "guide-error-android",
-      "cat": "guide",
-      "title": "메리M스쿨 접속오류 (안드로이드)",
-      "desc": "인터넷 기록 삭제 5단계",
-      "tags": [
-        "접속오류",
-        "안드로이드",
-        "인터넷기록"
-      ],
-      "thumb": "assets/thumbs/guide-error-android.webp",
-      "full": "assets/guide-error-android.jpg",
-      "file": "메리츠-가이드-접속오류-안드로이드.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "guide-error-iphone",
-      "cat": "guide",
-      "title": "메리M스쿨 접속오류 (아이폰)",
-      "desc": "방문 기록·웹사이트 데이터 지우기",
-      "tags": [
-        "접속오류",
-        "아이폰",
-        "사파리"
-      ],
-      "thumb": "assets/thumbs/guide-error-iphone.webp",
-      "full": "assets/guide-error-iphone.jpg",
-      "file": "메리츠-가이드-접속오류-아이폰.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "notice-pass-start",
-      "cat": "notice",
-      "title": "합격은 시작! 학습멘토·지점장 안내",
-      "desc": "합격 후 사이버연수 → 소득 시작",
-      "tags": [
-        "합격",
-        "지점장",
-        "사이버연수",
-        "공지"
-      ],
-      "thumb": "assets/thumbs/notice-pass-start.webp",
-      "full": "assets/notice-pass-start.jpg",
-      "file": "메리츠-공지-합격은시작.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "notice-reward-cond",
-      "cat": "notice",
-      "title": "리워드 조건 안내",
-      "desc": "연습 15분+70점 · 필수 10분+70점",
-      "tags": [
-        "리워드",
-        "조건",
-        "모의고사",
-        "공지"
-      ],
-      "thumb": "assets/thumbs/notice-reward-cond.webp",
-      "full": "assets/notice-reward-cond.jpg",
-      "file": "메리츠-공지-리워드조건.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "notice-mission",
-      "cat": "notice",
-      "title": "미션 완료 조건 두 가지",
-      "desc": "동영상 끝까지 + 모의고사 15분·70점 이상",
-      "tags": [
-        "미션",
-        "동영상",
-        "모의고사",
-        "15분",
-        "70점",
-        "공지"
-      ],
-      "thumb": "assets/thumbs/notice-mission.webp",
-      "full": "assets/notice-mission.jpg",
-      "file": "메리츠-미션완료조건-두가지약속.jpg",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "quiz-6",
-      "cat": "quiz",
-      "title": "6탄 · 화재 의무보험 3종",
-      "desc": "4지선다 · 11층 · 26개 · 20개",
-      "tags": [
-        "화재",
-        "의무보험",
-        "4지선다",
-        "특수건물",
-        "6탄"
-      ],
-      "thumb": "assets/thumbs/meritz-daily-quiz-20261201.webp",
-      "full": "assets/meritz-daily-quiz-20261201.png",
-      "file": "메리츠-1분퀴즈-6탄-화재의무보험.png",
-      "date": "2026-12-01",
-      "answer": "정답은 ④번입니다\n\n1 특수건물은 11층(아파트는 16층) 이상\n2 다중이용업소 26개\n3 재난배상책임보험 20개\n4 특수건물에 입점한 다중이용업소는 가입대상에서 제외됩니다 (특수건물화재보험에서 이미 담보로 잡혀있기 때문에요)\n\n✡️ 오늘의 Tip\n🟢 다중이용업소 26개 - ✔️ 사람이 많이 모이는 곳 (주점/음식점/노래연습장/실내골프연습장/방탈출카페 등)\n🟢 재난배상책임 20개 - ✔️ 불나면 뉴스에 나올 것 같은 곳 (숙박업/휴게음식점/미술관/박물관/주유소/경마장 등)"
-    },
-    {
-      "id": "quiz-5",
-      "cat": "quiz",
-      "title": "5탄 · 계약 전 알릴의무",
-      "desc": "O/X 3문제 · 고지의무",
-      "tags": [
-        "알릴의무",
-        "고지의무",
-        "O/X",
-        "5탄"
-      ],
-      "thumb": "assets/thumbs/daily-quiz-20261130.webp",
-      "full": "assets/daily-quiz-20261130.png",
-      "file": "메리츠-1분퀴즈-5탄-계약전알릴의무.png",
-      "date": "2026-11-30",
-      "answer": "1번은 ❌ 예요\n① 보험수익자는 고지의무자가 아닙니다\n② 고지의무자는 (보험계약자+피보험자+대리인) 세 사람뿐이에요\n\n2번은 ❌ 예요\n① 보험설계사에게는 고지수령권이 없습니다\n② 고지수령권은 보험대리점만 갖습니다\n\n3번은 ⭕ 예요\n① 회사는 위반 사실을 안 날부터 1개월이 지나면 해지할 수 없어요\n② 계약 성립일부터 3년 이내라는 제한도 함께 걸립니다"
-    },
-    {
-      "id": "quiz-4",
-      "cat": "quiz",
-      "title": "4탄 · 5세대 실손",
-      "desc": "4지선다 · 특약1 자기부담 20→30%",
-      "tags": [
-        "실손",
-        "5세대",
-        "4지선다",
-        "자기부담",
-        "4탄"
-      ],
-      "thumb": "assets/thumbs/daily-quiz-4.webp",
-      "full": "assets/daily-quiz-4.png",
-      "file": "메리츠-1분퀴즈-4탄-5세대실손.png",
-      "date": "2026-11-29",
-      "answer": "정답은 ②번입니다\n\n🟪 특약1(중증비급여) 입원 자기부담률 20%가 틀렸어요\n🟪 특약1은 30% 입니다\n🟪 20%는 기본형(급여)의 자기부담률이에요\n\n✔️ 핵심은 딱 하나\n20/30/50 입니다\n\n🔹 기본형(급여) - 20%\n🔹 특약1(중증 비급여) - 30%\n🔹 특약2(비중증 비급여) - 50%"
-    },
-    {
-      "id": "quiz-3",
-      "cat": "quiz",
-      "title": "3탄 · 청약철회 3숫자",
-      "desc": "15일 · 30일 · 3영업일",
-      "tags": [
-        "청약철회",
-        "숫자",
-        "3영업일",
-        "3탄"
-      ],
-      "thumb": "assets/thumbs/daily-quiz-3.webp",
-      "full": "assets/daily-quiz-3.png",
-      "file": "메리츠-1분퀴즈-3탄-청약철회-3숫자.png",
-      "date": "2026-11-28",
-      "answer": "1번은 15일 입니다\n✔️ 청약철회는 보험증권을 받은 날부터 15일 이내에 가능합니다\n\n2번은 30일 입니다\n✔️ 청약일로부터 30일이 지나면, 증권을 늦게 받았더라도 철회할 수 없습니다\n\n3번은 3영업일 입니다\n✔️ 청약철회를 접수한 날부터 3영업일 이내에 보험료를 돌려줘야 합니다\n\n숫자 3개(15일 · 30일 · 3영업일)만 기억하시면 오늘 문제는 다 맞히실 거예요 파이팅입니다 🔥"
-    },
-    {
-      "id": "quiz-2",
-      "cat": "quiz",
-      "title": "2탄 · 숫자 빈칸",
-      "desc": "2개월 · 14일 · 3년",
-      "tags": [
-        "숫자",
-        "빈칸",
-        "2개월",
-        "14일",
-        "3년",
-        "2탄"
-      ],
-      "thumb": "assets/thumbs/daily-quiz-2.webp",
-      "full": "assets/daily-quiz-2.png",
-      "file": "메리츠-1분퀴즈-2탄-숫자빈칸.png",
-      "date": "2026-11-27",
-      "answer": "1번은 ②개월 입니다\n✔️ 계약 성립 후 2개월이 지난 때까지 최초/전부 보험료를 안 내면 자동 소멸됩니다\n\n2번은 ①④일 이상\n✔️ 보험료 연체 시 바로 해지 못하고, 14일 이상 기간을 정해 납입최고(독촉)를 해야 합니다\n\n3번은 ③년\n✔️ 미납 해지된 장기손해보험은 해약환급금 미수령 시 해지일로부터 3년 이내 부활 신청 가능합니다"
-    },
-    {
-      "id": "quiz-1",
-      "cat": "quiz",
-      "title": "1탄 · 청약철회·부활",
-      "desc": "O/X 3문제 · 자·청·약",
-      "tags": [
-        "청약철회",
-        "부활",
-        "O/X",
-        "1탄"
-      ],
-      "thumb": "assets/thumbs/daily-quiz-1.webp",
-      "full": "assets/daily-quiz-1.png",
-      "file": "메리츠-1분퀴즈-1탄-청약철회-부활.png",
-      "date": "2026-11-26",
-      "answer": "1번은 ❌ 예요\n- 청약철회는 '증권을 받은 날부터 15일'과 '청약한 날부터 30일' 둘 다 지나지 않아야 가능해요\n* 증권을 늦게 받았다라도 청약일로부터 30일이 넘으면 철회가 안됩니다!\n\n2번은 ⭕ 예요\n- 해지일로부터 3년 이내에 연체보험료 + 연체이자 내면 계약을 다시 살림(부활)할 수 있어요\n* 단, 해약환급금을 이미 받아가셨다면 부활이 안 됩니다!\n\n3번은 ⭕ 예요\n- 불완전판매로 계약을 취소할 수 있는 3가지 사유는 앞글자만 따서 '자/청/약'으로 외우시면 쉬워요\n   - 자 : 자필서명\n   - 청 : 청약서 부분 전달\n   - 약 : 약관전달 및 중요내용 설명\n* 이 중 하나라도 빠지면 계약 성립일로부터 3개월 이내에 취소할 수 있어요!\n\n오늘 숫자 3개(15일·30일 / 3년 / 3개월)만 기억하셔도 3문제는 무조건 맞히실 거예요 파이팅입니다 🔥"
-    },
-    {
-      "id": "tips-1",
-      "cat": "tips",
-      "title": "1~3탄 함정 포인트",
-      "desc": "숫자·O/X 한 장에 정리",
-      "tags": [
-        "함정",
-        "숫자",
-        "O/X",
-        "시험장",
-        "팁"
-      ],
-      "thumb": "assets/thumbs/tips-1to5-1.webp",
-      "full": "assets/tips-1to5-1.png",
-      "file": "메리츠-함정포인트-1~3탄.png",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "tips-2",
-      "cat": "tips",
-      "title": "4~5탄 함정 포인트",
-      "desc": "5세대 실손·알릴의무 + 1분 암기",
-      "tags": [
-        "함정",
-        "실손",
-        "알릴의무",
-        "암기",
-        "팁"
-      ],
-      "thumb": "assets/thumbs/tips-1to5-2.webp",
-      "full": "assets/tips-1to5-2.png",
-      "file": "메리츠-함정포인트-4~5탄.png",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "tip-reading",
-      "cat": "tips",
-      "title": "합격 실전 팁",
-      "desc": "O/X·숫자·4지선다 읽는 법",
-      "tags": [
-        "실전",
-        "팁",
-        "4지선다",
-        "읽는법"
-      ],
-      "thumb": "assets/thumbs/ox-reading-tip.webp",
-      "full": "assets/ox-reading-tip.png",
-      "file": "메리츠-합격실전팁.png",
-      "date": "2026-11-26"
-    },
-    {
-      "id": "exam-venues",
-      "cat": "exam",
-      "title": "전국 17개 시험장 지도",
-      "desc": "확대해서 내 시험장 확인",
-      "tags": [
-        "시험장",
-        "지도",
-        "17곳",
-        "위치"
-      ],
-      "thumb": "assets/thumbs/exam-venues-map-20261130.webp",
-      "full": "assets/exam-venues-map-20261130.png",
-      "file": "메리츠-전국17개시험장-지도.png",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "exam-a4",
-      "cat": "exam",
-      "title": "A4 인쇄용 시험장 지도",
-      "desc": "300dpi · 대표 도시까지 추가",
-      "tags": [
-        "시험장",
-        "A4",
-        "인쇄",
-        "300dpi"
-      ],
-      "thumb": "assets/thumbs/exam-map-a4-20261130.webp",
-      "full": "assets/exam-map-a4-20261130.png",
-      "file": "메리츠-A4-인쇄용-시험장지도.png",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "reward",
-      "cat": "notice",
-      "title": "12월 선행 리워드 안내",
-      "desc": "미션 1~12 완주 · 현금 27만+배민 2만",
-      "tags": [
-        "리워드",
-        "12월",
-        "선행",
-        "배민",
-        "공지"
-      ],
-      "thumb": "assets/thumbs/reward-guide-20261201.webp",
-      "full": "assets/reward-guide-20261201.jpg",
-      "file": "메리츠-12월-선행리워드-안내.jpg",
-      "date": "2026-12-01",
-      "fit": "tall"
-    },
-    {
-      "id": "challenge",
-      "cat": "notice",
-      "title": "매일 학습 챌린지",
-      "desc": "하루 1단계 UP · 최대 1.5만원",
-      "tags": [
-        "챌린지",
-        "학습",
-        "배민",
-        "공지"
-      ],
-      "thumb": "assets/thumbs/challenge-guide.webp",
-      "full": "assets/challenge-guide.png",
-      "file": "메리츠-매일학습-챌린지.png",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "video-quiz",
-      "cat": "notice",
-      "title": "동영상·퀴즈 미션 안내",
-      "desc": "퀴즈까지 풀어야 완료",
-      "tags": [
-        "미션",
-        "동영상",
-        "퀴즈",
-        "공지"
-      ],
-      "thumb": "assets/thumbs/video-quiz-guide.webp",
-      "full": "assets/video-quiz-guide.png",
-      "file": "메리츠-동영상퀴즈-미션안내.png",
-      "date": "2026-11-26"
-    },
-    {
-      "id": "morning-1126",
-      "cat": "morning",
-      "title": "11/26 아침 응원",
-      "desc": "2단계만 해도 충분해",
-      "tags": [
-        "아침",
-        "응원",
-        "단톡",
-        "11월"
-      ],
-      "thumb": "assets/thumbs/morning-20261126.webp",
-      "full": "assets/morning-20261126.png",
-      "file": "메리츠-아침응원-1126.png",
-      "date": "2026-11-26",
-      "fit": "wide"
-    },
-    {
-      "id": "morning-1127",
-      "cat": "morning",
-      "title": "11/27 아침 응원",
-      "desc": "주말 골든타임 · 11단계",
-      "tags": [
-        "아침",
-        "응원",
-        "주말",
-        "11단계"
-      ],
-      "thumb": "assets/thumbs/morning-20261127.webp",
-      "full": "assets/morning-20261127.png",
-      "file": "메리츠-아침응원-1127.png",
-      "date": "2026-11-27",
-      "fit": "wide"
-    },
-    {
-      "id": "worrydoll",
-      "cat": "morning",
-      "title": "걱정인형 6종",
-      "desc": "메리·에코·라라·인디·타타·찌지리",
-      "tags": [
-        "캐릭터",
-        "걱정인형",
-        "동물나라",
-        "6종"
-      ],
-      "thumb": "assets/thumbs/worrydoll-6.webp",
-      "full": "assets/worrydoll-6.png",
-      "file": "메리츠-걱정인형-6종.png",
-      "date": "2026-11-26"
-    }
-  ],
-  "updatedAt": "2026-12-02T06:50:00+09:00"
+ "title": "메리츠 이미지 보관함",
+ "updated": "2026-12-09",
+ "updatedLabel": "12월 9일 · 116장",
+ "categories": [
+  {
+   "id": "all",
+   "label": "전체",
+   "emoji": "🗂️"
+  },
+  {
+   "id": "exam",
+   "label": "시험장·응시 안내",
+   "emoji": "📍"
+  },
+  {
+   "id": "dday",
+   "label": "D-Day·독려·합격",
+   "emoji": "⏳"
+  },
+  {
+   "id": "tips",
+   "label": "학습 Tip·용어정리",
+   "emoji": "🔥"
+  },
+  {
+   "id": "guide",
+   "label": "앱 가이드",
+   "emoji": "🧭"
+  },
+  {
+   "id": "quiz",
+   "label": "매일 1분 퀴즈",
+   "emoji": "🎯"
+  },
+  {
+   "id": "notice",
+   "label": "리워드·공지",
+   "emoji": "🎁"
+  },
+  {
+   "id": "morning",
+   "label": "아침응원·캐릭터",
+   "emoji": "🌅"
+  }
+ ],
+ "items": [
+  {
+   "id": "quiz-14",
+   "cat": "quiz",
+   "title": "14탄 · 모집질서 제재, 틀린 것은?",
+   "desc": "4지선다 · 틀린 것 1개 · 특별이익 10%·3만원 · 금소법 1억원 vs 보험업법 1천만원",
+   "tags": [
+    "모집질서",
+    "특별이익",
+    "과태료",
+    "과징금",
+    "부당권유",
+    "금소법",
+    "보험업법",
+    "1억원",
+    "1천만원",
+    "4지선다",
+    "14탄"
+   ],
+   "thumb": "assets/thumbs/meritz-daily-quiz-20261209.webp",
+   "full": "assets/meritz-daily-quiz-20261209.png",
+   "file": "메리츠-1분퀴즈-14탄-모집질서-제재.png",
+   "date": "2026-12-09",
+   "answer": "정답은 ④ 입니다\n\n① ⭕ 특별이익은 '최초 1년'에 납입하는 보험료의 10%와 3만원 중 적은 금액까지 허용\n· 이 선을 넘기면 보험업법 제98조 위반 → 3년 이하 징역 또는 3천만원 이하 벌금\n· 보험료 대납·할인, 기초서류에 없는 수수료 지급, 대출이자 대납도 모두 특별이익(리베이트)입니다\n\n② ⭕ 모집할 수 없는 자에게 위탁하면 '수입보험료의 50% 이하' 과징금\n· 과징금을 내는 주체는 설계사가 아니라 위탁한 보험회사라는 점도 같이 기억해 두세요\n\n③ ⭕ 보험업법 제97조(허위 설명·객관적 근거 없는 비교 등 금지행위) 위반은 1천만원 이하 과태료\n· 금소법 제21조 부당권유행위도 같은 계열이지만 제재 금액이 다릅니다 → ④\n\n④ ❌ 금소법 부당권유행위 위반은 '1억원 이하' 과태료입니다 (3천만원 아님)\n· 3천만원은 특별이익(보험업법 제98조)의 '벌금' 한도라서 일부러 섞어 놓는 함정이에요\n\n🔹 시험 함정 한 줄\n· 1천만원 = 보험업법 97조 과태료 / 1억원 = 금소법 21조 과태료 / 3년·3천만원 = 특별이익 벌칙 / 50% 과징금 = 무자격 위탁\n· 숫자 하나만 바꿔 출제되니 '법 이름 → 제재 종류 → 금액' 순서로 외우면 안 헷갈립니다\n\n수요일 아침, 1분으로 모집질서 제재 숫자까지 정리하고 시작해요 🔥"
+  },
+  {
+   "id": "quiz-13",
+   "cat": "quiz",
+   "title": "13탄 · 계약 후 알릴 의무(통지의무) O/X",
+   "desc": "O/X 3문제 · 서면 통지+증권 확인 · 30일 공실 vs 15일 수선 · 실손도 통지",
+   "tags": [
+    "계약후알릴의무",
+    "통지의무",
+    "알릴의무",
+    "승인배서",
+    "30일",
+    "15일",
+    "신체손해보험",
+    "O/X",
+    "13탄"
+   ],
+   "thumb": "assets/thumbs/meritz-daily-quiz-20261208.webp",
+   "full": "assets/meritz-daily-quiz-20261208.png",
+   "file": "메리츠-1분퀴즈-13탄-계약후알릴의무.png",
+   "date": "2026-12-08",
+   "answer": "정답은 ① O · ② O · ③ X 입니다\n\n① ⭕ 계약 후 위험이 바뀌면 '지체 없이 서면으로' 회사에 알리고 확인(승인 배서)을 받아야 해요\n· 전화·말로만 한 건 통지가 아니에요. 서면 통지 + 보험증권 확인까지가 한 세트입니다.\n\n② ⭕ 건물을 30일 이상 계속 비워두거나 휴업하면 통지 대상이에요\n· 구조 변경·개축·증축이나 '15일 이상 수선'도 통지 대상입니다. 30일(공실·휴업)과 15일(수선)을 바꿔 놓는 함정이 자주 나와요.\n\n③ ❌ 실손의료보험(신체손해보험)에도 통지할 게 있습니다\n· 피보험자의 직업·직무가 바뀌거나(자가용 → 영업용 운전자), 이륜차·원동기장치자전거를 계속 사용하면 알려야 합니다.\n\n🔹 시험 함정 한 줄\n· 알릴 의무는 '계약 전(고지)'과 '계약 후(통지)' 두 가지 — 오늘 문제는 계약 후!\n· 통지의무를 어기면 회사가 쓰는 건 '해지권'(취소권 아님). 알게 된 날부터 1개월 내 해지\n\n화요일 아침, 1분으로 계약 후 알릴 의무까지 정리하고 시작해요 🔥"
+  },
+  {
+   "id": "quiz-12",
+   "cat": "quiz",
+   "title": "12탄 · 지급기한·소멸시효 숫자 빈칸",
+   "desc": "숫자 빈칸 3문제 · 사람 3영업일 vs 재산 7일 · 보험료 청구권 2년",
+   "tags": [
+    "지급기한",
+    "소멸시효",
+    "3영업일",
+    "7일",
+    "2년",
+    "3년",
+    "숫자빈칸",
+    "12탄"
+   ],
+   "thumb": "assets/thumbs/meritz-daily-quiz-20261207.webp",
+   "full": "assets/meritz-daily-quiz-20261207.png",
+   "file": "메리츠-1분퀴즈-12탄-지급기한-소멸시효.png",
+   "date": "2026-12-07",
+   "answer": "정답은 ① 3, ② 7, ③ 2 입니다\n\n① 상해·질병(사람) 보험금: 청구서류를 접수한 날부터 3영업일 이내 지급\n· 조사·확인이 필요해 3영업일 초과가 예상되면 지연 사유와 예정일을 미리 알려줍니다.\n\n② 재산·배상책임 보험금: 지급할 보험금이 결정된 후 7일 이내 지급\n· '7영업일'이 아니라 그냥 '7일'인 점! 사람(3영업일)과 물건(7일)을 꼭 구분하세요.\n\n③ 보험회사의 보험료 청구권 소멸시효: 2년\n· 반대로 계약자·피보험자·수익자의 보험금 청구권, 보험료/해약환급금 반환청구권은 3년입니다.\n\n🔹 시험 함정 한 줄\n· '금·반환은 3년, 료는 2년'! (보험금·환급금·반환 = 3년 / 회사가 받는 보험료 = 2년)\n· 사람 3영업일 / 재산 7일 / 청약철회 보험료 반환 3영업일\n\n월요일 아침 1분 퀴즈로 숫자 3개 딱 잡고 시작해 보세요 🔥"
+  },
+  {
+   "id": "quiz-11",
+   "cat": "quiz",
+   "title": "11탄 · 제3보험(상해·질병·간병) O/X",
+   "desc": "O/X 3문제 · 그레이존 · 질병사망은 특약만(80세·2억)",
+   "tags": [
+    "제3보험",
+    "상해보험",
+    "질병보험",
+    "간병보험",
+    "그레이존",
+    "질병사망",
+    "O/X",
+    "11탄"
+   ],
+   "thumb": "assets/thumbs/meritz-daily-quiz-20261206.webp",
+   "full": "assets/meritz-daily-quiz-20261206.png",
+   "file": "메리츠-1분퀴즈-11탄-제3보험.png",
+   "date": "2026-12-06",
+   "answer": "정답은 ① X, ② O, ③ O 입니다\n\n① ❌ 제3보험은 손해보험의 한 종류가 아닙니다\n· 보험업법상 생명보험·손해보험과 나란한 '독립된 제3보험업'이고, 상법상으로는 인보험에 속합니다.\n· 손해보험회사도 제3보험을 팔 수 있어(겸영) '손해보험의 한 갈래'로 착각하기 쉬운 함정입니다.\n\n② ⭕ 제3보험은 정액보상·실손보상 모두 가능합니다\n· 손해보험(실손)과 생명보험(정액) 사이에 걸쳐 있어 '그레이존(Gray Zone)'이라고 부릅니다.\n· 실손 담보를 여러 개 가입해 실제 손해액을 넘으면 독립책임액 비례보상으로 지급합니다.\n\n③ ⭕ 제3보험 주보험에는 질병사망 보장이 없고, 특약으로만 부가할 수 있습니다\n· 손해보험회사 질병사망 특약 요건: ① 보험만기 80세 이하 ② 개인당 보험금액 2억 원 이내 ③ 만기 환급금이 납입보험료 합계 이내\n\n🔹 시험 함정 한 줄\n· 그레이존 = 정액 O + 실손 O / 질병사망 = 주계약 X, 특약만(80세·2억)\n· 제3보험 3형제 = 상해·질병·간병 (사망·생존은 생명보험, 재산손해·배상책임은 손해보험)\n· 15세 미만자·심신상실자·심신박약자의 사망을 보험사고로 한 계약은 무효(상법 제732조)\n\n오늘도 1분만 투자하고 하루 시작해 보세요 🔥"
+  },
+  {
+   "id": "quiz-10",
+   "cat": "quiz",
+   "title": "10탄 · 계약 전 알릴 의무(고지의무)",
+   "desc": "4지선다 · 고지의무자 vs 보험수익자 · 설계사 고지수령권",
+   "tags": [
+    "고지의무",
+    "계약전알릴의무",
+    "보험수익자",
+    "고지수령권",
+    "제척기간",
+    "10탄"
+   ],
+   "thumb": "assets/thumbs/meritz-daily-quiz-20261205.webp",
+   "full": "assets/meritz-daily-quiz-20261205.png",
+   "file": "메리츠-1분퀴즈-10탄-계약전알릴의무.png",
+   "date": "2026-12-05",
+   "answer": "정답은 ②번입니다\n✔️ 고지의무자는 보험계약자·피보험자 및 이들의 대리인입니다.\n❌ 보험수익자는 고지의무자에 포함되지 않습니다!\n\n✔️ 고지수령권자 확인\n· 고지수령권 있음: 보험회사, 보험대리점, 인보험의 보험의(保險醫)\n· 고지수령권 없음: 보험설계사 (계약체결대리권이 없기 때문)\n\n🔹 시험 함정\n· 위반 해지권 제척기간: 위반 사실을 안 날로부터 1개월, 계약 성립일로부터 3년 이내에만 해지 가능\n· 단, 계약 체결 당시 회사가 이미 알았거나 중과실로 알지 못한 때에는 해지할 수 없습니다.\n\n오늘도 1분만 투자해서 고지의무 핵심 딱 정리하고 시작해 보세요 🔥"
+  },
+  {
+   "id": "quiz-9",
+   "cat": "quiz",
+   "title": "9탄 · 자동차 의무보험 숫자 빈칸",
+   "desc": "숫자 빈칸 · 대인Ⅰ 1억5천만/3천만 · 대물 2천만",
+   "tags": [
+    "자동차보험",
+    "의무보험",
+    "대인배상1",
+    "대물배상",
+    "숫자빈칸",
+    "9탄"
+   ],
+   "thumb": "assets/thumbs/meritz-daily-quiz-20261204.webp",
+   "full": "assets/meritz-daily-quiz-20261204.png",
+   "file": "메리츠-1분퀴즈-9탄-자동차의무보험.png",
+   "date": "2026-12-04",
+   "answer": "1번은 1억 5천만 원입니다\n✔️ 대인배상Ⅰ 사망 최고 한도는 피해자 1인당 1억 5천만 원 (최저 2,000만 원)\n✔️ 후유장애도 1급 1억 5천만 원 ~ 14급 1,000만 원\n\n2번은 3,000만 원(3천만 원)입니다\n✔️ 대인배상Ⅰ 부상 한도는 1급 3,000만 원 ~ 14급 50만 원\n\n3번은 2천만 원입니다\n✔️ 대물배상 의무 가입 한도는 1사고당 2천만 원 이상\n\n🔹 시험 함정\n· 치료 중 사망한 경우 대인배상Ⅰ 최고 한도는 1억 8천만 원(사망 1억 5천만 + 부상 1급 3천만)\n· 대인배상Ⅰ은 피해자 1인당 유한(1사고당 한도 없음) / 대물배상은 1사고당 2천만 원 한도\n· 사업용 자동차 의무보험: 대인배상Ⅰ + 대인배상Ⅱ(1억 원 이상) + 대물배상(2천만 원 이상)\n\n오늘도 빈칸 3개만 가볍게 채우고 하루 시작해 보세요 🔥"
+  },
+  {
+   "id": "quiz-8",
+   "cat": "quiz",
+   "title": "8탄 · 보험금 지급기한·소멸시효",
+   "desc": "4지선다 · 3영업일 vs 결정 후 7일 · 시효 3년/2년",
+   "tags": [
+    "보험금 지급기한",
+    "소멸시효",
+    "3영업일",
+    "가지급금",
+    "장기손해보험",
+    "8탄"
+   ],
+   "thumb": "assets/thumbs/meritz-daily-quiz-20261203.webp",
+   "full": "assets/meritz-daily-quiz-20261203.png",
+   "file": "메리츠-1분퀴즈-8탄-보험금지급기한.png",
+   "date": "2026-12-03",
+   "answer": "정답은 ②번입니다\n\n1번 ⭕ 신체보험금(상해·질병)은 청구서류를 접수한 날부터 3영업일 이내에 지급해요\n2번 ❌ 재산손해보험금은 '접수 후 3영업일'이 아니라 '지급 보험금이 결정된 후 7일 이내'입니다. 배상책임보험금도 결정 후 7일 이내!\n3번 ⭕ 보험금 청구권 소멸시효는 3년 (보험료·환급금 반환청구권도 3년)\n4번 ⭕ 보험회사의 보험료 청구권 소멸시효는 2년\n\n🔹 오늘의 한 줄\n\"사람 3영업일 / 재산·배상은 결정 후 7일 / 금·반환 3년, 료 2년\"\n\n🔹 시험 함정\n· '화재보험도 3일 이내 지급' → X (결정 후 7일)\n· 가지급금은 추정 보험금의 50%, 청구가 있을 때\n· 지급 지연이자는 보험계약대출이율 연복리\n· 화재보험 계약 후 통지: 30일 이상 공실·휴업 / 15일 이상 구조변경·수선\n\n오늘 시험, 지금까지 푼 퀴즈만 다시 보고 자신 있게 들어가세요! 합격 응원합니다 🔥"
+  },
+  {
+   "id": "quiz-7",
+   "cat": "quiz",
+   "title": "7탄 · 모집질서 O/X",
+   "desc": "O/X 3문제 · 승환 · 특별이익 · 실명제",
+   "tags": [
+    "모집질서",
+    "O/X",
+    "승환계약",
+    "특별이익",
+    "모집자실명제",
+    "7탄"
+   ],
+   "thumb": "assets/thumbs/meritz-daily-quiz-20261202.webp",
+   "full": "assets/meritz-daily-quiz-20261202.png",
+   "file": "메리츠-1분퀴즈-7탄-모집질서OX.png",
+   "date": "2026-12-02",
+   "answer": "정답은 ① O · ② O · ③ X 입니다\n\n1번은 ⭕ 예요\n✔️ 기존 보험을 부당하게 해지시키고 새 계약을 청약하게 하거나 권유하는 것도 금지행위(승환계약)예요\n✔️ 단, 기존 계약과 보장 내용이 비슷한 경우만 해당합니다\n\n2번은 ⭕ 예요\n✔️ 최초 1년간 납입되는 보험료의 10%와 3만원 중 적은 금액은 특별이익이 아니에요\n✔️ 이걸 넘기면 3년 이하 징역 또는 3천만원 이하 벌금 — 요구해서 받은 계약자도 똑같이 처벌됩니다\n\n3번은 ❌ 예요\n✔️ 다른 모집종사자 명의로 모집하면 '모집자실명제' 위반 → 1천만원 이하 과태료\n✔️ 보험업법 제97조 금지행위는 1천만원 이하, 금소법 제21조 부당권유는 1억원 이하!\n\n🔹 오늘의 한 줄\n\"승환·특별이익·명의대여는 금지 / 10%·3만원은 예외 / 실명제 위반은 1천만원\"\n\n내일 시험, 오늘 푼 것만 다시 보고 편하게 쉬세요! 파이팅입니다 🔥"
+  },
+  {
+   "id": "exam-venue-list",
+   "cat": "exam",
+   "title": "전국 시험장 17곳 안내표 (서울 독산역 통합)",
+   "desc": "서울 독산역 금천롯데타워 포함 · 전국 17곳 한 장에",
+   "tags": [
+    "시험장",
+    "주소",
+    "전국",
+    "안내표",
+    "17곳",
+    "독산역"
+   ],
+   "thumb": "assets/thumbs/exam-venue-list.webp",
+   "full": "assets/exam-venue-list.jpg",
+   "file": "메리츠-전국시험장-주소안내표.jpg",
+   "date": "2026-12-01",
+   "fit": "tall"
+  },
+  {
+   "id": "exam-venue-seoul-doksan",
+   "cat": "exam",
+   "title": "서울 · 독산역 금천롯데타워",
+   "desc": "지도·건물 외관·오시는 길",
+   "tags": [
+    "서울",
+    "독산역",
+    "금천롯데타워",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-venue-seoul-doksan.webp",
+   "full": "assets/exam-venue-seoul-doksan.jpg",
+   "file": "메리츠-시험장-서울-독산역.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-venue-incheon-bucheon",
+   "cat": "exam",
+   "title": "인천 · 메리츠화재 부천사옥 10층",
+   "desc": "지도·건물 외관·주차 안내",
+   "tags": [
+    "인천",
+    "부천",
+    "메리츠화재",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-venue-incheon-bucheon.webp",
+   "full": "assets/exam-venue-incheon-bucheon.jpg",
+   "file": "메리츠-시험장-인천-부천사옥.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-venue-suwon-chamber",
+   "cat": "exam",
+   "title": "수원 · 수원상공회의소 지하1층",
+   "desc": "지도·건물 외관·주차 안내",
+   "tags": [
+    "수원",
+    "상공회의소",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-venue-suwon-chamber.webp",
+   "full": "assets/exam-venue-suwon-chamber.jpg",
+   "file": "메리츠-시험장-수원-상공회의소.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-venue-suwon-convention",
+   "cat": "exam",
+   "title": "수원 · 수원컨벤션센터 4층",
+   "desc": "지도·건물 외관·주차 안내",
+   "tags": [
+    "수원",
+    "컨벤션센터",
+    "광교",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-venue-suwon-convention.webp",
+   "full": "assets/exam-venue-suwon-convention.jpg",
+   "file": "메리츠-시험장-수원-컨벤션센터.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-venue-suwon-ibis",
+   "cat": "exam",
+   "title": "수원 · 이비스 앰버서더 호텔 7층",
+   "desc": "지도·건물 외관·주차 안내",
+   "tags": [
+    "수원",
+    "이비스",
+    "호텔",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-venue-suwon-ibis.webp",
+   "full": "assets/exam-venue-suwon-ibis.jpg",
+   "file": "메리츠-시험장-수원-이비스호텔.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-venue-daejeon-urideul",
+   "cat": "exam",
+   "title": "대전 · 우리들공원 앞 건물 3층",
+   "desc": "중앙로역 4번 출구 도보 2분",
+   "tags": [
+    "대전",
+    "중앙로역",
+    "우리들공원",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-venue-daejeon-urideul.webp",
+   "full": "assets/exam-venue-daejeon-urideul.jpg",
+   "file": "메리츠-시험장-대전-우리들공원.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-venue-daegu-textile",
+   "cat": "exam",
+   "title": "대구 · 텍스타일콤플렉스 2층",
+   "desc": "팔공로 227 · 지하주차 무료",
+   "tags": [
+    "대구",
+    "텍스타일콤플렉스",
+    "팔공로",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-venue-daegu-textile.webp",
+   "full": "assets/exam-venue-daegu-textile.jpg",
+   "file": "메리츠-시험장-대구-텍스타일콤플렉스.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-venue-gwangju-ocean3",
+   "cat": "exam",
+   "title": "광주 · 오션3빌딩 4층",
+   "desc": "지도·건물 외관·주차 안내",
+   "tags": [
+    "광주",
+    "오션3빌딩",
+    "상무지구",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-venue-gwangju-ocean3.webp",
+   "full": "assets/exam-venue-gwangju-ocean3.jpg",
+   "file": "메리츠-시험장-광주-오션3빌딩.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-venue-ulsan-hyundai",
+   "cat": "exam",
+   "title": "울산 · 현대해상 울산사옥 21층",
+   "desc": "지도·건물 외관·주차 안내",
+   "tags": [
+    "울산",
+    "현대해상",
+    "삼산로",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-venue-ulsan-hyundai.webp",
+   "full": "assets/exam-venue-ulsan-hyundai.jpg",
+   "file": "메리츠-시험장-울산-현대해상.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-venue-pohang-queen",
+   "cat": "exam",
+   "title": "포항 · 더퀸예식장 4층",
+   "desc": "대이로 18 · 시외버스터미널 5분",
+   "tags": [
+    "포항",
+    "더퀸예식장",
+    "대이로",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-venue-pohang-queen.webp",
+   "full": "assets/exam-venue-pohang-queen.jpg",
+   "file": "메리츠-시험장-포항-더퀸예식장.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-venue-busan-meritz",
+   "cat": "exam",
+   "title": "부산 · 메리츠화재 부산사옥 21층/2층",
+   "desc": "부산진역 4번 출구 도보 2분",
+   "tags": [
+    "부산",
+    "부산진역",
+    "메리츠화재",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-venue-busan-meritz.webp",
+   "full": "assets/exam-venue-busan-meritz.jpg",
+   "file": "메리츠-시험장-부산-부산사옥.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-venue-changwon-welfare",
+   "cat": "exam",
+   "title": "창원 · 경남종합사회복지관 3층",
+   "desc": "팔용로 272 · 인근 노상주차",
+   "tags": [
+    "창원",
+    "복지관",
+    "팔용로",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-venue-changwon-welfare.webp",
+   "full": "assets/exam-venue-changwon-welfare.jpg",
+   "file": "메리츠-시험장-창원-경남종합복지관.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-venue-jeonju-chamber",
+   "cat": "exam",
+   "title": "전주 · 전주상공회의소 7층",
+   "desc": "지도·건물 외관·주차 안내",
+   "tags": [
+    "전주",
+    "상공회의소",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-venue-jeonju-chamber.webp",
+   "full": "assets/exam-venue-jeonju-chamber.jpg",
+   "file": "메리츠-시험장-전주-상공회의소.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-venue-suncheon-chamber",
+   "cat": "exam",
+   "title": "순천 · 순천상공회의소 5층",
+   "desc": "지도·건물 외관·주차 안내",
+   "tags": [
+    "순천",
+    "상공회의소",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-venue-suncheon-chamber.webp",
+   "full": "assets/exam-venue-suncheon-chamber.jpg",
+   "file": "메리츠-시험장-순천-상공회의소.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-venue-wonju-gwea",
+   "cat": "exam",
+   "title": "원주 · 강원도경제진흥원 6층",
+   "desc": "지도·건물 외관·주차 안내",
+   "tags": [
+    "원주",
+    "강원도경제진흥원",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-venue-wonju-gwea.webp",
+   "full": "assets/exam-venue-wonju-gwea.jpg",
+   "file": "메리츠-시험장-원주-강원도경제진흥원.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-venue-gangneung-munhwa",
+   "cat": "exam",
+   "title": "강릉 · 강릉문화원 3층",
+   "desc": "지도·건물 외관·주차 안내",
+   "tags": [
+    "강릉",
+    "강릉문화원",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-venue-gangneung-munhwa.webp",
+   "full": "assets/exam-venue-gangneung-munhwa.jpg",
+   "file": "메리츠-시험장-강릉-문화원.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-venue-gangneung-knou",
+   "cat": "exam",
+   "title": "강릉 · 방통대 강릉시학습관 3층",
+   "desc": "경강로 2478 · 305호 시험장",
+   "tags": [
+    "강릉",
+    "방통대",
+    "강릉시학습관",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-venue-gangneung-knou.webp",
+   "full": "assets/exam-venue-gangneung-knou.jpg",
+   "file": "메리츠-시험장-강릉-방통대학습관.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-venue-jeju-chamber",
+   "cat": "exam",
+   "title": "제주 · 제주상공회의소 5층",
+   "desc": "청사로1길 18-4 · 주변 공영주차",
+   "tags": [
+    "제주",
+    "상공회의소",
+    "청사로",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-venue-jeju-chamber.webp",
+   "full": "assets/exam-venue-jeju-chamber.jpg",
+   "file": "메리츠-시험장-제주-상공회의소.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-pass-criteria",
+   "cat": "exam",
+   "title": "시험 합격 기준",
+   "desc": "손해·공통·제3보험 각 60점",
+   "tags": [
+    "합격기준",
+    "60점",
+    "손해보험",
+    "제3보험"
+   ],
+   "thumb": "assets/thumbs/exam-pass-criteria.webp",
+   "full": "assets/exam-pass-criteria.jpg",
+   "file": "메리츠-시험합격기준.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "exam-id-card",
+   "cat": "exam",
+   "title": "시험장 필수품 · 신분증",
+   "desc": "주민등록증·운전면허증·여권·모바일 신분증 기준",
+   "tags": [
+    "신분증",
+    "준비물",
+    "시험장"
+   ],
+   "thumb": "assets/thumbs/exam-id-card.webp",
+   "full": "assets/exam-id-card.jpg",
+   "file": "메리츠-시험장-신분증.jpg",
+   "date": "2026-12-01",
+   "fit": "tall"
+  },
+  {
+   "id": "dday-11-3rules",
+   "cat": "dday",
+   "title": "시험 D-11 오늘의 공부 3원칙",
+   "desc": "D-11 · 오늘 챙길 3가지",
+   "tags": [
+    "D-11",
+    "11일전",
+    "디데이",
+    "공부법"
+   ],
+   "thumb": "assets/thumbs/dday-11-3rules.webp",
+   "full": "assets/dday-11-3rules.jpg",
+   "file": "메리츠-D11-오늘의공부3원칙.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-10-start",
+   "cat": "dday",
+   "title": "시험 D-10 지금 시작해도 늦지 않았습니다",
+   "desc": "D-10 · 늦지 않았다",
+   "tags": [
+    "D-10",
+    "10일전",
+    "디데이",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/dday-10-start.webp",
+   "full": "assets/dday-10-start.jpg",
+   "file": "메리츠-D10-지금시작해도늦지않았습니다.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-10-alarm",
+   "cat": "dday",
+   "title": "시험 D-10 알람 (하루 1~2시간)",
+   "desc": "D-10 · 하루 1~2시간 루틴",
+   "tags": [
+    "D-10",
+    "10일전",
+    "알람",
+    "루틴"
+   ],
+   "thumb": "assets/thumbs/dday-10-alarm.webp",
+   "full": "assets/dday-10-alarm.jpg",
+   "file": "메리츠-D10-알람.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-9",
+   "cat": "dday",
+   "title": "시험 9일 전",
+   "desc": "D-9 · 남은 9일 단톡 카드",
+   "tags": [
+    "D-9",
+    "9일전",
+    "디데이",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/dday-9.webp",
+   "full": "assets/dday-9.jpg",
+   "file": "메리츠-D9-시험9일전.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-8",
+   "cat": "dday",
+   "title": "시험 8일 전",
+   "desc": "D-8 · 8일 남았다는 사실",
+   "tags": [
+    "D-8",
+    "8일전",
+    "디데이",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/dday-8.webp",
+   "full": "assets/dday-8.jpg",
+   "file": "메리츠-D8-시험8일전.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-7-ok",
+   "cat": "dday",
+   "title": "시험 D-7 문제풀이 OK? (중꺾마)",
+   "desc": "D-7 · 중요한 건 꺾여도 강한 마음",
+   "tags": [
+    "D-7",
+    "7일전",
+    "문제풀이",
+    "중꺾마"
+   ],
+   "thumb": "assets/thumbs/dday-7-ok.webp",
+   "full": "assets/dday-7-ok.jpg",
+   "file": "메리츠-D7-문제풀이OK.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-7-quiz-time",
+   "cat": "dday",
+   "title": "시험 D-7 모의고사 풀이시간",
+   "desc": "D-7 · 될거야!",
+   "tags": [
+    "D-7",
+    "7일전",
+    "모의고사",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/dday-7-quiz-time.webp",
+   "full": "assets/dday-7-quiz-time.jpg",
+   "file": "메리츠-D7-모의고사풀이시간.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-6",
+   "cat": "dday",
+   "title": "시험 6일 전",
+   "desc": "D-6 · 알고는 있겠지?",
+   "tags": [
+    "D-6",
+    "6일전",
+    "디데이",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/dday-6.webp",
+   "full": "assets/dday-6.jpg",
+   "file": "메리츠-D6-시험6일전.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-6-hurry",
+   "cat": "dday",
+   "title": "시험 D-6 얼른 들어와 문제풀어",
+   "desc": "D-6 · 모의고사 어디까지 풀었니?",
+   "tags": [
+    "D-6",
+    "6일전",
+    "모의고사",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/dday-6-hurry.webp",
+   "full": "assets/dday-6-hurry.jpg",
+   "file": "메리츠-D6-얼른들어와문제풀어.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-6-ability",
+   "cat": "dday",
+   "title": "시험 D-6 너의 능력을 보여줘",
+   "desc": "D-6 · 메리M스쿨 접속!",
+   "tags": [
+    "D-6",
+    "6일전",
+    "응원",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/dday-6-ability.webp",
+   "full": "assets/dday-6-ability.jpg",
+   "file": "메리츠-D6-너의능력을보여줘.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-5",
+   "cat": "dday",
+   "title": "시험 5일 전",
+   "desc": "D-5 · 문제풀이 약속!",
+   "tags": [
+    "D-5",
+    "5일전",
+    "디데이",
+    "문제풀이"
+   ],
+   "thumb": "assets/thumbs/dday-5.webp",
+   "full": "assets/dday-5.jpg",
+   "file": "메리츠-D5-시험5일전.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-5-study",
+   "cat": "dday",
+   "title": "시험 D-5 오늘도 공부 하실꺼죠",
+   "desc": "D-5 · 오늘도 공부하실 거죠?",
+   "tags": [
+    "D-5",
+    "5일전",
+    "독려",
+    "공부"
+   ],
+   "thumb": "assets/thumbs/dday-5-study.webp",
+   "full": "assets/dday-5-study.jpg",
+   "file": "메리츠-D5-오늘도공부하실꺼죠.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-4",
+   "cat": "dday",
+   "title": "시험 4일 전",
+   "desc": "D-4 · 지켜보고 있다",
+   "tags": [
+    "D-4",
+    "4일전",
+    "디데이",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/dday-4.webp",
+   "full": "assets/dday-4.jpg",
+   "file": "메리츠-D4-시험4일전.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-4-dino",
+   "cat": "dday",
+   "title": "시험 D-4 공부하고 합격대박 (공룡)",
+   "desc": "D-4 · 공부하고 합격 대박",
+   "tags": [
+    "D-4",
+    "4일전",
+    "공룡",
+    "합격"
+   ],
+   "thumb": "assets/thumbs/dday-4-dino.webp",
+   "full": "assets/dday-4-dino.jpg",
+   "file": "메리츠-D4-공부하고합격대박.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-3",
+   "cat": "dday",
+   "title": "시험 3일 전",
+   "desc": "D-3 · 합격전문 메리M스쿨",
+   "tags": [
+    "D-3",
+    "3일전",
+    "디데이",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/dday-3.webp",
+   "full": "assets/dday-3.jpg",
+   "file": "메리츠-D3-시험3일전.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-3-hurry",
+   "cat": "dday",
+   "title": "시험 D-3 얼른 들어와 문제풀어",
+   "desc": "D-3 · 얼른 들어와!",
+   "tags": [
+    "D-3",
+    "3일전",
+    "모의고사",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/dday-3-hurry.webp",
+   "full": "assets/dday-3-hurry.jpg",
+   "file": "메리츠-D3-얼른들어와문제풀어.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-2",
+   "cat": "dday",
+   "title": "시험 2일 전",
+   "desc": "D-2 · 파이널 점검 · 합격할 시간",
+   "tags": [
+    "D-2",
+    "2일전",
+    "디데이",
+    "파이널"
+   ],
+   "thumb": "assets/thumbs/dday-2.webp",
+   "full": "assets/dday-2.jpg",
+   "file": "메리츠-D2-시험2일전.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-2-school",
+   "cat": "dday",
+   "title": "시험 D-2 메리M스쿨 접속 안내",
+   "desc": "D-2 · 메리M스쿨 접속",
+   "tags": [
+    "D-2",
+    "2일전",
+    "메리M스쿨",
+    "접속"
+   ],
+   "thumb": "assets/thumbs/dday-2-school.webp",
+   "full": "assets/dday-2-school.jpg",
+   "file": "메리츠-D2-메리M스쿨접속.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-2days-left",
+   "cat": "dday",
+   "title": "남은 기간은 2일! 합격 할꺼야",
+   "desc": "D-2 · 남은 기간은 2일! 합격 할꺼야",
+   "tags": [
+    "D-2",
+    "2일",
+    "합격",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/dday-2days-left.webp",
+   "full": "assets/dday-2days-left.jpg",
+   "file": "메리츠-D2-남은기간2일.jpg",
+   "date": "2026-12-01",
+   "fit": "tall"
+  },
+  {
+   "id": "dday-1-final",
+   "cat": "dday",
+   "title": "시험 D-1 마무리 모의고사·오답정리",
+   "desc": "D-1 · 마무리 모의고사 + 오답정리",
+   "tags": [
+    "D-1",
+    "1일전",
+    "오답정리",
+    "마무리"
+   ],
+   "thumb": "assets/thumbs/dday-1-final.webp",
+   "full": "assets/dday-1-final.jpg",
+   "file": "메리츠-D1-마무리모의고사.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-quiz-time",
+   "cat": "dday",
+   "title": "점심시간엔 모의고사 풀이",
+   "desc": "MODE 2 · 15분이면 한 회차",
+   "tags": [
+    "모의고사",
+    "점심시간",
+    "15분",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/cheer-quiz-time.webp",
+   "full": "assets/cheer-quiz-time.jpg",
+   "file": "메리츠-독려-모의고사풀이타임.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-lunch-nap",
+   "cat": "dday",
+   "title": "점심 졸릴 시간 영상1+모의고사1 (고양이)",
+   "desc": "D-10 점심 · 영상 1 + 모의고사 1",
+   "tags": [
+    "점심",
+    "고양이",
+    "모의고사",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/cheer-lunch-nap.webp",
+   "full": "assets/cheer-lunch-nap.jpg",
+   "file": "메리츠-독려-점심졸릴시간.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-pinky-promise",
+   "cat": "dday",
+   "title": "모의고사 풀이 약속!",
+   "desc": "핑크 캐릭터 · 약속 짤",
+   "tags": [
+    "모의고사",
+    "약속",
+    "독려",
+    "캐릭터"
+   ],
+   "thumb": "assets/thumbs/cheer-pinky-promise.webp",
+   "full": "assets/cheer-pinky-promise.jpg",
+   "file": "메리츠-독려-모의고사풀이약속.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-study-timing",
+   "cat": "dday",
+   "title": "공부는 타이밍이다",
+   "desc": "지금이 그 타이밍",
+   "tags": [
+    "타이밍",
+    "독려",
+    "밈"
+   ],
+   "thumb": "assets/thumbs/cheer-study-timing.webp",
+   "full": "assets/cheer-study-timing.jpg",
+   "file": "메리츠-독려-공부는타이밍.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-penguin-hot",
+   "cat": "dday",
+   "title": "아 덥다! 공부나 할까?",
+   "desc": "펭귄 · 더위 핑계 짤",
+   "tags": [
+    "덥다",
+    "펭귄",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/cheer-penguin-hot.webp",
+   "full": "assets/cheer-penguin-hot.jpg",
+   "file": "메리츠-독려-아덥다공부나할까.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-sleepy-cat",
+   "cat": "dday",
+   "title": "아 졸려~ 공부나 할까? (고양이)",
+   "desc": "하품하는 고양이 · 잠깨기 짤",
+   "tags": [
+    "고양이",
+    "졸려",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/cheer-sleepy-cat.webp",
+   "full": "assets/cheer-sleepy-cat.jpg",
+   "file": "메리츠-독려-아졸려공부나할까.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-cat-quiz",
+   "cat": "dday",
+   "title": "모의고사 풀어주실꺼죠? (고양이)",
+   "desc": "고양이 눈빛 · 압박 짤",
+   "tags": [
+    "고양이",
+    "모의고사",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/cheer-cat-quiz.webp",
+   "full": "assets/cheer-cat-quiz.jpg",
+   "file": "메리츠-독려-고양이모의고사.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-puppy-quiz",
+   "cat": "dday",
+   "title": "모의고사 풀어주실꺼죠? (강아지)",
+   "desc": "아련한 강아지 · 부탁 짤",
+   "tags": [
+    "강아지",
+    "아련",
+    "모의고사",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/cheer-puppy-quiz.webp",
+   "full": "assets/cheer-puppy-quiz.jpg",
+   "file": "메리츠-독려-강아지모의고사.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-champion",
+   "cat": "dday",
+   "title": "지금 공부하는 당신이 챔피언",
+   "desc": "엄지척 · 응원 짤",
+   "tags": [
+    "엄지척",
+    "챔피언",
+    "응원"
+   ],
+   "thumb": "assets/thumbs/cheer-champion.webp",
+   "full": "assets/cheer-champion.jpg",
+   "file": "메리츠-독려-챔피언엄지척.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-understand",
+   "cat": "dday",
+   "title": "외우지 말고 이해하자",
+   "desc": "모의고사 풀이 · 이해 우선",
+   "tags": [
+    "이해",
+    "공부법",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/cheer-understand.webp",
+   "full": "assets/cheer-understand.jpg",
+   "file": "메리츠-독려-이해하자.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-pass-fighting",
+   "cat": "dday",
+   "title": "시험 합격 파이팅",
+   "desc": "합격 기원 · 마무리 응원",
+   "tags": [
+    "합격",
+    "파이팅",
+    "응원"
+   ],
+   "thumb": "assets/thumbs/cheer-pass-fighting.webp",
+   "full": "assets/cheer-pass-fighting.jpg",
+   "file": "메리츠-독려-시험합격파이팅.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-sushi-school",
+   "cat": "dday",
+   "title": "메리M스쿨 학습 무한리필",
+   "desc": "접속해서 오늘 미션까지",
+   "tags": [
+    "메리M스쿨",
+    "접속",
+    "무한리필",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/cheer-sushi-school.webp",
+   "full": "assets/cheer-sushi-school.jpg",
+   "file": "메리츠-독려-메리M스쿨접속.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-3days-left",
+   "cat": "dday",
+   "title": "3일 남았다 조금만 더 힘내자",
+   "desc": "수험표 든 캐릭터 · 응원 카드",
+   "tags": [
+    "3일",
+    "힘내자",
+    "응원"
+   ],
+   "thumb": "assets/thumbs/cheer-3days-left.webp",
+   "full": "assets/cheer-3days-left.jpg",
+   "file": "메리츠-독려-3일남았다.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-keep-going",
+   "cat": "dday",
+   "title": "중꺾마 · Keep Going (고양이)",
+   "desc": "중요한 건 꺾였는데도 갈 하는 마음",
+   "tags": [
+    "중꺾마",
+    "KeepGoing",
+    "고양이",
+    "밈"
+   ],
+   "thumb": "assets/thumbs/cheer-keep-going.webp",
+   "full": "assets/cheer-keep-going.jpg",
+   "file": "메리츠-독려-중꺾마.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-fingerprint",
+   "cat": "dday",
+   "title": "지금 문제 풀고 계신거죠..? (강아지)",
+   "desc": "슈나우저 4마리 · 눈치 짤",
+   "tags": [
+    "강아지",
+    "슈나우저",
+    "문제풀이",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/cheer-fingerprint.webp",
+   "full": "assets/cheer-fingerprint.jpg",
+   "file": "메리츠-독려-지금문제풀고계신거죠.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-lucky-bear",
+   "cat": "dday",
+   "title": "행운을 빌어요 파트너스님 (네잎클로버 곰돌이)",
+   "desc": "네잎클로버 든 곰돌이",
+   "tags": [
+    "행운",
+    "곰돌이",
+    "응원"
+   ],
+   "thumb": "assets/thumbs/cheer-lucky-bear.webp",
+   "full": "assets/cheer-lucky-bear.jpg",
+   "file": "메리츠-독려-행운을빌어요곰돌이.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-video-start",
+   "cat": "dday",
+   "title": "동영상학습 오늘부터 시작",
+   "desc": "메리M스쿨 · 스타트 라인",
+   "tags": [
+    "동영상",
+    "학습시작",
+    "메리M스쿨"
+   ],
+   "thumb": "assets/thumbs/cheer-video-start.webp",
+   "full": "assets/cheer-video-start.jpg",
+   "file": "메리츠-독려-동영상학습시작.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-video-weekend",
+   "cat": "dday",
+   "title": "동영상 완료 주말까지 약속",
+   "desc": "약속해요 · 주말까지",
+   "tags": [
+    "동영상",
+    "주말",
+    "약속"
+   ],
+   "thumb": "assets/thumbs/cheer-video-weekend.webp",
+   "full": "assets/cheer-video-weekend.jpg",
+   "file": "메리츠-독려-동영상완료주말까지.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-video-answer",
+   "cat": "dday",
+   "title": "영상을 보면 답이 보인다 (메리M스쿨)",
+   "desc": "돋보기 든 캐릭터",
+   "tags": [
+    "동영상",
+    "메리M스쿨",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/cheer-video-answer.webp",
+   "full": "assets/cheer-video-answer.jpg",
+   "file": "메리츠-독려-영상을보면답이보인다.jpg",
+   "date": "2026-12-01",
+   "fit": "wide"
+  },
+  {
+   "id": "cheer-today-study",
+   "cat": "dday",
+   "title": "오늘학습 다 끝내셨나요?",
+   "desc": "망원경으로 찾는 중 · I am looking for you",
+   "tags": [
+    "오늘학습",
+    "독려",
+    "메리M스쿨"
+   ],
+   "thumb": "assets/thumbs/cheer-today-study.webp",
+   "full": "assets/cheer-today-study.jpg",
+   "file": "메리츠-독려-오늘학습끝내셨나요.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "cheer-weekend-wake",
+   "cat": "dday",
+   "title": "주말인데 일어나 공부해야지 (만화 짤)",
+   "desc": "일어나 · 공부해야지",
+   "tags": [
+    "주말",
+    "만화",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/cheer-weekend-wake.webp",
+   "full": "assets/cheer-weekend-wake.jpg",
+   "file": "메리츠-독려-주말에공부해야지.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-pass-congrats",
+   "cat": "dday",
+   "title": "완전 축하해요 합격입니다",
+   "desc": "합격 축하 카드",
+   "tags": [
+    "합격",
+    "축하",
+    "응원"
+   ],
+   "thumb": "assets/thumbs/dday-pass-congrats.webp",
+   "full": "assets/dday-pass-congrats.jpg",
+   "file": "메리츠-합격축하-합격입니다.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-two-weeks",
+   "cat": "dday",
+   "title": "시험 합격까지 2주",
+   "desc": "2주 남았을 때 보내는 카드",
+   "tags": [
+    "2주",
+    "중꺾그마",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/dday-two-weeks.webp",
+   "full": "assets/dday-two-weeks.jpg",
+   "file": "메리츠-독려-합격까지2주.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-cheer-bear",
+   "cat": "dday",
+   "title": "파트너스님의 합격을 응원합니다",
+   "desc": "응원단 곰돌이",
+   "tags": [
+    "응원",
+    "곰돌이",
+    "합격"
+   ],
+   "thumb": "assets/thumbs/dday-cheer-bear.webp",
+   "full": "assets/dday-cheer-bear.jpg",
+   "file": "메리츠-독려-합격응원곰돌이.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-pass-cat",
+   "cat": "dday",
+   "title": "당연히 합격이다옹",
+   "desc": "고양이 · 합격 자기암시",
+   "tags": [
+    "합격",
+    "고양이",
+    "응원"
+   ],
+   "thumb": "assets/thumbs/dday-pass-cat.webp",
+   "full": "assets/dday-pass-cat.jpg",
+   "file": "메리츠-독려-당연히합격이다옹.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-cheer-partners",
+   "cat": "dday",
+   "title": "파트너스 여러분 힘내세요",
+   "desc": "보면 볼수록 합격이야",
+   "tags": [
+    "응원",
+    "수험표",
+    "힘내세요"
+   ],
+   "thumb": "assets/thumbs/dday-cheer-partners.webp",
+   "full": "assets/dday-cheer-partners.jpg",
+   "file": "메리츠-독려-파트너스힘내세요.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dday-wrongnote-eve",
+   "cat": "dday",
+   "title": "내일 시험 보시는 분들 오답노트 체크",
+   "desc": "외우지 말고 이해하고 넘어가기",
+   "tags": [
+    "오답노트",
+    "시험 전날",
+    "독려"
+   ],
+   "thumb": "assets/thumbs/dday-wrongnote-eve.webp",
+   "full": "assets/dday-wrongnote-eve.jpg",
+   "file": "메리츠-독려-시험전날오답노트.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "tips-terms-1",
+   "cat": "tips",
+   "title": "보험 기초 용어정리 ①",
+   "desc": "계약자·피보험자·보험금·해지",
+   "tags": [
+    "용어",
+    "기초",
+    "계약자",
+    "피보험자",
+    "보험금",
+    "해지"
+   ],
+   "thumb": "assets/thumbs/tips-terms-1.webp",
+   "full": "assets/tips-terms-1.jpg",
+   "file": "메리츠-용어정리-1.jpg",
+   "date": "2026-12-01",
+   "fit": "wide"
+  },
+  {
+   "id": "tips-terms-2",
+   "cat": "tips",
+   "title": "보험 기초 용어정리 ②",
+   "desc": "자동차 · 의무/임의 · 보상방식",
+   "tags": [
+    "용어",
+    "자동차",
+    "의무보험",
+    "임의보험",
+    "보상"
+   ],
+   "thumb": "assets/thumbs/tips-terms-2.webp",
+   "full": "assets/tips-terms-2.jpg",
+   "file": "메리츠-용어정리-2.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "tips-terms-3",
+   "cat": "tips",
+   "title": "보험 기초 용어정리 ③",
+   "desc": "기왕증·가지급·대인Ⅰ·Ⅱ·대기기간",
+   "tags": [
+    "용어",
+    "기왕증",
+    "가지급",
+    "대인",
+    "대기기간"
+   ],
+   "thumb": "assets/thumbs/tips-terms-3.webp",
+   "full": "assets/tips-terms-3.jpg",
+   "file": "메리츠-용어정리-3.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "guide-roadmap-100",
+   "cat": "guide",
+   "title": "4단계 합격 로드맵",
+   "desc": "STEP 01~04 · 합격률 100%까지",
+   "tags": [
+    "로드맵",
+    "4단계",
+    "공부법",
+    "가이드"
+   ],
+   "thumb": "assets/thumbs/guide-roadmap-100.webp",
+   "full": "assets/guide-roadmap-100.png",
+   "file": "메리츠-합격로드맵-4단계.png",
+   "date": "2026-12-01",
+   "fit": "wide"
+  },
+  {
+   "id": "guide-roadmap-4step",
+   "cat": "guide",
+   "title": "4단계 합격 로드맵 (학습멘토판)",
+   "desc": "동영상→연습모의→필수모의→합격 · 리워드",
+   "tags": [
+    "로드맵",
+    "4단계",
+    "리워드",
+    "가이드"
+   ],
+   "thumb": "assets/thumbs/guide-roadmap-4step.webp",
+   "full": "assets/guide-roadmap-4step.jpg",
+   "file": "메리츠-합격로드맵-학습멘토판.jpg",
+   "date": "2026-12-01",
+   "fit": "wide"
+  },
+  {
+   "id": "guide-mission-3",
+   "cat": "guide",
+   "title": "지금 해야 할 3가지",
+   "desc": "미션4 이하·5~10·11 완료자별",
+   "tags": [
+    "미션",
+    "가이드",
+    "3가지"
+   ],
+   "thumb": "assets/thumbs/guide-mission-3.webp",
+   "full": "assets/guide-mission-3.jpg",
+   "file": "메리츠-가이드-지금해야할3가지.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "guide-why-mission11",
+   "cat": "guide",
+   "title": "왜 미션 11까지 빨리 완료할까?",
+   "desc": "복습·반복이 이해도를 높인다",
+   "tags": [
+    "미션11",
+    "복습",
+    "가이드"
+   ],
+   "thumb": "assets/thumbs/guide-why-mission11.webp",
+   "full": "assets/guide-why-mission11.jpg",
+   "file": "메리츠-가이드-미션11왜빨리.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "guide-mock-transition",
+   "cat": "guide",
+   "title": "모의고사 학습 전환 안내",
+   "desc": "영상만 보면 합격은 멀어진다",
+   "tags": [
+    "모의고사",
+    "전환",
+    "가이드"
+   ],
+   "thumb": "assets/thumbs/guide-mock-transition.webp",
+   "full": "assets/guide-mock-transition.jpg",
+   "file": "메리츠-가이드-모의고사학습전환.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "guide-step11-latest",
+   "cat": "guide",
+   "title": "11단계는 최신기출유형",
+   "desc": "필수풀이 + 최종점검 · 최대 리워드",
+   "tags": [
+    "11단계",
+    "최신기출",
+    "리워드"
+   ],
+   "thumb": "assets/thumbs/guide-step11-latest.webp",
+   "full": "assets/guide-step11-latest.jpg",
+   "file": "메리츠-가이드-11단계최신기출.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "guide-wrong-note",
+   "cat": "guide",
+   "title": "틀린문제 확인·오답정리 필수 (인디)",
+   "desc": "다시 풀 때 실수를 줄이는 방법",
+   "tags": [
+    "틀린문제",
+    "오답노트",
+    "인디"
+   ],
+   "thumb": "assets/thumbs/guide-wrong-note.webp",
+   "full": "assets/guide-wrong-note.jpg",
+   "file": "메리츠-가이드-틀린문제오답정리.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "guide-retry-1",
+   "cat": "guide",
+   "title": "모의고사 다시풀기 ①",
+   "desc": "회차 옆 ⋯ 눌러 메뉴 열기",
+   "tags": [
+    "모의고사",
+    "다시풀기",
+    "메리M스쿨"
+   ],
+   "thumb": "assets/thumbs/guide-retry-1.webp",
+   "full": "assets/guide-retry-1.jpg",
+   "file": "메리츠-모의고사-다시풀기-1.jpg",
+   "date": "2026-12-01",
+   "fit": "tall"
+  },
+  {
+   "id": "guide-retry-2",
+   "cat": "guide",
+   "title": "모의고사 다시풀기 ②",
+   "desc": "메뉴에서 '다시풀기' 체크",
+   "tags": [
+    "모의고사",
+    "다시풀기",
+    "메뉴"
+   ],
+   "thumb": "assets/thumbs/guide-retry-2.webp",
+   "full": "assets/guide-retry-2.jpg",
+   "file": "메리츠-모의고사-다시풀기-2.jpg",
+   "date": "2026-12-01",
+   "fit": "tall"
+  },
+  {
+   "id": "guide-retry-3",
+   "cat": "guide",
+   "title": "모의고사 다시풀기 ③",
+   "desc": "팝업에서 '다시풀기' 누르기",
+   "tags": [
+    "모의고사",
+    "다시풀기",
+    "팝업"
+   ],
+   "thumb": "assets/thumbs/guide-retry-3.webp",
+   "full": "assets/guide-retry-3.jpg",
+   "file": "메리츠-모의고사-다시풀기-3.jpg",
+   "date": "2026-12-01",
+   "fit": "tall"
+  },
+  {
+   "id": "guide-wrong-1",
+   "cat": "guide",
+   "title": "틀린문제 확인 ①",
+   "desc": "메리M스쿨 MODE 2 모의고사",
+   "tags": [
+    "틀린문제",
+    "오답",
+    "모의고사"
+   ],
+   "thumb": "assets/thumbs/guide-wrong-1.webp",
+   "full": "assets/guide-wrong-1.jpg",
+   "file": "메리츠-틀린문제확인-1.jpg",
+   "date": "2026-12-01",
+   "fit": "tall"
+  },
+  {
+   "id": "guide-wrong-2",
+   "cat": "guide",
+   "title": "틀린문제 확인 ②",
+   "desc": "'모의고사 홈'으로 이동",
+   "tags": [
+    "틀린문제",
+    "오답",
+    "모의고사"
+   ],
+   "thumb": "assets/thumbs/guide-wrong-2.webp",
+   "full": "assets/guide-wrong-2.jpg",
+   "file": "메리츠-틀린문제확인-2.jpg",
+   "date": "2026-12-01",
+   "fit": "tall"
+  },
+  {
+   "id": "guide-wrong-3",
+   "cat": "guide",
+   "title": "틀린문제 확인 ③",
+   "desc": "'해설보며 풀기' 켜기",
+   "tags": [
+    "틀린문제",
+    "해설",
+    "오답"
+   ],
+   "thumb": "assets/thumbs/guide-wrong-3.webp",
+   "full": "assets/guide-wrong-3.jpg",
+   "file": "메리츠-틀린문제확인-3.jpg",
+   "date": "2026-12-01",
+   "fit": "tall"
+  },
+  {
+   "id": "guide-wrong-4",
+   "cat": "guide",
+   "title": "틀린문제 확인 ④",
+   "desc": "결과 화면에서 '틀린문제 확인'",
+   "tags": [
+    "틀린문제",
+    "결과",
+    "오답"
+   ],
+   "thumb": "assets/thumbs/guide-wrong-4.webp",
+   "full": "assets/guide-wrong-4.jpg",
+   "file": "메리츠-틀린문제확인-4.jpg",
+   "date": "2026-12-01",
+   "fit": "tall"
+  },
+  {
+   "id": "guide-wrong-5",
+   "cat": "guide",
+   "title": "틀린문제 확인 ⑤",
+   "desc": "정답·선택답·오답노트·문제 Tip",
+   "tags": [
+    "틀린문제",
+    "오답노트",
+    "문제팁"
+   ],
+   "thumb": "assets/thumbs/guide-wrong-5.webp",
+   "full": "assets/guide-wrong-5.jpg",
+   "file": "메리츠-틀린문제확인-5.jpg",
+   "date": "2026-12-01",
+   "fit": "tall"
+  },
+  {
+   "id": "guide-error-android",
+   "cat": "guide",
+   "title": "메리M스쿨 접속오류 (안드로이드)",
+   "desc": "인터넷 기록 삭제 5단계",
+   "tags": [
+    "접속오류",
+    "안드로이드",
+    "인터넷기록"
+   ],
+   "thumb": "assets/thumbs/guide-error-android.webp",
+   "full": "assets/guide-error-android.jpg",
+   "file": "메리츠-가이드-접속오류-안드로이드.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "guide-error-iphone",
+   "cat": "guide",
+   "title": "메리M스쿨 접속오류 (아이폰)",
+   "desc": "방문 기록·웹사이트 데이터 지우기",
+   "tags": [
+    "접속오류",
+    "아이폰",
+    "사파리"
+   ],
+   "thumb": "assets/thumbs/guide-error-iphone.webp",
+   "full": "assets/guide-error-iphone.jpg",
+   "file": "메리츠-가이드-접속오류-아이폰.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "notice-pass-start",
+   "cat": "notice",
+   "title": "합격은 시작! 학습멘토·지점장 안내",
+   "desc": "합격 후 사이버연수 → 소득 시작",
+   "tags": [
+    "합격",
+    "지점장",
+    "사이버연수",
+    "공지"
+   ],
+   "thumb": "assets/thumbs/notice-pass-start.webp",
+   "full": "assets/notice-pass-start.jpg",
+   "file": "메리츠-공지-합격은시작.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "notice-reward-cond",
+   "cat": "notice",
+   "title": "리워드 조건 안내",
+   "desc": "연습 15분+70점 · 필수 10분+70점",
+   "tags": [
+    "리워드",
+    "조건",
+    "모의고사",
+    "공지"
+   ],
+   "thumb": "assets/thumbs/notice-reward-cond.webp",
+   "full": "assets/notice-reward-cond.jpg",
+   "file": "메리츠-공지-리워드조건.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "notice-mission",
+   "cat": "notice",
+   "title": "미션 완료 조건 두 가지",
+   "desc": "동영상 끝까지 + 모의고사 15분·70점 이상",
+   "tags": [
+    "미션",
+    "동영상",
+    "모의고사",
+    "15분",
+    "70점",
+    "공지"
+   ],
+   "thumb": "assets/thumbs/notice-mission.webp",
+   "full": "assets/notice-mission.jpg",
+   "file": "메리츠-미션완료조건-두가지약속.jpg",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "quiz-6",
+   "cat": "quiz",
+   "title": "6탄 · 화재 의무보험 3종",
+   "desc": "4지선다 · 11층 · 26개 · 20개",
+   "tags": [
+    "화재",
+    "의무보험",
+    "4지선다",
+    "특수건물",
+    "6탄"
+   ],
+   "thumb": "assets/thumbs/meritz-daily-quiz-20261201.webp",
+   "full": "assets/meritz-daily-quiz-20261201.png",
+   "file": "메리츠-1분퀴즈-6탄-화재의무보험.png",
+   "date": "2026-12-01",
+   "answer": "정답은 ④번입니다\n\n1 특수건물은 11층(아파트는 16층) 이상\n2 다중이용업소 26개\n3 재난배상책임보험 20개\n4 특수건물에 입점한 다중이용업소는 가입대상에서 제외됩니다 (특수건물화재보험에서 이미 담보로 잡혀있기 때문에요)\n\n✡️ 오늘의 Tip\n🟢 다중이용업소 26개 - ✔️ 사람이 많이 모이는 곳 (주점/음식점/노래연습장/실내골프연습장/방탈출카페 등)\n🟢 재난배상책임 20개 - ✔️ 불나면 뉴스에 나올 것 같은 곳 (숙박업/휴게음식점/미술관/박물관/주유소/경마장 등)"
+  },
+  {
+   "id": "quiz-5",
+   "cat": "quiz",
+   "title": "5탄 · 계약 전 알릴의무",
+   "desc": "O/X 3문제 · 고지의무",
+   "tags": [
+    "알릴의무",
+    "고지의무",
+    "O/X",
+    "5탄"
+   ],
+   "thumb": "assets/thumbs/daily-quiz-20261130.webp",
+   "full": "assets/daily-quiz-20261130.png",
+   "file": "메리츠-1분퀴즈-5탄-계약전알릴의무.png",
+   "date": "2026-11-30",
+   "answer": "1번은 ❌ 예요\n① 보험수익자는 고지의무자가 아닙니다\n② 고지의무자는 (보험계약자+피보험자+대리인) 세 사람뿐이에요\n\n2번은 ❌ 예요\n① 보험설계사에게는 고지수령권이 없습니다\n② 고지수령권은 보험대리점만 갖습니다\n\n3번은 ⭕ 예요\n① 회사는 위반 사실을 안 날부터 1개월이 지나면 해지할 수 없어요\n② 계약 성립일부터 3년 이내라는 제한도 함께 걸립니다"
+  },
+  {
+   "id": "quiz-4",
+   "cat": "quiz",
+   "title": "4탄 · 5세대 실손",
+   "desc": "4지선다 · 특약1 자기부담 20→30%",
+   "tags": [
+    "실손",
+    "5세대",
+    "4지선다",
+    "자기부담",
+    "4탄"
+   ],
+   "thumb": "assets/thumbs/daily-quiz-4.webp",
+   "full": "assets/daily-quiz-4.png",
+   "file": "메리츠-1분퀴즈-4탄-5세대실손.png",
+   "date": "2026-11-29",
+   "answer": "정답은 ②번입니다\n\n🟪 특약1(중증비급여) 입원 자기부담률 20%가 틀렸어요\n🟪 특약1은 30% 입니다\n🟪 20%는 기본형(급여)의 자기부담률이에요\n\n✔️ 핵심은 딱 하나\n20/30/50 입니다\n\n🔹 기본형(급여) - 20%\n🔹 특약1(중증 비급여) - 30%\n🔹 특약2(비중증 비급여) - 50%"
+  },
+  {
+   "id": "quiz-3",
+   "cat": "quiz",
+   "title": "3탄 · 청약철회 3숫자",
+   "desc": "15일 · 30일 · 3영업일",
+   "tags": [
+    "청약철회",
+    "숫자",
+    "3영업일",
+    "3탄"
+   ],
+   "thumb": "assets/thumbs/daily-quiz-3.webp",
+   "full": "assets/daily-quiz-3.png",
+   "file": "메리츠-1분퀴즈-3탄-청약철회-3숫자.png",
+   "date": "2026-11-28",
+   "answer": "1번은 15일 입니다\n✔️ 청약철회는 보험증권을 받은 날부터 15일 이내에 가능합니다\n\n2번은 30일 입니다\n✔️ 청약일로부터 30일이 지나면, 증권을 늦게 받았더라도 철회할 수 없습니다\n\n3번은 3영업일 입니다\n✔️ 청약철회를 접수한 날부터 3영업일 이내에 보험료를 돌려줘야 합니다\n\n숫자 3개(15일 · 30일 · 3영업일)만 기억하시면 오늘 문제는 다 맞히실 거예요 파이팅입니다 🔥"
+  },
+  {
+   "id": "quiz-2",
+   "cat": "quiz",
+   "title": "2탄 · 숫자 빈칸",
+   "desc": "2개월 · 14일 · 3년",
+   "tags": [
+    "숫자",
+    "빈칸",
+    "2개월",
+    "14일",
+    "3년",
+    "2탄"
+   ],
+   "thumb": "assets/thumbs/daily-quiz-2.webp",
+   "full": "assets/daily-quiz-2.png",
+   "file": "메리츠-1분퀴즈-2탄-숫자빈칸.png",
+   "date": "2026-11-27",
+   "answer": "1번은 ②개월 입니다\n✔️ 계약 성립 후 2개월이 지난 때까지 최초/전부 보험료를 안 내면 자동 소멸됩니다\n\n2번은 ①④일 이상\n✔️ 보험료 연체 시 바로 해지 못하고, 14일 이상 기간을 정해 납입최고(독촉)를 해야 합니다\n\n3번은 ③년\n✔️ 미납 해지된 장기손해보험은 해약환급금 미수령 시 해지일로부터 3년 이내 부활 신청 가능합니다"
+  },
+  {
+   "id": "quiz-1",
+   "cat": "quiz",
+   "title": "1탄 · 청약철회·부활",
+   "desc": "O/X 3문제 · 자·청·약",
+   "tags": [
+    "청약철회",
+    "부활",
+    "O/X",
+    "1탄"
+   ],
+   "thumb": "assets/thumbs/daily-quiz-1.webp",
+   "full": "assets/daily-quiz-1.png",
+   "file": "메리츠-1분퀴즈-1탄-청약철회-부활.png",
+   "date": "2026-11-26",
+   "answer": "1번은 ❌ 예요\n- 청약철회는 '증권을 받은 날부터 15일'과 '청약한 날부터 30일' 둘 다 지나지 않아야 가능해요\n* 증권을 늦게 받았다라도 청약일로부터 30일이 넘으면 철회가 안됩니다!\n\n2번은 ⭕ 예요\n- 해지일로부터 3년 이내에 연체보험료 + 연체이자 내면 계약을 다시 살림(부활)할 수 있어요\n* 단, 해약환급금을 이미 받아가셨다면 부활이 안 됩니다!\n\n3번은 ⭕ 예요\n- 불완전판매로 계약을 취소할 수 있는 3가지 사유는 앞글자만 따서 '자/청/약'으로 외우시면 쉬워요\n   - 자 : 자필서명\n   - 청 : 청약서 부분 전달\n   - 약 : 약관전달 및 중요내용 설명\n* 이 중 하나라도 빠지면 계약 성립일로부터 3개월 이내에 취소할 수 있어요!\n\n오늘 숫자 3개(15일·30일 / 3년 / 3개월)만 기억하셔도 3문제는 무조건 맞히실 거예요 파이팅입니다 🔥"
+  },
+  {
+   "id": "tips-1",
+   "cat": "tips",
+   "title": "1~3탄 함정 포인트",
+   "desc": "숫자·O/X 한 장에 정리",
+   "tags": [
+    "함정",
+    "숫자",
+    "O/X",
+    "시험장",
+    "팁"
+   ],
+   "thumb": "assets/thumbs/tips-1to5-1.webp",
+   "full": "assets/tips-1to5-1.png",
+   "file": "메리츠-함정포인트-1~3탄.png",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tips-2",
+   "cat": "tips",
+   "title": "4~5탄 함정 포인트",
+   "desc": "5세대 실손·알릴의무 + 1분 암기",
+   "tags": [
+    "함정",
+    "실손",
+    "알릴의무",
+    "암기",
+    "팁"
+   ],
+   "thumb": "assets/thumbs/tips-1to5-2.webp",
+   "full": "assets/tips-1to5-2.png",
+   "file": "메리츠-함정포인트-4~5탄.png",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "tip-reading",
+   "cat": "tips",
+   "title": "합격 실전 팁",
+   "desc": "O/X·숫자·4지선다 읽는 법",
+   "tags": [
+    "실전",
+    "팁",
+    "4지선다",
+    "읽는법"
+   ],
+   "thumb": "assets/thumbs/ox-reading-tip.webp",
+   "full": "assets/ox-reading-tip.png",
+   "file": "메리츠-합격실전팁.png",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "exam-venues",
+   "cat": "exam",
+   "title": "전국 17개 시험장 지도",
+   "desc": "확대해서 내 시험장 확인",
+   "tags": [
+    "시험장",
+    "지도",
+    "17곳",
+    "위치"
+   ],
+   "thumb": "assets/thumbs/exam-venues-map-20261130.webp",
+   "full": "assets/exam-venues-map-20261130.png",
+   "file": "메리츠-전국17개시험장-지도.png",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "exam-a4",
+   "cat": "exam",
+   "title": "A4 인쇄용 시험장 지도",
+   "desc": "300dpi · 대표 도시까지 추가",
+   "tags": [
+    "시험장",
+    "A4",
+    "인쇄",
+    "300dpi"
+   ],
+   "thumb": "assets/thumbs/exam-map-a4-20261130.webp",
+   "full": "assets/exam-map-a4-20261130.png",
+   "file": "메리츠-A4-인쇄용-시험장지도.png",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "reward",
+   "cat": "notice",
+   "title": "12월 선행 리워드 안내",
+   "desc": "미션 1~12 완주 · 현금 27만+배민 2만",
+   "tags": [
+    "리워드",
+    "12월",
+    "선행",
+    "배민",
+    "공지"
+   ],
+   "thumb": "assets/thumbs/reward-guide-20261201.webp",
+   "full": "assets/reward-guide-20261201.jpg",
+   "file": "메리츠-12월-선행리워드-안내.jpg",
+   "date": "2026-12-01",
+   "fit": "tall"
+  },
+  {
+   "id": "challenge",
+   "cat": "notice",
+   "title": "매일 학습 챌린지",
+   "desc": "하루 1단계 UP · 최대 1.5만원",
+   "tags": [
+    "챌린지",
+    "학습",
+    "배민",
+    "공지"
+   ],
+   "thumb": "assets/thumbs/challenge-guide.webp",
+   "full": "assets/challenge-guide.png",
+   "file": "메리츠-매일학습-챌린지.png",
+   "date": "2026-11-28"
+  },
+  {
+   "id": "video-quiz",
+   "cat": "notice",
+   "title": "동영상·퀴즈 미션 안내",
+   "desc": "퀴즈까지 풀어야 완료",
+   "tags": [
+    "미션",
+    "동영상",
+    "퀴즈",
+    "공지"
+   ],
+   "thumb": "assets/thumbs/video-quiz-guide.webp",
+   "full": "assets/video-quiz-guide.png",
+   "file": "메리츠-동영상퀴즈-미션안내.png",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "morning-1126",
+   "cat": "morning",
+   "title": "11/26 아침 응원",
+   "desc": "2단계만 해도 충분해",
+   "tags": [
+    "아침",
+    "응원",
+    "단톡",
+    "11월"
+   ],
+   "thumb": "assets/thumbs/morning-20261126.webp",
+   "full": "assets/morning-20261126.png",
+   "file": "메리츠-아침응원-1126.png",
+   "date": "2026-11-26",
+   "fit": "wide"
+  },
+  {
+   "id": "morning-1127",
+   "cat": "morning",
+   "title": "11/27 아침 응원",
+   "desc": "주말 골든타임 · 11단계",
+   "tags": [
+    "아침",
+    "응원",
+    "주말",
+    "11단계"
+   ],
+   "thumb": "assets/thumbs/morning-20261127.webp",
+   "full": "assets/morning-20261127.png",
+   "file": "메리츠-아침응원-1127.png",
+   "date": "2026-11-27",
+   "fit": "wide"
+  },
+  {
+   "id": "worrydoll",
+   "cat": "morning",
+   "title": "걱정인형 6종",
+   "desc": "메리·에코·라라·인디·타타·찌지리",
+   "tags": [
+    "캐릭터",
+    "걱정인형",
+    "동물나라",
+    "6종"
+   ],
+   "thumb": "assets/thumbs/worrydoll-6.webp",
+   "full": "assets/worrydoll-6.png",
+   "file": "메리츠-걱정인형-6종.png",
+   "date": "2026-11-26"
+  }
+ ],
+ "updatedAt": "2026-12-02T06:50:00+09:00"
 }
