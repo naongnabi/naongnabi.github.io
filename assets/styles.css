@@ -367,6 +367,28 @@ h1,h2,h3,p{margin:0}
   box-shadow:0 6px 14px -8px rgba(91,33,182,.95);
 }
 
+/* ───────── 카테고리 페이지 고유 설명 (2026-12-09 · tools/build_tabs.py tabintro) ─────────
+   탭 페이지(/quiz/ /exp/ /deal/ /contest/ /apptech/)의 목록 위에만 들어가는 편집 글.
+   홈에는 없습니다. 카드·여백과 같은 톤(흰 카드·얇은 실선)으로 두고, 모바일 390px에서
+   한 줄 길이가 짧아지지 않도록 좌우 여백만 목록과 맞춥니다. */
+.tabintro{
+  margin:0 16px 12px;padding:13px 14px 12px;
+  background:var(--card);border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 1px 2px rgba(32,24,16,.03);
+}
+.tabintro-h{
+  font-size:13px;font-weight:800;color:var(--ink);letter-spacing:-.4px;line-height:1.45;
+  margin-bottom:8px;
+}
+.tabintro p{font-size:12px;line-height:1.72;color:var(--ink-2);letter-spacing:-.28px}
+.tabintro p + p{margin-top:7px}
+.tabintro b{color:var(--ink);font-weight:800}
+.tabintro-more{
+  margin-top:9px;padding-top:9px;border-top:1px dashed var(--line-2);
+  font-size:11.5px !important;color:var(--ink-3) !important;
+}
+.tabintro-more a{color:var(--coral-deep);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+
 /* ───────── 정렬 칩 (최신순 · 마감임박순) — 목록 바로 위 ───────── */
 .sortbar{
   display:flex;gap:6px;align-items:center;
