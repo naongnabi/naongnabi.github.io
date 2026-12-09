@@ -65,30 +65,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-12-08"
     },
     {
-      "id": "exp-revu-taean-thesum491",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "여행·숙박",
-      "title": "[태안] 더쉼491 독채 펜션 2인 1박",
-      "highlight": "0원 숙박",
-      "highlightSub": "모집 3명 · 신청 32명",
-      "deadline": "2026-12-09",
-      "deadlineText": null,
-      "meta": [
-        "충남 태안 독채 펜션 (35~41만원 상당)",
-        "성인 2인 · 일~목 입실",
-        "발표 12/11 · 콘텐츠 12/12~12/29"
-      ],
-      "note": "바비큐 5만원 선택, 8세 이하 자녀 2인 무료, 해루질 체험 소개가 미션이에요. · 35~41만원 상당 독채라 아이·부모님과 함께 쓰기 좋아요. · 오늘(12/9) 마감에 신청 32명이라 조건(일~목 입실)부터 맞는지 보세요. · 태안은 안면도·몽산포가 가까워 바비큐와 함께 둘러보기 좋습니다.",
-      "image": null,
-      "url": "https://www.revu.net/campaign/1449285",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-09",
-      "addedAt": "2026-12-08"
-    },
-    {
       "id": "exp-revu-japan-hanageshiki",
       "cat": "exp",
       "hot": null,
@@ -135,81 +111,6 @@ window.DEUKTEM_DATA = {
       "cta": "캠페인 보기",
       "verifiedAt": "2026-12-09",
       "addedAt": "2026-12-08"
-    },
-    {
-      "id": "quiz-kdca-health-talk",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "커피·제과",
-      "title": "일상 속 건강 궁금증, 톡(Talk) 터놓고 이야기해 주세요!",
-      "highlight": "커피 2만원 50명",
-      "highlightSub": "3문항 · 3분",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-09",
-      "deadlineText": null,
-      "meta": [
-        "질병관리청",
-        "모바일 커피 쿠폰 2만원 · 50명 추첨",
-        "발표 12/16 · 이메일 안내"
-      ],
-      "note": "궁금한 건강정보를 구체적으로 적을수록 당첨 확률이 높아지고, 로그인 없이 이메일만 입력하면 돼요. · 정답이 따로 없는 의견형 이벤트예요. · 이메일만 입력하면 응모되니 휴대폰보다 PC로 하는 게 편합니다.",
-      "image": null,
-      "url": "https://form.naver.com/response/A9ez79gXKd2",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-09",
-      "addedAt": "2026-12-06"
-    },
-    {
-      "id": "exp-revu-casio-fx991cw",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "가전·디지털",
-      "title": "[카시오] 공학용계산기 FX-991CW",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 10명 · 신청 243명",
-      "deadline": "2026-12-09",
-      "deadlineText": null,
-      "meta": [
-        "레뷰 배송형",
-        "블로그 1,000자+사진 15장+영상 1개",
-        "발표 12/11 · 리뷰 12/14~12/21"
-      ],
-      "note": "신청하려면 네이버 스토어 알림 받기와 상품 찜하기가 먼저 필요해요. · 공학용계산기는 시험장 반입 규정이 학교·시험마다 달라 구매 전 확인이 필요해요. · 계산기를 받으면 시험 전에 미리 조작법을 익혀 두어야 당일 당황하지 않습니다.",
-      "image": null,
-      "url": "https://www.revu.net/campaign/1448975",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-09",
-      "addedAt": "2026-12-06"
-    },
-    {
-      "id": "exp-revu-uijeongbu-hotelstar",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "여행·숙박",
-      "title": "[의정부] 호텔스타 1박 숙박권 (2인)",
-      "highlight": "0원 배송형",
-      "highlightSub": "모집 3명 · 신청 13명",
-      "deadline": "2026-12-09",
-      "deadlineText": null,
-      "meta": [
-        "레뷰 배송형",
-        "2인 기준 · 월~목 숙박",
-        "발표 12/10 · 리뷰 12/11~12/25"
-      ],
-      "note": "경쟁률 4.3:1로 낮은 편이에요. · 서울에서 가깝고 블로그 1,000자+사진 15장+영상 1개 미션이며, 예약 후 취소는 불가해요. · 서울에서 지하철로 가는 1박이라 주말 나들이로 쓰기 좋아요. · 예약 후 취소가 안 되니 날짜를 확정한 뒤 신청하세요. · 의정부는 서울에서 지하철 1호선으로 바로 닿아 접근이 쉽습니다.",
-      "image": null,
-      "url": "https://www.revu.net/campaign/1446719",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-09",
-      "addedAt": "2026-12-06"
     },
     {
       "id": "quiz-mogef-homepage-survey",
@@ -3717,33 +3618,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-12-07"
     },
     {
-      "id": "quiz-drought-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "가전·디지털",
-      "title": "국가가뭄정보포털 만족도조사 이벤트",
-      "highlight": "갤럭시 버즈4 프로·에어팟5 등 103명",
-      "highlightSub": "14문항 · 3분",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-09",
-      "deadlineText": null,
-      "meta": [
-        "기후에너지환경부·한국가뭄정보분석센터",
-        "갤럭시 버즈4 프로·에어팟5·스타벅스 1만원 · 103명 추첨",
-        "마감 12/09"
-      ],
-      "note": "국가가뭄정보포털(drought.go.kr) 메뉴·용어·디자인 만족도 8문항 + 이용 정보 5문항이고, 개인정보 동의 후 휴대폰 번호만 넣으면 끝나요. · 오늘(12/9) 마감이고 경품이 버즈·에어팟이라 다른 설문보다 몰릴 수 있습니다.",
-      "image": null,
-      "url": "https://www.drought.go.kr/menu/surv/satisfactionSurv.do",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-09",
-      "addedAt": "2026-12-07"
-    },
-    {
       "id": "quiz-energy-e2u-campaign",
       "cat": "quiz",
       "hot": null,
@@ -3766,33 +3640,6 @@ window.DEUKTEM_DATA = {
       "note": "구글폼 5단계예요. · 사이트 안내의 '에너지정책소통센터'가 정답이고, 3페이지부터 만족도 문항이 많아 5분쯤 걸려요. · 5단계 5분이 걸리지만 313명 추첨에 노트북·이어폰까지 있어 경품 규모가 큰 편이에요.",
       "image": null,
       "url": "https://forms.gle/H2HsF2KXPA2Kn7Z8A",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-09",
-      "addedAt": "2026-12-07"
-    },
-    {
-      "id": "quiz-ggac-sns-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "커피·제과",
-      "title": "2026년도 경기아트센터 SNS 채널 이용자 만족도 조사",
-      "highlight": "치킨·아이스아메리카노 200명",
-      "highlightSub": "18문항 · 4분",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-09",
-      "deadlineText": null,
-      "meta": [
-        "경기아트센터",
-        "치킨·아이스 아메리카노 교환권 · 200명 추첨",
-        "마감 12/09"
-      ],
-      "note": "네이버폼 4단계(성별·연령·채널 이용 7문항 + 만족도 7문항 + 연락처)로 4분이면 끝나요. · 치킨·아이스아메리카노 200명이라 커피 이벤트 중 당첨 폭이 넓습니다. · 경기아트센터 공연을 본 적 없어도 응답할 수 있는 문항 위주입니다.",
-      "image": null,
-      "url": "https://form.naver.com/response/K03kpNT3INE",
       "cta": "설문 참여하기",
       "verifiedAt": "2026-12-09",
       "addedAt": "2026-12-07"
