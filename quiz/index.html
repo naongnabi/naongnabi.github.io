@@ -243,10 +243,12 @@
     <!-- 카테고리 탭 (스크롤해도 상단 고정) -->
     <div class="tabbar">
       <nav class="tabs" id="tabs" aria-label="카테고리">
-        <button class="tab is-on" type="button" data-tab="all" aria-pressed="true">전체 <span class="tab-n" id="n-all">164</span></button>
+        <!-- 2026-12-09 바라님 지시 — '전체 164' 버튼은 없앴습니다. 홈 첫 화면에는 카드 목록이 없고,
+             아래 카테고리 버튼을 누르면 그 카테고리 페이지(/deal/ /exp/ /quiz/ /contest/ /apptech/)로 갑니다.
+             (탭별 페이지도 이 버튼 줄을 그대로 물려받아, 그쪽에서도 카테고리 이동만 합니다) -->
         <button class="tab" type="button" data-tab="deal" aria-pressed="false">🔥 오늘의 특가 <span class="tab-n" id="n-deal">120</span></button>
         <button class="tab" type="button" data-tab="exp" aria-pressed="false">🎁 무료 체험단 <span class="tab-n" id="n-exp">14</span></button>
-        <button class="tab" type="button" data-tab="quiz" aria-pressed="false">🎯 경품 퀴즈 <span class="tab-n" id="n-quiz">14</span></button>
+        <button class="tab is-on" type="button" data-tab="quiz" aria-pressed="true">🎯 경품 퀴즈 <span class="tab-n" id="n-quiz">14</span></button>
         <button class="tab" type="button" data-tab="contest" aria-pressed="false">🏆 공모전 <span class="tab-n" id="n-contest">3</span></button>
         <button class="tab" type="button" data-tab="apptech" aria-pressed="false">💸 앱테크 <span class="tab-n" id="n-apptech">13</span></button>
         <a class="tab-link" href="../guide/">📖 꿀팁 가이드</a>

@@ -78,6 +78,11 @@
   var startTab = new URLSearchParams(location.search).get("tab");
   var PAGE_TAB = document.documentElement.getAttribute("data-default-tab");
   var TAB_PAGE = CAT[PAGE_TAB] ? PAGE_TAB : null;
+  /* 예전에 공유된 /?tab=quiz 같은 주소 → 그 카테고리 페이지로 보냅니다.
+     홈 첫 화면에는 카드 목록이 없어서, 주소만으로 탭을 여는 길은 카테고리 페이지가 맡습니다. */
+  if (!TAB_PAGE && CAT[startTab] && /^https?:$/.test(location.protocol)) {
+    location.replace(tabPageURL(startTab));
+  }
   var state = {
     tab: CAT[startTab] ? startTab : (TAB_PAGE || "all"),
     q: "",
@@ -314,17 +319,6 @@
       '<span class="section-n">' + n + '</span><span class="section-line"></span></div>';
   }
 
-  /* 홈('전체' 탭) 카테고리 요약 다음에 붙는 '전체 보기' 버튼 — 카테고리 페이지로 잇습니다.
-     2026-12-09 애드센스 2차 반려 대응: 홈에 164건을 모두 그리면 카테고리 페이지와 같은 목록이 되어
-     '중복 페이지'로 읽힙니다. 그래서 홈은 카테고리별 6건만 그리고 여기서 전체 목록으로 보냅니다.
-     (tools/prerender.py 의 section_more() 와 같은 마크업 — 정적 HTML 과 JS 렌더가 같아야 합니다) */
-  var HOME_PER_CAT = 6;
-
-  function sectionMore(cat, total) {
-    return '<div class="section-more"><a class="section-more-a" href="' + tabPageURL(cat) + '">' +
-      CAT[cat].icon + " " + esc(CAT[cat].label) + " " + total + "건 전체 보기" + ARROW + "</a></div>";
-  }
-
   /* ───────── 광고 배치 ─────────
      슬롯 A = 텐핑(#adSlot, #list 안에 고정) 3번째 카드 뒤 — 텐핑이 비면 애드픽 카드로 채움
      슬롯 B = 애드픽 10번째 카드 뒤 · 슬롯 C = 애드픽 목록 하단 (카드가 충분할 때만)
@@ -397,9 +391,11 @@
   var guideBlocks = ["#guideStrip", "#guideRead", "#faq", "#siteGuide"]
     .map(function (sel) { return $(sel); }).filter(Boolean);
 
-  function placeGuideBlocks() {
+  function placeGuideBlocks(searching) {
     if (!guideBlocks.length) return;
-    var show = state.tab === "all";
+    /* 홈이라도 검색·찜으로 목록을 열었을 때는 가이드·FAQ·이용 안내를 잠시 감춥니다.
+       그러지 않으면 검색 결과가 가이드 35편·FAQ 아래로 밀려 첫 화면에 보이지 않습니다. */
+    var show = state.tab === "all" && !searching;
     guideBlocks.forEach(function (el) { el.hidden = !show; });
     /* 카테고리 화면('전체'가 아닐 때): 위 블록들이 숨으면 상단 320×100 배너와
        중간 300×250 광고가 나란히 붙어 첫 카드보다 광고가 먼저 보입니다.
@@ -411,14 +407,23 @@
 
   /* ───────── 렌더 ───────── */
   function render() {
-    placeGuideBlocks();
-    renderHot();
     var items = filtered();
     var searching = state.q.trim() !== "" || state.onlyFav;
+    /* 홈(/) 첫 화면 — 카드 목록을 그리지 않습니다(2026-12-09 바라님 지시).
+       첫 화면은 꿀팁 가이드·자주 묻는 질문·체류 도구(타로·계산기)만 남기고,
+       특가·체험단·퀴즈·공모전·앱테크 카드는 카테고리 페이지(/deal/ 등)에서 봅니다.
+       검색어를 넣거나 '찜한 항목만 보기'를 켜면 그때만 164건을 대상으로 목록이 열립니다.
+       (tools/prerender.py 의 LIST_AREA 의 hidden 과 짝을 맞춘 분기입니다) */
+    var homePlain = !TAB_PAGE && !searching;
+    placeGuideBlocks(searching);
+    renderHot();
+    if (homePlain) items = [];
 
     // 1) 카테고리 묶음
     var groups = [];
-    if (searching) {
+    if (homePlain) {
+      /* 첫 화면: 목록 없음 */
+    } else if (searching) {
       if (items.length) {
         var label = state.onlyFav && !state.q.trim()
           ? "찜한 항목"
@@ -426,11 +431,12 @@
         groups.push({ icon: "", label: label, items: items, head: true });
       }
     } else if (state.tab === "all") {
+      /* 홈이 아닌데 '전체' 탭이 남아 있는 경우(주소 ?tab=all 등)는 카테고리별로 묶어 보여 줍니다. */
       ["deal", "exp", "quiz", "contest", "apptech"].forEach(function (cat) {
         var sub = items.filter(function (it) { return it.cat === cat; });
         if (!sub.length) return;
         groups.push({ icon: CAT[cat].icon, label: CAT[cat].label,
-          items: sub.slice(0, HOME_PER_CAT), total: sub.length, head: true, cat: cat });
+          items: sub, total: sub.length, head: true, cat: cat });
       });
     } else if (state.tab === "exp") {
       // 체험단 탭: 가전·IT 를 위로 (혜영 님 요청)
@@ -458,17 +464,21 @@
         if (plan.mid && cardN === plan.mid) rest += adCardHTML(adOffer(1), "adcard--mid");
         if (plan.bottom && cardN === shownN) rest += adCardHTML(adOffer(2), "adcard--bottom");
       });
-      /* 카테고리 요약 다음 '전체 보기' 버튼 (홈 '전체' 탭에서만) */
-      if (g.cat && g.total != null && g.total >= g.items.length) {
-        var more = sectionMore(g.cat, g.total);
-        if (cardN <= plan.a) lead += more; else rest += more;
-      }
     });
 
     paintList(lead, rest);
 
     var list = $("#list");
-    list.hidden = items.length === 0;
+    list.hidden = homePlain || items.length === 0;
+
+    /* 홈 첫 화면에서는 '건수 · 정렬 · 목록 안내'도 감춥니다(카드가 없으니까).
+       탭 페이지·검색 결과에서는 그대로 보입니다. (정적 HTML 의 hidden 과 같은 자리) */
+    var sortBar = $("#sortBar");
+    if (sortBar) sortBar.hidden = homePlain;
+    var todayStrip = $(".today-strip");
+    if (todayStrip) todayStrip.hidden = homePlain;
+    var listFootEl = $("#listFoot");
+    if (listFootEl) listFootEl.hidden = homePlain;
 
     // 텐핑 자리 — 결과 0건일 때만 숨김
     var adSlot = $("#adSlot");
@@ -477,7 +487,7 @@
       if (items.length) adCheck();
     }
     var empty = $("#empty");
-    empty.hidden = items.length > 0;
+    empty.hidden = homePlain || items.length > 0;
     if (!items.length) {
       if (state.onlyFav && !state.q.trim()) {
         $("#emptyTitle").textContent = "아직 찜한 게 없어요";
@@ -500,7 +510,8 @@
 
     // 숫자
     var all = live();
-    $("#n-all").textContent = all.length;
+    var nAll = $("#n-all");
+    if (nAll) nAll.textContent = all.length;   // 홈에서 '전체' 버튼을 없앴습니다(2026-12-09)
     $("#n-deal").textContent = all.filter(function (i) { return i.cat === "deal"; }).length;
     $("#n-exp").textContent = all.filter(function (i) { return i.cat === "exp"; }).length;
     $("#n-quiz").textContent = all.filter(function (i) { return i.cat === "quiz"; }).length;
@@ -521,6 +532,7 @@
     } else {
       strip.hidden = true;
     }
+    if (homePlain) strip.hidden = true;   // 홈 첫 화면에는 보여 줄 목록이 없습니다
 
     // 찜 버튼
     var sb = $("#savedBtn");
@@ -837,6 +849,8 @@
       else location.href = tabPageURL(tab);
       return;
     }
+    /* 홈(/)에는 카드 목록이 없습니다 — 카테고리 버튼은 그 카테고리 페이지로 보냅니다(2026-12-09). */
+    if (tab !== "all") { location.href = tabPageURL(tab); return; }
     var changed = state.tab !== tab;
     /* 새 탭이 탭 줄에서 어느 쪽에 있는지 — 슬라이드가 그 방향에서 들어오게 */
     var order = tabOrder();
@@ -898,6 +912,11 @@
 
   /* 왼쪽으로 밀면(dir=1) 다음 탭, 오른쪽으로 밀면(dir=-1) 이전 탭 */
   function swipeTab(dir) {
+    /* 홈 첫 화면에는 넘길 목록이 없습니다 — 왼쪽으로 밀면 첫 카테고리 페이지로 보냅니다. */
+    if (!TAB_PAGE && state.tab === "all") {
+      if (dir > 0) location.href = tabPageURL("deal"); else playEdge(dir);
+      return;
+    }
     var order = tabOrder();
     var i = order.indexOf(state.tab);
     if (i < 0) return;
