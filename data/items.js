@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-09T15:40:00+09:00",
+  "updatedAt": "2026-12-10T07:40:00+09:00",
   "items": [
     {
       "id": "quiz-rice-power-exam",
@@ -3817,6 +3817,154 @@ window.DEUKTEM_DATA = {
       "cta": "설문 참여하기",
       "verifiedAt": "2026-12-09",
       "addedAt": "2026-12-09"
+    },
+    {
+      "id": "exp-revu-donghae-picasso-hotel",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "여행·숙박",
+      "title": "[동해] 피카소호텔 2인 숙박권",
+      "highlight": "0원 숙박",
+      "highlightSub": "모집 3명 · 신청 11명",
+      "deadline": "2026-12-16",
+      "deadlineText": null,
+      "meta": [
+        "강원 동해 묵호 · 2인 제한(월~목·일)",
+        "1박 숙박권 + 택시비 지원",
+        "발표 12/18 · 콘텐츠 12/19~01/02"
+      ],
+      "note": "경쟁률 1:3.7로 이번 주 숙박 캠페인 중 가장 낮아요. · 묵호역에서 차로 5분, 동해바다와 묵호등대가 가까운 위치입니다. · 12/24·12/31은 예약이 안 되고 평일·일요일만 되니 날짜를 먼저 정해 두세요. · 미션은 블로그 1,000자+사진 15장+15초 영상+지도, 제목에 '묵호 숙소 추천'을 넣어야 합니다.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1450984",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-10",
+      "addedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-revu-changwon-hotel-avenue",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "여행·숙박",
+      "title": "[창원] 호텔 에비뉴 1박 숙박권",
+      "highlight": "0원 숙박",
+      "highlightSub": "모집 20명 · 신청 54명",
+      "deadline": "2026-12-16",
+      "deadlineText": null,
+      "meta": [
+        "경남 창원 · 2인 제한 1박",
+        "20명 선정 (경쟁률 1:2.7)",
+        "발표 12/18 · 콘텐츠 12/19~01/02"
+      ],
+      "note": "20명을 뽑아 경쟁률 1:2.7로 낮은 편이에요. · 다만 서울에서 KTX로 3시간 안팎이라 하루를 통으로 비워야 합니다. · 마산·진해 쪽 일정을 같이 묶으면 이동이 덜 아깝습니다. · 미션은 사진 20장과 짧은 영상이 포함돼 있어요.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1451119",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-10",
+      "addedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-revu-jeju-aria-hotel",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "여행·숙박",
+      "title": "[제주] 아리아호텔 트윈 숙박 + 2인 조식",
+      "highlight": "0원 숙박",
+      "highlightSub": "모집 3명 · 신청 41명",
+      "deadline": "2026-12-13",
+      "deadlineText": null,
+      "meta": [
+        "제주 서귀포 중문 · 성인 2인 제한",
+        "트윈룸 1박 + 2인 조식",
+        "발표 12/14 · 체험 12/15~23 한정"
+      ],
+      "note": "중문관광단지 안이라 바다 전망과 조식이 함께 오는 구성이에요. · 체험 가능 날짜가 12/15~23로 정해져 있고 항공권은 본인 부담입니다. · 12월 제주 왕복 항공권이 10만원 안팎이니 그 비용까지 생각해 고르세요. · 100% 예약제라 노쇼·취소 시 숙소 약관대로 비용이 나올 수 있습니다.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1451629",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-10",
+      "addedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-revu-yangpyeong-gonggan-ao",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "여행·숙박",
+      "title": "[양평] 공간AO 펜션 숙박권 (최대 4인)",
+      "highlight": "0원 숙박",
+      "highlightSub": "모집 5명 · 신청 131명",
+      "deadline": "2026-12-15",
+      "deadlineText": null,
+      "meta": [
+        "경기 양평 서종면 · 최대 4인",
+        "A자형 독채 펜션 1박",
+        "발표 12/17 · 콘텐츠 12/18~12/31"
+      ],
+      "note": "서울에서 한 시간 거리라 주말에 다녀오기 좋은 독채 펜션이에요. · 주말·공휴일 예약은 안 되고 평일만, 3일 전까지 예약해야 합니다. · 131명이 몰려 경쟁률 1:26로 높으니 기대는 낮춰 두세요. · 네 명까지 잘 수 있어 가족·친구와 함께 쓰기 좋습니다.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1451178",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-10",
+      "addedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-revu-anyang-everden-hotel",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "여행·숙박",
+      "title": "[안양] 에버덴호텔 1박 숙박권 또는 대실권",
+      "highlight": "0원 숙박",
+      "highlightSub": "모집 3명 · 신청 14명",
+      "deadline": "2026-12-15",
+      "deadlineText": null,
+      "meta": [
+        "경기 안양 · 성인 2인 (아이 동반 불가)",
+        "월~목 1박 또는 월~금 대실",
+        "발표 12/17 · 콘텐츠 12/18~01/05"
+      ],
+      "note": "안양역에서 걸어서 10분이라 퇴근하고 바로 가기 좋아요. · 경쟁률 1:4.7이고 평일만 되며 아이 동반은 안 됩니다. · 리뷰 미션 항목이 7개로 많은 편이라 사진·설명을 꼼꼼히 챙겨야 합니다. · 제목 키워드가 '안양역모텔' 계열이라 분위기는 호텔보다 모텔에 가깝습니다.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1451038",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-10",
+      "addedAt": "2026-12-10"
+    },
+    {
+      "id": "quiz-gsis-dec-quiz",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "문화상품권",
+      "title": "2026년 12월 성인지통계 퀴즈이벤트",
+      "highlight": "문화상품권 30명",
+      "highlightSub": "2문항 · 2분",
+      "answer": [
+        "2. 특정직/51.7",
+        "O (GII 0.038 · 193개국 중 12위)"
+      ],
+      "deadline": "2026-12-31",
+      "deadlineText": null,
+      "meta": [
+        "한국여성정책연구원 성인지통계",
+        "온라인 문화상품권 · 30명 추첨",
+        "발표 2027-01-04 (누리집 표기)"
+      ],
+      "note": "매달 나오는 성인지통계 퀴즈로 2문항이면 끝나요. · 1번은 직급별 여성비율(특정직 51.7%), 2번은 GII 0.038·193개국 중 12위라 '상위권'이 맞아 O입니다. · 정답을 넣고 이름·휴대폰·이메일만 적으면 응모가 끝납니다. · 당첨자는 문자로 문화상품권이 오니 번호를 정확히 넣어 주세요.",
+      "image": null,
+      "url": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html",
+      "cta": "퀴즈 풀기",
+      "verifiedAt": "2026-12-10",
+      "addedAt": "2026-12-10"
     }
   ]
 };
