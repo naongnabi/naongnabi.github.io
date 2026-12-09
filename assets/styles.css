@@ -479,6 +479,18 @@ h1,h2,h3,p{margin:0}
 .section-n{font-size:10.5px;font-weight:800;color:var(--coral);background:var(--coral-soft);border-radius:999px;padding:1px 6px}
 .section-line{flex:1;height:1px;background:var(--line)}
 
+/* 카테고리 요약('홈' 전체 탭) 다음 '전체 보기' 버튼 — 2026-12-09 홈 축소와 함께 추가 */
+.section-more{display:flex;margin:-2px 2px 1px}
+.section-more-a{
+  display:inline-flex;align-items:center;gap:4px;margin-left:auto;
+  padding:6px 10px;border-radius:999px;
+  background:var(--coral-soft);color:#C8350F;
+  font-size:11px;font-weight:800;letter-spacing:-.3px;
+  text-decoration:none;border:1px solid rgba(255,90,54,.16);
+}
+.section-more-a:active{transform:scale(.98)}
+.section-more-a .ic{width:11px;height:11px}
+
 /* ───────── 카드 ───────── */
 .card{
   position:relative;

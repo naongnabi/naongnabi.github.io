@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-09T07:15:00+09:00",
+  "updatedAt": "2026-12-09T15:40:00+09:00",
   "items": [
     {
       "id": "quiz-rice-power-exam",
@@ -33,11 +33,12 @@ window.DEUKTEM_DATA = {
         "네이버페이 5,000원 · 1,000명 추첨",
         "발표 12/17 개별 기프티콘"
       ],
-      "note": "12/08 확인 · 응모 완료. 랩 영상 가사에서 정답을 찾는 듣기평가예요.",
+      "note": "랩 영상 가사에서 정답을 찾는 듣기평가예요. · 정답은 영상 가사에 그대로 나오니 소리 켜고 한 번만 들어도 3분이면 끝나요. · 1,000명 추첨이라 당첨 폭이 넓지만 마감이 12/14이니 그 전에 넣어 두세요. · 당첨자는 12/17에 개별 기프티콘으로 안내되니 그날 문자를 확인해 보세요.",
       "image": null,
       "url": "https://vo.la/qCeD78L",
       "cta": "퀴즈 풀기",
-      "verifiedAt": "2026-12-08"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-08"
     },
     {
       "id": "exp-revu-hotelone-innocity",
@@ -56,11 +57,12 @@ window.DEUKTEM_DATA = {
         "성인 2인 · 일요일만, 객실 지정 불가",
         "발표 12/15 · 콘텐츠 12/16~12/28"
       ],
-      "note": "12/08 확인 · 경쟁률 1:2로 이번 주 숙박 캠페인 중 가장 낮아요. 서울에서 2시간 거리.",
+      "note": "경쟁률 1:2로 이번 주 숙박 캠페인 중 가장 낮아요. · 서울에서 2시간 거리. · 전북혁신도시라 전주 시내보다 조용하고 주차가 편해요. · 일요일 입실만 되고 객실은 지정할 수 없으니 주말 일정과 겹치지 않는지 먼저 확인하세요. · 전주 한옥마을까지 차로 30분 거리라 관광과 함께 묶기 좋습니다.",
       "image": null,
       "url": "https://www.revu.net/campaign/1449073",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-08"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-08"
     },
     {
       "id": "exp-revu-taean-thesum491",
@@ -79,11 +81,12 @@ window.DEUKTEM_DATA = {
         "성인 2인 · 일~목 입실",
         "발표 12/11 · 콘텐츠 12/12~12/29"
       ],
-      "note": "12/08 확인 · 바비큐 5만원 선택, 8세 이하 자녀 2인 무료, 해루질 체험 소개가 미션이에요.",
+      "note": "바비큐 5만원 선택, 8세 이하 자녀 2인 무료, 해루질 체험 소개가 미션이에요. · 35~41만원 상당 독채라 아이·부모님과 함께 쓰기 좋아요. · 오늘(12/9) 마감에 신청 32명이라 조건(일~목 입실)부터 맞는지 보세요. · 태안은 안면도·몽산포가 가까워 바비큐와 함께 둘러보기 좋습니다.",
       "image": null,
       "url": "https://www.revu.net/campaign/1449285",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-08"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-08"
     },
     {
       "id": "exp-revu-japan-hanageshiki",
@@ -102,11 +105,12 @@ window.DEUKTEM_DATA = {
         "2인 1박 + 석식·조식 포함 (25만원 상당)",
         "발표 12/15 · 콘텐츠 12/16~12/30"
       ],
-      "note": "12/08 확인 · 항공권은 본인 부담, 온천 여행 좋아하면 경쟁률 1:1.8로 가장 유리해요.",
+      "note": "항공권은 본인 부담, 온천 여행 좋아하면 경쟁률 1:1.8로 가장 유리해요. · 온천 료칸 1박에 석식·조식이 포함돼 있어요. · 항공권과 공항 이동은 본인 부담이라 후쿠오카 여행 계획이 이미 있는 분께 맞습니다. · 우키하 온천은 후쿠오카 시내에서 이동 시간이 있으니 일정에 여유를 두세요.",
       "image": null,
       "url": "https://www.revu.net/campaign/1449570",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-08"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-08"
     },
     {
       "id": "exp-revu-dinus-heating-cushion",
@@ -125,11 +129,12 @@ window.DEUKTEM_DATA = {
         "블로그 1,000자+사진 15장 (영상 미션 없음)",
         "발표 12/14 · 리뷰 12/15~12/23"
       ],
-      "note": "12/08 확인 · 신청 완료. 겨울철 소파·침대에 까는 2인용 온열 방석이에요.",
+      "note": "겨울철 소파·침대에 까는 2인용 온열 방석이에요. · 영상 미션이 없어 사진과 글만 쓰면 되니 처음 하는 분께 부담이 적어요. · 신청이 576명으로 몰려 경쟁률이 높은 편입니다. · 전기방석은 깔개 아래 깔고 그 위에 앉아야 열이 고르게 전달됩니다.",
       "image": null,
       "url": "https://www.revu.net/campaign/1449428",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-08"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-08"
     },
     {
       "id": "quiz-kdca-health-talk",
@@ -151,11 +156,12 @@ window.DEUKTEM_DATA = {
         "모바일 커피 쿠폰 2만원 · 50명 추첨",
         "발표 12/16 · 이메일 안내"
       ],
-      "note": "12/06 확인 · 응모 완료. 궁금한 건강정보를 구체적으로 적을수록 당첨 확률이 높아지고, 로그인 없이 이메일만 입력하면 돼요.",
+      "note": "궁금한 건강정보를 구체적으로 적을수록 당첨 확률이 높아지고, 로그인 없이 이메일만 입력하면 돼요. · 정답이 따로 없는 의견형 이벤트예요. · 이메일만 입력하면 응모되니 휴대폰보다 PC로 하는 게 편합니다.",
       "image": null,
       "url": "https://form.naver.com/response/A9ez79gXKd2",
       "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-06"
     },
     {
       "id": "exp-revu-casio-fx991cw",
@@ -174,11 +180,12 @@ window.DEUKTEM_DATA = {
         "블로그 1,000자+사진 15장+영상 1개",
         "발표 12/11 · 리뷰 12/14~12/21"
       ],
-      "note": "12/06 확인 · 신청하려면 네이버 스토어 알림 받기와 상품 찜하기가 먼저 필요해요.",
+      "note": "신청하려면 네이버 스토어 알림 받기와 상품 찜하기가 먼저 필요해요. · 공학용계산기는 시험장 반입 규정이 학교·시험마다 달라 구매 전 확인이 필요해요. · 계산기를 받으면 시험 전에 미리 조작법을 익혀 두어야 당일 당황하지 않습니다.",
       "image": null,
       "url": "https://www.revu.net/campaign/1448975",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-06"
     },
     {
       "id": "exp-revu-uijeongbu-hotelstar",
@@ -197,11 +204,12 @@ window.DEUKTEM_DATA = {
         "2인 기준 · 월~목 숙박",
         "발표 12/10 · 리뷰 12/11~12/25"
       ],
-      "note": "12/06 확인 · 경쟁률 4.3:1로 낮은 편이에요. 서울에서 가깝고 블로그 1,000자+사진 15장+영상 1개 미션이며, 예약 후 취소는 불가해요.",
+      "note": "경쟁률 4.3:1로 낮은 편이에요. · 서울에서 가깝고 블로그 1,000자+사진 15장+영상 1개 미션이며, 예약 후 취소는 불가해요. · 서울에서 지하철로 가는 1박이라 주말 나들이로 쓰기 좋아요. · 예약 후 취소가 안 되니 날짜를 확정한 뒤 신청하세요. · 의정부는 서울에서 지하철 1호선으로 바로 닿아 접근이 쉽습니다.",
       "image": null,
       "url": "https://www.revu.net/campaign/1446719",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-06"
     },
     {
       "id": "quiz-mogef-homepage-survey",
@@ -223,11 +231,12 @@ window.DEUKTEM_DATA = {
         "커피·제과상품권 1만원권 상당 · 300명 추첨",
         "발표 12/24 · 로그인 없음"
       ],
-      "note": "12/05 확인 · 응모 완료. 구글폼이라 로그인 없이 바로 참여되고, 마지막에 이름·휴대전화만 적으면 추첨 대상이 돼요.",
+      "note": "구글폼이라 로그인 없이 바로 참여되고, 마지막에 이름·휴대전화만 적으면 추첨 대상이 돼요. · 13문항이 대부분 선택형이라 2분이면 끝나고 로그인 없이 구글폼으로 참여해요. · 300명 추첨이라 커피 쿠폰 이벤트 중 당첨 폭이 넓은 편입니다. · 만족도 문항 위주라 짧게 답해도 응모되고, 마지막에 연락처를 남기면 됩니다.",
       "image": null,
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ/viewform",
       "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-05"
     },
     {
       "id": "exp-revu-paju-mizu",
@@ -246,11 +255,12 @@ window.DEUKTEM_DATA = {
         "2인 기준 · 월~목 숙박권 / 월~금 대실권",
         "발표 12/14 · 리뷰 12/15~12/29"
       ],
-      "note": "12/05 확인 · 경쟁률 1.5:1로 이번 주 숙박 체험단 중 가장 낮아요. 블로그 1,000자+사진 15장+15초 영상 미션이고, 월~목 숙박 또는 월~금 대실만 가능해요.",
+      "note": "경쟁률 1.5:1로 이번 주 숙박 체험단 중 가장 낮아요. · 블로그 1,000자+사진 15장+15초 영상 미션이고, 월~목 숙박 또는 월~금 대실만 가능해요. · 숙박권과 대실권 중 하나만 쓸 수 있고 월~목·월~금 제한이 있어요. · 15초 영상 미션이 있으니 촬영해 줄 사람과 함께 가야 합니다. · 파주는 서울에서 차로 40분 거리라 주말 1박으로 다녀오기 좋습니다.",
       "image": null,
       "url": "https://www.revu.net/campaign/1448447",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-05"
     },
     {
       "id": "deal-naver-kuksosu-budaejjigae-1",
@@ -269,11 +279,12 @@ window.DEUKTEM_DATA = {
         "평점 4.88 · 리뷰 22,308개 · 4점 이상 98%",
         "오늘 519명 구매 · 도착일은 결제 화면 확인 · 배송비 3,500원(49,000원 이상 무료)"
       ],
-      "note": "12/3 18:50 확인 · 네이버 쇼핑 커넥트(수수료 5%) · 3,690원에 배송비 3,500원이 붙어 1팩만 사면 7,190원이에요 · 49,000원 이상이면 무료배송이라 여러 팩 묶을 때 유리해요 · 가격은 수시로 바뀔 수 있어요",
+      "note": "네이버 쇼핑 커넥트(수수료 5%) · 3,690원에 배송비 3,500원이 붙어 1팩만 사면 7,190원이에요 · 49,000원 이상이면 무료배송이라 여러 팩 묶을 때 유리해요 · 냉동 밀키트라 먹을 때 꺼내 5분만 끓이면 되고 밥만 있으면 한 끼가 됩니다. · 매운맛이 부담되면 소시지·햄 양을 줄여 끓이세요.",
       "image": "assets/thumbs/deal-naver-kuksosu-budaejjigae-1.webp",
       "url": "https://naver.me/x6JFqYVM",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-12-03"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-03"
     },
     {
       "id": "deal-naver-ottogi-guktang-6",
@@ -292,11 +303,12 @@ window.DEUKTEM_DATA = {
         "1세트 14,950원이지만 최소 2세트(12개)부터 주문돼요",
         "평점 4.86 · 리뷰 3,041개 · 4점 이상 97%"
       ],
-      "note": "12/3 18:50 확인 · 네이버 쇼핑 커넥트(수수료 5%) · 무료배송 · 도착일은 결제 화면에서 확인 · 최소 주문이 2세트라 결제 금액은 29,900원이에요(쿠폰 적용 시 27,900원) · 가격은 수시로 바뀔 수 있어요",
+      "note": "네이버 쇼핑 커넥트(수수료 5%) · 도착일은 결제 화면에서 확인 · 최소 주문이 2세트라 결제 금액은 29,900원이에요(쿠폰 적용 시 27,900원) · 13종 중 두 가지 맛을 고르는 구성이라 가족 취향이 갈릴 때 쓰기 좋아요. · 500g 12개라 냉동실 자리를 미리 비워 두세요.",
       "image": "assets/thumbs/deal-naver-ottogi-guktang-6.webp",
       "url": "https://naver.me/FwGLsmEP",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-12-03"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-03"
     },
     {
       "id": "deal-toss-blueuna-wipes-100-10",
@@ -315,11 +327,12 @@ window.DEUKTEM_DATA = {
         "평점 4.3 · 리뷰 2,933개 · 판매자 주식회사 제이웨이브 공식",
         "무료배송 · 내일도착 · 늦으면보상"
       ],
-      "note": "12/2 22:58 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 정가 15,900원에서 45% 내려간 최대할인가예요 · 10팩이라 보관 자리를 먼저 확인하세요 · 가격은 수시로 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · 정가 15,900원에서 45% 내려간 최대할인가예요 · 10팩이라 보관 자리를 먼저 확인하세요 · 캡형 100매 10팩은 아이 있는 집이나 사무실에서 석 달쯤 쓰는 양이에요.",
       "image": "assets/thumbs/deal-toss-blueuna-wipes-100-10.webp",
       "url": "https://toss.shopping/_m/382arYob",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-12-02"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-02"
     },
     {
       "id": "deal-toss-janginkimchi-baechu-10kg",
@@ -338,11 +351,12 @@ window.DEUKTEM_DATA = {
         "평점 4.4 · 리뷰 19,377개 · 판매자 주식회사 제트언스",
         "12월 9일 도착 예정 · 배송비는 결제 화면에서 확인"
       ],
-      "note": "12/2 18:55 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순 수량이라 조기 마감될 수 있어요 · 토스 웹에 배송비가 표시되지 않아 결제 화면에서 확인해야 해요 · 가격은 수시로 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · 선착순 수량이라 조기 마감될 수 있어요 · 토스 웹에 배송비가 표시되지 않아 결제 화면에서 확인해야 해요 · 10kg 한 통은 김치냉장고 칸을 거의 다 씁니다.",
       "image": "assets/thumbs/deal-toss-janginkimchi-baechu-10kg.webp",
       "url": "https://toss.shopping/_m/3c6iIG9t",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-12-02"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-02"
     },
     {
       "id": "deal-toss-mexicana-dakgangjeong-1500g",
@@ -361,11 +375,12 @@ window.DEUKTEM_DATA = {
         "평점 4.7 · 리뷰 1,033개 · 판매자 씨마트",
         "내일 출발 · 모레 도착 예정 · 배송비는 결제 화면에서 확인"
       ],
-      "note": "12/2 12:55 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순 수량이라 조기 마감될 수 있어요 · 토스 웹에는 배송비가 표시되지 않아 결제 화면에서 확인해야 해요 · 가격은 수시로 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · 선착순 수량이라 조기 마감될 수 있어요 · 토스 웹에는 배송비가 표시되지 않아 결제 화면에서 확인해야 해요 · 500g 3팩이라 에어프라이어로 데워 먹기 좋은 양이에요. · 매콤달콤 2팩에 마늘간장 1팩이라 아이와 함께 먹기에도 무난합니다.",
       "image": "assets/thumbs/deal-toss-mexicana-dakgangjeong-1500g.webp",
       "url": "https://toss.shopping/_m/rcRbcgx7",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-12-02"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-02"
     },
     {
       "id": "deal-toss-sparkle-water-500ml-40",
@@ -384,11 +399,12 @@ window.DEUKTEM_DATA = {
         "평점 4.8 · 리뷰 14,789개 · 판매자 스파클 공식(베스트판매자) · 국산생수 1위 표기",
         "오늘 출발 · 내일 도착 예정 · 배송비는 결제 화면에서 확인"
       ],
-      "note": "12/2 12:55 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 토스 웹에는 배송비가 표시되지 않아 결제 화면에서 확인해야 해요 · 가격은 수시로 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · 토스 웹에는 배송비가 표시되지 않아 결제 화면에서 확인해야 해요 · 500ml 40병은 하루 두 병씩 마시면 3주 분량이에요. · 무라벨이라 분리수거가 간단하지만 박스째 쌓아 둘 자리가 필요합니다. · 생수는 냉장고 문칸에 두어 두고 하나씩 꺼내 마시면 편합니다.",
       "image": "assets/thumbs/deal-toss-sparkle-water-500ml-40.webp",
       "url": "https://toss.shopping/_m/34cgnvBf",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-12-02"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-02"
     },
     {
       "id": "deal-toss-ozland-crispyroll-660g",
@@ -407,11 +423,12 @@ window.DEUKTEM_DATA = {
         "평점 4.8 · 리뷰 15,487개 · 베스트판매자",
         "무료배송 · 내일도착(늦으면 보상) · 과자라 밤에 출출할 때 하나씩"
       ],
-      "note": "12/1 22:45 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순 수량이라 조기 마감될 수 있어요 · 가격은 수시로 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · 선착순 수량이라 조기 마감될 수 있어요 · 660g 한 박스에 23봉이 낱개 포장돼 있어 사무실·아이 간식으로 나눠 주기 좋아요. · 크리스피롤은 낱개 포장이라 아이 간식으로 하나씩 꺼내기 좋습니다.",
       "image": "assets/thumbs/deal-toss-ozland-crispyroll-660g.webp",
       "url": "https://toss.shopping/_m/Tsc3O4i4",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-01"
     },
     {
       "id": "deal-toss-hanmi-blackbean-soymilk-190ml-32",
@@ -430,11 +447,12 @@ window.DEUKTEM_DATA = {
         "평점 4.8 · 리뷰 344개 · 베스트판매자",
         "무료배송 · 내일도착(늦으면 보상) · 전자레인지에 데워 마시기 좋은 겨울 아침용"
       ],
-      "note": "12/1 22:45 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순 수량이라 조기 마감될 수 있어요 · 가격은 수시로 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · 선착순 수량이라 조기 마감될 수 있어요 · 190ml 32팩이라 냉장고 문칸에 세워 두고 하루 한 팩씩 마시기 좋아요. · 검은콩·고칼슘 제품이라 우유를 잘 못 먹는 분의 대체 음료로 씁니다. · 두유는 데워 마시면 겨울 아침에 부담이 적고, 팩째 전자레인지에 넣지는 마세요.",
       "image": "assets/thumbs/deal-toss-hanmi-blackbean-soymilk-190ml-32.webp",
       "url": "https://toss.shopping/_m/bJbPxsv",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-01"
     },
     {
       "id": "deal-toss-myeonsarang-jjamppong-sujeobi-6",
@@ -453,11 +471,12 @@ window.DEUKTEM_DATA = {
         "평점 4.6 · 리뷰 561개 · 짬뽕 부문 1위",
         "무료배송 · 내일도착(늦으면 보상) · 판매자 면사랑 공식"
       ],
-      "note": "12/1 18:40 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순 수량이라 조기 마감될 수 있어요 · 가격은 수시로 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · 선착순 수량이라 조기 마감될 수 있어요 · 197g 6팩이라 2인 가구 기준 세 번 먹는 양이에요. · 끓는 물에 넣기만 하면 되니 야식으로 쓰기 좋고, 국물이 진해 물 양을 조절하세요. · 수제비는 끓는 물에 넣고 저어 주어야 서로 붙지 않습니다.",
       "image": "assets/thumbs/deal-toss-myeonsarang-jjamppong-sujeobi-6.webp",
       "url": "https://toss.shopping/_m/l9pzSrVs",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-01"
     },
     {
       "id": "deal-toss-boneless-sousvide-jokbal-650g-2",
@@ -476,11 +495,12 @@ window.DEUKTEM_DATA = {
         "평점 4.5 · 리뷰 1,916개 · 족발 부문 1위",
         "무료배송 · 내일출발 · 판매자 아침빛바다 공식·베스트판매자"
       ],
-      "note": "12/1 18:41 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순 수량이라 조기 마감될 수 있어요 · 가격은 수시로 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · 선착순 수량이라 조기 마감될 수 있어요 · 뼈를 발라낸 순살이라 손질 없이 접시에 담아 먹으면 됩니다. · 650g 2팩은 2~3명이 한 끼 먹기 좋은 양이에요. · 족발은 데우면 콜라겐이 풀려 부드러워지니 전자레인지 2분이면 충분합니다.",
       "image": "assets/thumbs/deal-toss-boneless-sousvide-jokbal-650g-2.webp",
       "url": "https://toss.shopping/_m/VrkhOArl",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-01"
     },
     {
       "id": "deal-coupang-alddri-triple-onetouch-tent",
@@ -499,11 +519,12 @@ window.DEUKTEM_DATA = {
         "상품평 3,235개 · 만족도 '최고' 73% · 한 달간 600명 이상 구매",
         "리뷰에 '우풍 있는 집에 도움' 평 다수 / 개봉 초기 새 제품 냄새 언급"
       ],
-      "note": "12/1 12:40 확인 · 쿠팡 파트너스 · 와우회원 쿠폰 적용 시 20,310원 · 12월 첫날 밤 최저 4도 대비 침대 보온 · 가격은 수시로 바뀔 수 있어요",
+      "note": "와우회원 쿠폰 적용 시 20,310원 · 12월 첫날 밤 최저 4도 대비 침대 보온 · 침대 위에 씌우는 바닥 없는 타입이라 매트만 있으면 바로 쓸 수 있어요. · 개봉 초기 냄새가 있다는 후기가 있으니 하루 펴 두고 쓰세요. · 난방텐트는 매트 위에 씌운 뒤 안쪽에 담요를 덧대면 보온이 더 오래 갑니다.",
       "image": "assets/thumbs/deal-coupang-alddri-triple-onetouch-tent.webp",
       "url": "https://link.coupang.com/a/i7okZxjgxo",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-01"
     },
     {
       "id": "deal-coupang-tamsa-3layer-bubble-wrap-10m",
@@ -522,11 +543,12 @@ window.DEUKTEM_DATA = {
         "상품평 25,492개 · 만족도 '최고' 80% · 한 달간 1만 명 이상 구매",
         "5m/10m/20m 옵션 · 이 가격은 10m 기준"
       ],
-      "note": "12/1 12:40 확인 · 쿠팡 파트너스 · 창문 유리에 물로 붙이는 방식 · 12월 첫날 외풍·난방비 대비",
+      "note": "창문 유리에 물로 붙이는 방식 · 12월 첫날 외풍·난방비 대비 · 폭 100cm 10m면 창문 두세 장을 덮을 양이에요. · 뽁뽁이는 창틀 안쪽에 붙여야 들뜨지 않고, 겨울이 지나면 그대로 떼면 됩니다.",
       "image": "assets/thumbs/deal-coupang-tamsa-3layer-bubble-wrap-10m.webp",
       "url": "https://link.coupang.com/a/i7ony3SmNp",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-01"
     },
     {
       "id": "deal-coupang-comet-thermal-blackout-curtain-2p",
@@ -545,11 +567,12 @@ window.DEUKTEM_DATA = {
         "상품평 18,954개 · 만족도 '최고' 82% · 한 달간 1,000명 이상 구매",
         "비침 없음 77% · 크기 일정 81% · 도착일은 결제 화면 확인"
       ],
-      "note": "11/30 22:48 확인 · 쿠팡 파트너스 · 145×170cm 기준가, 색상·사이즈에 따라 가격이 달라집니다 · 겨울 외풍·한파 대비 단열 암막 커튼",
+      "note": "145×170cm 기준가, 색상·사이즈에 따라 가격이 달라집니다 · 겨울 외풍·한파 대비 단열 암막 커튼 · 2장 세트라 창 두 짝을 한 번에 가릴 수 있어요. · 145×170cm는 작은 방 기준이라 창틀보다 10~20cm 넉넉한지 재 보고 고르세요.",
       "image": "assets/thumbs/deal-coupang-comet-thermal-blackout-curtain-2p.webp",
       "url": "https://link.coupang.com/a/i6qz9tk64i",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-30"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-30"
     },
     {
       "id": "deal-toss-gimo-nisocks-6set",
@@ -568,11 +591,12 @@ window.DEUKTEM_DATA = {
         "여성무릎양말 판매 1위 · 평점 4.4 · 리뷰 2,602개",
         "내일 도착 · 늦으면 보상 · 무료배송"
       ],
-      "note": "11/30 18:40 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순특가라 가격이 언제든 바뀔 수 있어요 · 무릎까지 올라오는 길이라 겨울 출퇴근용으로 씁니다",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · 선착순특가라 가격이 언제든 바뀔 수 있어요 · 무릎까지 올라오는 길이라 겨울 출퇴근용으로 씁니다 · 6켤레가 색상별로 와서 가족과 나눠 신기 좋습니다. · 6종 색상이라 겨울에 돌려 신기 좋고, 기모라 세탁 후 보풀이 생길 수 있습니다.",
       "image": "assets/thumbs/deal-toss-gimo-nisocks-6set.webp",
       "url": "https://toss.shopping/_m/LqT3BIA",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-30"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-30"
     },
     {
       "id": "deal-toss-welschef-smoked-drumstick-10",
@@ -591,11 +615,12 @@ window.DEUKTEM_DATA = {
         "평점 4.6 · 리뷰 1,272개 · 베스트판매자",
         "내일 도착 · 늦으면 보상 · 무료배송"
       ],
-      "note": "11/30 18:40 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 원산지는 상세페이지 참조 · 전자레인지에 데워 바로 먹는 훈제라 저녁 반찬으로 둡니다",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · 원산지는 상세페이지 참조 · 전자레인지에 데워 바로 먹는 훈제라 저녁 반찬으로 둡니다 · 180g 10개라 한 번에 하나씩 데워 먹기 좋아요. · 훈제 닭다리는 전자레인지 1분이면 충분하고, 과열하면 살이 퍼집니다.",
       "image": "assets/thumbs/deal-toss-welschef-smoked-drumstick-10.webp",
       "url": "https://toss.shopping/_m/jsNG963f",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-30"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-30"
     },
     {
       "id": "deal-coupang-hankyunghee-mulgum-humidifier-4l",
@@ -614,11 +639,12 @@ window.DEUKTEM_DATA = {
         "상품평 4,302개 · 만족도 '최고' 75% · 한 달간 200명 이상 구매",
         "물 부족 알림 · 무드등 겸용 · 상부에서 물 붓는 방식"
       ],
-      "note": "11/30 12:36 확인 · 쿠팡 파트너스 링크 · 무드등이 같이 달려 밤에 은은한 조명으로도 씁니다 · 색상은 옵션에서 선택 · 가격은 수시로 바뀔 수 있어요",
+      "note": "쿠팡 파트너스 링크 · 무드등이 같이 달려 밤에 은은한 조명으로도 씁니다 · 색상은 옵션에서 선택 · 4L 물통에 시간당 250cc면 밤새 켜 두기 충분한 용량이에요. · 초음파식이라 물때가 끼기 쉬우니 2~3일에 한 번 통을 씻으세요. · 가습기는 하루 한 번 물을 갈고 주 1회 통을 씻는 게 미생물 예방에 가장 중요합니다.",
       "image": "assets/thumbs/deal-coupang-hankyunghee-mulgum-humidifier-4l.webp",
       "url": "https://link.coupang.com/a/i5JkUeT9Pg",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-30"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-30"
     },
     {
       "id": "deal-coupang-illiyoon-ceramide-ato-cream-230ml",
@@ -637,11 +663,12 @@ window.DEUKTEM_DATA = {
         "상품평 29,422개 · 만족도 '최고' 87% · 한 달간 8,000명 이상 구매",
         "보습력 '아주 만족' 83% · 발림성 '부드럽게 발라져요' 84%"
       ],
-      "note": "11/30 12:40 확인 · 쿠팡 파트너스 링크 · 도착일은 결제 화면에서 확인 · 난방 켜는 겨울철 얼굴·팔 다리 보습용 · 가격은 수시로 바뀔 수 있어요",
+      "note": "쿠팡 파트너스 링크 · 도착일은 결제 화면에서 확인 · 난방 켜는 겨울철 얼굴·팔 다리 보습용 · 230ml면 얼굴과 팔·다리에 함께 쓰는 양이에요. · 보습 크림은 씻고 3분 안에 바르는 게 가장 효과적입니다.",
       "image": "assets/thumbs/deal-coupang-illiyoon-ceramide-ato-cream-230ml.webp",
       "url": "https://link.coupang.com/a/i5JmVj0RB6",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-30"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-30"
     },
     {
       "id": "deal-coupang-comet-power-water-filter-shower",
@@ -660,11 +687,12 @@ window.DEUKTEM_DATA = {
         "상품평 20,321개 · 한 달간 1만 명 이상 구매 · 만족도 최고 84%",
         "본품 + 필터 2개입 구성 · 기존 샤워기 헤드 교체형"
       ],
-      "note": "11/29 22:45 확인 · 쿠팡 파트너스 · 겨울 샤워할 때 수압·물때가 신경 쓰이는 욕실용 · 가격은 수시로 바뀔 수 있어요",
+      "note": "겨울 샤워할 때 수압·물때가 신경 쓰이는 욕실용 · 필터 2개가 함께 오니 2~3개월마다 갈아 끼우면 됩니다. · 기존 샤워기 헤드를 통째로 바꾸는 방식이라 나사 규격을 먼저 확인하세요. · 필터가 갈색으로 변하면 교체 시기이고, 수압이 약한 집은 필터를 빼고 써 보세요.",
       "image": "assets/thumbs/deal-coupang-comet-power-water-filter-shower.webp",
       "url": "https://link.coupang.com/a/i4LubTxC6m",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-29"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-29"
     },
     {
       "id": "deal-coupang-comet-toilet-paper-30m-60roll",
@@ -683,11 +711,12 @@ window.DEUKTEM_DATA = {
         "상품평 961,381개 · 한 달간 20만 명 이상 구매 · 만족도 최고 83%",
         "라벤더 바닐라 향 · 촉감 '정말 부드러워요' 54%"
       ],
-      "note": "11/29 22:45 확인 · 쿠팡 파트너스 · 밤에 휴지 떨어졌을 때 대비해 쟁여두는 대용량 · 가격은 수시로 바뀔 수 있어요",
+      "note": "밤에 휴지 떨어졌을 때 대비해 쟁여두는 대용량 · 60롤이면 네 식구 기준 두세 달 쓰는 양이에요. · 부피가 커서 보관 자리를 잡아 두고 사는 게 좋습니다. · 3겹이라 도톰한 편이고, 두루마리 걸이 규격은 일반 휴지와 같습니다.",
       "image": "assets/thumbs/deal-coupang-comet-toilet-paper-30m-60roll.webp",
       "url": "https://link.coupang.com/a/i4LDqAhQHY",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-29"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-29"
     },
     {
       "id": "quiz-mois-goodprice-survey",
@@ -709,10 +738,11 @@ window.DEUKTEM_DATA = {
         "모바일 편의점 5,000원 100명 · 우수 의견 아이스크림 1만원 3명",
         "발표 12월 중 공지 · 로그인 없음"
       ],
-      "note": "11/29 확인. 구글폼 설문, 마지막에 이름·연령대·휴대폰 번호를 적어요.",
+      "note": "구글폼 설문, 마지막에 이름·연령대·휴대폰 번호를 적어요. · 우수 의견 3명에게는 아이스크림 1만원권을 따로 준다고 하니 주관식 칸은 한두 줄이라도 채워 두세요. · 100명 추첨이라 확률도 나쁘지 않습니다. · 설문은 5분이면 끝나고, 경품이 편의점 상품권이라 쓰기 편합니다.",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
       "cta": "설문 참여하기",
-      "verifiedAt": "2026-11-29"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-29"
     },
     {
       "id": "deal-toss-namdo-kimchi-5kg",
@@ -731,11 +761,12 @@ window.DEUKTEM_DATA = {
         "토스쇼핑 맛김치 1위 · 평점 4.4 · 리뷰 2,817개",
         "출발·도착일은 결제 화면 확인"
       ],
-      "note": "11/29 18:34 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순특가라 가격이 언제든 바뀔 수 있어요 · 도착일은 상세페이지 기준",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · 선착순특가라 가격이 언제든 바뀔 수 있어요 · 도착일은 상세페이지 기준 · 이미 썰어 있어 김치통에 바로 담으면 됩니다. · 5kg은 2~3인 가구가 한 달에 먹는 양이라 김치냉장고 자리를 확인하세요. · 김치는 처음엔 실온에 반나절 두었다 냉장고로 옮겨야 익어서 맛이 납니다.",
       "image": "assets/thumbs/deal-toss-namdo-kimchi-5kg.webp",
       "url": "https://toss.shopping/_m/VOHJ3EJl",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-29"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-29"
     },
     {
       "id": "deal-toss-sosorak-rice-tteokguk-tteok-3kg",
@@ -754,11 +785,12 @@ window.DEUKTEM_DATA = {
         "평점 4.4 · 리뷰 3,026개 · 국물 요리에 쓰기 좋은 쌀떡",
         "내일 도착 예정 · 늦으면 보상"
       ],
-      "note": "11/29 18:42 확인 · 토스쇼핑 쉐어링크(수수료 5%) · '30일 내 최저가' 표시 상품 · 가격은 언제든 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · '30일 내 최저가' 표시 상품 · 떡국·만둣국에 넣는 쌀떡이라 국물 요리만 하면 됩니다. · 1kg 3봉이라 냉동 보관하고 먹을 만큼만 꺼내 쓰세요. · 떡은 미지근한 물에 10분 불렸다 끓여야 겉만 불지 않습니다.",
       "image": "assets/thumbs/deal-toss-sosorak-rice-tteokguk-tteok-3kg.webp",
       "url": "https://toss.shopping/_m/zarazAj9",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-29"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-29"
     },
     {
       "id": "deal-coupang-vaseline-daily-moisture-hand-cream-500ml-2",
@@ -777,11 +809,12 @@ window.DEUKTEM_DATA = {
         "상품평 3,866개 · 한 달간 1,000명 이상 구매",
         "향 만족도 '아주 만족' 68% · 보습력 '아주 만족' 62%"
       ],
-      "note": "11/28 22:45 확인 · 쿠팡 파트너스 · 설거지·손 씻은 뒤 건조할 때 쓰는 대용량 · 가격은 수시로 바뀔 수 있어요",
+      "note": "설거지·손 씻은 뒤 건조할 때 쓰는 대용량 · 500ml 펌프형 2개라 주방과 욕실에 하나씩 두고 쓰기 좋아요. · 향이 있는 제품이라 무향을 찾는 분은 다른 옵션을 보세요. · 핸드크림은 손을 씻고 물기를 살짝 남긴 상태에서 발라야 잘 흡수됩니다.",
       "image": "assets/thumbs/deal-coupang-vaseline-daily-moisture-hand-cream-500ml-2.webp",
       "url": "https://link.coupang.com/a/i26FoffFbE",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-28"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-28"
     },
     {
       "id": "deal-coupang-gounbal-foot-cream-110g",
@@ -800,11 +833,12 @@ window.DEUKTEM_DATA = {
         "상품평 55,309개 · 한 달간 1만 명 이상 구매",
         "판매자 바이코(구매평가 98%) · 한진택배 배송"
       ],
-      "note": "11/28 22:50 확인 · 쿠팡 파트너스 · 로켓배송 아님(도착일은 결제 화면에서 확인) · 가격은 수시로 바뀔 수 있어요",
+      "note": "로켓배송 아님(도착일은 결제 화면에서 확인) · 발뒤꿈치 각질이 갈라지는 겨울에 쓰는 크림이에요. · 발 크림은 씻고 물기를 닦은 뒤 발뒤꿈치에 두껍게 발라야 흡수가 좋습니다. · 자기 전에 발라 양말을 신으면 다음 날 발뒤꿈치가 부드럽습니다.",
       "image": "assets/thumbs/deal-coupang-gounbal-foot-cream-110g.webp",
       "url": "https://link.coupang.com/a/i26I1iOFIO",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-28"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-28"
     },
     {
       "id": "deal-toss-gogi-junky-lagalbi-1kg",
@@ -823,11 +857,12 @@ window.DEUKTEM_DATA = {
         "판매자 렛츠커넥트 공식 · 원산지는 상세페이지 참조",
         "평점 4.5(리뷰 11,824) · 양념·가공육 6위 · 늦으면보상"
       ],
-      "note": "11/28 18:36 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순특가라 수량 차면 가격이 돌아갈 수 있어요 · 원산지·구성은 상세페이지 참조",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · 선착순특가라 수량 차면 가격이 돌아갈 수 있어요 · 원산지·구성은 상세페이지 참조 · 양념이 밴 LA갈비라 굽기만 하면 메인 요리가 됩니다. · 양념갈비는 팬에 타지 않게 약불로 익히고, 남은 양념은 밥볶음에 써도 좋습니다.",
       "image": "assets/thumbs/deal-toss-gogi-junky-lagalbi-1kg.webp",
       "url": "https://toss.shopping/_m/BAeAoxgj",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-28"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-28"
     },
     {
       "id": "deal-toss-seogwipo-tangerine-10kg",
@@ -846,11 +881,12 @@ window.DEUKTEM_DATA = {
         "판매자 제주의맛 · 귤 2위 · 리뷰 1,512개",
         "평점 4.3 · 토스 표시 최대할인가 기준"
       ],
-      "note": "11/28 18:38 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 산지 직송 상품이라 도착일은 상세페이지 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · 산지 직송 상품이라 도착일은 상세페이지 기준 · 산지 직송이라 주문이 몰리면 도착이 늦어질 수 있어요. · 받은 뒤 무른 귤은 바로 골라내야 나머지가 오래 갑니다. · 감귤은 꼭지를 위로 두고 상자째 서늘한 곳에 두면 며칠 더 갑니다.",
       "image": "assets/thumbs/deal-toss-seogwipo-tangerine-10kg.webp",
       "url": "https://toss.shopping/_m/vwRCdNAb",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-28"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-28"
     },
     {
       "id": "deal-coupang-homeplanet-dehumidifier-12l",
@@ -869,11 +905,12 @@ window.DEUKTEM_DATA = {
         "에너지소비효율 3등급 · 상품평 484개",
         "한 달간 200명 이상 구매 · 제습력 '정말 강력해요' 56%"
       ],
-      "note": "11/28 12:40 확인 · 쿠팡 파트너스 · 원룸·방 하나 기준 후기가 대부분 · 가격은 언제든 바뀔 수 있어요",
+      "note": "원룸·방 하나 기준 후기가 대부분 · 하루 12L면 원룸·방 하나 제습에 맞는 용량이에요. · 소비전력 180W라 종일 켜 두면 전기요금이 붙으니 습도 50% 안팎에서 껐다 켜세요. · 제습기는 문을 닫은 방에서 2~3시간 돌리고 물통을 비우는 게 기본입니다.",
       "image": "assets/thumbs/deal-coupang-homeplanet-dehumidifier-12l.webp",
       "url": "https://link.coupang.com/a/i2prxGVFvg",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-28"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-28"
     },
     {
       "id": "deal-coupang-comet-wide-moisture-absorber-250g-24",
@@ -892,11 +929,12 @@ window.DEUKTEM_DATA = {
         "옷장·서랍·창틀·신발장에 두는 제습제",
         "물이 고이면 갈아주는 방식"
       ],
-      "note": "11/28 12:40 확인 · 쿠팡 파트너스 · 6개입(5,490원)보다 개당 145원 저렴 · 가격은 언제든 바뀔 수 있어요",
+      "note": "6개입(5,490원)보다 개당 145원 저렴 · 옷장·신발장·창틀에 하나씩 두면 물이 고이는 걸 눈으로 확인할 수 있어요. · 24개라 한 겨울 갈아 끼우기 충분한 양입니다. · 제습제는 물이 차면 바로 갈고, 옷장 문을 자주 열면 금방 찹니다.",
       "image": "assets/thumbs/deal-coupang-comet-wide-moisture-absorber-250g-24.webp",
       "url": "https://link.coupang.com/a/i2pwyH2gRE",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-28"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-28"
     },
     {
       "id": "deal-coupang-comet-pipe-insulation-cover-25mm-5p",
@@ -915,11 +953,12 @@ window.DEUKTEM_DATA = {
         "5개입",
         "배관 보온"
       ],
-      "note": "11/28 확인 · 쿠팡 판매가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "25mm×1m 5개면 수도관 노출 구간을 감는 정도예요. · 계량기 주변은 보온재만으로 부족하니 수건·스티로폼을 덧대세요. · 보온커버는 감은 뒤 테이프로 고정해야 바람에 풀리지 않습니다. · 계량기함은 보온커버보다 스티로폼 박스로 통째 덮는 편이 확실합니다.",
       "image": "assets/thumbs/deal-coupang-comet-pipe-insulation-cover-25mm-5p.webp",
       "url": "https://link.coupang.com/a/i11mSacgG4",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-28"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-28"
     },
     {
       "id": "deal-coupang-adlife-pipe-cover-1m-5p",
@@ -938,11 +977,12 @@ window.DEUKTEM_DATA = {
         "5개입",
         "동파방지"
       ],
-      "note": "11/28 확인 · 쿠팡 판매가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "1m 5개입이라 짧게 드러난 배관에 감기 좋아요. · 물이 새는 곳은 보온보다 보수가 먼저니 새는 지점을 확인한 뒤 감으세요. · 실외에 드러난 수도관은 보온커버를 감고 그 위에 비닐을 한 겹 덧대면 더 오래 갑니다. · 5개입이라 여유 있게 감을 수 있고, 겨울이 지나면 다음 해에 다시 쓸 수 있습니다.",
       "image": "assets/thumbs/deal-coupang-adlife-pipe-cover-1m-5p.webp",
       "url": "https://link.coupang.com/a/i11od3GvcG",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-28"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-28"
     },
     {
       "id": "deal-coupang-komet-micofiber-duvet",
@@ -961,11 +1001,12 @@ window.DEUKTEM_DATA = {
         "상품평 6,153개 · 한 달간 1,000명 이상 구매",
         "폴리에스터 100% · 핑크·블루·차콜그레이, 퀸(4kg)까지 선택"
       ],
-      "note": "11/27 22:45 확인 · 쿠팡 파트너스 링크 · 도착일은 결제 화면 확인 · 가격은 언제든 바뀔 수 있어요",
+      "note": "쿠팡 파트너스 링크 · 도착일은 결제 화면 확인 · 150×200cm는 슈퍼싱글 침대에 맞는 크기예요. · 양면 극세사라 겨울에 쓰기 좋고, 퀸은 무게가 달라지니 옵션 설명을 확인하세요. · 극세사 이불은 세탁 후 저온으로 말려야 보풀이 덜 생깁니다.",
       "image": "assets/thumbs/deal-coupang-komet-micofiber-duvet.webp",
       "url": "https://link.coupang.com/a/i1r3WYqPgi",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-27"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-27"
     },
     {
       "id": "deal-coupang-komet-hotpack-150g-30",
@@ -984,11 +1025,12 @@ window.DEUKTEM_DATA = {
         "리뷰 1,573개 · 코멧(쿠팡 PB) 포켓형 손난로",
         "겨울 외출·출퇴근·차량용으로 두고 쓰기 좋은 사이즈"
       ],
-      "note": "11/27 20:00 확인 · 쿠팡 파트너스 링크 · 개별 포장이라 필요한 만큼만 꺼내 쓰면 돼요 · 가격은 언제든 바뀔 수 있어요",
+      "note": "쿠팡 파트너스 링크 · 개별 포장이라 필요한 만큼만 꺼내 쓰면 돼요 · 150g 대형 핫팩 30개면 한 겨울 출퇴근·차량용으로 충분해요. · 핫팩은 주머니에 넣어 두면 오래 가니 출퇴근 때 하나씩 챙기세요.",
       "image": "assets/thumbs/deal-coupang-komet-hotpack-150g-30.webp",
       "url": "https://link.coupang.com/a/i1fkhop832",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-27"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-27"
     },
     {
       "id": "deal-coupang-hankyung-steamer-hsi-d1601a1",
@@ -1007,11 +1049,12 @@ window.DEUKTEM_DATA = {
         "다림판 수직·수평 조절",
         "리뷰 1,580개 · 한 달간 200명 이상 구매"
       ],
-      "note": "11/27 12:40 확인 · 쿠팡 파트너스 · 쓰고 나서 물통 비우고 뚜껑 열어 말리기 · 색상별 재고 차이 있음 · 가격은 언제든 바뀔 수 있어요",
+      "note": "쓰고 나서 물통 비우고 뚜껑 열어 말리기 · 색상별 재고 차이 있음 · 2L 물통에 스팀 모드 10가지라 셔츠·겨울 코트 관리에 씁니다. · 다림판이 수직으로도 서서 옷걸이에 건 채로 다릴 수 있어요. · 스팀다리미는 수돗물보다 정수한 물을 쓰면 석회가 덜 낍니다.",
       "image": "assets/thumbs/deal-coupang-hankyung-steamer.webp",
       "url": "https://link.coupang.com/a/i0KC0jAvZs",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-27"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-27"
     },
     {
       "id": "deal-naver-gatoblanco-cattower",
@@ -1030,11 +1073,12 @@ window.DEUKTEM_DATA = {
         "천장 260cm 이하 어디든 설치 · 세로 97cm 자리면 설치 가능",
         "평점 4.85 · 리뷰 14,889개 · 4점 이상 98%"
       ],
-      "note": "11/27 12:40 확인 · 네이버쇼핑 커넥트 · 개봉 후 반품 불가 · 제주·도서 배송비 10,000원 추가 · 설치 전 천장 높이 확인하세요",
+      "note": "네이버쇼핑 커넥트 · 개봉 후 반품 불가 · 제주·도서 배송비 10,000원 추가 · 설치 전 천장 높이 확인하세요 · 천장 고정형이라 고양이가 뛰어도 흔들림이 적어요. · 고양이는 처음 며칠 자리를 살핀 뒤 올라가니 적응할 때까지 발판을 낮게 맞춰 주세요.",
       "image": "assets/thumbs/deal-naver-gatoblanco-cattower.webp",
       "url": "https://naver.me/xCjHOYPD",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-27"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-27"
     },
     {
       "id": "deal-toss-hongariibi-5kg",
@@ -1053,11 +1097,12 @@ window.DEUKTEM_DATA = {
         "3차 선별 세척 · 해감 없이 바로 조리 · 아이스박스 냉매 포장",
         "평점 4.3(리뷰 471) · 가리비 2위 · 내일 출발"
       ],
-      "note": "11/26 18:40 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 생물이라 물뱉음으로 10~15% 중량이 줄 수 있어요 · 가격은 언제든 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · 생물이라 물뱉음으로 10~15% 중량이 줄 수 있어요 · 100~125마리면 두세 번 나눠 먹는 양입니다. · 가리비는 쪄서 그대로 먹고, 남은 살은 볶음밥에 넣으면 좋습니다.",
       "image": "assets/thumbs/deal-toss-hongariibi-5kg.webp",
       "url": "https://toss.shopping/_m/7v6C6vey",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-26"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-26"
     },
     {
       "id": "deal-coupang-lg-codzero-r5",
@@ -1076,11 +1121,12 @@ window.DEUKTEM_DATA = {
         "물걸레 겸용 청소",
         "상품평 1,604개 · 최근 한 달 800명 이상 구매"
       ],
-      "note": "11/26 16:20 확인 · 쿠팡 판매가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "먼지 비움과 충전까지 자동인 올인원 타워라 매일 비울 필요가 없어요. · 물걸레까지 겸하니 원룸부터 30평대까지 한 대로 쓰기 좋습니다. · 첫 설치 때 집 구조를 한 번 돌려 지도를 만들면 이후 청소가 빨라집니다. · 물걸레까지 겸하는 모델이라 마루 청소를 한 번에 끝낼 수 있습니다.",
       "image": "assets/thumbs/deal-coupang-lg-codzero-r5.webp",
       "url": "https://link.coupang.com/a/iZkPVx2352",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-26"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-26"
     },
     {
       "id": "deal-naver-gwamegi-yachae-set",
@@ -1099,11 +1145,12 @@ window.DEUKTEM_DATA = {
         "야채 6종·해초 6종·김·쌈장·초장·백김치 등 21종",
         "리뷰 11만 개 이상 · 평점 4.84"
       ],
-      "note": "11/26 16:25 확인 · 네이버쇼핑 커넥트 · 배송비 3,000원 별도 · 가격은 변동될 수 있어요",
+      "note": "네이버쇼핑 커넥트 · 배송비 3,000원 별도 · 가격은 변동될 수 있어요 · 과메기 20쪽에 야채·해초 21종이 함께 와서 따로 장 볼 필요가 없어요. · 김·쌈장·초장까지 세팅되는 2인분 구성입니다. · 과메기는 받자마자 냉동하고 먹을 만큼만 꺼내 해동하세요.",
       "image": "assets/thumbs/deal-naver-gwamegi-yachae-set.webp",
       "url": "https://naver.me/5Z1nsAg2",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-26"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-26"
     },
     {
       "id": "deal-coupang-cass-hygrometer-t023",
@@ -1122,11 +1169,12 @@ window.DEUKTEM_DATA = {
         "가습기 옆에 두면 40~60% 유지 확인 쉬움",
         "건전지 구동"
       ],
-      "note": "11/26 확인 · 쿠팡 판매가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "가습기·제습기 옆에 두면 습도 40~60%를 지키는지 눈으로 확인할 수 있어요. · 벽걸이와 거치가 모두 되고 건전지로 씁니다. · 온습도계는 바닥보다 벽 중간 높이에 두어야 방 전체 습도에 가깝게 나옵니다. · 건전지는 별도라 처음 살 때 함께 준비해야 합니다.",
       "image": "assets/thumbs/deal-coupang-cass-hygrometer-t023.webp",
       "url": "https://link.coupang.com/a/iYIavUyJyK",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-26"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-26"
     },
     {
       "id": "deal-coupang-lejen-heating-humidifier-15l",
@@ -1145,11 +1193,12 @@ window.DEUKTEM_DATA = {
         "1.5L 물통 · 간편 세척 구조",
         "소음 낮춘 모델 · 침실 야간 사용"
       ],
-      "note": "11/26 확인 · 쿠팡 판매가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "물을 끓여 수증기로 내보내는 가열식이라 물때·세균 걱정이 적어요. · 1.5L 물통은 밤새 쓰기엔 작으니 자기 전에 한 번 더 채우세요. · 가열식은 뜨거운 증기가 나오니 아이·반려동물이 닿지 않는 곳에 두세요. · 가열식은 전기 사용량이 초음파식보다 높으니 전기요금을 함께 보세요.",
       "image": "assets/thumbs/deal-coupang-lejen-heating-humidifier-15l.webp",
       "url": "https://link.coupang.com/a/iYH9xDdiUK",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-26"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-26"
     },
     {
       "id": "deal-toss-maetsaeng-doenjangjjigae-5pack",
@@ -1168,11 +1217,12 @@ window.DEUKTEM_DATA = {
         "평점 4.7 · 리뷰 9,096개 · 즉석탕·찌개 12위",
         "무료배송 · 내일 도착 · 지금 30일 내 최저가"
       ],
-      "note": "11/25 18:42 확인 · 토스쇼핑 쉐어링크 · 가격은 언제든 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크 · 600g 5팩이면 1~2인 가구가 다섯 끼 먹는 양이에요. · 데우기만 하면 되니 밥만 해 두면 저녁이 끝납니다. · 팩째 끓는 물에 넣어 데우면 설거지가 적게 듭니다. · 두부·애호박·표고·바지락이 들어 있어 따로 재료를 준비하지 않아도 됩니다.",
       "image": "assets/thumbs/deal-toss-maetsaeng-doenjangjjigae-5pack.webp",
       "url": "https://toss.shopping/_m/diXmSnfA",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-11-25"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-25"
     },
     {
       "id": "deal-toss-yeongcheon-peeled-garlic-3kg",
@@ -1191,11 +1241,12 @@ window.DEUKTEM_DATA = {
         "평점 4.6 · 리뷰 657개 · 깐마늘 3위",
         "무료배송 · 내일 출발 · 지금 30일 내 최저가"
       ],
-      "note": "11/25 18:52 확인 · 토스쇼핑 쉐어링크 · 가격은 언제든 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크 · 손질된 깐마늘 3kg이라 요리할 때 바로 꺼내 쓰면 됩니다. · 소분해 냉동해 두면 한 달 넘게 쓰고, 100g당 663원이면 시장보다 저렴한 편이에요. · 깐마늘은 물기를 완전히 말린 뒤 소분해야 냉동해도 눅눅해지지 않습니다.",
       "image": "assets/thumbs/deal-toss-yeongcheon-peeled-garlic-3kg.webp",
       "url": "https://toss.shopping/_m/rseikyXc",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-11-25"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-25"
     },
     {
       "id": "deal-coupang-keriff-klh4000uv",
@@ -1214,11 +1265,12 @@ window.DEUKTEM_DATA = {
         "위쪽 손잡이 · 리뷰 576개 · 도착일은 결제 화면 확인",
         "겨울 건조·정전기철 방에 두기 좋은 초음파식"
       ],
-      "note": "11/25 12:50 확인 · 쿠팡 판매가 기준 · 쿠폰·가격은 언제든 바뀔 수 있어요",
+      "note": "UV살균과 자동건조가 붙은 5L 초음파 가습기예요. · 물통이 커서 밤새 켜 두기 좋고, 손잡이가 위에 있어 통째로 들어 물을 버리기 편합니다. · 자동건조까지 되면 통을 말릴 일이 줄지만, 물통은 주 1회는 씻어 주세요. · 5L 대용량이라 넓은 거실이나 방 두 개를 함께 쓰는 집에 맞습니다.",
       "image": "assets/thumbs/deal-coupang-keriff-klh4000uv.webp",
       "url": "https://link.coupang.com/a/iXqNDEpcbY",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-25"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-25"
     },
     {
       "id": "deal-naver-fruitboutique-tangerine",
@@ -1237,11 +1289,12 @@ window.DEUKTEM_DATA = {
         "제주 서귀포 원산지 · 쿠폰 받으면 18,400원",
         "평균 2일 이내 도착 · 무료교환반품(최초 1회)"
       ],
-      "note": "11/25 12:55 확인 · 네이버쇼핑 커넥트 · 선택한 중량 옵션에 따라 가격이 달라질 수 있어요",
+      "note": "네이버쇼핑 커넥트 · 선택한 중량 옵션에 따라 가격이 달라질 수 있어요 · 제주 서귀포산 조생 감귤이라 12월 초부터 맛이 듭니다. · 옵션 중량에 따라 개수가 달라지니 100g당 가격으로 비교해 고르세요. · 감귤은 껍질이 얇고 단단한 것이 당도가 높은 편이라 만져 보고 고르세요.",
       "image": "assets/thumbs/deal-naver-fruitboutique-tangerine.webp",
       "url": "https://naver.me/FNtH0Gym",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-25"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-25"
     },
     {
       "id": "deal-naver-hanil-carbon-mat-single",
@@ -1260,11 +1313,12 @@ window.DEUKTEM_DATA = {
         "평점 4.87 · 리뷰 21,099개",
         "싱글 사이즈 · 겨울 침구용"
       ],
-      "note": "11/24 발급 링크 · 11/25 앱 반영 · 네이버쇼핑 커넥트 · 가격은 언제든 바뀔 수 있어요",
+      "note": "네이버쇼핑 커넥트 · 1~9단 온도조절에 15시간 자동 차단이 붙어 있어요. · 싱글은 1인 침대에 맞고, 접어 보관할 때는 전원선을 먼저 빼 두세요. · 보관할 때 접는 자리를 매번 바꾸면 열선이 꺾이는 걸 줄일 수 있습니다.",
       "image": "assets/thumbs/deal-naver-hanil-carbon-mat-single.webp",
       "url": "https://naver.me/Fc6O1nZS",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-25"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-25"
     },
     {
       "id": "deal-coupang-rapshin-sanitizer-500",
@@ -1283,11 +1337,12 @@ window.DEUKTEM_DATA = {
         "겔 타입",
         "현관·아이 가방 상비"
       ],
-      "note": "11/25 확인 · 쿠팡 판매가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "500ml 겔 타입이라 현관과 아이 가방에 하나씩 두기 좋아요. · 의약외품 표시가 있는 제품인지 결제 전에 확인하세요. · 손소독제는 500ml면 두세 달 쓰는 양이라 현관에 한 통 두고 나가기 전에 쓰기 좋습니다. · 겔 타입이라 흘러내리지 않아 가방에 넣고 다니기 좋습니다.",
       "image": "assets/thumbs/deal-coupang-rapshin-sanitizer-500.webp",
       "url": "https://link.coupang.com/a/iWZRRCo0aa",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-25"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-25"
     },
     {
       "id": "deal-coupang-kf94-mask-100",
@@ -1306,11 +1361,12 @@ window.DEUKTEM_DATA = {
         "장당 98원꼴",
         "독감·황사철 상비용"
       ],
-      "note": "11/25 확인 · 쿠팡 판매가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "대형 100매라 어른이 한 겨울 쓰기 충분한 양이에요. · 4개입 소포장이라 가방에 나눠 넣기 좋고, 장당 98원이면 비싸지 않습니다. · 마스크는 습기 없는 곳에 두고, 한 번 쓴 것은 재사용하지 않는 게 좋습니다. · KF94는 황사·독감철에 쓰기 좋고, 대형이라 어른 얼굴에 맞습니다.",
       "image": "assets/thumbs/deal-coupang-kf94-mask-100.webp",
       "url": "https://link.coupang.com/a/iWZQaOtA4G",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-25"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-25"
     },
     {
       "id": "deal-toss-gogijungdok-samgyeopsal-2kg",
@@ -1329,11 +1385,12 @@ window.DEUKTEM_DATA = {
         "100g당 770원 · 내일 도착 예정(늦으면 보상)",
         "토스쇼핑 선착순특가 · 지금 30일 내 최저가"
       ],
-      "note": "11/24 18:35 확인 · 토스쇼핑 쉐어링크 · 가격은 언제든 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크 · 2kg이면 구이·보쌈으로 네다섯 번 먹는 양이에요. · 손질 없이 바로 굽는 제품이라 손님상에도 쓰기 좋습니다. · 2kg은 한 번에 쓰기 많으니 500g씩 소분해 냉동하면 편합니다. · 구이용과 보쌈용 어디에나 쓰이고, 100g당 770원이면 삼겹살 가격으로 무난합니다.",
       "image": "assets/thumbs/deal-toss-gogijungdok-samgyeopsal-2kg.webp",
       "url": "https://toss.shopping/_m/NrVvwVT8",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-11-24"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-24"
     },
     {
       "id": "deal-toss-palgong-hanwoo-modum-gui-600g",
@@ -1352,11 +1409,12 @@ window.DEUKTEM_DATA = {
         "한우혼합세트 2위 · 지금 30일 내 최저가",
         "내일 출발 · 모레 도착 예정"
       ],
-      "note": "11/24 18:35 확인 · 토스쇼핑 쉐어링크 · 가격은 언제든 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크 · 1++ 한우 600g이라 두 명이 구워 먹기 좋은 양이에요. · 100g당 4,560원이면 한우 등급을 감안해도 무난한 가격입니다. · 한우는 냉장 해동 후 실온에 잠깐 두었다 구워야 육즙이 덜 빠집니다. · 삼각살과 설깃머리살 모둠이라 부위별 맛을 비교해 먹을 수 있습니다.",
       "image": "assets/thumbs/deal-toss-palgong-hanwoo-modum-gui-600g.webp",
       "url": "https://toss.shopping/_m/HmX6Gm0e",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-11-24"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-24"
     },
     {
       "id": "deal-coupang-lg-puricare-360hit-as186hw",
@@ -1375,11 +1433,12 @@ window.DEUKTEM_DATA = {
         "정가 731,000원 → 329,000원 (54%, 402,000원 차이)",
         "로켓배송 · 쿠팡 골드박스 특가"
       ],
-      "note": "11/24 17:30 확인 · 쿠팡 파트너스 · 가격은 언제든 바뀔 수 있어요",
+      "note": "62㎡ 커버라 거실 겸 주방까지 한 대로 맡는 용량이에요. · 필터 교체 주기와 소모품 가격까지 계산해 두면 나중이 편합니다. · 공기청정기는 문을 닫은 방에서 돌려야 효과가 크고, 필터를 막힌 채 쓰면 전기만 먹습니다.",
       "image": "assets/thumbs/deal-coupang-lg-puricare-360hit-as186hw.webp",
       "url": "https://link.coupang.com/a/iV603y3Use",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-24"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-24"
     },
     {
       "id": "deal-toss-ilwon-carbon-mat-single",
@@ -1398,11 +1457,12 @@ window.DEUKTEM_DATA = {
         "무료배송 · 도착일은 결제 화면 확인(늦으면 보상)",
         "토스쇼핑 베스트 랭킹 상위 · 수수료 5%"
       ],
-      "note": "11/23 21:34 확인 · 토스쇼핑 쉐어링크 · 가격은 언제든 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크 · 싱글 1인용 카본매트라 좁은 방 침대에 깔기 좋아요. · 이불을 두껍게 덮으면 온도가 늦게 오르니 1~3단으로 시작하세요. · 카본매트는 이불을 걷고 깔아야 열이 고르게 오르고, 위에 두꺼운 매트를 겹치지 마세요.",
       "image": "assets/thumbs/deal-toss-ilwon-carbon-mat-single.webp",
       "url": "https://toss.shopping/_m/JfzQO8Or",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-23"
     },
     {
       "id": "deal-coupang-shinil-ptc-heater-seh2000if",
@@ -1421,11 +1481,12 @@ window.DEUKTEM_DATA = {
         "평점 4.5 · 리뷰 209",
         "쿠팡 골드박스 특가 · 가격은 수시로 바뀜"
       ],
-      "note": "11/23 15:38 확인 · 쿠팡 파트너스 · 가격은 언제든 바뀔 수 있어요",
+      "note": "타워형이라 좁은 방에서도 자리를 적게 차지해요. · PTC 히터는 필터에 먼지가 차면 바람이 약해지니 주기적으로 털어 주세요. · 온풍기는 창문 쪽에 두면 찬 공기를 데우며 방 전체를 돌립니다. · 온풍기는 전기 소모가 큰 편이라 같은 콘센트에 다른 기기를 함께 꽂지 마세요.",
       "image": "assets/thumbs/deal-coupang-shinil-ptc-heater-seh2000if.webp",
       "url": "https://link.coupang.com/a/iUjrZqDtIa",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-23"
     },
     {
       "id": "deal-naver-cuckoo-powerclean-slim-cvc-g820nwm",
@@ -1444,11 +1505,12 @@ window.DEUKTEM_DATA = {
         "평점 4.77 · 리뷰 7,462 · 4점 이상 96%",
         "무료배송 · 도착일은 결제 화면 확인 · 최대구매 3개"
       ],
-      "note": "11/23 15:40 확인 · 네이버 쇼핑 커넥트(수수료 10%) · 쿠폰 적용 시 198,000원 · 가격은 언제든 바뀔 수 있어요",
+      "note": "네이버 쇼핑 커넥트(수수료 10%) · 쿠폰 적용 시 198,000원 · 흡입력 305W 핸디스틱형이라 원룸·아파트 청소를 한 대로 처리하기 좋아요. · 배터리로 도는 제품이라 넓은 집은 방을 나눠 청소하세요. · 무선청소기는 배터리를 완전히 방전시키지 말고 남았을 때 충전해야 오래 갑니다.",
       "image": "assets/thumbs/deal-naver-cuckoo-powerclean-slim-cvc-g820nwm.webp",
       "url": "https://naver.me/GbykcEYs",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-23"
     },
     {
       "id": "deal-naver-christmas-mini-tree-set-45",
@@ -1467,11 +1529,12 @@ window.DEUKTEM_DATA = {
         "평점 4.82 (560) · 4점 이상 97% · 최근 1주 53명 구매",
         "무료배송 · 도착일은 결제 화면 확인(16시 전 결제 시) · 사은품 AA건전지 3개"
       ],
-      "note": "11/23 08:35 확인 · 네이버 쇼핑 커넥트(수수료 5%) · 1인가구·원룸 선반용 45cm · 가격은 언제든 바뀔 수 있어요",
+      "note": "네이버 쇼핑 커넥트(수수료 5%) · 1인가구·원룸 선반용 45cm · 45cm 미니트리라 선반·책상 위에 올려 두기 좋아요. · 전구와 오너먼트까지 한 세트라 따로 사지 않아도 되고, 16시 전 결제면 도착이 빠릅니다. · 미니트리는 전구선을 정리해 두면 다음 해에도 그대로 쓸 수 있습니다.",
       "image": "assets/thumbs/deal-naver-christmas-mini-tree-set-45.webp",
       "url": "https://naver.me/IgMwo7f0",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-23"
     },
     {
       "id": "deal-naver-christmas-worm-light-400",
@@ -1490,11 +1553,12 @@ window.DEUKTEM_DATA = {
         "평점 4.87 (1,532) · 4점 이상 98% · KC 전기용품 안전인증",
         "무료배송 · 도착일은 결제 화면 확인 · 150cm 트리엔 2~3세트 추천"
       ],
-      "note": "11/23 08:40 확인 · 네이버 쇼핑 커넥트(수수료 16%) · 5만원 이상 구매 시 1,980원 쿠폰 · 가격은 언제든 바뀔 수 있어요",
+      "note": "네이버 쇼핑 커넥트(수수료 16%) · 5만원 이상 구매 시 1,980원 쿠폰 · 400구 웜 전구라 150cm 트리에 2~3세트가 맞아요. · 8가지 모드에 리모컨 4단계 밝기까지 있어 실내 장식용으로 충분합니다. · 지네전구는 트리에 감을 때 전구가 고르게 퍼지도록 간격을 맞추세요.",
       "image": "assets/thumbs/deal-naver-christmas-worm-light-400.webp",
       "url": "https://naver.me/xRgFCwWn",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-23"
     },
     {
       "id": "deal-toss-soundocks-earbuds-y07",
@@ -1513,11 +1577,12 @@ window.DEUKTEM_DATA = {
         "평점 4.6 (6,184) · 블루투스이어폰 1위",
         "도착일·배송비는 결제 화면 확인"
       ],
-      "note": "11/22 21:35 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 가격은 언제든 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · 노이즈 캔슬링과 주변음 허용 모드가 둘 다 있는 제품이에요. · 2만원대 무선 이어폰이라 통화보다 음악·영상 감상용으로 보는 게 맞습니다. · 이어폰은 처음 한 번 완충한 뒤 쓰고, 귀에 맞는 이어팁으로 바꾸면 소리가 달라집니다.",
       "image": "assets/thumbs/deal-toss-soundocks-earbuds-y07.webp",
       "url": "https://toss.shopping/_m/VJdeRLDb",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-11-22"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-22"
     },
     {
       "id": "deal-ali-thermal-blackout-curtain",
@@ -1536,11 +1601,12 @@ window.DEUKTEM_DATA = {
         "평점 4.9 · 4,000+ 판매(알리 유사상품 집계 표시)",
         "무료배송 · 도착일은 결제 화면 확인"
       ],
-      "note": "11/22 21:40 확인 · 알리 Choice 한정딜 기준(옵션·쿠폰에 따라 달라짐) · 평점·판매량은 알리 유사상품 집계 표시 · 가격은 언제든 바뀔 수 있어요",
+      "note": "알리 Choice 한정딜 기준(옵션·쿠폰에 따라 달라짐) · 평점·판매량은 알리 유사상품 집계 표시 · 찍어 붙이는 시트형이라 커튼봉 없이 창에 바로 붙여요. · 145×100·200·300cm 중 창 크기에 맞춰 고르고, 외풍이 센 창은 가장자리를 테이프로 덧붙이세요.",
       "image": "assets/thumbs/deal-ali-thermal-blackout-curtain.webp",
       "url": "https://s.click.aliexpress.com/e/_c3guz5a9",
       "cta": "알리에서 보기",
-      "verifiedAt": "2026-11-22"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-22"
     },
     {
       "id": "deal-munjjing-glass-meal-container-6",
@@ -1559,11 +1625,12 @@ window.DEUKTEM_DATA = {
         "골드박스 특가 · 밀폐 뚜껑 포함",
         "국·반찬 통째로 데우는 용도"
       ],
-      "note": "11/22 15:35 확인 · 쿠팡 골드박스 특가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "400ml 6개라 반찬·국을 나눠 담아 냉동했다가 전자레인지로 데우면 됩니다. · 밀폐 뚜껑이 포함된 구성인지 결제 전에 확인하세요. · 강화유리는 급격한 온도 변화에 약하니 냉동 상태로 바로 전자레인지에 넣지 마세요. · 400ml는 국·반찬 한 끼에 맞는 크기이고, 6개라 일주일치 반찬을 담아 둘 수 있습니다.",
       "image": "assets/thumbs/deal-munjjing-glass-meal-container-6.webp",
       "url": "https://link.coupang.com/a/iSEAxWFR8K",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-22"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-22"
     },
     {
       "id": "deal-dove-shea-butter-soap-12",
@@ -1582,11 +1649,12 @@ window.DEUKTEM_DATA = {
         "골드박스 특가 · 겨울 건조할 때 쓰기 좋은 보습형",
         "개당 916원이라 1년치로 쌓아두기 좋음"
       ],
-      "note": "11/22 15:36 확인 · 쿠팡 골드박스 특가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "90g 12개라 1년치로 쌓아 두기 좋아요. · 시어버터가 든 보습형이라 겨울에 손등이 트는 분께 맞고, 개당 916원이면 저렴한 편입니다. · 비누는 물이 고이지 않는 비누받침에 두어야 오래 씁니다. · 시어버터 비누는 거품이 부드러워 세안용으로도 쓸 수 있습니다.",
       "image": "assets/thumbs/deal-dove-shea-butter-soap-12.webp",
       "url": "https://link.coupang.com/a/iSEBZfkKqW",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-22"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-22"
     },
     {
       "id": "deal-energizer-eveready-battery-40",
@@ -1605,11 +1673,12 @@ window.DEUKTEM_DATA = {
         "평점 4.88 (2,894) · 4점 이상 98%",
         "무료배송 · 도착일은 결제 화면 확인 · 최대할인가 14,450원(쿠폰)"
       ],
-      "note": "11/22 15:36 확인 · 네이버 쇼핑 커넥트(수수료 6%) · 쿠폰 적용 시 14,450원 · 가격은 언제든 바뀔 수 있어요",
+      "note": "네이버 쇼핑 커넥트(수수료 6%) · 쿠폰 적용 시 14,450원 · AA·AAA 각 20개씩이라 리모컨·장난감·손난로에 두루 씁니다. · 알카라인은 오래 두면 액이 샐 수 있으니 습기 없는 곳에 보관하세요. · 건전지는 새것과 섞지 말고 기기별로 나눠 두면 방전을 줄일 수 있습니다.",
       "image": "assets/thumbs/deal-energizer-eveready-battery-40.webp",
       "url": "https://naver.me/Fc6N6lBO",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-22"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-22"
     },
     {
       "id": "deal-ali-winter-cat-cave-bed",
@@ -1628,11 +1697,12 @@ window.DEUKTEM_DATA = {
         "평점 4.7 · 1만+ 판매",
         "Choice 특가 · 1인 1개 한정"
       ],
-      "note": "11/21 22:00 확인 · 알리 Choice 특가 기준(옵션·쿠폰에 따라 달라짐) · 정가는 알리 표시가 · 가격은 언제든 바뀔 수 있어요",
+      "note": "알리 Choice 특가 기준(옵션·쿠폰에 따라 달라짐) · 정가는 알리 표시가 · 동굴형이라 고양이가 스스로 들어가 엎드리는 구조예요. · S/M/L 중 성묘는 M 이상이 맞고, 세탁 가능 여부를 옵션 설명에서 확인하세요. · 동굴 방석은 세탁 후 털이 뭉치지 않게 그늘에서 말리세요.",
       "image": "assets/thumbs/deal-ali-winter-cat-cave-bed.webp",
       "url": "https://s.click.aliexpress.com/e/_c4bhpymt",
       "cta": "알리에서 보기",
-      "verifiedAt": "2026-11-21"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-21"
     },
     {
       "id": "deal-ali-ramen-storage-box",
@@ -1651,11 +1721,12 @@ window.DEUKTEM_DATA = {
         "평점 4.9 (34) · 1,000+ 판매",
         "무료배송 · 지연 시 1,300원 쿠폰"
       ],
-      "note": "11/21 22:00 확인 · 알리 Choice 특가 기준(S 사이즈·쿠폰에 따라 달라짐) · 가격은 언제든 바뀔 수 있어요",
+      "note": "알리 Choice 특가 기준(S 사이즈·쿠폰에 따라 달라짐) · 컵라면과 봉지라면을 세워 꽂는 수납함이에요. · S/L 두 사이즈라 팬트리 폭을 재 보고 고르고, 1,000원대라 두 개 사도 부담이 없습니다.",
       "image": "assets/thumbs/deal-ali-ramen-storage-box.webp",
       "url": "https://s.click.aliexpress.com/e/_c4S2DqT7",
       "cta": "알리에서 보기",
-      "verifiedAt": "2026-11-21"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-21"
     },
     {
       "id": "deal-haenam-sweet-potato-3kg",
@@ -1674,11 +1745,12 @@ window.DEUKTEM_DATA = {
         "평점 4.58 (407,631) · 4점 이상 90%",
         "무료배송 · 도착일은 결제 화면 확인 · 최대할인가 6,830원(쿠폰)"
       ],
-      "note": "11/21 15:35 확인 · 네이버 쇼핑 커넥트(수수료 5%) · 100g당 330원 · 쿠폰 적용 시 6,830원 · 가격은 언제든 바뀔 수 있어요",
+      "note": "네이버 쇼핑 커넥트(수수료 5%) · 100g당 330원 · 쿠폰 적용 시 6,830원 · 한입 크기라 군고구마와 조림 양쪽에 쓰기 좋아요. · 받은 뒤 무른 것은 골라내고 신문지에 싸서 서늘한 곳에 두세요. · 고구마는 먹을 만큼만 씻어야 상하지 않으니 흙 묻은 채로 두세요.",
       "image": "assets/thumbs/deal-haenam-sweet-potato-3kg.webp",
       "url": "https://naver.me/5WURbLAD",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-21"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-21"
     },
     {
       "id": "deal-tongyeong-oyster-500g",
@@ -1697,11 +1769,12 @@ window.DEUKTEM_DATA = {
         "평점 4.83 (38,866) · 4점 이상 97%",
         "배송비 3,000원 · 1만원 이상 무료(N배송) · 도착일은 결제 화면 확인"
       ],
-      "note": "11/21 15:40 확인 · 네이버 쇼핑 커넥트(수수료 5%) · 최대할인가 5,930원(쿠폰 D-3) · 수령 후 선도 확인, 익혀 드시는 걸 권장(판매자 안내) · 제주·도서 배송 불가 · 가격은 언제든 바뀔 수 있어요",
+      "note": "네이버 쇼핑 커넥트(수수료 5%) · 최대할인가 5,930원(쿠폰 D-3) · 수령 후 선도 확인, 익혀 드시는 걸 권장(판매자 안내) · 제주·도서 배송 불가 · 당일 채취 생굴이라 수령 후 선도 확인이 먼저예요. · 굴은 12월부터 2월이 제철이라 지금이 맛이 좋은 시기입니다.",
       "image": "assets/thumbs/deal-tongyeong-oyster-500g.webp",
       "url": "https://naver.me/xm06bnSW",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-21"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-21"
     },
     {
       "id": "deal-tefal-easycook-saucepan-16",
@@ -1720,11 +1793,12 @@ window.DEUKTEM_DATA = {
         "정가 83,100원 → 21,900원 (61,200원 차이)",
         "쿠팡 골드박스 특가"
       ],
-      "note": "11/21 10:05 확인 · 쿠팡 골드박스 표시가 기준 · 평점·배송 표기는 상품 상세 미확인 · 가격은 언제든 바뀔 수 있어요",
+      "note": "16cm 편수라 라면·국 하나 끓이는 1~2인용 사이즈예요. · 인덕션 겸용 스테인리스라 가스·인덕션 어디든 쓸 수 있습니다. · 스테인리스 냄비는 처음 쓸 때 식초물로 한 번 끓이면 잔여 기름이 빠집니다. · 편수라 국물 요리에 쓰기 좋고, 손잡이가 길어 팬을 들고 옮기기 편합니다.",
       "image": "assets/thumbs/deal-tefal-easycook-saucepan-16.webp",
       "url": "https://link.coupang.com/a/iQB77KXoQe",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-21"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-21"
     },
     {
       "id": "deal-comet-bubble-scrubber-20",
@@ -1743,11 +1817,12 @@ window.DEUKTEM_DATA = {
         "정가 12,200원 → 7,280원 (40%)",
         "쿠팡 골드박스 특가"
       ],
-      "note": "11/21 10:05 확인 · 쿠팡 골드박스 표시가 기준 · 평점·배송 표기는 상품 상세 미확인 · 가격은 언제든 바뀔 수 있어요",
+      "note": "양면 수세미 20개라 2~3개월마다 갈아 쓰면 1년치예요. · 개당 364원이면 부담이 없어 설거지 후 바로 버리는 편하게 쓸 수 있습니다. · 수세미는 쓰고 물기를 짜서 세워 말려야 냄새가 덜 납니다. · 양면이라 거친 면은 냄비, 부드러운 면은 코팅팬에 쓰면 됩니다.",
       "image": "assets/thumbs/deal-comet-bubble-scrubber-20.webp",
       "url": "https://link.coupang.com/a/iQB9M3M79o",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-21"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-21"
     },
     {
       "id": "deal-tplink-re305-extender",
@@ -1766,11 +1841,12 @@ window.DEUKTEM_DATA = {
         "정가 24,900원 → 19,900원 (5,000원 차이)",
         "쿠팡 골드박스 특가"
       ],
-      "note": "11/21 08:10 확인 · 쿠팡 골드박스 표시가 기준 · 평점·배송 표기는 상품 상세 미확인 · 가격은 언제든 바뀔 수 있어요",
+      "note": "RE305는 듀얼밴드 AC1200 증폭기라 방 하나 신호가 약한 집에 맞아요. · 공유기와 막힌 방의 중간에 두어야 효과가 있고, 같은 제조사 공유기면 설정이 간단합니다. · 증폭기는 공유기와 같은 이름(SSID)으로 맞추면 기기가 알아서 붙습니다.",
       "image": "assets/thumbs/deal-tplink-re305-extender.webp",
       "url": "https://link.coupang.com/a/iQtA3wNPDo",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-21"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-21"
     },
     {
       "id": "deal-silicook-garlic-container-5",
@@ -1789,11 +1865,12 @@ window.DEUKTEM_DATA = {
         "칸칸 용기 · 다진 마늘 소분 보관용",
         "쿠팡 골드박스 특가"
       ],
-      "note": "11/21 08:10 확인 · 쿠팡 골드박스 표시가 기준 · 평점·배송 표기는 상품 상세 미확인 · 가격은 언제든 바뀔 수 있어요",
+      "note": "다진 마늘을 칸칸이 소분해 냉동하면 필요한 만큼만 꺼내 쓸 수 있어요. · 5개 세트라 마늘·생강·고추 다지기를 나눠 담기 좋습니다. · 냉동한 다진 마늘은 먹을 만큼만 덜어 쓰고 다시 얼리지 마세요. · 용기 5개는 냄새가 밸 수 있으니 마늘 전용으로 쓰는 게 좋습니다.",
       "image": "assets/thumbs/deal-silicook-garlic-container-5.webp",
       "url": "https://link.coupang.com/a/iQtCEE3QI0",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-21"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-21"
     },
     {
       "id": "deal-spesifit-mold-remover-2",
@@ -1812,11 +1889,12 @@ window.DEUKTEM_DATA = {
         "평점 4.6 (5,248) · (주)신세계리빙 베스트판매자",
         "무료배송 · 내일도착·늦으면보상"
       ],
-      "note": "11/21 06:00 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 가격은 언제든 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · 500ml 2통이라 욕실 줄눈과 창틀 곰팡이를 한 번에 정리하는 양이에요. · 환기하고 장갑을 낀 채 쓰고, 벽지에는 눈에 안 띄는 곳에 먼저 테스트하세요. · 곰팡이 제거제는 뿌린 뒤 5~10분 두었다 닦아야 효과가 있고, 다른 세제와 섞지 마세요.",
       "image": "assets/thumbs/deal-spesifit-mold-remover-2.webp",
       "url": "https://toss.shopping/_m/PAbskSd4",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-11-21"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-21"
     },
     {
       "id": "deal-br-melon-milk-24",
@@ -1835,11 +1913,12 @@ window.DEUKTEM_DATA = {
         "평점 4.7 (4,160) · 딸기·초코·커피·바나나우유 3위",
         "배스킨라빈스 공식스토어 베스트판매자 · 내일도착"
       ],
-      "note": "11/21 06:00 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 선착순특가 · 가격은 언제든 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · 190ml 24개라 냉장고 한 칸을 차지해요. · 유통기한이 짧은 우유라 받은 날부터 순서대로 마시고, 아이 간식으로 나눠 주기 좋습니다. · 멜론우유는 차게 마실수록 맛이 살고, 흔들어서 마시면 가라앉은 성분이 풀립니다.",
       "image": "assets/thumbs/deal-br-melon-milk-24.webp",
       "url": "https://toss.shopping/_m/5vbZN0N1",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-11-21"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-21"
     },
     {
       "id": "deal-palgong-skewer-fishcake-4",
@@ -1858,11 +1937,12 @@ window.DEUKTEM_DATA = {
         "평점 4.7 (574) · 볼·꼬치·봉어묵 4위",
         "가쓰오 소스 포함 · 무료배송"
       ],
-      "note": "11/21 06:00 토스 링크 관리 표시가 (12,010 → 12,900원 인상) · 판매자 욜로그룹 · 가격은 언제든 바뀔 수 있어요",
+      "note": "12,010원에서 12,900원으로 올랐어요 · 판매자 욜로그룹 · 350g 4팩에 40꼬치라 가쓰오 소스만 데우면 어묵탕이 됩니다. · 냉동 보관하고 먹을 만큼만 꺼내 끓이세요. · 어묵은 끓는 물에 살짝 데운 뒤 소스에 찍어야 부드럽습니다.",
       "image": "assets/thumbs/deal-palgong-skewer-fishcake-4.webp",
       "url": "https://toss.shopping/_m/Xk1jrcvq",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-11-21"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-21"
     },
     {
       "id": "deal-merhent-shampoo-1l-2",
@@ -1881,11 +1961,12 @@ window.DEUKTEM_DATA = {
         "평점 4.6 (1,740) · 일반샴푸 1위",
         "무료배송 · 내일도착 · 늦으면 보상"
       ],
-      "note": "11/21 06:00 토스 링크 관리 표시가 (7,990 → 9,500원 인상) · 가격은 언제든 바뀔 수 있어요",
+      "note": "7,990원에서 9,500원으로 올랐어요 · 1L 2개라 가족이 함께 쓰는 대용량이에요. · 딥 우드 향이라 향이 강한 편이니 무향을 찾는 분께는 맞지 않습니다. · 샴푸는 머리를 충분히 적신 뒤 쓰고, 두피가 예민하면 미지근한 물로 헹구세요.",
       "image": "assets/thumbs/deal-merhent-shampoo-1l-2.webp",
       "url": "https://toss.shopping/_m/VtYV7Pn5",
       "cta": "토스에서 보기",
-      "verifiedAt": "2026-11-21"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-21"
     },
     {
       "id": "deal-aekyung-handwash-245",
@@ -1904,11 +1985,12 @@ window.DEUKTEM_DATA = {
         "평점 4.89 (17,867) · 4점 이상 98%",
         "무료배송 · 22시 전 결제 시 내일 07시 전 도착"
       ],
-      "note": "11/20 12:00 확인 · 네이버 쇼핑 커넥트(수수료 8%) · 쿠폰 적용 시 15,800원 · 제주 3,000원·도서 5,000원 추가 · 최대구매 1인 10개 · 가격은 언제든 바뀔 수 있어요",
+      "note": "네이버 쇼핑 커넥트(수수료 8%) · 쿠폰 적용 시 15,800원 · 제주 3,000원·도서 5,000원 추가 · 최대구매 1인 10개 · 2.45L 리필에 공용기 250ml와 미니 100ml까지 붙어 있어요. · 22시 전 결제면 다음 날 07시 전 도착이라 다 떨어지기 전에 사기 좋습니다.",
       "image": "assets/thumbs/deal-aekyung-handwash-245.webp",
       "url": "https://naver.me/I5wvGVSA",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-20"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-20"
     },
     {
       "id": "deal-duplex-humidifier-35",
@@ -1927,11 +2009,12 @@ window.DEUKTEM_DATA = {
         "평점 4.81 (21,683) · 4점 이상 97%",
         "무료배송 · 평균 2일 이내 도착 99%"
       ],
-      "note": "11/20 12:00 확인 · 네이버 쇼핑 커넥트(수수료 16%) · 2,380원 추가할인 쿠폰 적용 시 21,420원 · 제주·도서 배송비 3,000원 추가 · 오늘 56명 구매 · 가격은 언제든 바뀔 수 있어요",
+      "note": "네이버 쇼핑 커넥트(수수료 16%) · 2,380원 추가할인 쿠폰 적용 시 21,420원 · 제주·도서 배송비 3,000원 추가 · 오늘 56명 구매 · 3.5L에 다이얼식이라 조작이 단순해요.",
       "image": "assets/thumbs/deal-duplex-humidifier-35.webp",
       "url": "https://naver.me/5AuvbYQK",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-20"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-20"
     },
     {
       "id": "deal-daepae-samgyeop-1kg",
@@ -1950,11 +2033,12 @@ window.DEUKTEM_DATA = {
         "100g당 970원",
         "로켓프레시 · 쿠팡 골드박스 특가"
       ],
-      "note": "11/20 10:20 확인 · 쿠팡 골드박스 특가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "냉동 대패삼겹 1kg이라 구이·볶음·김치찌개에 나눠 쓰기 좋아요. · 해동은 냉장에서 천천히 해야 육즙이 덜 빠집니다. · 대패삼겹은 얇아서 볶음·찌개에 바로 넣으면 되고, 한 번에 다 쓰지 않으면 소분해 냉동하세요. · 무연골이라 씹는 맛이 부드럽고, 김치찌개에 넣으면 국물이 깊어집니다.",
       "image": "assets/thumbs/deal-daepae-samgyeop-1kg.webp",
       "url": "https://link.coupang.com/a/iOXSsuPUiG",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-20"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-20"
     },
     {
       "id": "deal-coke-zero-370-24",
@@ -1973,11 +2057,12 @@ window.DEUKTEM_DATA = {
         "제로 · 무라벨",
         "쿠팡 골드박스 특가"
       ],
-      "note": "11/20 10:22 확인 · 쿠팡 골드박스 특가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "370ml 24캔이라 냉장고 문칸에 세워 두고 마시기 좋아요. · 무라벨이라 분리수거가 간단하고, 1캔 728원이면 편의점보다 쌉니다. · 캔 음료는 세워 두어야 눌려서 새지 않으니 박스째 보관하세요. · 제로 콜라는 당이 없어 당 섭취를 줄이려는 분께 맞습니다.",
       "image": "assets/thumbs/deal-coke-zero-370-24.webp",
       "url": "https://link.coupang.com/a/iOYdmM3b2a",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-20"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-20"
     },
     {
       "id": "deal-soonsaem-dish-soap-3",
@@ -1996,11 +2081,12 @@ window.DEUKTEM_DATA = {
         "구연산 세정 · 자몽향",
         "쿠팡 골드박스 특가"
       ],
-      "note": "11/20 08:10 확인 · 쿠팡 골드박스 특가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "1.4L 리필 3개면 4인 가구가 서너 달 쓰는 양이에요. · 구연산 세정이라 기름때에 강하고, 리필통에 그대로 부으면 됩니다. · 리필은 물을 섞지 말고 그대로 부어야 세정력이 유지됩니다. · 설거지 후 손이 건조하면 장갑을 끼고 쓰는 게 좋습니다.",
       "image": "assets/thumbs/deal-soonsaem-dish-soap-3.webp",
       "url": "https://link.coupang.com/a/iOOHX3v1bg",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-20"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-20"
     },
     {
       "id": "deal-dumari-chicken-11kg",
@@ -2019,11 +2105,12 @@ window.DEUKTEM_DATA = {
         "로켓프레시",
         "쿠팡 골드박스 특가"
       ],
-      "note": "11/20 10:22 확인 · 쿠팡 골드박스 표시가 기준(08:10 7,990원 → 8,990원) · 가격은 언제든 바뀔 수 있어요",
+      "note": "쿠팡 골드박스 표시가 기준(08:10 7,990원 → 8,990원) · 1.1kg 백숙용 통닭이라 삼계탕·닭곰탕 한 마리 분량이에요. · 받은 뒤 바로 쓰지 않으면 손질해 냉동해 두세요. · 닭은 삶기 전에 끓는 물에 한 번 데쳐야 잡내가 빠집니다.",
       "image": "assets/thumbs/deal-dumari-chicken-11kg.webp",
       "url": "https://link.coupang.com/a/iOOJ0n31hI",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-20"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-20"
     },
     {
       "id": "deal-glaslock-tpu-board-3",
@@ -2042,11 +2129,12 @@ window.DEUKTEM_DATA = {
         "TPU 소재 · 칼집에 강함",
         "골드박스 특가"
       ],
-      "note": "11/19 22:05 확인 · 쿠팡 골드박스 특가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "TPU라 칼집이 덜 나고 3장이라 육류·채소·과일용으로 나눠 쓸 수 있어요. · 한 장 3,443원이면 세트로 사는 게 개별 구매보다 쌉니다. · 도마는 세척 후 세워 말리고, 칼집이 깊어지면 교체하는 게 위생에 좋습니다. · 파스텔 3장이라 아이 이유식용으로 따로 쓰기에도 좋습니다.",
       "image": "assets/thumbs/deal-glaslock-tpu-board-3.webp",
       "url": "https://link.coupang.com/a/iN7QazbROC",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-saranghae-rimyeonsu-1kg",
@@ -2065,11 +2153,12 @@ window.DEUKTEM_DATA = {
         "냉동 1kg",
         "로켓프레시"
       ],
-      "note": "11/19 22:05 확인 · 쿠팡 골드박스 특가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "손질된 임연수라 굽기만 하면 반찬이 됩니다. · 1kg이면 3~4번 먹는 양이라 소분해 냉동해 두세요. · 임연수는 기름이 많아 프라이팬에 구우면 냄새가 적고, 남은 것은 밀봉해 냉동하면 다음에 또 쓸 수 있습니다. · 임연수는 살이 부드러워 아이 반찬으로도 무난하고, 구울 때 기름을 살짝 두르세요.",
       "image": "assets/thumbs/deal-saranghae-rimyeonsu-1kg.webp",
       "url": "https://link.coupang.com/a/iN7SSxnm0W",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-heomandu-dumpling-set",
@@ -2088,11 +2177,12 @@ window.DEUKTEM_DATA = {
         "내일 도착 예정",
         "1.4kg 봉당 5,700원"
       ],
-      "note": "11/20 18:00 토스 링크 관리 표시가 (11,400 → 13,500원 인상 · 30일 최저가 종료) · 가격은 언제든 바뀔 수 있어요",
+      "note": "(11,400 → 13,500원 인상 · 30일 최저가 종료) · 잎새만두 1.4kg과 김치만두 1.4kg 세트라 두 가지 맛을 번갈아 먹을 수 있어요. · 냉동실 한 칸을 비워 두고 사세요. · 만두는 찜·군만두·만둣국 어디에나 쓰이고, 물이 끓을 때 넣어야 터지지 않습니다.",
       "image": "assets/thumbs/deal-heomandu-dumpling-set.webp",
       "url": "https://toss.shopping/_m/pLR5dckg",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-20"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-20"
     },
     {
       "id": "deal-ryuqe-fresh-detergent-4",
@@ -2111,11 +2201,12 @@ window.DEUKTEM_DATA = {
         "애경산업 공식 · 베스트판매자",
         "실내건조용 · 도착일은 결제 화면 확인"
       ],
-      "note": "11/20 18:00 토스 링크 관리 표시가 (9,780 → 10,080원) · 배송은 11/25 예정으로 느린 편이에요 · 가격은 언제든 바뀔 수 있어요",
+      "note": "9,780원에서 10,080원으로 올랐어요 · 배송은 11/25 예정으로 느린 편이에요 · 2.1L 4개라 4인 가구 두세 달치예요. · 실내건조용이라 비 오는 날 빨래 냄새가 덜 나고, 배송이 늦은 편이니 일정에 여유를 두세요. · 액상세제는 찬물 세탁에도 잘 풀리지만, 이불처럼 큰 빨래엔 표시량보다 조금 더 넣으세요.",
       "image": "assets/thumbs/deal-ryuqe-fresh-detergent-4.webp",
       "url": "https://toss.shopping/_m/bc6rRPKn",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-20"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-20"
     },
     {
       "id": "deal-sistima-toothbrush-13",
@@ -2134,11 +2225,12 @@ window.DEUKTEM_DATA = {
         "평점 4.8 (12,906)",
         "무료배송 · 22시 전 결제 시 내일 07시 전 도착"
       ],
-      "note": "11/19 확인 · 무료배송(제주·도서 추가) · 쿠폰 적용 시 17,800원 · 최대구매 1인 10개 · 가격은 언제든 바뀔 수 있어요",
+      "note": "무료배송(제주·도서 추가) · 쿠폰 적용 시 17,800원 · 최대구매 1인 10개 · 10개에 3개를 더 주는 구성이라 1년치예요. · 컴팩트 헤드라 어금니까지 닿기 쉽고, 22시 전 결제면 다음 날 07시 전 도착합니다. · 칫솔은 3개월마다 바꾸는 게 좋아 13개면 1년치가 조금 넘습니다.",
       "image": "assets/thumbs/deal-sistima-toothbrush-13.webp",
       "url": "https://naver.me/xllfpW90",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-bear-egg-cooker",
@@ -2157,11 +2249,12 @@ window.DEUKTEM_DATA = {
         "평점 4.87 (27,904)",
         "내일 도착 · 사은품 레시피북+슬라이서"
       ],
-      "note": "11/19 확인 · 배송비 3,000원(네이버플러스 멤버십 N배송 무료배송) · 2개 이상 구매 시 3,000원 할인 · 가격은 언제든 바뀔 수 있어요",
+      "note": "배송비 3,000원(네이버플러스 멤버십 N배송 무료배송) · 2개 이상 구매 시 3,000원 할인 · 계란 7개까지 한 번에 찌는 1단 타이머형이에요. · 쿠폰을 적용하면 25,800원이고, 사은품으로 레시피북과 슬라이서가 함께 옵니다. · 계란찜기는 물 양을 맞추는 게 핵심이라 설명서 첫 페이지를 먼저 읽으세요.",
       "image": "assets/thumbs/deal-bear-egg-cooker.webp",
       "url": "https://naver.me/5IfZtgC7",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-prog-rubber-gloves-5",
@@ -2180,11 +2273,12 @@ window.DEUKTEM_DATA = {
         "한 켤레당 1,456원",
         "골드박스 특가"
       ],
-      "note": "11/19 확인 · 쿠팡 골드박스 특가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "대(L) 5켤레라 설거지·청소용으로 나눠 쓰기 좋아요. · 라텍스라 손이 큰 분은 사이즈 표를 한 번 보고 고르세요. · 고무장갑은 쓰고 뒤집어 말려야 냄새가 덜 나고, 5켤레면 3~4개월마다 갈아 쓰는 양입니다. · 베이비핑크 색이라 주방에 두어도 부담이 없고, 안감이 없어 뒤집어 말리기 쉽습니다.",
       "image": "assets/thumbs/deal-prog-rubber-gloves-5.webp",
       "url": "https://link.coupang.com/a/iNihpLWPcW",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-bareun-hotteok-5",
@@ -2203,11 +2297,12 @@ window.DEUKTEM_DATA = {
         "개당 690원",
         "로켓프레시 · 냉동"
       ],
-      "note": "11/19 확인 · 쿠팡 골드박스 특가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "70g 5개입이라 두 명이 간식으로 먹는 양이에요. · 에어프라이어나 팬에 데우면 되고, 개당 690원이면 길거리 호떡보다 쌉니다. · 호떡은 데우면 속이 뜨거우니 한 김 식힌 뒤 먹이세요. · 통밀 반죽이라 일반 호떡보다 담백하고, 5개면 겨울 간식으로 금방 없어집니다.",
       "image": "assets/thumbs/deal-bareun-hotteok-5.webp",
       "url": "https://link.coupang.com/a/iNijoP7IYK",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-haepycall-pan-28",
@@ -2226,11 +2321,12 @@ window.DEUKTEM_DATA = {
         "IH 인덕션 사용 가능",
         "골드박스 특가"
       ],
-      "note": "11/19 확인 · 쿠팡 골드박스 특가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "28cm IH 프라이팬이라 2인분 볶음·구이에 맞는 크기예요. · 인덕션에서도 쓰이지만 코팅이 상하면 눌어붙으니 금속 주걱은 피하세요. · 프라이팬은 처음 한 번 기름을 두르고 약불로 길들이기를 하면 눌어붙지 않습니다. · 해피콜은 코팅이 강한 편이라 조리 후 바로 씻어도 되지만, 수세미는 부드러운 것을 쓰세요.",
       "image": "assets/thumbs/deal-haepycall-pan-28.webp",
       "url": "https://link.coupang.com/a/iM9TPcOM1s",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-romons-bedding-set",
@@ -2249,11 +2345,12 @@ window.DEUKTEM_DATA = {
         "먼지없는 알러지케어",
         "골드박스 특가"
       ],
-      "note": "11/19 확인 · 쿠팡 골드박스 특가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "알러지케어 차렵이불 세트라 먼지가 걱정되는 집에 맞아요. · 사이즈와 색상 옵션이 여러 개이니 침대 크기를 확인하고 고르세요. · 차렵이불은 세탁 후 완전히 말려야 냄새가 안 나니 건조 시간을 넉넉히 잡으세요. · 먼지없는 원단이라 알레르기가 있는 집에 맞고, 세탁 후 탈수는 약하게 돌리세요.",
       "image": "assets/thumbs/deal-romons-bedding-set.webp",
       "url": "https://link.coupang.com/a/iNabtEl5tA",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-ali-cat-water-fountain",
@@ -2272,11 +2369,12 @@ window.DEUKTEM_DATA = {
         "평점 4.7 (1,842) · 1만+ 판매",
         "Choice 특가 · 1인 1개 한정"
       ],
-      "note": "11/19 확인 · 알리 Choice 특가 기준(옵션·쿠폰에 따라 달라짐) · 정가는 알리 표시가 · 가격은 언제든 바뀔 수 있어요",
+      "note": "알리 Choice 특가 기준(옵션·쿠폰에 따라 달라짐) · 정가는 알리 표시가 · 2.2L 스테인리스 급수기라 물을 자주 갈아 주지 않아도 돼요. · 모터 소음이 적다는 평이 많고, 필터는 따로 사서 갈아 끼워야 합니다. · 급수기는 물을 2~3일에 한 번 갈고 필터를 함께 씻어야 물때가 안 낍니다.",
       "image": "assets/thumbs/deal-ali-cat-water-fountain.webp",
       "url": "https://s.click.aliexpress.com/e/_c4dzah4z",
       "cta": "알리에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-ali-turbo-jet-fan",
@@ -2295,11 +2393,12 @@ window.DEUKTEM_DATA = {
         "평점 4.9 (16,915) · 10만+ 판매",
         "Choice 특가 · 최대 20개"
       ],
-      "note": "11/19 확인 · 알리 Choice 특가 기준 · 정가는 알리 표시가 · KC 인증 정보는 판매자가 제공하지 않아요 · 가격은 언제든 바뀔 수 있어요",
+      "note": "알리 Choice 특가 기준 · 정가는 알리 표시가 · KC 인증 정보는 판매자가 제공하지 않아요 · 150,000RPM 미니 송풍기라 먼지 청소·캠핑용으로 씁니다. · 미니 사이즈라 차량 청소·키보드 먼지처럼 좁은 곳에 쓰기 좋습니다.",
       "image": "assets/thumbs/deal-ali-turbo-jet-fan.webp",
       "url": "https://s.click.aliexpress.com/e/_c3urPQLR",
       "cta": "알리에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-chungseong-hotpack-30",
@@ -2318,11 +2417,12 @@ window.DEUKTEM_DATA = {
         "골드박스 특가",
         "개당 472원"
       ],
-      "note": "11/19 확인 · 쿠팡 골드박스 특가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "160g 대형 30개라 한 겨울 차량·외출용으로 충분해요. · 개당 472원이면 코멧 150g보다 조금 비싸지만 크기가 큽니다. · 핫팩은 개봉하면 몇 시간 안에 식으니 쓸 때 바로 뜯고, 남은 것은 지퍼백에 넣어 두세요. · 대형이라 손이 큰 사람도 쥐기 좋고, 장갑 안에 넣으면 더 오래 갑니다.",
       "image": "assets/thumbs/deal-chungseong-hotpack-30.webp",
       "url": "https://link.coupang.com/a/iM3CDMzZpA",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-snuggle-softener-26l",
@@ -2341,11 +2441,12 @@ window.DEUKTEM_DATA = {
         "골드박스 특가",
         "초고농축"
       ],
-      "note": "11/19 확인 · 쿠팡 골드박스 특가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "2.6L 초고농축 리필이라 한 통으로 서너 달 쓰는 양이에요. · 기존 통에 부어 쓰는 방식이고, 향이 강한 편이라 향에 민감하면 양을 줄이세요. · 섬유유연제는 표시된 양보다 조금 적게 넣어야 수건 흡수가 유지됩니다. · 허거블 코튼 향이라 겨울 이불 빨래에 잘 맞습니다.",
       "image": "assets/thumbs/deal-snuggle-softener-26l.webp",
       "url": "https://link.coupang.com/a/iM3BfI4m9k",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-norang-gamjatang-3",
@@ -2364,11 +2465,12 @@ window.DEUKTEM_DATA = {
         "무료배송 · 내일도착",
         "뼈 발라내지 않는 곱빼기"
       ],
-      "note": "11/19 22:10 확인 · 특가 종료로 11,900원→13,500원 · 토스 링크 관리 표시가",
+      "note": "특가 종료로 11,900원→13,500원 · 토스 링크 관리 표시가 · 600g 3봉이라 세 번 데워 먹는 양이에요. · 뼈를 발라낸 곱빼기라 아이와 먹기 편하고, 라면 사리를 넣으면 두 명이 먹기 좋습니다. · 감자탕은 뼈를 발라낸 제품이라 우거지나 깻잎만 더해 끓여도 충분합니다.",
       "image": "assets/thumbs/deal-norang-gamjatang-3.webp",
       "url": "https://toss.shopping/_m/NIGN5y3p",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-monariza-tissue-12",
@@ -2387,11 +2489,12 @@ window.DEUKTEM_DATA = {
         "평점 4.7 (8,365)",
         "무료배송 · 내일도착"
       ],
-      "note": "11/19 22:10 확인 · 특가 종료로 11,900원→15,700원 · 토스 링크 관리 표시가",
+      "note": "특가 종료로 11,900원→15,700원 · 토스 링크 관리 표시가 · 300매 12입이라 각티슈를 책상·차에 나눠 두기 좋아요. · 가격이 올라 다른 묶음과 1개당 가격을 비교해 보는 게 좋습니다. · 미용티슈는 화장대·차량에 두고 쓰기 좋고, 한 팩이 300매라 오래 갑니다.",
       "image": "assets/thumbs/deal-monariza-tissue-12.webp",
       "url": "https://toss.shopping/_m/bj1zTY1D",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-sandleneun-egg-60",
@@ -2410,11 +2513,12 @@ window.DEUKTEM_DATA = {
         "평점 4.4 (3,024)",
         "내일 출발 · 모레 도착 예정"
       ],
-      "note": "11/19 22:10 확인 · 20,940원→22,900원 · 토스 링크 관리 표시가",
+      "note": "20,940원→22,900원 · 토스 링크 관리 표시가 · 난각번호 1번 산림방사 유정란 60구예요. · 한 번에 다 먹기 어려우니 냉장고 문칸에 세워 두고 순서대로 쓰세요. · 달걀은 뾰족한 쪽을 아래로 두어야 오래 갑니다. · 유정란이라 노른자 색이 진하고, 60구면 2인 가구 두 달치입니다.",
       "image": "assets/thumbs/deal-sandleneun-egg-60.webp",
       "url": "https://toss.shopping/_m/Ff6PrP1n",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-sum-wipes-70-10",
@@ -2433,11 +2537,12 @@ window.DEUKTEM_DATA = {
         "평점 4.7 (3,696)",
         "내일 출발 · 모레 도착 예정"
       ],
-      "note": "11/18 확인 · 토스쇼핑 판매가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "토스쇼핑 판매가 기준 · 70매 10팩 700매라 아이 있는 집 석 달치예요. · 63gsm 도톰한 편이라 한 장으로 닦기 좋고, 한 장당 20원이면 저렴한 편입니다. · 물티슈는 뚜껑을 확실히 닫아 두어야 마르지 않습니다. · 700매면 한 장씩 쓰는 집 기준 3~4개월치입니다.",
       "image": "assets/thumbs/deal-sum-wipes-70-10.webp",
       "url": "https://toss.shopping/_m/nMoz3ige",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "deal-tejo-toothpaste-5",
@@ -2456,11 +2561,12 @@ window.DEUKTEM_DATA = {
         "평점 4.6 (1,105)",
         "내일 도착"
       ],
-      "note": "11/19 22:10 확인 · 7,680원→8,700원 · 토스 링크 관리 표시가",
+      "note": "7,680원→8,700원 · 토스 링크 관리 표시가 · 120g 5개라 1년치 치약이에요. · 불소 함량이 높은 제품이라 불소를 피하는 분은 다른 제품을 고르세요. · 치약은 칫솔에 콩알만큼만 짜야 거품이 과하지 않습니다. · 구취케어 제품이라 아침에 특히 좋고, 5개면 가족이 나눠 쓰기 좋습니다.",
       "image": "assets/thumbs/deal-tejo-toothpaste-5.webp",
       "url": "https://toss.shopping/_m/Vynf6Wz",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-maxmax-ramen-container-2",
@@ -2479,11 +2585,12 @@ window.DEUKTEM_DATA = {
         "평점 4.5 (11,169)",
         "내일 도착"
       ],
-      "note": "11/19 22:10 확인 · 5,600원→5,900원 · 토스 링크 관리 표시가",
+      "note": "5,600원→5,900원 · 토스 링크 관리 표시가 · 1L 2개에 뚜껑까지라 라면·국을 전자레인지로 데우기 좋아요. · 전자레인지용 표기가 있는 제품인지 결제 전에 확인하세요. · 라면 용기는 물을 70%만 넣어야 끓을 때 넘치지 않습니다.",
       "image": "assets/thumbs/deal-maxmax-ramen-container-2.webp",
       "url": "https://toss.shopping/_m/9ouLaXyf",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-pepsi-zero-peach-18",
@@ -2502,11 +2609,12 @@ window.DEUKTEM_DATA = {
         "500ml × 18개",
         "평점 4.7 (55)"
       ],
-      "note": "11/19 22:10 확인 · 특가 종료로 9,900원→11,000원 · 토스 링크 관리 표시가",
+      "note": "특가 종료로 9,900원→11,000원 · 토스 링크 관리 표시가 · 500ml 18개라 냉장고 한 칸을 차지해요. · 제로슈거라 당이 신경 쓰이는 분께 맞고, 한 캔씩 차게 마시기 좋습니다. · 펩시 제로는 차게 마실 때 향이 살아나고, 상온에 두면 탄산이 빨리 빠집니다.",
       "image": "assets/thumbs/deal-pepsi-zero-peach-18.webp",
       "url": "https://toss.shopping/_m/RCvV2dF3",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-dailylab-umbrella-3fold",
@@ -2525,11 +2633,12 @@ window.DEUKTEM_DATA = {
         "350g 경량 · UV차단",
         "배송비 3,000원"
       ],
-      "note": "11/17 확인 · 배송비 3,000원 별도(300,000원 이상 무료) · 도착일은 결제 화면 확인 · 색상 옵션 선택 필요 · 가격은 언제든 바뀔 수 있어요",
+      "note": "배송비 3,000원 별도(300,000원 이상 무료) · 도착일은 결제 화면 확인 · 색상 옵션 선택 필요 · 350g 경량 3단 자동 우산이라 가방에 넣고 다니기 좋아요. · 자동 우산은 한 번 펼친 뒤 완전히 말려 접어야 곰팡이가 안 생깁니다.",
       "image": "assets/thumbs/deal-dailylab-umbrella-3fold.webp",
       "url": "https://naver.me/FuN2KlDa",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-17"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-17"
     },
     {
       "id": "deal-sutelier-deodorizer-daisy-2",
@@ -2548,11 +2657,12 @@ window.DEUKTEM_DATA = {
         "평점 4.7 (9,606)",
         "내일 도착"
       ],
-      "note": "11/21 06:00 토스 링크 관리 표시가 (8,290 → 9,900원 인상) · 가격은 언제든 바뀔 수 있어요",
+      "note": "8,290원에서 9,900원으로 올랐어요 · 310g 고체 탈취제 2개라 신발장·욕실에 하나씩 두기 좋아요. · 데이지 향이라 화장실·현관용으로 무난합니다. · 고체 탈취제는 뚜껑을 열어 두고, 향이 약해지면 교체 시기입니다. · 고체형이라 흘러내리지 않아 신발장·옷장에 두기 좋습니다.",
       "image": "assets/thumbs/deal-sutelier-deodorizer-daisy-2.webp",
       "url": "https://toss.shopping/_m/lBgaB7Cj",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-21"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-21"
     },
     {
       "id": "deal-hollys-coffee-stick-300",
@@ -2571,11 +2681,12 @@ window.DEUKTEM_DATA = {
         "100개입 × 3",
         "평점 4.7 (577)"
       ],
-      "note": "11/19 22:10 확인 · 25,900원→26,900원 · 토스 링크 관리 표시가",
+      "note": "25,900원→26,900원 · 토스 링크 관리 표시가 · 0.9g 미니 스틱이라 진하게 마시는 분께는 부족할 수 있어요. · 300개입이면 매일 한 잔씩 10개월 쓰는 양입니다. · 진한 커피를 좋아하면 미니 스틱 두 개를 한 잔에 타면 됩니다.",
       "image": "assets/thumbs/deal-hollys-coffee-stick-300.webp",
       "url": "https://toss.shopping/_m/DM8sIOiB",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-allchallenge-kitchen-towel-9",
@@ -2594,11 +2705,12 @@ window.DEUKTEM_DATA = {
         "100매 × 9팩",
         "무료배송"
       ],
-      "note": "11/17 확인 · 평점 4.87(리뷰 75,963) · 특가라 가격은 언제든 바뀔 수 있어요",
+      "note": "평점 4.87(리뷰 75,963) · 특가라 가격은 언제든 바뀔 수 있어요 · 3겹 100매 9팩 900매라 주방·욕실 겸용으로 반년치는 됩니다. · 뽑아쓰는 형이라 기름 흡수가 좋고, 팩당 1,111원이면 저렴한 편입니다. · 키친타올은 기름을 흡수한 뒤 바로 버려야 냄새가 안 남습니다.",
       "image": "assets/thumbs/deal-allchallenge-kitchen-towel-9.webp",
       "url": "https://naver.me/FgElLXa4",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-17"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-17"
     },
     {
       "id": "deal-ecover-dishwasher-tab-50",
@@ -2617,11 +2729,12 @@ window.DEUKTEM_DATA = {
         "25개입 × 2",
         "평점 4.91"
       ],
-      "note": "11/17 확인 · 리뷰 11,043 · 배송비는 판매자 정책에 따라 다를 수 있어요",
+      "note": "리뷰 11,043 · 배송비는 판매자 정책에 따라 다를 수 있어요 · 무향 올인원 타블렛 50개입이라 식기세척기를 한 번에 하나씩 쓰면 됩니다. · 식기세척기 세제는 그릇에 음식물을 털어낸 뒤 넣어야 물때가 덜 낍니다.",
       "image": "assets/thumbs/deal-ecover-dishwasher-tab-50.webp",
       "url": "https://naver.me/IFExreS9",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-17"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-17"
     },
     {
       "id": "deal-codi-toilet-paper-30",
@@ -2640,11 +2753,12 @@ window.DEUKTEM_DATA = {
         "30m 30롤",
         "로켓배송"
       ],
-      "note": "11/17 확인 · 특가 · 가격은 언제든 바뀔 수 있어요",
+      "note": "3겹 30m 30롤이라 한두 달 쓰는 양이에요. · 로켓배송이라 도착이 빠르고, 1롤당 408원이면 무난한 가격입니다. · 휴지는 습기만 피하면 되니 창고에 쌓아 두고 하나씩 꺼내 쓰면 됩니다. · 라벤더 향이라 화장실용으로 무난합니다.",
       "image": "assets/thumbs/deal-codi-toilet-paper-30.webp",
       "url": "https://link.coupang.com/a/iJWCnDbW6m",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-17"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-17"
     },
     {
       "id": "deal-catsrang-dry-food-5kg",
@@ -2663,11 +2777,12 @@ window.DEUKTEM_DATA = {
         "닭+참치",
         "5kg"
       ],
-      "note": "11/17 확인 · 특가 · 가격은 언제든 바뀔 수 있어요",
+      "note": "5kg이면 성묘 한 마리가 한 달 반쯤 먹는 양이에요. · 전연령용이라 여러 마리 키우는 집에 맞고, 사료를 바꿀 때는 일주일쯤 섞어 가며 급여하세요. · 사료는 개봉 후 밀폐통에 옮겨 담아야 눅눅해지지 않습니다. · 닭과 참치가 들어간 전연령용이라 어린 고양이부터 먹일 수 있습니다.",
       "image": "assets/thumbs/deal-catsrang-dry-food-5kg.webp",
       "url": "https://link.coupang.com/a/iJWLZJjRVQ",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-17"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-17"
     },
     {
       "id": "deal-sparkle-water",
@@ -2686,11 +2801,12 @@ window.DEUKTEM_DATA = {
         "리뷰 75,537건",
         "80병 묶음"
       ],
-      "note": "11/17 확인 · 11/16 12,800원 → 오늘 13,900원으로 올랐어요",
+      "note": "11/16 12,800원 → 오늘 13,900원으로 올랐어요 · 500ml 80병이라 두세 달 마시는 양이에요. · 무라벨이라 분리수거가 간단하고, 박스째 놓을 자리를 먼저 정해 두세요. · 생수는 직사광선을 피해 서늘한 곳에 두고, 박스째 쌓아 두면 꺼내기 편합니다.",
       "image": "assets/thumbs/deal-sparkle-water.webp",
       "url": "https://toss.shopping/_m/phSEwZK",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-17"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-17"
     },
     {
       "id": "deal-bluepet-litter",
@@ -2709,11 +2825,12 @@ window.DEUKTEM_DATA = {
         "무향",
         "6개 묶음"
       ],
-      "note": "확인 시점(11/16) 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "벤토나이트·카사바 혼합 무향 모래 5kg 6개예요. · 무향이라 냄새에 예민한 고양이에게 맞고, 6개 묶음이라 한 번에 무겁습니다. · 모래는 3~4cm 두께로 깔아야 고양이가 파기 편하고, 무향이라 교체 주기를 직접 맞춰야 합니다.",
       "image": "assets/thumbs/deal-bluepet-litter.webp",
       "url": "https://link.coupang.com/a/iIIG1k9Zzo",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-16"
     },
     {
       "id": "deal-dearcus-scrubber",
@@ -2732,11 +2849,12 @@ window.DEUKTEM_DATA = {
         "평점 4.7 (680)",
         "무료배송"
       ],
-      "note": "11/19 22:10 확인 · 3,850원→6,900원 · 토스 링크 관리 표시가",
+      "note": "3,850원→6,900원 · 토스 링크 관리 표시가 · 원데이 수세미 100매 2팩 200매라 1년 가까이 쓰는 양이에요. · 1매당 35원이면 매일 새 것으로 바꿔 쓰는 편이 위생에 좋습니다. · 일회용 수세미는 기름진 설거지에 쓰고, 매일 갈면 냄새 걱정이 없습니다.",
       "image": "assets/thumbs/deal-dearcus-scrubber.webp",
       "url": "https://toss.shopping/_m/TZWBP0Na",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-kla-capsule-detergent",
@@ -2755,11 +2873,12 @@ window.DEUKTEM_DATA = {
         "평점 4.7 (1,055)",
         "무료배송"
       ],
-      "note": "11/19 22:10 확인 · 11,100원→11,900원 · 토스 링크 관리 표시가",
+      "note": "11,100원→11,900원 · 토스 링크 관리 표시가 · 8g 캡슐 100개입 2개라 200회 빨래 분량이에요. · 클린코튼·프리지아 두 향이고, 캡슐은 물기 없는 손으로 꺼내야 녹지 않습니다. · 캡슐은 세탁물 위에 넣고 돌려야 녹은 세제가 고르게 풀립니다.",
       "image": "assets/thumbs/deal-kla-capsule-detergent.webp",
       "url": "https://toss.shopping/_m/JhoGFCF9",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-11-19"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-19"
     },
     {
       "id": "deal-matkkun-eggs",
@@ -2778,11 +2897,12 @@ window.DEUKTEM_DATA = {
         "평점 4.7 · 리뷰 18,893개",
         "무료배송 · 내일도착 · 늦으면보상"
       ],
-      "note": "12/2 22:55 확인 · 토스쇼핑 쉐어링크(수수료 5%) · 정가 19,900원에서 45% 내려간 최대할인가예요 · 30구라 유통기한과 냉장고 칸을 먼저 확인하세요 · 가격은 수시로 바뀔 수 있어요",
+      "note": "토스쇼핑 쉐어링크(수수료 5%) · 정가 19,900원에서 45% 내려간 최대할인가예요 · 30구라 유통기한과 냉장고 칸을 먼저 확인하세요 · 구운란 30구라 껍질을 까지 않고 바로 먹을 수 있어요. · 1구당 363원이면 직접 삶는 것보다 손이 덜 가고, 유통기한이 짧으니 냉장 보관하세요.",
       "image": "assets/thumbs/deal-matkkun-eggs.webp",
       "url": "https://toss.shopping/_m/zFdJpvSp",
       "cta": "토스쇼핑에서 보기",
-      "verifiedAt": "2026-12-02"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-02"
     },
     {
       "id": "deal-listerine-3pack",
@@ -2801,11 +2921,12 @@ window.DEUKTEM_DATA = {
         "켄뷰 공식몰",
         "입냄새 제거"
       ],
-      "note": "11/17 확인 · 네이버 쇼핑 최저가 표시 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "네이버 쇼핑 최저가 표시 기준 · 1L 3개라 가족이 오래 쓰는 양이에요. · 쿨민트라 자극이 있는 편이니 처음엔 양을 줄여 쓰고, 켄뷰 공식몰 판매인지 확인하세요. · 가글은 양치 후 30분쯤 두었다 쓰면 치약 성분과 덜 부딪힙니다.",
       "image": "assets/thumbs/deal-listerine-3pack.webp",
       "url": "https://naver.me/FORHRYiT",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-17"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-17"
     },
     {
       "id": "deal-energizer-battery",
@@ -2824,11 +2945,12 @@ window.DEUKTEM_DATA = {
         "평점 4.88 (2,841)",
         "22시 전 결제 시 내일 07시 전 도착"
       ],
-      "note": "11/18 확인 · 1개당 398원 · 무료배송(최대구매 1인 5개) · 쿠폰 적용 시 14,400원 · 가격은 언제든 바뀔 수 있어요",
+      "note": "1개당 398원 · 무료배송(최대구매 1인 5개) · 쿠폰 적용 시 14,400원 · AA·AAA 각 20개 40입이에요. · 건전지는 리모컨처럼 오래 쓰는 기기부터 새것을 넣는 게 효율적입니다.",
       "image": "assets/thumbs/deal-energizer-battery.webp",
       "url": "https://naver.me/Fc6N6lBO",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "deal-walkingbogam-insole",
@@ -2847,11 +2969,12 @@ window.DEUKTEM_DATA = {
         "최근 3개월 1,855명 재구매",
         "오늘출발 · 모레 11.20 도착 예정"
       ],
-      "note": "11/18 확인 · 1개는 배송비 3,000원 별도(3만원 이상 구매 시 무료, 3켤레부터 무료배송) · 쿠폰 적용 시 13,400원 · 사이즈 옵션 선택 필요 · 가격은 언제든 바뀔 수 있어요",
+      "note": "1개는 배송비 3,000원 별도(3만원 이상 구매 시 무료, 3켤레부터 무료배송) · 쿠폰 적용 시 13,400원 · 사이즈 옵션 선택 필요 · 2켤레부터 20% 할인, 3켤레부터 무료배송이라 가족 신발에 맞춰 여러 개 사는 게 유리해요.",
       "image": "assets/thumbs/deal-walkingbogam-insole.webp",
       "url": "https://naver.me/GUTdYtwG",
       "cta": "네이버에서 보기",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "deal-hatban-rice-24",
@@ -2870,11 +2993,12 @@ window.DEUKTEM_DATA = {
         "즉석밥",
         "개당 1,087원"
       ],
-      "note": "11/17 확인 · 판매자·가격은 언제든 바뀔 수 있어요",
+      "note": "판매자·가격은 언제든 바뀔 수 있어요 · 210g 24개라 한 끼 한 개씩 한 달치예요. · 1개당 1,087원이면 즉석밥 중 무난한 가격이고, 전자레인지 2분이면 됩니다. · 즉석밥은 데운 뒤 2~3분 두었다 열면 밥알이 고르게 풀립니다.",
       "image": "assets/thumbs/deal-hatban-rice-24.webp",
       "url": "https://link.coupang.com/a/iJSCNvQ1mK",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-17"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-17"
     },
     {
       "id": "contest-chungnam-traffic",
@@ -2893,10 +3017,11 @@ window.DEUKTEM_DATA = {
         "60초 이내 · AI 가능",
         "시상 8점"
       ],
-      "note": "11/18 확인 · 포스터에 안전 슬로건 한 줄만 넣어도 출품돼요. 두 분야 다 내도 수상은 높은 순위 1작품만이라 부담 없습니다.",
+      "note": "포스터에 안전 슬로건 한 줄만 넣어도 출품돼요. · 두 분야 다 내도 수상은 높은 순위 1작품만이라 부담 없습니다. · 60초 이내 숏폼은 AI 제작도 가능하다고 공고에 적혀 있습니다.",
       "url": "https://www.chungnam.go.kr/contest/competition/codeManage/view.do?menuNo=2600003&pssrpDspyCd=10016",
       "cta": "충남 공모전 안내 보기",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "apptech-naverpay-pet",
@@ -2915,10 +3040,11 @@ window.DEUKTEM_DATA = {
         "펫쿠키 → 랜덤 포인트",
         "모아·보니·리치 중 선택"
       ],
-      "note": "11/18 확인 · 출석·미니게임·성장미션으로 펫쿠키를 모으고, 포인트 탭에서 놀아주기·쓰다듬기·밥주기까지 하면 한 번 더 쌓여요. 보상은 예고 없이 바뀔 수 있어요.",
+      "note": "출석·미니게임·성장미션으로 펫쿠키를 모으고, 포인트 탭에서 놀아주기·쓰다듬기·밥주기까지 하면 한 번 더 쌓여요. · 보상은 예고 없이 바뀔 수 있어요. · 출석·미니게임·성장미션을 한 번에 도는 구조라 앱 알림을 켜 두면 놓치지 않아요. · 하루 1분이면 끝나 다른 앱테크와 같이 돌리기 좋습니다.",
       "url": "https://campaign2.naver.com/npay/naverpaypet/",
       "cta": "페이펫 안내 보기",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "apptech-toss-walk-quiz",
@@ -2937,10 +3063,11 @@ window.DEUKTEM_DATA = {
         "구간마다 받기 눌러야 지급",
         "자정에 오늘 몫 소멸"
       ],
-      "note": "11/18 확인 · 걸음만 채우면 끝이 아니라 구간마다 받기 버튼을 눌러야 하고, 자정이 지나면 그날 몫은 사라져요. 행운퀴즈는 상금이 소진되면 조기 종료돼요.",
+      "note": "걸음만 채우면 끝이 아니라 구간마다 받기 버튼을 눌러야 하고, 자정이 지나면 그날 몫은 사라져요. · 행운퀴즈는 상금이 소진되면 조기 종료돼요. · 만보기는 토스 앱 혜택 탭에서 매일 열어 '받기'를 눌러야 적립돼요.",
       "url": "https://toss.im/",
       "cta": "토스에서 확인",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "apptech-kakaopay-daily",
@@ -2959,10 +3086,11 @@ window.DEUKTEM_DATA = {
         "미션마다 적립액 표시",
         "현금 출금은 안 됨"
       ],
-      "note": "11/18 확인 · 모은 포인트는 현금으로 못 빼고 결제에만 써요. 미션마다 적립액이 표시되니 큰 것부터 하면 1분 안에 끝나요.",
+      "note": "모은 포인트는 현금으로 못 빼고 결제에만 써요. · 미션마다 적립액이 표시되니 큰 것부터 하면 1분 안에 끝나요. · 현금 출금이 안 되는 대신 카카오페이 결제에 바로 쓸 수 있어요. · 카카오페이 포인트는 결제 때 바로 쓰는 구조라 쌓아 두기보다 그때그때 쓰는 게 낫습니다.",
       "url": "https://contents.kakaopay.com/contents/2381",
       "cta": "카카오페이 앱테크 보기",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "apptech-kb-star-point",
@@ -2981,10 +3109,11 @@ window.DEUKTEM_DATA = {
         "국민지갑 가입 필요",
         "내 계좌로 출금 가능"
       ],
-      "note": "11/18 확인 · 혜택 홈에서 '매일 포인트 받기'를 먼저 시작해야 미션이 보여요. 용돈받기·스타퀴즈까지 같이 하면 하루에 더 쌓여요.",
+      "note": "혜택 홈에서 '매일 포인트 받기'를 먼저 시작해야 미션이 보여요. · 용돈받기·스타퀴즈까지 같이 하면 하루에 더 쌓여요. · KB국민은행 계좌가 있으면 스타포인트를 내 계좌로 출금할 수 있어요. · 방문·SNS 구독·쇼핑 미션을 차례로 누르면 1분이면 끝나고, 만 14세 이상이면 가입할 수 있습니다.",
       "url": "https://obank.kbstar.com/quics?articleClass=1&articleId=139341&bbsMode=view&boardId=669&compId=b058334&page=C020721&searchCondition=title&searchStr=&viewPage=1",
       "cta": "KB 안내 보기",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "apptech-shinhan-attend-quiz",
@@ -3003,10 +3132,11 @@ window.DEUKTEM_DATA = {
         "정답 힌트 제공",
         "월 누적 출석 배수"
       ],
-      "note": "11/18 확인 · 정답은 앱 안 힌트에 있고 틀려도 다시 도전할 수 있어요. 월 누적 출석이 배수로 붙으니 중간에 끊기지 않게 하세요.",
+      "note": "정답은 앱 안 힌트에 있고 틀려도 다시 도전할 수 있어요. · 월 누적 출석이 배수로 붙으니 중간에 끊기지 않게 하세요. · 3회 2배·10회 3배·개근 5배로 배수가 붙어요.",
       "url": "https://solgit.shinhan.com/sc26080124.html",
       "cta": "출석퀴즈 안내 보기",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "quiz-nps-initial",
@@ -3025,13 +3155,14 @@ window.DEUKTEM_DATA = {
         "발표 12/31 17:00",
         "하반기호 웹진"
       ],
-      "note": "11/18 확인 · 2026년 시범사업으로 시작한 신탁 서비스 이름이에요. 마감이 12/25라 여유 있게 넣어둘 수 있습니다.",
+      "note": "2026년 시범사업으로 시작한 신탁 서비스 이름이에요. · 마감이 12/25라 여유 있게 넣어둘 수 있습니다. · 발표는 12/31 17시 웹진 공지입니다. · 초성 12자라 힌트 없이도 풀 수 있고, 답은 하반기호 웹진 기사 안에 있습니다.",
       "url": "https://www.npswebzine.kr/html/vol206/event-02.php",
       "cta": "퀴즈 풀러 가기",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-09",
       "answer": [
         "치매안심 재산관리서비스"
-      ]
+      ],
+      "addedAt": "2026-11-18"
     },
     {
       "id": "contest-smartcity-ai-idea",
@@ -3050,10 +3181,11 @@ window.DEUKTEM_DATA = {
         "Track02 기술·서비스",
         "12/14 18시 마감"
       ],
-      "note": "11/18 확인 · 개발 없이 아이디어만 내는 Track01은 국민 누구나 개인으로 참가할 수 있어요. 만 14세 미만은 법정대리인 동의서가 필요합니다.",
+      "note": "개발 없이 아이디어만 내는 Track01은 국민 누구나 개인으로 참가할 수 있어요. · 만 14세 미만은 법정대리인 동의서가 필요합니다. · 마감이 12/14 18시라 다른 공모전보다 먼저 끝납니다. · Track02는 기업·기관만 참가할 수 있고, 12/14 18시에 접수가 닫힙니다.",
       "url": "https://smartcity-ai.kr/",
       "cta": "공모 홈페이지 보기",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "contest-alona-webnovel",
@@ -3072,10 +3204,11 @@ window.DEUKTEM_DATA = {
         "19금 제외",
         "2027-01-10 마감"
       ],
-      "note": "11/18 확인 · ALONA에 새로 연재하면서 응모하는 방식이에요. 다른 곳에 공개한 적 없는 신작이어야 하고 19금은 제외입니다.",
+      "note": "ALONA에 새로 연재하면서 응모하는 방식이에요. · 다른 곳에 공개한 적 없는 신작이어야 하고 19금은 제외입니다. · 연재처가 ALONA로 정해져 있어 다른 플랫폼에 공개한 작품은 낼 수 없어요. · 19금 제외, 장르 자유라 로맨스·판타지 모두 가능합니다.",
       "url": "https://wealona.com/#/contest",
       "cta": "공모 요강 보기",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "apptech-monimo-jelly",
@@ -3094,10 +3227,11 @@ window.DEUKTEM_DATA = {
         "5,000보 걷기 챌린지",
         "젤리는 월말 소멸"
       ],
-      "note": "11/18 확인 · 걷기·기상 챌린지는 매월 중순에 신청해야 다음 달 참여할 수 있어요. 모은 젤리는 그달 말일 전에 교환소에서 모니머니로 바꿔야 사라지지 않습니다.",
+      "note": "걷기·기상 챌린지는 매월 중순에 신청해야 다음 달 참여할 수 있어요. · 모은 젤리는 그달 말일 전에 교환소에서 모니머니로 바꿔야 사라지지 않습니다. · 개근하면 1,000원 이상 스페셜 젤리를 따로 주니 하루도 빠지지 않는 게 중요합니다.",
       "url": "https://www.monimo.com/",
       "cta": "모니모 둘러보기",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "apptech-okcashbag-oquiz",
@@ -3116,10 +3250,11 @@ window.DEUKTEM_DATA = {
         "5만P부터 현금 전환",
         "오퀴즈는 선착순 마감"
       ],
-      "note": "11/18 확인 · 오퀴즈는 정답자 선착순이라 정각에 알림을 켜 두는 게 유리해요. 모은 포인트는 5만P부터 현금으로 바꿀 수 있습니다.",
+      "note": "오퀴즈는 정답자 선착순이라 정각에 알림을 켜 두는 게 유리해요. · 모은 포인트는 5만P부터 현금으로 바꿀 수 있습니다. · 5만P부터 현금 전환이라 모으는 데는 시간이 걸립니다. · OK캐쉬백은 SK 통합 포인트라 교환 최소 금액을 미리 확인해 두세요. · 출석체크는 매일 한 번, 오퀴즈는 문제가 뜰 때만 참여할 수 있어 알림을 켜 두는 편이 좋습니다.",
       "url": "https://okcashbag.com/",
       "cta": "OK캐쉬백 보기",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "apptech-seoul-wristdoctor",
@@ -3138,10 +3273,11 @@ window.DEUKTEM_DATA = {
         "5,000P부터 서울페이 전환",
         "포인트 1년 유효"
       ],
-      "note": "11/18 확인 · 걷기 포인트는 그날 24시까지 앱에서 받아야 적립돼요. 서울페이머니로 바꾸면 편의점·약국·카페에서 쓸 수 있습니다.",
+      "note": "걷기 포인트는 그날 24시까지 앱에서 받아야 적립돼요. · 서울페이머니로 바꾸면 편의점·약국·카페에서 쓸 수 있습니다. · 서울시민·직장인 인증만 되면 참여되고, 주 5회를 채우면 500P가 더 붙습니다. · 5,000P부터 서울페이로 바꿀 수 있어요.",
       "url": "https://onhealth.seoul.go.kr/plus/web/announcement/participant",
       "cta": "참여 안내 보기",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "apptech-payco-attend",
@@ -3160,10 +3296,11 @@ window.DEUKTEM_DATA = {
         "현금 출금 불가",
         "이벤트 포인트 1년"
       ],
-      "note": "11/18 확인 · 적립 포인트는 100P부터 쓸 수 있는 포인트로 바꿔야 결제에 쓸 수 있어요. 현금 출금은 안 됩니다.",
+      "note": "적립 포인트는 100P부터 쓸 수 있는 포인트로 바꿔야 결제에 쓸 수 있어요. · 현금 출금은 안 됩니다. · 출석·숏폼·만보를 한 번에 도는 루틴으로 묶으면 하루 1분이면 끝납니다. · 페이코는 출석체크 화면을 매일 열어야 적립되니 홈 화면에 두는 게 편합니다. · 출석·숏폼·만보 세 가지를 모두 하면 하루 적립이 조금 더 붙습니다.",
       "url": "https://www.payco.com/",
       "cta": "페이코 보기",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "apptech-cashwalk",
@@ -3182,10 +3319,11 @@ window.DEUKTEM_DATA = {
         "제휴점 쿠폰으로 교환",
         "포인트 12개월 유효"
       ],
-      "note": "11/18 확인 · 1만보를 넘겨도 캐시는 더 쌓이지 않아요. 쌓인 캐시는 자정 전에 앱에서 직접 받아야 적립됩니다.",
+      "note": "1만보를 넘겨도 캐시는 더 쌓이지 않아요. · 쌓인 캐시는 자정 전에 앱에서 직접 받아야 적립됩니다. · 캐시는 제휴점 쿠폰으로 바꾸는 방식이라 현금화는 안 돼요. · 걸음은 자동으로 쌓이지만 앱에서 '받기'를 눌러야 적립됩니다. · 캐시워크는 만보기 권한을 허용해야 걸음이 잡히니 설치 후 설정을 확인하세요.",
       "url": "https://cashwalk.com/",
       "cta": "캐시워크 보기",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "apptech-kbank-ddukbuk",
@@ -3204,10 +3342,11 @@ window.DEUKTEM_DATA = {
         "10P부터 현금 전환",
         "7일 5.6만보 챌린지 모드"
       ],
-      "note": "11/18 확인 · 오늘 새로 나온 만보기예요. 챌린지 모드는 7일 동안 출석과 5만6,000보를 다 채워야 300P가 한 번에 들어옵니다.",
+      "note": "오늘 새로 나온 만보기예요. · 챌린지 모드는 7일 동안 출석과 5만6,000보를 다 채워야 300P가 한 번에 들어옵니다. · 계좌가 없어도 적립은 되지만 출금하려면 케이뱅크 계좌가 필요해요. · 1,000보·4,000보·8,000보 구간마다 10P·10P·20P가 붙고 출석 3P가 더해져 하루 43P까지 쌓입니다.",
       "url": "https://www.kbanknow.com/",
       "cta": "케이뱅크 보기",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "apptech-hanamoney-box",
@@ -3226,10 +3365,11 @@ window.DEUKTEM_DATA = {
         "유효기간 5년",
         "3,000보 걷기 적립"
       ],
-      "note": "11/18 확인 · 행운상자는 하루 한 번, 금액은 랜덤이에요. 1원부터 계좌로 출금되고 유효기간이 5년이라 모아 두기 편합니다.",
+      "note": "행운상자는 하루 한 번, 금액은 랜덤이에요. · 1원부터 계좌로 출금되고 유효기간이 5년이라 모아 두기 편합니다. · 하나머니는 카드 앱 안에서 돌리는 적립이라, 앱 알림을 켜 두면 하루 한 번 놓치지 않습니다.",
       "url": "https://www.hanabank.com/cont/member/member04/index.jsp",
       "cta": "하나머니 안내 보기",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "apptech-bitbunny",
@@ -3248,10 +3388,11 @@ window.DEUKTEM_DATA = {
         "상품 교환은 본인인증",
         "30일 미사용 시 소멸 가능"
       ],
-      "note": "11/18 확인 · 하루 출석과 퀴즈만 해도 모이고, 번개는 자정에 사라져요. 모은 포인트는 네이버페이·현금·상품권으로 바꿀 수 있습니다.",
+      "note": "하루 출석과 퀴즈만 해도 모이고, 번개는 자정에 사라져요. · 모은 포인트는 네이버페이·현금·상품권으로 바꿀 수 있습니다. · 번개는 자정에 사라지니 밤에 한 번 들어가 정리하세요. · 포인트 교환에는 본인인증이 필요하고, 30일 미사용 시 소멸될 수 있습니다.",
       "url": "https://www.bitbunny.io/",
       "cta": "비트버니 보기",
-      "verifiedAt": "2026-11-18"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-18"
     },
     {
       "id": "quiz-nps-ox",
@@ -3270,15 +3411,16 @@ window.DEUKTEM_DATA = {
         "발표 12/31 17:00",
         "네이버폼 응모"
       ],
-      "note": "11/18 확인 · 세 문항 모두 웹진 기사 내용 그대로라 정답이에요. 제출하면 바로 응모 완료됩니다.",
+      "note": "세 문항 모두 웹진 기사 내용 그대로라 정답이에요. · 제출하면 바로 응모 완료됩니다. · 편의점 기프티콘 15명이라 경쟁이 있는 편이니 마감 전에 미리 넣어 두세요. · 국민연금 웹진 하반기호를 먼저 읽으면 세 문항 답이 그대로 나옵니다.",
       "url": "https://www.npswebzine.kr/html/vol206/event-03.php",
       "cta": "퀴즈 풀러 가기",
-      "verifiedAt": "2026-11-18",
+      "verifiedAt": "2026-12-09",
       "answer": [
         "1번 O",
         "2번 O",
         "3번 O"
-      ]
+      ],
+      "addedAt": "2026-11-18"
     },
     {
       "id": "deal-coupang-homeplanet-humidifier-4l",
@@ -3297,11 +3439,12 @@ window.DEUKTEM_DATA = {
         "리뷰 51,617개 · 한 달간 1만 명 이상 구매 · 도착일은 결제 화면 확인",
         "무드등·분무량 조절 · 리뷰 요약 \"소음 조용한 편 56%·세척 편리 59%\""
       ],
-      "note": "11/27 19:40 확인 · 11/24 23,900원 → 22,490원으로 내려감 · 쿠팡 파트너스 링크 · 가격은 언제든 바뀔 수 있어요",
+      "note": "11/24 23,900원 → 22,490원으로 내려감 · 쿠팡 파트너스 링크 · 4L에 연속 16시간이라 밤새 켜 두기 좋아요. · 상부 급수라 물통을 들지 않고 위에서 부으면 되고, 세척이 편하다는 후기가 많은 모델입니다. · 가습기는 바닥보다 1m 정도 높이에 두고 벽과 20cm 띄워야 곰팡이가 덜 생깁니다.",
       "image": "assets/thumbs/deal-coupang-homeplanet-humidifier-4l.webp",
       "url": "https://link.coupang.com/a/i1eZhTG4ke",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-27"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-27"
     },
     {
       "id": "deal-coupang-ilwol-water-mat-single",
@@ -3320,11 +3463,12 @@ window.DEUKTEM_DATA = {
         "물 순환 온수매트",
         "분리형 컨트롤러"
       ],
-      "note": "11/24 확인 · 쿠팡 판매가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "물을 데워 순환하는 온수매트라 전기요처럼 위에서 달아오르지 않아요. · 분리형 컨트롤러라 보관할 때 본체와 나눠 접을 수 있습니다. · 온수매트는 물을 채운 뒤 공기를 빼야 소리가 줄어듭니다. · 물은 2~3주에 한 번 보충하고, 겨울이 끝나면 물을 빼서 말린 뒤 보관하세요.",
       "image": "assets/thumbs/deal-coupang-ilwol-water-mat-single.webp",
       "url": "https://link.coupang.com/a/iVkYqOv8xM",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-24"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-24"
     },
     {
       "id": "deal-coupang-snack24-gift-set-22p",
@@ -3343,11 +3487,12 @@ window.DEUKTEM_DATA = {
         "낱개 포장",
         "크리스마스 선물세트"
       ],
-      "note": "11/27 확인 · 쿠팡 판매가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "과자 22종이 낱개 포장돼 있어 크리스마스 선물로 나눠 주기 좋아요. · 20,900원이면 개당 950원꼴이라 아이 선물로 부담이 적습니다. · 낱개 포장이라 아이 학교·사무실에 나눠 주는 선물로도 쓰기 좋습니다.",
       "image": "assets/thumbs/deal-coupang-snack24-gift-set-22p.webp",
       "url": "https://link.coupang.com/a/i0jMRnHlbU",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-27"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-27"
     },
     {
       "id": "deal-coupang-cocodor-xmas-diffuser-200ml",
@@ -3366,11 +3511,12 @@ window.DEUKTEM_DATA = {
         "우디 호텔 향",
         "크리스마스 패키지"
       ],
-      "note": "11/27 확인 · 쿠팡 판매가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "200ml 우디 계열 디퓨저라 현관·거실에 두기 좋아요. · 크리스마스 패키지라 선물용으로도 되고, 8,010원이면 가격 부담이 없습니다. · 디퓨저는 나무 스틱을 2~3일에 한 번 돌려 주면 향이 고르게 퍼집니다. · 우디 계열이라 겨울 실내에 잘 맞고, 선물 포장이 필요하면 옵션을 확인하세요.",
       "image": "assets/thumbs/deal-coupang-cocodor-xmas-diffuser-200ml.webp",
       "url": "https://link.coupang.com/a/i0jOvw9Nu0",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-27"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-27"
     },
     {
       "id": "deal-coupang-comet-condensation-tape-5cm-5m",
@@ -3389,11 +3535,12 @@ window.DEUKTEM_DATA = {
         "창틀·창문 아래 물 흡수",
         "붙였다 떼는 테이프형"
       ],
-      "note": "11/29 확인 · 쿠팡 판매가 기준 · 가격은 언제든 바뀔 수 있어요",
+      "note": "창틀에 붙여 결로로 흐르는 물을 흡수시키는 테이프예요. · 5m 한 롤이라 창 한두 짝 분량이고, 물이 차면 갈아 붙여야 합니다. · 붙이기 전에 창틀 물기를 완전히 닦아야 접착이 오래 갑니다. · 결로가 심한 창은 테이프만으로 부족하니 환기와 단열뽁뽁이를 함께 쓰세요.",
       "image": "assets/thumbs/deal-coupang-comet-condensation-tape-5cm-5m.webp",
       "url": "https://link.coupang.com/a/i3GdB0K1xA",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-29"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-29"
     },
     {
       "id": "deal-coupang-ilwol-water-mat-double-150x200",
@@ -3412,11 +3559,12 @@ window.DEUKTEM_DATA = {
         "상품평 11,028개 · 한 달간 2,000명 이상 구매",
         "물 데워 순환하는 방식 · 전기요처럼 위에서 달아오르지 않아요"
       ],
-      "note": "11/29 12:40 확인 · 쿠팡 파트너스 · 쿠폰 적용가는 로그인·기간에 따라 달라질 수 있어요",
+      "note": "쿠폰 적용가는 로그인·기간에 따라 달라질 수 있어요 · 150×200cm 더블이라 두 명이 쓰기 좋아요. · 더블 온수매트는 두 사람이 쓰기 좋지만 물 보충은 2~3주에 한 번 필요합니다.",
       "image": "assets/thumbs/deal-coupang-ilwol-water-mat-double-150x200.webp",
       "url": "https://link.coupang.com/a/i338ERPAAK",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-29"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-29"
     },
     {
       "id": "deal-coupang-bomond-fleece-quilted-bed-pad",
@@ -3435,11 +3583,12 @@ window.DEUKTEM_DATA = {
         "상품평 6,344개 · 한 달간 800명 이상 구매",
         "겉감 극세사 · 충전재 폴리에스테르 · 침대 위에 밴드로 고정"
       ],
-      "note": "11/29 12:41 확인 · 쿠팡 파트너스 · 온수매트·전기요 위에 까는 겨울 패드 · 가격은 수시로 바뀔 수 있어요",
+      "note": "온수매트·전기요 위에 까는 겨울 패드 · 고정밴드형 극세사 패드라 침대 위에서 밀리지 않아요. · 누빔패드는 세탁 후 완전히 말려야 밴드가 늘어나지 않습니다.",
       "image": "assets/thumbs/deal-coupang-bomond-fleece-quilted-bed-pad.webp",
       "url": "https://link.coupang.com/a/i34sp8TABw",
       "cta": "쿠팡에서 보기",
-      "verifiedAt": "2026-11-29"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-11-29"
     },
     {
       "id": "quiz-seamuseum-sns-survey",
@@ -3461,10 +3610,11 @@ window.DEUKTEM_DATA = {
         "커피 쿠폰 100명",
         "12/13 마감 · 로그인 불필요"
       ],
-      "note": "12/01 확인 · 응모 완료. SNS 이용 경험을 묻는 15문항에 답하고 이름·연락처를 남기면 됩니다.",
+      "note": "SNS 이용 경험을 묻는 15문항에 답하고 이름·연락처를 남기면 됩니다. · 15문항이지만 대부분 5점 척도라 3분이면 끝나요. · 100명 추첨이고 로그인 없이 이름과 연락처만 남기면 응모됩니다. · 해양박물관 SNS를 보지 않았어도 응답할 수 있으니 부담 없이 넣으세요.",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSeKubMiPyOxp5IuHZ34MgHrk9Ll3_OfPcGmegdemxCMGgWGNg/viewform",
       "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-01"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-01"
     },
     {
       "id": "exp-rplace-unihotel-paju",
@@ -3483,11 +3633,12 @@ window.DEUKTEM_DATA = {
         "1박 숙박권 랜덤 배정 · 주차 가능",
         "리뷰 12/12~12/27"
       ],
-      "note": "12/04 확인 · 숙박비 0원(제공 내역 초과분만 본인 부담). 일~금 방문 가능하고 미션은 네이버 예약 리뷰 + 블로그 1,000자·사진 20장·짧은 동영상·지도 삽입이에요.",
+      "note": "숙박비 0원(제공 내역 초과분만 본인 부담). · 일~금 방문 가능하고 미션은 네이버 예약 리뷰 + 블로그 1,000자·사진 20장·짧은 동영상·지도 삽입이에요. · 신청이 1명뿐이라 지금이 가장 유리한 타이밍이에요.",
       "image": null,
       "url": "https://www.reviewplace.co.kr/pr/?id=325094",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-04"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-04"
     },
     {
       "id": "quiz-semaul-sns-survey",
@@ -3508,11 +3659,12 @@ window.DEUKTEM_DATA = {
         "새마을운동중앙회",
         "구글폼 13단계 · 5분"
       ],
-      "note": "12/04 확인 · 채널 만족도와 개선 의견 위주라 어렵지 않아요. 경품이 세 종류로 나뉘어 커피 쪽 확률이 가장 높습니다.",
+      "note": "채널 만족도와 개선 의견 위주라 어렵지 않아요. · 경품이 세 종류로 나뉘어 커피 쪽 확률이 가장 높습니다. · 13단계 구글폼이지만 단계마다 문항이 짧아 5분 안에 끝나요. · 발표는 12/17이고, 경품이 세 갈래라 받고 싶은 쪽을 정해 두고 넣으세요.",
       "image": null,
       "url": "https://forms.gle/ZGEJiNNKAmtqoeTy8",
       "cta": "이벤트 참여하기",
-      "verifiedAt": "2026-12-04"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-04"
     },
     {
       "id": "quiz-myrealtrip-golden-ticket",
@@ -3533,11 +3685,12 @@ window.DEUKTEM_DATA = {
         "마이리얼트립",
         "1주차 추첨 12/09 · 유류할증료·공항세는 당첨자 부담"
       ],
-      "note": "12/04 확인 · 12월 내내 매주 새로 응모하는 무료 항공권 추첨이에요. 항공권은 2매라 둘이 함께 쓸 수 있고, 주차별 경품 항공사가 바뀝니다.",
+      "note": "12월 내내 매주 새로 응모하는 무료 항공권 추첨이에요. · 항공권은 2매라 둘이 함께 쓸 수 있고, 주차별 경품 항공사가 바뀝니다. · 매주 수요일 17시에 새로 추첨하니 응모해 두고 매주 다시 들어가 확인하면 됩니다. · 당첨돼도 유류할증료와 공항세는 따로 내야 해요.",
       "image": null,
       "url": "https://www.myrealtrip.com/promotions/mygoldenticket_2026",
       "cta": "이벤트 보기",
-      "verifiedAt": "2026-12-04"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-04"
     },
     {
       "id": "exp-rplace-eomgong-heater",
@@ -3556,11 +3709,12 @@ window.DEUKTEM_DATA = {
         "블로그 1,000자 + 사진 15장 + 동영상 1개",
         "발표 12/11 · 리뷰 12/12~12/22"
       ],
-      "note": "12/07 확인 · 신청 완료. 겨울철 보조난방용 하이라이트 히터로, 본문에 짧은 영상 1개를 넣어야 해요. 경쟁률이 높은 편이에요.",
+      "note": "겨울철 보조난방용 하이라이트 히터로, 본문에 짧은 영상 1개를 넣어야 해요. · 경쟁률이 높은 편이에요. · 15만원 상당 히터를 받는 대신 블로그 1,000자·사진 15장·영상 1개를 써야 해요. · 신청이 948명이라 다른 캠페인도 함께 넣어 두는 게 좋습니다.",
       "image": null,
       "url": "https://www.reviewplace.co.kr/pr/?id=325062",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-07"
     },
     {
       "id": "quiz-drought-survey",
@@ -3582,11 +3736,12 @@ window.DEUKTEM_DATA = {
         "갤럭시 버즈4 프로·에어팟5·스타벅스 1만원 · 103명 추첨",
         "마감 12/09"
       ],
-      "note": "12/07 확인 · 응모 완료. 국가가뭄정보포털(drought.go.kr) 메뉴·용어·디자인 만족도 8문항 + 이용 정보 5문항이고, 개인정보 동의 후 휴대폰 번호만 넣으면 끝나요.",
+      "note": "국가가뭄정보포털(drought.go.kr) 메뉴·용어·디자인 만족도 8문항 + 이용 정보 5문항이고, 개인정보 동의 후 휴대폰 번호만 넣으면 끝나요. · 오늘(12/9) 마감이고 경품이 버즈·에어팟이라 다른 설문보다 몰릴 수 있습니다.",
       "image": null,
       "url": "https://www.drought.go.kr/menu/surv/satisfactionSurv.do",
       "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-07"
     },
     {
       "id": "quiz-energy-e2u-campaign",
@@ -3608,11 +3763,12 @@ window.DEUKTEM_DATA = {
         "맥북 네오·에어팟 프로3·올리브영 3만원·메가커피 · 313명 추첨",
         "퀴즈 1문항 + 만족도 조사"
       ],
-      "note": "12/07 확인 · 구글폼 5단계예요. 사이트 안내의 '에너지정책소통센터'가 정답이고, 3페이지부터 만족도 문항이 많아 5분쯤 걸려요.",
+      "note": "구글폼 5단계예요. · 사이트 안내의 '에너지정책소통센터'가 정답이고, 3페이지부터 만족도 문항이 많아 5분쯤 걸려요. · 5단계 5분이 걸리지만 313명 추첨에 노트북·이어폰까지 있어 경품 규모가 큰 편이에요.",
       "image": null,
       "url": "https://forms.gle/H2HsF2KXPA2Kn7Z8A",
       "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-07"
     },
     {
       "id": "quiz-ggac-sns-survey",
@@ -3634,11 +3790,12 @@ window.DEUKTEM_DATA = {
         "치킨·아이스 아메리카노 교환권 · 200명 추첨",
         "마감 12/09"
       ],
-      "note": "12/07 확인 · 응모 완료. 네이버폼 4단계(성별·연령·채널 이용 7문항 + 만족도 7문항 + 연락처)로 4분이면 끝나요.",
+      "note": "네이버폼 4단계(성별·연령·채널 이용 7문항 + 만족도 7문항 + 연락처)로 4분이면 끝나요. · 치킨·아이스아메리카노 200명이라 커피 이벤트 중 당첨 폭이 넓습니다. · 경기아트센터 공연을 본 적 없어도 응답할 수 있는 문항 위주입니다.",
       "image": null,
       "url": "https://form.naver.com/response/K03kpNT3INE",
       "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-07"
     },
     {
       "id": "exp-revu-anyang-urbanboutique",
@@ -3657,11 +3814,12 @@ window.DEUKTEM_DATA = {
         "성인 2인 · 일~금 입실 · 조식 포함",
         "발표 12/15 · 콘텐츠 12/16~12/29"
       ],
-      "note": "12/09 확인 · 서울에서 가깝고 조식까지 포함된 2인 숙박이에요. 경쟁률 1:13.",
+      "note": "서울에서 가깝고 조식까지 포함된 2인 숙박이에요. · 경쟁률 1:13. · 인덕원역 도보 5분이라 차 없이도 갈 수 있고 조식이 포함돼요. · 일~금 입실만 되니 토요일 숙박은 안 됩니다. · 조식 시간은 체크인할 때 안내받으니 미리 물어 두면 아침 일정을 짜기 쉽습니다.",
       "image": null,
       "url": "https://www.revu.net/campaign/1450048",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-09"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-09"
     },
     {
       "id": "exp-revu-busan-aneuk-gwangalli",
@@ -3680,11 +3838,12 @@ window.DEUKTEM_DATA = {
         "2인 제한(1인 방문 불가) · 일~목 입실, 일요일 20시 체크인",
         "발표 12/15 · 콘텐츠 12/16~12/30"
       ],
-      "note": "12/09 확인 · 숙박권에 한강라면 무료 제공, 미션에 20초 영상이 들어가요.",
+      "note": "숙박권에 한강라면 무료 제공, 미션에 20초 영상이 들어가요. · 광안리 바다 전망 객실이라 사진 미션에 유리해요. · 1인 방문은 안 되고, 일요일은 20시 체크인이라 도착 시간을 미리 맞춰야 합니다. · 광안리 밤 바다는 20초 영상 미션에 그대로 쓰기 좋으니 삼각대를 챙기세요.",
       "image": null,
       "url": "https://www.revu.net/campaign/1449133",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-09"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-09"
     },
     {
       "id": "exp-revu-pocheon-cocosoop",
@@ -3703,11 +3862,12 @@ window.DEUKTEM_DATA = {
         "2인 기준 · 바베큐 이용권 또는 글램핑 1박+숯불 선택",
         "발표 12/14 · 콘텐츠 12/15~12/28"
       ],
-      "note": "12/09 확인 · 서울 근교 당일 바베큐나 1박 글램핑 중 골라 쓸 수 있어요. 경쟁률 1:8.8.",
+      "note": "서울 근교 당일 바베큐나 1박 글램핑 중 골라 쓸 수 있어요. · 경쟁률 1:8.8. · 4만원 상당 이용권이라 바베큐만 하고 당일 돌아오는 코스로도 쓸 수 있어요. · 글램핑을 고르면 숯불까지 함께 제공됩니다. · 포천은 서울에서 1시간 거리라 당일 코스로도 무리 없습니다. · 바베큐 이용권을 고르면 고기·숯불이 제공되는지 공고에서 확인하세요.",
       "image": null,
       "url": "https://www.revu.net/campaign/1449903",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-09"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-09"
     },
     {
       "id": "exp-revu-japan-sutton-hakata",
@@ -3726,11 +3886,12 @@ window.DEUKTEM_DATA = {
         "2인 제한 · 1박 + 조식 (정가 30만원 상당)",
         "발표 12/15 · 콘텐츠 12/16~12/30"
       ],
-      "note": "12/09 확인 · 항공권은 본인 부담이지만 경쟁률 1:5로 가장 유리한 해외 숙박이에요.",
+      "note": "항공권은 본인 부담이지만 경쟁률 1:5로 가장 유리한 해외 숙박이에요. · 하카타역 근처라 후쿠오카 시내 이동이 편한 위치예요. · 하카타역 근처라 공항에서 지하철로 바로 오기 좋습니다. · 조식이 포함돼 아침 식사 비용을 아끼고, 2인 기준 객실입니다.",
       "image": null,
       "url": "https://www.revu.net/campaign/1450256",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-09"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-09"
     },
     {
       "id": "exp-rplace-daebudo-marina-hotel",
@@ -3749,11 +3910,12 @@ window.DEUKTEM_DATA = {
         "2인 기준 더블룸 · 일~목 15~23시 방문 (금·토 불가)",
         "발표 12/16 · 리뷰 12/17~12/30"
       ],
-      "note": "12/09 확인 · 경쟁률 1:0.4로 이번 주 숙박 중 가장 유리해요. 네이버 예약 리뷰가 필수 미션이에요.",
+      "note": "경쟁률 1:0.4로 이번 주 숙박 중 가장 유리해요. · 네이버 예약 리뷰가 필수 미션이에요. · 신청이 모집 인원보다 적어 지금은 신청만 하면 되는 상태예요. · 금·토는 방문할 수 없고 15~23시 사이 체크인입니다. · 대부도는 차가 있어야 움직이기 편하고, 주차 가능 여부를 공고에서 확인하세요.",
       "image": null,
       "url": "https://reviewplace.co.kr/pr/?id=325929",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-09"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-09"
     },
     {
       "id": "quiz-dgo-opera-survey",
@@ -3775,11 +3937,12 @@ window.DEUKTEM_DATA = {
         "배달의민족 1만원권·커피 기프티콘 · 40명 추첨",
         "마감 12/13"
       ],
-      "note": "12/09 확인 · 응모 완료. 네이버폼 한 장으로 끝나는 SNS 만족도 조사예요.",
+      "note": "네이버폼 한 장으로 끝나는 SNS 만족도 조사예요. · 17문항이지만 한 장짜리 네이버폼이라 4분이면 끝나요. · 배달의민족 1만원권이 섞여 있어 커피보다 실속 있는 경품입니다. · 경품이 배민과 커피로 나뉘어 있어 원하는 쪽이 나올 확률은 반반입니다.",
       "image": null,
       "url": "https://form.naver.com/response/FJiuGBYjWI0",
       "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-09"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-09"
     },
     {
       "id": "quiz-happyprices-survey",
@@ -3801,11 +3964,12 @@ window.DEUKTEM_DATA = {
         "1만원 상당 외 · 103명",
         "마감 12/16"
       ],
-      "note": "12/09 확인 · 착한가격업소 홈페이지를 써본 사람 대상 문항이 많아 이용 경험 있는 분께 맞아요.",
+      "note": "착한가격업소 홈페이지를 써본 사람 대상 문항이 많아 이용 경험 있는 분께 맞아요. · 1만원 상당 경품 103명이고, 착한가격업소를 실제로 써 본 적이 없어도 참여는 됩니다. · 5페이지라 휴대폰보다 PC가 편해요. · 설문 마지막에 연락처를 남겨야 추첨 대상이 되니 칸을 비우지 마세요.",
       "image": null,
       "url": "https://forms.gle/ZUA4nJT8RPz4Vvo28",
       "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-09"
+      "verifiedAt": "2026-12-09",
+      "addedAt": "2026-12-09"
     }
   ]
 };

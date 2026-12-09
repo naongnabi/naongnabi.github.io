@@ -121,17 +121,22 @@
     return da - db;
   }
 
-  /* 기본 정렬 — 마지막으로 올린(확인한) 날이 최근인 것부터. 같은 날은 items.json 순서 그대로 */
+  /* 기본 정렬 — 마지막으로 올린(확인한) 날이 최근인 것부터. 같은 날은 등록일(addedAt) → items.json 순서.
+     2026-12-09 처럼 하루에 전체를 다시 확인하면 verifiedAt 이 모두 같아지므로,
+     그때는 처음 올린 날(addedAt)로 순서를 가립니다. */
   function byNewest(a, b) {
     var va = String(a.verifiedAt || ""), vb = String(b.verifiedAt || "");
-    if (va === vb) return 0;
-    return va < vb ? 1 : -1;
+    if (va !== vb) return va < vb ? 1 : -1;
+    var aa = String(a.addedAt || ""), ab = String(b.addedAt || "");
+    if (aa === ab) return 0;
+    return aa < ab ? 1 : -1;
   }
   function sortFn() { return state.sort === "deadline" ? byUrgency : byNewest; }
 
-  /* 오늘·어제(한국 시간 기준) 올라온 항목 — 모든 카테고리 카드에 NEW 배지 */
+  /* 오늘·어제(한국 시간 기준) 처음 올린 항목 — 모든 카테고리 카드에 NEW 배지
+     (확인일 verifiedAt 은 하루에 전체를 다시 볼 수 있어 등록일 addedAt 으로 판단합니다) */
   function isNew(it) {
-    var d = dday(it.verifiedAt);
+    var d = dday(it.addedAt || it.verifiedAt);
     return d !== null && d <= 0 && d >= -1;
   }
 
@@ -309,6 +314,17 @@
       '<span class="section-n">' + n + '</span><span class="section-line"></span></div>';
   }
 
+  /* 홈('전체' 탭) 카테고리 요약 다음에 붙는 '전체 보기' 버튼 — 카테고리 페이지로 잇습니다.
+     2026-12-09 애드센스 2차 반려 대응: 홈에 164건을 모두 그리면 카테고리 페이지와 같은 목록이 되어
+     '중복 페이지'로 읽힙니다. 그래서 홈은 카테고리별 6건만 그리고 여기서 전체 목록으로 보냅니다.
+     (tools/prerender.py 의 section_more() 와 같은 마크업 — 정적 HTML 과 JS 렌더가 같아야 합니다) */
+  var HOME_PER_CAT = 6;
+
+  function sectionMore(cat, total) {
+    return '<div class="section-more"><a class="section-more-a" href="' + tabPageURL(cat) + '">' +
+      CAT[cat].icon + " " + esc(CAT[cat].label) + " " + total + "건 전체 보기" + ARROW + "</a></div>";
+  }
+
   /* ───────── 광고 배치 ─────────
      슬롯 A = 텐핑(#adSlot, #list 안에 고정) 3번째 카드 뒤 — 텐핑이 비면 애드픽 카드로 채움
      슬롯 B = 애드픽 10번째 카드 뒤 · 슬롯 C = 애드픽 목록 하단 (카드가 충분할 때만)
@@ -413,7 +429,8 @@
       ["deal", "exp", "quiz", "contest", "apptech"].forEach(function (cat) {
         var sub = items.filter(function (it) { return it.cat === cat; });
         if (!sub.length) return;
-        groups.push({ icon: CAT[cat].icon, label: CAT[cat].label, items: sub, head: true, cat: cat });
+        groups.push({ icon: CAT[cat].icon, label: CAT[cat].label,
+          items: sub.slice(0, HOME_PER_CAT), total: sub.length, head: true, cat: cat });
       });
     } else if (state.tab === "exp") {
       // 체험단 탭: 가전·IT 를 위로 (혜영 님 요청)
@@ -426,11 +443,12 @@
     }
 
     // 2) 카드 순번에 맞춰 광고 카드까지 끼워 넣기
-    var plan = adPlan(items.length);
+    var shownN = groups.reduce(function (s, g) { return s + g.items.length; }, 0);
+    var plan = adPlan(shownN);
     var lead = "", rest = "", cardN = 0;
     groups.forEach(function (g) {
       if (g.head) {
-        var head = sectionHead(g.icon, g.label, g.items.length, g.cat);
+        var head = sectionHead(g.icon, g.label, g.total == null ? g.items.length : g.total, g.cat);
         if (cardN < plan.a) lead += head; else rest += head;
       }
       g.items.forEach(function (it) {
@@ -438,8 +456,13 @@
         cardN++;
         if (cardN <= plan.a) lead += html; else rest += html;
         if (plan.mid && cardN === plan.mid) rest += adCardHTML(adOffer(1), "adcard--mid");
-        if (plan.bottom && cardN === items.length) rest += adCardHTML(adOffer(2), "adcard--bottom");
+        if (plan.bottom && cardN === shownN) rest += adCardHTML(adOffer(2), "adcard--bottom");
       });
+      /* 카테고리 요약 다음 '전체 보기' 버튼 (홈 '전체' 탭에서만) */
+      if (g.cat && g.total != null && g.total >= g.items.length) {
+        var more = sectionMore(g.cat, g.total);
+        if (cardN <= plan.a) lead += more; else rest += more;
+      }
     });
 
     paintList(lead, rest);
@@ -453,7 +476,6 @@
       adSlot.hidden = items.length === 0;
       if (items.length) adCheck();
     }
-
     var empty = $("#empty");
     empty.hidden = items.length > 0;
     if (!items.length) {
