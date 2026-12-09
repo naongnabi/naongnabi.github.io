@@ -623,9 +623,9 @@ h1,h2,h3,p{margin:0}
 
 .list-foot{padding:14px 20px 0;text-align:center;font-size:10.5px;color:var(--ink-4);line-height:1.55}
 
-/* ───────── 광고 (텐핑 + 애드픽 폴백) ─────────
-   목록 3번째 카드 아래 1곳(텐핑) + 10번째 뒤·목록 하단(애드픽).
-   텐핑이 비면 그 자리를 애드픽 카드가 대신 채워 빈 칸이 생기지 않습니다. */
+/* ───────── 광고 (카카오 애드핏 상단 1자리) ─────────
+   2026-12-10 바라님 지시로 목록 속 텐핑·애드픽 카드와 중간·하단 슬롯을 뺐습니다.
+   남은 것은 스토어 배너 아래 상단 320×100 배너 하나입니다. */
 .adslot{margin:4px 0 0}
 .adslot-head{display:flex;align-items:center;gap:4px;margin-bottom:6px;padding-left:2px}
 .adslot-tag{
@@ -633,28 +633,15 @@ h1,h2,h3,p{margin:0}
   color:#968D85;border:1px solid #E2DAD3;border-radius:4px;padding:1px 3px;background:#fff;
 }
 .adslot-note{font-size:10px;font-weight:600;letter-spacing:-.2px;color:#A79E96}
-.adslot-box{
-  background:#fff;border:1px solid var(--line);border-radius:14px;
-  box-shadow:var(--shadow);padding:8px;
-  overflow:hidden;
-}
-.adslot-box tenping{width:100%;display:block}
-/* 애드픽 카드가 대신 뜰 때는 텐핑 박스를 접어 둡니다(높이는 그대로 재서 나중에 복귀 판단) */
-.adslot.is-adpick .adslot-box{height:0;min-height:0;padding:0;border:0;margin:0;box-shadow:none;background:transparent}
-.adslot.is-empty{display:none}
 
-/* 카카오 애드핏 배너(320×100) — 스토어 배너 아래 상단 · 푸터 바로 위 하단.
+/* 카카오 애드핏 배너(320×100) — 스토어 배너 아래 상단 한 곳.
    광고가 채워지면 가운데, 비어 있으면 라벨만 남습니다. */
 .adslot--adfit{display:flex;flex-direction:column;align-items:center;margin:4px 16px}
 .adslot--adfit .adslot-head{align-self:flex-start}
-/* 카테고리 화면(홈의 카테고리 탭 · 탭 페이지)에서만 중간 광고를 목록 뒤로 —
-   꿀팁 카드 줄·가이드를 숨기면 상단 320×100 배너 바로 아래에 300×250 광고가 붙어
-   첫 카드보다 광고가 먼저 보입니다. 애드핏 <ins> 는 DOM 그대로 두고 CSS order 만 씁니다
-   (광고 스크립트가 채운 iframe 을 DOM 에서 옮기면 다시 불러 비어 버립니다). */
+/* 카테고리 화면(홈의 카테고리 탭 · 탭 페이지)은 상단 배너가 카드보다 먼저 보이지 않게
+   푸터를 맨 아래로 보내는 순서만 잡아 둡니다. */
 .main.is-cat{display:flex;flex-direction:column}
 .main.is-cat > *{order:10}
-.main.is-cat > #adfitSquare{order:20}
-.main.is-cat > #adfitBottom{order:30}
 .main.is-cat > .foot{order:40}
 
 /* ───────── 좌우 스와이프로 카테고리 넘기기 (2026-12-03) ─────────
@@ -679,51 +666,6 @@ h1,h2,h3,p{margin:0}
 
 .adslot-adfit{width:100%;display:flex;justify-content:center;overflow:hidden}
 .adslot-adfit .kakao_ad_area{max-width:100%}
-
-/* 카카오 애드핏 300×250 (중간) — 목록·가이드의 섹션 경계에 둡니다.
-   320px 폭에서도 300px 광고가 잘리지 않도록 좁은 화면에서는 좌우 여백을 8px 로 줄입니다. */
-.adslot--adfit-square{display:flex;flex-direction:column;align-items:center;margin:14px 16px 6px}
-.adslot--adfit-square .adslot-head{align-self:flex-start}
-.adslot-adfit-square{width:100%;display:flex;justify-content:center;overflow:visible}
-.adslot-adfit-square .kakao_ad_area{max-width:100%}
-@media (max-width:340px){
-  .adslot--adfit-square{margin-left:8px;margin-right:8px}
-}
-/* 하단 배너(#adfitBottom)는 목록 끝 문구·푸터와 붙지 않게 위아래 여백을 조금 더 둡니다. */
-#adfitBottom{margin-top:16px;margin-bottom:10px}
-
-/* 애드픽 네이티브 추천 카드 */
-.adcard{
-  display:flex;align-items:center;gap:10px;padding:10px 12px;width:100%;
-  font:inherit;text-align:left;cursor:pointer;
-  background:#fff;border:1px solid var(--line);border-radius:14px;
-  box-shadow:var(--shadow);text-decoration:none;color:inherit;
-  transition:transform .14s ease;
-}
-.adcard:active{transform:scale(.988)}
-.adcard-thumb{
-  position:relative;flex:0 0 auto;width:52px;height:52px;border-radius:11px;overflow:hidden;
-  background:#F6F1EC;display:flex;align-items:center;justify-content:center;
-}
-.adcard-thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.adcard-thumb.is-fallback::before{content:"🛍️";font-size:22px;line-height:1}
-.adcard-ad{
-  position:absolute;left:3px;bottom:3px;
-  font-size:8px;font-weight:900;letter-spacing:.3px;line-height:1;
-  color:#fff;background:rgba(32,24,16,.55);border-radius:3px;padding:2px 3px;
-}
-.adcard-body{flex:1;min-width:0}
-.adcard-title{
-  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
-  font-size:13.5px;font-weight:800;letter-spacing:-.5px;line-height:1.32;color:var(--ink);
-}
-.adcard-desc{
-  display:block;margin-top:3px;font-size:11px;color:var(--ink-3);letter-spacing:-.2px;line-height:1.35;
-  overflow:hidden;white-space:nowrap;text-overflow:ellipsis;
-}
-.adcard-go{flex:0 0 auto;font-size:11px;font-weight:800;color:var(--coral-deep);letter-spacing:-.3px}
-/* 상단(텐핑 자리)이 애드픽으로 바뀌면 같은 광고가 두 번 보이지 않게 하단 카드는 접습니다 */
-.list.is-adpick-top .adcard--bottom{display:none}
 
 /* ───────── 푸터 ───────── */
 .foot{

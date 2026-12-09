@@ -21,7 +21,7 @@
 | 홈 첫 화면 | **2026-12-09 바라님 지시** — 홈(`/`)에는 **카드 목록·정렬 칩·건수 줄·구역별 '전체 보기' 버튼을 두지 않습니다.** 꿀팁 가이드 35편·가이드 미리 읽기 6편·자주 묻는 질문 11개·이용 안내와 체류 도구(타로·연말정산 계산기)만 남깁니다. 검색창에 말을 넣거나 `찜한 항목만 보기`를 켜면 그때만 164건을 대상으로 목록이 열립니다(`tools/prerender.py` 가 홈 정적 HTML 에 `hidden` 을 달고, `assets/app.js` 가 같은 요소를 같은 규칙으로 감춥니다) |
 | 카드 | 플랫폼 배지 · **NEW**(오늘·어제 올린 항목) · D-day · **상품 사진 80×80 썸네일** · 제목 · 가격/경품 · 마감·확인일 · 메모 · **보기 / 블로그 / 찜 / 공유** |
 | 정렬 | 목록 바로 위 **`최신순`(기본) / `마감임박순`** 칩 — 기본은 `verifiedAt` 내림차순(같은 날은 `items.json` 순서), 고른 정렬은 `localStorage`(`deuktem.sort`)에 기억 |
-| 광고 | 모든 탭에서 **3번째 카드 바로 아래**에 텐핑(소문박스) CPA 배너(`#adSlot`) — 텐핑이 비면 같은 자리에 애드픽(`affid=395343`) 카드. 카드가 많으면 **10번째 카드 뒤(애드픽) · 목록 하단(애드픽)** 에 하나씩 더(광고끼리 최소 5칸 간격). 결과 0건일 때만 숨김 |
+| 광고 | **2026-12-10 바라님 지시 — 디스플레이 광고는 카카오 애드핏 상단 1자리(`#adfitSlot` 320×100, 스토어 배너 아래)만.** 목록 속 텐핑 배너(`#adSlot`)·애드픽 카드·중간(300×250)·하단(320×100) 슬롯은 모두 제거 |
 | 푸터 | 홈 화면 추가(PWA 설치) · 채널 링크(**블로그 후기 · 쓰레드 · 유튜브**) · 대가성 안내 재노출 · 마지막 확인일 |
 
 **수익 구조**: 카드의 `보기` 버튼이 3사 제휴 링크(쿠팡 파트너스 · 네이버 쇼핑 커넥트 · 토스 셰어링크)로 바로 이동하고,
@@ -59,9 +59,7 @@ apps/oneul-deuktem/
 │  └─ thumbs/               # 상품 사진 21장 (정사각 168×168 WebP, 장당 2~9KB)
 ├─ data/
 │  ├─ items.json            # ★ 원본 데이터 (여기만 고치면 됨)
-│  ├─ items.js              # items.json 에서 자동 생성 (직접 수정 금지)
-│  ├─ adpick.json           # 애드픽 광고 캐시 원본 (tools/fetch_adpick.py 가 갱신)
-│  └─ adpick.js             # adpick.json 에서 자동 생성 (직접 수정 금지)
+│  └─ items.js              # items.json 에서 자동 생성 (직접 수정 금지)
 ├─ icons/
 │  ├─ icon.svg, icon-192.png, icon-512.png
 │  ├─ icon-maskable-192.png, icon-maskable-512.png
@@ -73,9 +71,8 @@ apps/oneul-deuktem/
 │  ├─ build_guide.py        # content/guide/*.md → /guide/ 목록·글 페이지 + sitemap 목록
 │  ├─ build_pages.py        # content/pages/*.md → /about.html · /privacy.html · /contact.html (신뢰 페이지)
 │  ├─ qa_guide.py           # 가이드 페이지 점검 (가로 넘침·애드핏 슬롯·외부 링크 0·콘솔 에러)
-│  ├─ qa_adfit.py           # 애드핏 3곳 점검 (ins 3개·광고단위 3종·300×250 잘림 여부·ba.min.js 1회)
+│  ├─ qa_adfit.py           # 애드핏 점검 (상단 1자리 · ba.min.js 1회 · 뺀 슬롯 자국 0)
 │  ├─ validate.py           # 데이터 검증 + items.js 동기화 + 6개 HTML 프리렌더·탭 페이지 재생성 + 링크 확인
-│  ├─ fetch_adpick.py       # 애드픽 제휴 광고 받아와 data/adpick.json·js 갱신 (텐핑 빈 자리 대체 광고)
 │  ├─ build_preview.py      # 한 파일 미리보기(downloads/oneul-deuktem-preview.html) 생성 — 상품 사진은 data URI 로 인라인
 │  ├─ deploy.sh             # 검증 → 커밋 → GitHub Pages 푸시 (매일 갱신용)
 │  ├─ qa_tarot.py           # 🔮 타로 페이지 점검(390·320 렌더링·카드 뽑기·기억·행운템)
@@ -208,9 +205,6 @@ bash tools/deploy.sh "커밋 메시지 직접 지정"
 # 2) 검증 + items.js 재생성
 python3 tools/validate.py --sync
 
-# 애드픽 광고 캐시도 같이 갱신 (텐핑이 비었을 때 그 자리를 채우는 광고)
-python3 tools/fetch_adpick.py
-
 # 링크가 실제로 열리는지까지 확인 (느림, 배포 전 1회 권장)
 python3 tools/validate.py --sync --check-links
 ```
@@ -270,13 +264,13 @@ python3 tools/validate.py --sync --check-links
 
 - 탭 5개 전환 · 앱테크 5장 · 검색 '앱테크' → 앱테크 5장 · 결과 없음 화면
 - 카드 본문 / CTA 클릭 → 해당 주소로 새 창 · 찜 · 가로 넘침 0px · 스크롤 시 탭 고정
-- 광고는 목록 맨 끝 1곳(텐핑 CPA 배너). 결과 없음·재고 없음일 때는 자리째 숨김
+- 광고는 상단 애드핏 배너 1자리(2026-12-10 정리). 목록 안 광고 자리 없음
 - **콘솔 에러 0건 · 페이지 예외 0건**(file:// 에서도 `history.replaceState` 예외 없음)
 
 `python3 tools/qa_quiz_answer.py` — **경품 퀴즈 정답 표시 점검 (2026-11-18). 10개 카드 전부 통과**
 
 - 390×844 로 `?tab=quiz` 를 열어 카드마다 정답 박스(`.card-answer`)·빨간 굵은 글씨(`rgb(200,27,6)`, \"정답 없음\"은 파랑)·노란 형광 하이라이트 유무 확인
-- 카드 가로 넘침 0px · 정답 글자 잘림 0 · 우리 페이지 콘솔 오류 **0건**(텐핑 iframe 쪽 잡음은 제외)
+- 카드 가로 넘침 0px · 정답 글자 잘림 0 · 우리 페이지 콘솔 오류 **0건**
 - 스크린샷 `preview_quiz_answer.png` · `preview_quiz_card_multi.png` · `preview_quiz_card_single.png`
 
 상세 결과: `tools/qa-report.json` · `tools/qa-preview-file-report.json` · `tools/qa-images-report.json`
@@ -346,42 +340,41 @@ cd icons && python3 make_icons.py    # 512·192·maskable·apple-touch 전부 �
 **지켜야 할 규칙**
 - 가이드 본문에는 **외부(outbound) 링크를 넣지 않습니다.** 사이트 안의 다른 가이드·탭으로만 연결해요.
   (본문에 `http` 링크가 있으면 `build_guide.py` 가 `GuideError` 로 멈춥니다 — 애드핏 보류 사유가 아웃링크 비중이었기 때문)
-- 애드핏 코드는 **목록·글 17장 전부** 같은 마크업으로 들어가며, 2026-11-25 부터 페이지당 3곳(상단 #adfitSlot · 중간 #adfitSquare · 하단 #adfitBottom)입니다 — [10. 광고 단위](#10--광고-단위-카카오-애드핏-3곳--텐핑애드픽) 참고.
+- 애드핏 코드는 **목록·글 페이지 전부** 같은 마크업으로 들어가며, 2026-12-10 부터 페이지당 **상단 1곳(#adfitSlot)** 만 둡니다 — [10. 광고 단위](#10--광고-단위-카카오-애드핏-상단-1곳) 참고.
 - 글을 추가하려면 `content/guide/<slug>.md` 하나만 추가하고 `python3 tools/validate.py --sync` 를 실행하세요.
   앞머리 필드: `slug · order · emoji · category · title · summary · keywords · takeaway · updated`
 - 확인: `python3 tools/validate.py --today $(date +%Y-%m-%d)` → `꿀팁 가이드 16편 · 본문 합계 …자`,
-  `가이드 페이지 17장 — 애드핏 슬롯 3곳(상·중·하) · 외부 링크 0` 두 줄이 통과해야 합니다.
+  `가이드 페이지 37장 — 애드핏 상단 1곳 · 중간·하단·텐핑·애드픽 없음 · 외부 링크 0` 두 줄이 통과해야 합니다.
 - 화면 점검: `python3 tools/qa_guide.py` (390·360·320px 탭 3줄·가로 넘침 0, 목록 16편, 본문 글자수, 애드핏 슬롯,
   콘솔 에러 0 → `preview_guide_home.png` · `preview_guide_index.png` · `preview_guide_article.png`)
 
 ---
 
-## 10. 📢 광고 단위 (카카오 애드핏 3곳 + 텐핑·애드픽)
+## 10. 📢 광고 단위 (카카오 애드핏 상단 1곳)
 
-카카오 애드핏은 **페이지당 최대 3개**까지입니다. 2026-11-25 부터 아래 3곳을 목록 6장·가이드 17장
-전부에 같은 마크업으로 넣었고, **더 늘리면 안 됩니다**(한도 초과 시 광고가 내려갑니다).
+**2026-12-10 바라님 지시: "애드핏 상단 1자리만 남기고 나머지 광고를 정리해 주세요."**
+그래서 지금은 **페이지당 배너 광고 1곳**만 둡니다. 목록 속 텐핑 동영상 배너·애드픽 대체 카드는
+코드에서 완전히 뺐고(`assets/app.js` 의 광고 채우기 로직·`data/adpick.js`·`tools/fetch_adpick.py` 삭제),
+중간 300×250(#adfitSquare)·하단 320×100(#adfitBottom) 슬롯도 없습니다.
 
 | 자리 | id | 광고단위 | 크기 | 위치 |
 |---|---|---|---|---|
-| 상단 | `#adfitSlot` | `DAN-uGDXjD28L8ogr0Vq` (2026-11-23) | 320×100 | 스토어 배너 바로 아래 |
-| 중간 | `#adfitSquare` | `DAN-FM14tM6K6e3HPbZ5` (2026-11-25) | 300×250 | 목록: 꿀팁 가이드 미리 읽기 ↔ 자주 묻는 질문 사이 · 가이드 글: 한 줄 정리 뒤(이어서 읽기 앞) · 가이드 목록: 글 목록 아래 |
-| 하단 | `#adfitBottom` | `DAN-uNFHWuOLqRWLMbfe` (2026-11-25) | 320×100 | 푸터 바로 위 맨 하단 |
+| 상단 | `#adfitSlot` | `DAN-uGDXjD28L8ogr0Vq` (2026-11-23) | 320×100 | 스토어 배너 바로 아래 (가이드 글은 제목·요약 아래) |
 
-- **스크립트는 페이지당 한 번만**: `ba.min.js` 는 상단 `#adfitSlot` 안에서만 부르고, 나머지 슬롯은 같은
-  스크립트가 DOM 준비 후 채웁니다. 새 슬롯을 추가할 때 `<script>` 를 또 넣지 마세요.
+- **스크립트는 페이지당 한 번만**: `ba.min.js` 는 `#adfitSlot` 안에서 한 번 부릅니다.
 - **마크업 규칙**: `<ins class="kakao_ad_area" style="display:none;" data-ad-unit=… data-ad-width=… data-ad-height=…>`
   (애드핏 규격대로 `display:none` 으로 두고 스크립트가 채우면 스스로 보입니다).
 - **원본 위치**: 목록 6장은 `index.html` 한 장이 원본이고 나머지 5장은 `tools/build_tabs.py` 가 다시 만듭니다.
-  가이드 17장은 `tools/build_guide.py` 의 `ADFIT` · `ADFIT_SQUARE` · `ADFIT_BOTTOM` 상수로 생성됩니다.
-  → 광고 코드를 고칠 때는 **index.html + build_guide.py 둘 다** 고치고 `python3 tools/validate.py --sync`.
-- **CSS**: 중간 300×250 은 `.adslot--adfit-square` · `.adslot-adfit-square` (styles.css / guide.css).
-  320px 폭에서도 잘리지 않도록 340px 이하에서는 좌우 여백을 8px 로 줄입니다.
+  가이드 페이지는 `tools/build_guide.py` 의 `ADFIT` 상수로 생성되고, 체류 3장(타로·숨은 돈·소비 성향)은
+  손으로 쓴 HTML 입니다. → 광고 코드를 고칠 때는 **index.html + build_guide.py + 체류 3장**을 함께 보고
+  `python3 tools/validate.py --sync`.
 - **검증**: `python3 tools/validate.py --today $(date +%Y-%m-%d)` →
-  `가이드 페이지 17장 — 애드핏 슬롯 3곳(상·중·하)` · `아웃링크 비중 정상` 통과.
-  화면: `python3 tools/qa_adfit.py` (8개 주소 × 390·320px 에서 ins 3개·광고단위 3종·ba.min.js 1회·가로 넘침 0 →
-  `preview_adfit_home.png` · `preview_adfit_guide.png` · `preview_adfit_320.png`).
-- 광고가 채워지지 않은 자리는 `AD 광고` 라벨만 남습니다(상단 슬롯과 같은 동작).
-- 목록 안 3번째 카드 아래에는 텐핑(비면 애드픽 폴백) 자리 `#adSlot` 이 따로 있습니다 — 애드핏과 별개입니다.
+  `가이드 페이지 … — 애드핏 상단 1곳 · 중간·하단·텐핑·애드픽 없음 · 외부 링크 0` ·
+  `체류 콘텐츠 3장 … 애드핏 상단 1곳` · `텐핑 완전 제거` · `아웃링크 비중 정상` 통과.
+- 광고가 채워지지 않으면 `AD 광고` 라벨만 남습니다(빈 흰 박스 없음).
+- **애드센스**는 스크립트(`ca-pub-8406690795825886`)만 유지(소유확인·자동 광고). 승인 전이라
+  `#adsenseSlot` 은 `hidden` 자리로만 두었습니다.
+- 광고 단위 수익(애드핏 콘솔)은 코드로 확인할 수 없습니다 — 콘솔에서 직접 봅니다.
 
 ---
 
@@ -398,7 +391,7 @@ cd icons && python3 make_icons.py    # 512·192·maskable·apple-touch 전부 �
 | 1일 1카드 | `localStorage` 키 **`deuktem.tarot.v1`** = `{date:'YYYY-MM-DD', card:'sun', at:'ISO'}` (서울 날짜 기준, 날짜가 바뀌면 새로 뽑기) |
 | 한 장 더 | '🔁 다른 운세 한 번 더 뽑기' — 오늘 카드는 그대로 두고 참고용 카드를 한 장 더(오늘 카드 제외) |
 | 행운템 | `../data/items.js`(`window.DEUKTEM_DATA`)를 그대로 읽어 **마감 안 지난 특가·exp** 중 카드 분위기 태그가 맞는 1~2건. 광고비로 순서를 정하지 않음(페이지 안에 고지) |
-| 광고 | 애드센스 스크립트·GA4 는 다른 페이지와 동일, **애드핏 슬롯은 넣지 않음**(페이지당 3곳 한도·광고 밀도) |
+| 광고 | 애드센스 스크립트·GA4 는 다른 페이지와 동일, **애드핏은 상단 1자리만**(2026-12-10 정리 — 중간·하단 없음) |
 | 사이트맵 | `tools/build_tabs.py` 의 `sitemap()` 에 `tarot/` 행이 있어 `validate.py --sync` 때 다시 만들면 유지됩니다 |
 | 진입점 | 홈·탭 5장의 상단 배너(`.tarot-banner`) + 탭 줄 `🔮 금전운 타로` + 푸터 · 가이드 25편·안내 3장의 헤더/푸터 메뉴 |
 | 점검 | `python3 tools/qa_tarot.py` — 390×844·320 렌더링, 카드 뒤집기, 새로고침 기억, 한 장 더, 행운템 링크·썸네일, 콘솔 오류 0 |
