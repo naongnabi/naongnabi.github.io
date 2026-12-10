@@ -6,8 +6,152 @@
   "threads": "https://www.threads.com/@naong_nabi",
   "youtube": "https://www.youtube.com/@naong_nabi_cat"
  },
- "updatedAt": "2026-12-10T06:58:00+09:00",
+ "updatedAt": "2026-12-11T07:00:00+09:00",
  "items": [
+  {
+   "id": "exp-rplace-daebudo-marina",
+   "cat": "exp",
+   "hot": null,
+   "platform": "리뷰플레이스",
+   "pkey": "etc",
+   "tag": "여행·숙박",
+   "title": "[경기/안산] 대부도 마리나 관광 호텔 더블룸 (2인)",
+   "highlight": "0원 숙박",
+   "highlightSub": "모집 10명 · 신청 20명",
+   "deadline": "2026-12-15",
+   "deadlineText": null,
+   "meta": [
+    "경기 안산 대부도 · 방아머리 해수욕장 도보권",
+    "더블룸 2인 기준 · 일~목 15시 입실, 금·토 불가",
+    "발표 12/16 · 콘텐츠 12/17~12/30"
+   ],
+   "note": "경쟁률 1:2로 이번 주 숙박 캠페인 중 가장 낮아요. · 서울에서 차로 1시간 남짓이라 당일 출발도 편합니다. · 금·토는 방문이 안 되고 일요일부터 목요일까지만 가능하니 일정을 먼저 확인하세요. · 조식은 없고, 네이버 예약 후 방문자 리뷰까지 남겨야 하는 미션이 하나 더 있습니다.",
+   "image": null,
+   "url": "https://www.reviewplace.co.kr/pr/?id=325929",
+   "cta": "캠페인 보기",
+   "verifiedAt": "2026-12-11",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "id": "exp-revu-suwon-instar",
+   "cat": "exp",
+   "hot": null,
+   "platform": "레뷰",
+   "pkey": "revu",
+   "tag": "여행·숙박",
+   "title": "[수원] 호텔 인스타 1일 숙박권 (최대 2인)",
+   "highlight": "0원 숙박",
+   "highlightSub": "모집 10명 · 신청 30명",
+   "deadline": "2026-12-20",
+   "deadlineText": null,
+   "meta": [
+    "경기 수원 영통 망포동 · 수원화성·한국민속촌 20~30분",
+    "최대 2인 · 일~목 17시 이후 입실, 금·토 불가",
+    "발표 12/22 · 콘텐츠 12/23~12/29"
+   ],
+   "note": "모집 10명에 신청 30명이라 1:3, 이번 후보 중 당첨 기대가 가장 큰 축이에요. · 수원화성·행궁동·한국민속촌이 가까워 1박 2일 나들이로 묶기 좋습니다. · 금·토는 안 되고 일~목만 입실할 수 있어요. · 네이버·야놀자 같은 다른 예약처는 언급하면 안 되는 캠페인이라 미션 문구를 그대로 지켜야 합니다.",
+   "image": null,
+   "url": "https://www.revu.net/campaign/1451476",
+   "cta": "캠페인 보기",
+   "verifiedAt": "2026-12-11",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "id": "exp-revu-yeosu-thehotelsoo",
+   "cat": "exp",
+   "hot": null,
+   "platform": "레뷰",
+   "pkey": "revu",
+   "tag": "여행·숙박",
+   "title": "[여수] 더호텔수 오션뷰 1박 + BBQ 2인 세트 + 조식",
+   "highlight": "0원 숙박",
+   "highlightSub": "모집 6명 · 신청 37명",
+   "deadline": "2026-12-16",
+   "deadlineText": null,
+   "meta": [
+    "전남 여수 돌산읍 · 여수낭만포차 도보 15분",
+    "오션뷰 1박 + BBQ 2인 세트 + 평일 조식 · 월~목 입실",
+    "발표 12/17 · 콘텐츠 12/18~12/31"
+   ],
+   "note": "숙박에 BBQ 2인 세트와 조식까지 붙어 있어 알찬 편이에요. · 월요일은 루프탑 포차가 쉬어서 BBQ 체험이 안 되니 화~목으로 잡으세요. · 오션뷰 객실은 랜덤 배정이고 최대 3인까지 가능하지만 제공은 2인 기준입니다. · 경쟁률은 1:6 정도예요.",
+   "image": null,
+   "url": "https://www.revu.net/campaign/1450654",
+   "cta": "캠페인 보기",
+   "verifiedAt": "2026-12-11",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "id": "exp-revu-taean-cashmere",
+   "cat": "exp",
+   "hot": null,
+   "platform": "레뷰",
+   "pkey": "revu",
+   "tag": "여행·숙박",
+   "title": "[태안] 호텔 캐시미르 1박 + 조식 + 아이스아메리카노 (2인)",
+   "highlight": "0원 숙박",
+   "highlightSub": "모집 6명 · 신청 52명",
+   "deadline": "2026-12-16",
+   "deadlineText": null,
+   "meta": [
+    "충남 태안 안면대로 · 서해안 2시간 거리",
+    "2인 제한 · 숲뷰/시티뷰 선택 가능 · 토요일 불가",
+    "발표 12/17 · 콘텐츠 12/18~01/04"
+   ],
+   "note": "숲뷰·시티뷰 중에 고를 수 있고 조식과 커피까지 포함돼요. · 토요일은 절대 안 되고 월~금·일만 가능합니다. · 골프장 네 곳이 가까워 주말 골퍼들이 많이 찾는 숙소라고 하니 소개 포인트로 쓰기 좋아요. · 예약 후 당일 취소하면 숙박비를 물어야 하니 날짜를 확정하고 예약하세요.",
+   "image": null,
+   "url": "https://www.revu.net/campaign/1451344",
+   "cta": "캠페인 보기",
+   "verifiedAt": "2026-12-11",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "id": "exp-revu-gapyeong-sugar",
+   "cat": "exp",
+   "hot": null,
+   "platform": "레뷰",
+   "pkey": "revu",
+   "tag": "여행·숙박",
+   "title": "[가평] 슈가풀빌라&글램핑 주중 1박 (2인)",
+   "highlight": "0원 숙박",
+   "highlightSub": "모집 5명 · 신청 45명",
+   "deadline": "2026-12-27",
+   "deadlineText": null,
+   "meta": [
+    "경기 가평 북면 · 서울 근교 1시간 30분",
+    "2인 숙박권 · 월~목만, 1/4~1/11 투숙",
+    "발표 12/29 · 콘텐츠 01/04~01/11"
+   ],
+   "note": "감성 풀빌라와 글램핑이 같이 있는 단지라 사진이 잘 나오는 곳이에요. · 체험은 1월 4일부터 11일까지 평일만 가능해서 연말 일정과 겹치지 않게 잡아야 합니다. · 바비큐 2인 2만원, 장작 한 망 1만5천원은 현장 결제로 본인 부담이에요. · 모집 마감이 12/27이라 다른 후보보다 여유가 있습니다.",
+   "image": null,
+   "url": "https://www.revu.net/campaign/1451544",
+   "cta": "캠페인 보기",
+   "verifiedAt": "2026-12-11",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "id": "exp-revu-gunsan-sinsido",
+   "cat": "exp",
+   "hot": null,
+   "platform": "레뷰",
+   "pkey": "revu",
+   "tag": "여행·숙박",
+   "title": "[군산] 신시도해랑 1박 + 3식 + 유람선 투어 (2인)",
+   "highlight": "0원 숙박",
+   "highlightSub": "모집 3명 · 신청 33명",
+   "deadline": "2026-12-15",
+   "deadlineText": null,
+   "meta": [
+    "전북 군산 옥도면 신시도 · 배 타고 들어가는 섬 민박",
+    "2인 제한 · 12/21(월) 또는 12/27(일)만 방문",
+    "발표 12/17 · 콘텐츠 12/21~12/29"
+   ],
+   "note": "1박에 점심·저녁·아침 세 끼와 유람선 투어까지 붙은 구성이에요. · 방문일이 12월 21일이나 27일 둘 중 하나로 고정이라 신청할 때 고른 날짜를 바꿀 수 없습니다. · 날씨에 따라 유람선은 못 탈 수 있어요. · 최근 1년 안에 신시도 근처 비슷한 1박3식 숙소 체험단 후기를 썼다면 신청이 제한됩니다.",
+   "image": null,
+   "url": "https://www.revu.net/campaign/1450824",
+   "cta": "캠페인 보기",
+   "verifiedAt": "2026-12-11",
+   "addedAt": "2026-12-11"
+  },
   {
    "id": "quiz-rice-power-exam",
    "cat": "quiz",
@@ -87,30 +231,6 @@
    "addedAt": "2026-12-08"
   },
   {
-   "id": "exp-revu-dinus-heating-cushion",
-   "cat": "exp",
-   "hot": null,
-   "platform": "레뷰",
-   "pkey": "revu",
-   "tag": "생활가전",
-   "title": "[디누스] 탄소방석 그레이 2인용 전기방석",
-   "highlight": "0원 배송형",
-   "highlightSub": "모집 10명 · 신청 576명",
-   "deadline": "2026-12-10",
-   "deadlineText": null,
-   "meta": [
-    "레뷰 배송형",
-    "블로그 1,000자+사진 15장 (영상 미션 없음)",
-    "발표 12/14 · 리뷰 12/15~12/23"
-   ],
-   "note": "겨울철 소파·침대에 까는 2인용 온열 방석이에요. · 영상 미션이 없어 사진과 글만 쓰면 되니 처음 하는 분께 부담이 적어요. · 신청이 576명으로 몰려 경쟁률이 높은 편입니다. · 전기방석은 깔개 아래 깔고 그 위에 앉아야 열이 고르게 전달됩니다.",
-   "image": null,
-   "url": "https://www.revu.net/campaign/1449428",
-   "cta": "캠페인 보기",
-   "verifiedAt": "2026-12-09",
-   "addedAt": "2026-12-08"
-  },
-  {
    "id": "quiz-mogef-homepage-survey",
    "cat": "quiz",
    "hot": null,
@@ -134,30 +254,6 @@
    "image": null,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ/viewform",
    "cta": "설문 참여하기",
-   "verifiedAt": "2026-12-09",
-   "addedAt": "2026-12-05"
-  },
-  {
-   "id": "exp-revu-paju-mizu",
-   "cat": "exp",
-   "hot": null,
-   "platform": "레뷰",
-   "pkey": "revu",
-   "tag": "여행·숙박",
-   "title": "[파주] 미즈 숙박권 또는 대실권 (2인)",
-   "highlight": "0원 배송형",
-   "highlightSub": "모집 4명 · 신청 6명",
-   "deadline": "2026-12-10",
-   "deadlineText": null,
-   "meta": [
-    "레뷰 배송형",
-    "2인 기준 · 월~목 숙박권 / 월~금 대실권",
-    "발표 12/14 · 리뷰 12/15~12/29"
-   ],
-   "note": "경쟁률 1.5:1로 이번 주 숙박 체험단 중 가장 낮아요. · 블로그 1,000자+사진 15장+15초 영상 미션이고, 월~목 숙박 또는 월~금 대실만 가능해요. · 숙박권과 대실권 중 하나만 쓸 수 있고 월~목·월~금 제한이 있어요. · 15초 영상 미션이 있으니 촬영해 줄 사람과 함께 가야 합니다. · 파주는 서울에서 차로 40분 거리라 주말 1박으로 다녀오기 좋습니다.",
-   "image": null,
-   "url": "https://www.revu.net/campaign/1448447",
-   "cta": "캠페인 보기",
    "verifiedAt": "2026-12-09",
    "addedAt": "2026-12-05"
   },
@@ -3516,30 +3612,6 @@
    "addedAt": "2026-12-01"
   },
   {
-   "id": "exp-rplace-unihotel-paju",
-   "cat": "exp",
-   "hot": null,
-   "platform": "리뷰플레이스",
-   "pkey": "etc",
-   "tag": "여행·숙박",
-   "title": "[경기/파주] 유엔아이호텔 1박 숙박권 (블로그)",
-   "highlight": "0원 무료 숙박",
-   "highlightSub": "모집 5명 · 신청 1명",
-   "deadline": "2026-12-10",
-   "deadlineText": "모집 12/04~12/10 · 발표 12/11",
-   "meta": [
-    "리뷰플레이스",
-    "1박 숙박권 랜덤 배정 · 주차 가능",
-    "리뷰 12/12~12/27"
-   ],
-   "note": "숙박비 0원(제공 내역 초과분만 본인 부담). · 일~금 방문 가능하고 미션은 네이버 예약 리뷰 + 블로그 1,000자·사진 20장·짧은 동영상·지도 삽입이에요. · 신청이 1명뿐이라 지금이 가장 유리한 타이밍이에요.",
-   "image": null,
-   "url": "https://www.reviewplace.co.kr/pr/?id=325094",
-   "cta": "캠페인 보기",
-   "verifiedAt": "2026-12-09",
-   "addedAt": "2026-12-04"
-  },
-  {
    "id": "quiz-semaul-sns-survey",
    "cat": "quiz",
    "hot": null,
@@ -3590,30 +3662,6 @@
    "cta": "이벤트 보기",
    "verifiedAt": "2026-12-09",
    "addedAt": "2026-12-04"
-  },
-  {
-   "id": "exp-rplace-eomgong-heater",
-   "cat": "exp",
-   "hot": null,
-   "platform": "리뷰플레이스",
-   "pkey": "etc",
-   "tag": "가전·디지털",
-   "title": "[블로그] 엄공 하이라이트 전기히터 (15만원 상당)",
-   "highlight": "0원 무료배송",
-   "highlightSub": "모집 5명 · 신청 948명",
-   "deadline": "2026-12-10",
-   "deadlineText": null,
-   "meta": [
-    "리뷰플레이스",
-    "블로그 1,000자 + 사진 15장 + 동영상 1개",
-    "발표 12/11 · 리뷰 12/12~12/22"
-   ],
-   "note": "겨울철 보조난방용 하이라이트 히터로, 본문에 짧은 영상 1개를 넣어야 해요. · 경쟁률이 높은 편이에요. · 15만원 상당 히터를 받는 대신 블로그 1,000자·사진 15장·영상 1개를 써야 해요. · 신청이 948명이라 다른 캠페인도 함께 넣어 두는 게 좋습니다.",
-   "image": null,
-   "url": "https://www.reviewplace.co.kr/pr/?id=325062",
-   "cta": "캠페인 보기",
-   "verifiedAt": "2026-12-09",
-   "addedAt": "2026-12-07"
   },
   {
    "id": "quiz-energy-e2u-campaign",
