@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-11T07:00:00+09:00",
+  "updatedAt": "2026-12-12T07:05:00+09:00",
   "items": [
     {
       "id": "exp-rplace-daebudo-marina",
@@ -2998,29 +2998,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-11-17"
     },
     {
-      "id": "contest-chungnam-traffic",
-      "cat": "contest",
-      "hot": null,
-      "platform": "충남자치경찰위",
-      "pkey": "gov",
-      "tag": "포스터·숏폼",
-      "title": "2026 충청남도 자치경찰위원회 교통안전 콘텐츠 공모전",
-      "highlight": "총 600만원",
-      "highlightSub": "숏폼 대상 200만원 · 전 국민",
-      "deadline": "2026-12-11",
-      "deadlineText": null,
-      "meta": [
-        "포스터·숏폼 각 2점",
-        "60초 이내 · AI 가능",
-        "시상 8점"
-      ],
-      "note": "포스터에 안전 슬로건 한 줄만 넣어도 출품돼요. · 두 분야 다 내도 수상은 높은 순위 1작품만이라 부담 없습니다. · 60초 이내 숏폼은 AI 제작도 가능하다고 공고에 적혀 있습니다.",
-      "url": "https://www.chungnam.go.kr/contest/competition/codeManage/view.do?menuNo=2600003&pssrpDspyCd=10016",
-      "cta": "충남 공모전 안내 보기",
-      "verifiedAt": "2026-12-09",
-      "addedAt": "2026-11-18"
-    },
-    {
       "id": "apptech-naverpay-pet",
       "cat": "apptech",
       "hot": null,
@@ -4013,6 +3990,159 @@ window.DEUKTEM_DATA = {
       "cta": "퀴즈 풀기",
       "verifiedAt": "2026-12-10",
       "addedAt": "2026-12-10"
+    },
+    {
+      "id": "exp-revu-damyang-unknown-hotel",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "여행·숙박",
+      "title": "[담양] 언노운호텔 1박 숙박권 (4인까지)",
+      "highlight": "0원 숙박",
+      "highlightSub": "모집 6명 · 신청 13명",
+      "deadline": "2026-12-17",
+      "deadlineText": null,
+      "meta": [
+        "전남 담양읍 · 죽녹원·관방제림 근처",
+        "4인 제한 · 금·토·공휴일 전날 불가",
+        "발표 12/18 · 콘텐츠 12/19~1/2"
+      ],
+      "note": "경쟁률 1:2로 지금 열린 숙박 캠페인 중 가장 낮아요. · 금요일·토요일·공휴일 전날은 체험할 수 없어서 평일 일정이 필요합니다. · 블로그 1,000자에 사진 15장, 15초 영상, 지도까지 넣는 미션이에요. · 100% 예약제라 예약 후 노쇼하면 숙박비를 물어야 하니 날짜를 확정하고 신청하세요.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1451434",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-12",
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "exp-revu-bucheon-ever-hotel",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "여행·숙박",
+      "title": "[부천] 에버호텔 숙박 또는 대실 이용권 (2인)",
+      "highlight": "0원 숙박",
+      "highlightSub": "모집 3명 · 신청 20명",
+      "deadline": "2026-12-17",
+      "deadlineText": null,
+      "meta": [
+        "경기 부천 상동역 도보 10분 · 서울에서 지하철로 이동",
+        "2인 제한 · 일~목 숙박 / 월~금 대실",
+        "발표 12/21 · 콘텐츠 12/22~1/7"
+      ],
+      "note": "서울에서 가까워서 부담 없이 다녀올 수 있는 숙박 캠페인이에요. · 12/24와 12/31, 공휴일 전날은 체험할 수 없습니다. · 객실 장면을 15초 이상 찍는 영상 미션이 하나 들어 있어요. · 예약 후 당일 취소하면 숙박비를 100% 물어야 하니 일정을 먼저 정하세요.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1452561",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-12",
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "exp-revu-bundang-jsking-hotel",
+      "cat": "exp",
+      "hot": null,
+      "platform": "레뷰",
+      "pkey": "revu",
+      "tag": "여행·숙박",
+      "title": "[분당] JS킹호텔 월·일 1박 숙박권 (성인 2인)",
+      "highlight": "0원 숙박",
+      "highlightSub": "모집 3명 · 신청 22명",
+      "deadline": "2026-12-16",
+      "deadlineText": null,
+      "meta": [
+        "경기 성남 분당 미금역 · 분당서울대병원 인근",
+        "성인 2인 · 일·월 체크인 18시 이후",
+        "발표 12/18 · 콘텐츠 12/19~1/7"
+      ],
+      "note": "집에서 가까운 분당 숙소라 이동 부담이 거의 없어요. · 일요일과 월요일만 체크인할 수 있고 12/24~26, 12/31, 1/1은 불가합니다. · 네이버 플레이스 링크와 연락처를 본문에 넣어야 하는 미션이 있어요. · 체험 후 3일 안에 포스팅해 달라는 요청이 있습니다.",
+      "image": null,
+      "url": "https://www.revu.net/campaign/1450543",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-12",
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "quiz-mcst-gov-sns-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "온누리상품권",
+      "title": "2026 정부 SNS 디지털 소통 온라인 평가 (문체부)",
+      "highlight": "온누리 3만원 50명 · 커피 450명",
+      "highlightSub": "설문 5분 · 로그인 없이",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-13",
+      "deadlineText": null,
+      "meta": [
+        "문화체육관광부 국민소통실",
+        "온누리상품권 3만원 50명 + 커피 교환권 450명",
+        "발표 12/17 · 지급 12/23"
+      ],
+      "note": "정부 공식 SNS를 어떻게 보고 있는지 묻는 5분짜리 설문이에요. · 정답이 없어서 문항 그대로 고르고 이름·휴대폰 번호만 넣으면 응모됩니다. · 총 500명을 뽑아 커피 교환권 당첨 확률이 높은 편이에요. · 마감이 12/13이라 주말 안에 넣어 두는 게 좋습니다.",
+      "image": null,
+      "url": "https://forms.gle/XoJ7o7KW8g9xLQ2Q7",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-12",
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "quiz-chungnam-cultureportal-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "투썸플레이스",
+      "title": "2026 충남문화포털 이용자 만족도 조사",
+      "highlight": "투썸 460명",
+      "highlightSub": "설문 5분 · 로그인 없이",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-13",
+      "deadlineText": null,
+      "meta": [
+        "충남문화관광재단",
+        "커피·디저트 기프티콘 460명 추첨",
+        "발표 12/15"
+      ],
+      "note": "충남의 공연·전시·축제를 모은 포털의 만족도를 묻는 설문이에요. · 460명을 뽑아 당첨 폭이 넓은 편입니다. · 방문 경험이 적어도 괜찮고, 개선 의견 한 줄을 적으면 참여로 인정돼요. · 마감이 12/13이니 주말에 정리해 두세요.",
+      "image": null,
+      "url": "https://forms.gle/1GY2c93x1FhA7T7d6",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-12",
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "quiz-pmo-channel-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "네이버페이",
+      "title": "2026 국무총리실 소통채널 만족도 조사",
+      "highlight": "네이버페이 1만원 550명",
+      "highlightSub": "10쪽 설문 · 로그인 없이",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-13",
+      "deadlineText": null,
+      "meta": [
+        "국무조정실·국무총리비서실",
+        "네이버페이 포인트 1만원권 550명 추첨",
+        "발표 12/15"
+      ],
+      "note": "이번 주 공공 설문 중 당첨 인원이 가장 많은 550명짜리예요. · 10쪽이라 10분쯤 걸리지만 선택형 문항 위주라 어렵지 않습니다. · 채널별 이용 빈도·만족도를 고르는 문항이 반복돼요. · 마감이 12/13이라 12일이나 13일 안에 넣어야 합니다.",
+      "image": null,
+      "url": "https://form.naver.com/response/AOMyFsxvyFC",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-12",
+      "addedAt": "2026-12-12"
     }
   ]
 };
