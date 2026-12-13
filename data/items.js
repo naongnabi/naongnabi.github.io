@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-12T07:05:00+09:00",
+  "updatedAt": "2026-12-14T14:05:00+09:00",
   "items": [
     {
       "id": "exp-rplace-daebudo-marina",
@@ -3889,6 +3889,108 @@ window.DEUKTEM_DATA = {
       "cta": "캠페인 보기",
       "verifiedAt": "2026-12-12",
       "addedAt": "2026-12-12"
+    },
+    {
+      "id": "quiz-tfood-history-dec",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "커피",
+      "title": "식품이력 퀴즈 — 이력제품 찾아보자!",
+      "highlight": "아이스 아메리카노 100명",
+      "highlightSub": "1문항 · 30초",
+      "answer": [
+        "948012220271031"
+      ],
+      "deadline": "2026-12-14",
+      "deadlineText": null,
+      "meta": [
+        "식품안전정보원 식품이력추적관리",
+        "아이스 아메리카노 모바일 쿠폰 · 100명 추첨",
+        "발표 12/18 개별 연락"
+      ],
+      "note": "보기 번호 순서가 공지와 달라졌어도 정답 번호는 ① 948012220271031 그대로예요. · 체중조절용조제식(꼬박꼬밥초코600g) 이력번호를 고르는 한 문항이고, 로그인 없이 이름·번호만 적으면 끝납니다. · 마감이 12/14 23:30이라 오늘 안에 넣어야 해요.",
+      "image": null,
+      "url": "https://form.naver.com/response/HrPu3fyxJx1",
+      "cta": "퀴즈 풀기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-ktxmag-reader-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공공",
+      "pkey": "gov",
+      "tag": "여행·숙박",
+      "title": "KTX매거진 독자 설문 — 호텔 숙박권 이벤트",
+      "highlight": "2인 숙박권 + 2인 조식",
+      "highlightSub": "14명 추첨 · 3분",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-25",
+      "deadlineText": null,
+      "meta": [
+        "KTX매거진 독자 설문 조사",
+        "포타리카 낙산비치웰니스 1박+2인 조식·웰니스(2명) 등 14명",
+        "발표 2027-01-27"
+      ],
+      "note": "9문항 설문이에요. 정답은 없고 여행 목적·연령대·선호 지역·테마를 고르면 됩니다. · 경품은 강원 양양 포타리카 낙산비치웰니스 1박 숙박권 + 2인 조식·웰니스 체험(2명)이라 2인 기준으로 쓸 수 있어요. · 마지막 8번 칸에 이름과 전화번호를 함께 적어야 추첨 대상이 됩니다.",
+      "image": null,
+      "url": "https://form.naver.com/response/6eFCHQ72qRf",
+      "cta": "설문 참여",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "exp-rnote-bribb-rollpan",
+      "cat": "exp",
+      "hot": null,
+      "platform": "리뷰노트",
+      "pkey": "rnote",
+      "tag": "가전·디지털",
+      "title": "브리브 자동회전롤팬 (색상 랜덤)",
+      "highlight": "0원 배송",
+      "highlightSub": "모집 10명 · 신청 2,344명",
+      "deadline": "2026-12-20",
+      "deadlineText": null,
+      "meta": [
+        "리뷰노트 · 배송형 · 0P",
+        "사진 15장·1,000자·영상 또는 GIF 1개",
+        "발표 12/21 · 콘텐츠 12/21~01/03"
+      ],
+      "note": "건전지만 넣으면 돌아가는 롤팬이라 집에서 고기·캠핑요리할 때 연기가 덜 나는지 보기 좋아요. · 미션은 사진 15장과 영상(또는 GIF) 1개까지라 블로그 하나로 끝납니다. · 신청 2,344명에 10명이라 경쟁은 세지만 응모는 무료예요.",
+      "image": null,
+      "url": "https://www.reviewnote.co.kr/campaigns/1590178",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "exp-rnote-bribb-ramen",
+      "cat": "exp",
+      "hot": null,
+      "platform": "리뷰노트",
+      "pkey": "rnote",
+      "tag": "가전·디지털",
+      "title": "브리브 라면조리기 1개",
+      "highlight": "0원 배송",
+      "highlightSub": "모집 10명 · 신청 1,647명",
+      "deadline": "2026-12-20",
+      "deadlineText": null,
+      "meta": [
+        "리뷰노트 · 배송형 · 0P",
+        "사진 15장·1,000자·영상 또는 GIF 1개",
+        "발표 12/21 · 콘텐츠 12/21~01/03"
+      ],
+      "note": "물양·시간을 맞춰 주는 라면조리기라 1인 가구나 자취생 리뷰로 잘 맞아요. · 미션은 사진 15장과 영상(또는 GIF) 1개, 1,000자라 부담이 적습니다. · 롤팬과 같은 주최라 둘 다 신청해 두면 한 건 걸릴 확률이 올라가요.",
+      "image": null,
+      "url": "https://www.reviewnote.co.kr/campaigns/1590246",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
     }
   ]
 };
