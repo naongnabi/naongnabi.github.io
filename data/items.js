@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-14T14:05:00+09:00",
+  "updatedAt": "2026-12-14T09:40:00+09:00",
   "items": [
     {
       "id": "exp-rplace-daebudo-marina",
@@ -3989,6 +3989,631 @@ window.DEUKTEM_DATA = {
       "image": null,
       "url": "https://www.reviewnote.co.kr/campaigns/1590246",
       "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-tour100-stamp-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "한국관광 100선",
+      "pkey": "gov",
+      "tag": "커피",
+      "title": "2025-2026 한국관광 100선 스탬프투어 만족도 조사",
+      "highlight": "메가커피 아이스아메리카노 100명",
+      "highlightSub": "2페이지 13문항 · 약 3분",
+      "answer": [
+        "정답 없음 — 만족도 설문(추첨)"
+      ],
+      "deadline": "2026-12-14",
+      "deadlineText": null,
+      "meta": [
+        "2025-2026 한국관광 100선 스탬프투어",
+        "메가커피 아이스아메리카노 쿠폰 · 100명 추첨",
+        "마감 12/14 12:00 정오"
+      ],
+      "note": "스탬프 투어를 해보지 않았어도 거주지·성별·연령대만 고르면 끝나는 설문이에요. · 마감이 12/14 정오라 다른 이벤트보다 먼저 닫힙니다. · 제출하면 '응답이 기록되었습니다'가 뜨고 따로 문자는 오지 않아요.",
+      "image": null,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeUNkD9gO7vkCCFcJJbGZzTHwIXVNhwfmJSOCSdnb4iTPGQEw/viewform",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-kofst-10news-vote",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "한국과학기술단체총연합회",
+      "pkey": "gov",
+      "tag": "추첨",
+      "title": "2026 올해의 10대 과학기술 뉴스 투표",
+      "highlight": "갤럭시 Z폴드8·워치9·스벅 250명",
+      "highlightSub": "R&D 7개 + 이슈 3개 고르기",
+      "answer": [
+        "정답 없음 — 7개+3개 선택 투표(추첨)"
+      ],
+      "deadline": "2026-12-14",
+      "deadlineText": null,
+      "meta": [
+        "한국과학기술단체총연합회 · 10news.kofst.or.kr",
+        "갤럭시 Z폴드8·워치9·버즈온·스탠리·스타벅스 쿠폰 250명",
+        "투표기간 12/3~12/14"
+      ],
+      "note": "연구개발 성과 7개와 정책 이슈 3개를 고르면 되고, 어떤 뉴스를 골라도 추첨 대상이에요. · 개인정보 동의에 체크하고 이름·이메일·연락처만 넣으면 끝납니다. · 마감일 밤에는 접속이 몰리니 낮에 넣어두세요.",
+      "image": null,
+      "url": "https://10news.kofst.or.kr",
+      "cta": "투표하러 가기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-gangbuk-sns-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "서울 강북구",
+      "pkey": "gov",
+      "tag": "상품권",
+      "title": "2026년 강북구 유튜브·SNS 만족도 조사",
+      "highlight": "상품권 1만원 200명",
+      "highlightSub": "3페이지 · 자유서술 3개",
+      "answer": [
+        "정답 없음 — 만족도 설문(추첨)"
+      ],
+      "deadline": "2026-12-14",
+      "deadlineText": null,
+      "meta": [
+        "서울 강북구 · 네이버폼",
+        "상품권 1만원 · 200명 추첨",
+        "발표 2027-01-05"
+      ],
+      "note": "타 지역에 살아도 응모할 수 있고, 거주동은 사는 곳을 그대로 적으면 됩니다. · 유튜브·블로그·인스타그램 만족도를 4단계로 고르고 마지막에 개선 의견을 세 칸 적어요. · 마감이 12/14 23:30이라 늦게 넣으면 다음 날 오전에는 닫혀 있어요.",
+      "image": null,
+      "url": "https://form.naver.com/response/CYiHuJ1pbYW",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-kotsa-truck-sticker",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "한국교통안전공단",
+      "pkey": "gov",
+      "tag": "커피",
+      "title": "화물차 최고속도제한 스티커 대국민 인식도 조사",
+      "highlight": "커피 쿠폰 100명",
+      "highlightSub": "12문항 · 운전경험 없어도 가능",
+      "answer": [
+        "정답 없음 — 인식도 조사(추첨)"
+      ],
+      "deadline": "2026-12-14",
+      "deadlineText": null,
+      "meta": [
+        "한국교통안전공단 · 구글폼",
+        "커피 쿠폰 · 100명 추첨",
+        "조사기간 12/7~12/14"
+      ],
+      "note": "운전을 하지 않아도 '운전경험 없음'을 고르고 그대로 제출할 수 있어요. · 스티커를 본 적이 없어도 '아니오'로 답하면 되니 부담 없이 참여하세요. · 마감이 12/14까지라 오늘 안에 넣어야 합니다.",
+      "image": null,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ/viewform",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-geps-innovation-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "공무원연금공단",
+      "pkey": "gov",
+      "tag": "추첨",
+      "title": "공무원연금공단 혁신진단지수 설문조사",
+      "highlight": "소정 경품 20명",
+      "highlightSub": "16단계 · 5분",
+      "answer": [
+        "정답 없음 — 혁신진단 설문(추첨)"
+      ],
+      "deadline": "2026-12-14",
+      "deadlineText": null,
+      "meta": [
+        "공무원연금공단 · 네이버폼",
+        "소정 경품 · 20명 추첨",
+        "설문기간 12/7~12/14"
+      ],
+      "note": "공무원이 아니어도 '일반국민'으로 응모할 수 있는 설문이에요. · 혁신성과 안내 페이지를 넘기며 5점 척도 문항에 답하고 마지막에 의견을 적으면 끝납니다. · 경품이 20명뿐이라 경쟁은 있지만 지원자는 적은 편이에요.",
+      "image": null,
+      "url": "https://form.naver.com/response/6kauUwSaa7k",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-incheon-culture-sns",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "인천문화재단",
+      "pkey": "gov",
+      "tag": "편의점",
+      "title": "인천문화재단 SNS 만족도조사",
+      "highlight": "GS25 1만원 100명",
+      "highlightSub": "20문항 · 3분",
+      "answer": [
+        "정답 없음 — 만족도 설문(추첨)"
+      ],
+      "deadline": "2026-12-15",
+      "deadlineText": null,
+      "meta": [
+        "인천문화재단 · 스모어(smore.im)",
+        "GS25 모바일 상품권 1만원 · 100명 추첨",
+        "발표 12/22"
+      ],
+      "note": "인천에 살지 않아도 응모할 수 있는 SNS 만족도 설문이에요. · 한 화면에 한 문항씩 넘어가고, 마지막에 바라는 점을 적으면 끝납니다. · 마감이 12/15라 오늘 중에 넣어두면 좋아요.",
+      "image": null,
+      "url": "https://smore.im/form/6iFu48xpf8",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-daegu-donggu-sns",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "대구 동구청",
+      "pkey": "gov",
+      "tag": "커피",
+      "title": "2026 대구 동구 SNS 만족도 조사",
+      "highlight": "스타벅스 100명",
+      "highlightSub": "19문항 · 한 페이지",
+      "answer": [
+        "정답 없음 — 만족도 설문(추첨)"
+      ],
+      "deadline": "2026-12-16",
+      "deadlineText": null,
+      "meta": [
+        "대구 동구청 · 네이버폼",
+        "스타벅스 모바일 쿠폰 · 100명 추첨",
+        "발표 12/17"
+      ],
+      "note": "거주지역은 '기타 지역'으로 골라도 응모가 됩니다. · 한 페이지에서 19문항을 모두 고르고, 두 개만 골라야 하는 칸이 있으니 개수를 확인하세요. · 마감이 12/16 24시예요.",
+      "image": null,
+      "url": "https://form.naver.com/response/GhwLDjRGJCO",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-1q-etf-quiz",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "하나자산운용",
+      "pkey": "etc",
+      "tag": "커피",
+      "title": "1Q 혁신ETF 수상 기념 퀴즈 이벤트",
+      "highlight": "메가커피 200명",
+      "highlightSub": "1문항 · 정답 ①",
+      "answer": [
+        "① 2025년 미국메디컬AI ETF · 2026년 코스닥150채권혼합50액티브"
+      ],
+      "deadline": "2026-12-18",
+      "deadlineText": null,
+      "meta": [
+        "하나자산운용 · 네이버폼",
+        "메가커피 모바일 쿠폰 · 200명 추첨",
+        "이벤트 12/1~12/18"
+      ],
+      "note": "2026 대한민국 펀드대상 '올해의 혁신ETF' 수상 기념 퀴즈로, 보기 중 ①번이 정답이에요. · 개인정보·제3자 제공 동의 두 칸을 체크해야 제출됩니다. · 마감이 12/18이라 이번 주 안에 넣으면 됩니다.",
+      "image": null,
+      "url": "https://form.naver.com/response/A6zFJ0uUTg3",
+      "cta": "퀴즈 풀기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-kinac-newsletter-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "한국원자력통제기술원",
+      "pkey": "gov",
+      "tag": "추첨",
+      "title": "KINAC 뉴스레터 서비스 경험·만족도 설문",
+      "highlight": "BHC 3만·교보 2만·네페이 1만",
+      "highlightSub": "4페이지 13문항",
+      "answer": [
+        "정답 없음 — 만족도 설문(추첨)"
+      ],
+      "deadline": "2026-12-18",
+      "deadlineText": null,
+      "meta": [
+        "한국원자력통제기술원 · 네이버폼",
+        "BHC 3만(10명)·교보북 2만(10명)·네이버페이 1만(50명)",
+        "설문 12/1~12/18"
+      ],
+      "note": "뉴스레터를 받아보지 않았어도 '보통·잘 모르겠다'로 답하며 끝낼 수 있어요. · 관심 콘텐츠와 직업을 고르고 마지막에 개선 의견을 적는 4페이지 분량입니다. · 상품이 BHC·교보·네이버페이로 나뉘어 70명을 뽑아요.",
+      "image": null,
+      "url": "https://form.naver.com/response/8K10AYdT4q",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-veterans-value-quiz",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "한국보훈복지의료공단",
+      "pkey": "gov",
+      "tag": "커피",
+      "title": "보훈공단 핵심가치 초성 퀴즈 이벤트",
+      "highlight": "카페 1만원",
+      "highlightSub": "초성 1문항 · 10초",
+      "answer": [
+        "존경과 예우"
+      ],
+      "deadline": "2026-12-18",
+      "deadlineText": null,
+      "meta": [
+        "한국보훈복지의료공단 · 네이버폼",
+        "카페 모바일 상품권 1만원 · 추첨",
+        "이벤트 12/1~12/18 23:30"
+      ],
+      "note": "공단의 4대 핵심가치 중 하나를 묻는 초성 퀴즈로, 답은 '존경과 예우'예요. · 이름 없이 연락처만 적으면 제출됩니다. · 마감이 12/18 23:30입니다.",
+      "image": null,
+      "url": "https://form.naver.com/response/aAoXQowT89",
+      "cta": "퀴즈 풀기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-junggu-character-event",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "서울 중구청",
+      "pkey": "gov",
+      "tag": "디저트",
+      "title": "순신의 동작에 한마디! 캐릭터 대사 이벤트",
+      "highlight": "투썸 500명",
+      "highlightSub": "한 줄 아이디어 공모",
+      "answer": [
+        "정답 없음 — 창의 문구 응모(추첨)"
+      ],
+      "deadline": "2026-12-20",
+      "deadlineText": null,
+      "meta": [
+        "서울 중구청 · 네이버폼",
+        "투썸플레이스 상품권 · 500명 추첨",
+        "이벤트 12/8~12/20 23:30"
+      ],
+      "note": "중구 캐릭터 '순신' 그림에 어울리는 대사를 한 줄 적는 이벤트예요. · 주최 쪽이 AI 자동 응모를 금지하고 있어 직접 손으로 쓰고 제출해야 합니다. · 당첨자가 500명이라 상대적으로 확률이 높아요.",
+      "image": null,
+      "url": "https://form.naver.com/response/1LECB8YvJHR",
+      "cta": "이벤트 보기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-1q-coveredcall-quiz",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "하나자산운용",
+      "pkey": "etc",
+      "tag": "음료",
+      "title": "1Q 200커버드콜액티브 ETF 상장 퀴즈",
+      "highlight": "이디야 딸기주스 100명",
+      "highlightSub": "빈칸 2개 · 1분",
+      "answer": [
+        "(1) 주도산업",
+        "(2) 주주환원"
+      ],
+      "deadline": "2026-12-20",
+      "deadlineText": null,
+      "meta": [
+        "하나자산운용 · 네이버폼",
+        "이디야 딸기주스 · 100명 추첨",
+        "이벤트 12/4~12/20"
+      ],
+      "note": "ETF 상품 설명에서 두 군데 빈칸을 채우는 퀴즈로, 답은 '주도산업'과 '주주환원'이에요. · 성함·연락처와 동의 두 칸을 채우면 바로 제출됩니다. · 투자 권유가 아니라 상장 기념 이벤트예요.",
+      "image": null,
+      "url": "https://form.naver.com/response/BHYVR6InSQX",
+      "cta": "퀴즈 풀기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-kra-brand-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "국민체육진흥공단",
+      "pkey": "gov",
+      "tag": "포인트",
+      "title": "2026 경륜·경정 브랜드 공감도 조사",
+      "highlight": "네이버페이 5천원 200명",
+      "highlightSub": "5페이지 20문항",
+      "answer": [
+        "정답 없음 — 공감도 조사(추첨)"
+      ],
+      "deadline": "2026-12-24",
+      "deadlineText": null,
+      "meta": [
+        "국민체육진흥공단 · 네이버폼",
+        "네이버페이 포인트 5천원 · 200명 추첨",
+        "이벤트 12/11~12/24"
+      ],
+      "note": "경륜·경정을 몰라도 '보통'으로 답하며 끝낼 수 있는 브랜드 조사예요. · 5페이지 20문항이지만 모두 선택형이라 3분이면 끝납니다. · 당첨자가 200명이라 커피 이벤트보다 확률이 높아요.",
+      "image": null,
+      "url": "https://form.naver.com/response/JrXZLp8092S",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-mpm-citizen-recommend",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "인사혁신처",
+      "pkey": "gov",
+      "tag": "상금",
+      "title": "국민추천제 홍보문구 만들기 이벤트",
+      "highlight": "우수 10만·참가상 1만 165명",
+      "highlightSub": "문구 3줄 · 5분",
+      "answer": [
+        "정답 없음 — 홍보문구 공모(심사·추첨)"
+      ],
+      "deadline": "2026-12-31",
+      "deadlineText": null,
+      "meta": [
+        "인사혁신처 · 네이버폼",
+        "우수 10만원 · 참가상 1만원 165명",
+        "이벤트 11/23~12/31 23:30"
+      ],
+      "note": "대표 문구 20자 내외, 부가 문구 50자 내외, 작성 사유 300자를 적으면 응모됩니다. · 참가상이 165명이라 문구가 아쉬워도 상품권을 받을 확률이 있어요. · 발표는 2027년 1월입니다.",
+      "image": null,
+      "url": "https://form.naver.com/response/8KdmBcTRjYg",
+      "cta": "문구 응모하기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-nabo-fiscal-dec",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "국회예산정책처",
+      "pkey": "gov",
+      "tag": "커피",
+      "title": "12월 재정 퀴즈 — 유보통합 완성 목표 시점",
+      "highlight": "커피 30명",
+      "highlightSub": "객관식 1문항",
+      "answer": [
+        "③ 2030년"
+      ],
+      "deadline": "2026-12-31",
+      "deadlineText": null,
+      "meta": [
+        "국회예산정책처 · 나보포커스 제178호",
+        "커피 기프티콘 · 30명 추첨",
+        "2026년 12월 퀴즈"
+      ],
+      "note": "2026년 8월 교육부 하반기 업무계획에서 영유아 교육·보육 일원화(유보통합) 완성 시점이 2030년으로 조정됐어요. · 정답은 ③번 2030년이고, 이름과 휴대전화 뒷자리만 넣으면 응모됩니다. · 경품이 30명이라 참여자 수 대비 확률은 낮은 편이에요.",
+      "image": null,
+      "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
+      "cta": "퀴즈 풀기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "exp-lush-monthly-review",
+      "cat": "exp",
+      "hot": null,
+      "platform": "러쉬",
+      "pkey": "etc",
+      "tag": "뷰티",
+      "title": "러쉬 이달의 체험단 (벚꽃놀이·미네럴라이즈 미)",
+      "highlight": "무료 제품 + 스마트 샘플",
+      "highlightSub": "신청 12/1~12/27",
+      "deadline": "2026-12-27",
+      "deadlineText": null,
+      "meta": [
+        "러쉬 공식몰 · 리뷰 댓글 인증 이벤트",
+        "12월 작성 포토·영상 리뷰 1건 인증",
+        "베스트 리뷰 3명 추가 선물"
+      ],
+      "note": "체험단과 별개로 12월에 쓴 포토·동영상 리뷰를 댓글로 인증하면 스마트 샘플을 받아요. · 체험단까지 신청하면 당첨 확률이 올라간다고 안내하고 있어요. · 제품은 벚꽃놀이와 미네럴라이즈 미 두 가지입니다.",
+      "image": null,
+      "url": "https://www.lush.co.kr/m/event/view/1827",
+      "cta": "이벤트 보기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "exp-tojob-moisture-cream",
+      "cat": "exp",
+      "hot": null,
+      "platform": "투잡커넥트",
+      "pkey": "etc",
+      "tag": "뷰티",
+      "title": "수분크림 23,000원 상당 블로그 체험단",
+      "highlight": "23,000원 상당 무료",
+      "highlightSub": "모집 10명 · 신청 40명",
+      "deadline": "2026-12-27",
+      "deadlineText": null,
+      "meta": [
+        "투잡커넥트 · 배송형",
+        "모집 12/11~12/27 · 10명",
+        "후기 5일 이내 작성"
+      ],
+      "note": "배송비까지 업체가 부담하는 배송형 체험단이에요. · 신청 40명에 10명이라 경쟁이 낮은 편입니다. · 키워드를 제목·본문·태그에 두 개 이상 넣어야 해요.",
+      "image": null,
+      "url": "https://www.tojobcn.com/bbs/blog_go/1066174",
+      "cta": "체험단 보기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "exp-mentory-torypick-dec",
+      "cat": "exp",
+      "hot": null,
+      "platform": "마더케이 멘토리",
+      "pkey": "etc",
+      "tag": "육아",
+      "title": "12월 토리픽 육아용품 체험단 (7개 브랜드 11개)",
+      "highlight": "육아용품 무료 123명",
+      "highlightSub": "12/20 마감 7개 캠페인",
+      "deadline": "2026-12-20",
+      "deadlineText": null,
+      "meta": [
+        "멘토리 앱 · 토리픽 이벤트 페이지",
+        "쪽쪽이 살균기·칫솔·오일로션·베이비네스트 등",
+        "SNS 인증 회원만 신청 가능"
+      ],
+      "note": "12/13에 4개 캠페인이 먼저 마감되고, 12/20에 7개(123명)가 남아 있어요. · 멘토리 앱에서 SNS 계정을 인증해야 신청할 수 있습니다. · 3만원 이상 주문 등 미션을 모두 채우면 네이버페이 1천원도 받아요.",
+      "image": null,
+      "url": "https://www.ibabynews.com/news/articleView.html?idxno=158045",
+      "cta": "모집 내용 보기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "exp-sellerocean-protein-snack",
+      "cat": "exp",
+      "hot": null,
+      "platform": "셀러오션",
+      "pkey": "etc",
+      "tag": "간식",
+      "title": "단백질 과자 4종 무료 체험단 (40명)",
+      "highlight": "제품·배송비 무료",
+      "highlightSub": "카페·블로그 후기",
+      "deadline": null,
+      "deadlineText": "40명 모집 · 조기마감",
+      "meta": [
+        "셀러오션 · 카페/블로그 후기",
+        "단백질 과자 4가지 맛 무료 제공",
+        "우수 후기 5명 추가 증정"
+      ],
+      "note": "구매 비용도 배송비도 없이 4가지 맛을 받아보는 체험단이에요. · 신청은 카카오 오픈채팅방에 인사만 남기면 담당자가 안내합니다. · 정원이 차면 조기마감되니 마감일이 따로 없어요.",
+      "image": null,
+      "url": "https://www.sellerocean.com/bbs_detail.php?bbs_num=1150&tb=ceri",
+      "cta": "체험단 보기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "exp-tojob-wonigotgan",
+      "cat": "exp",
+      "hot": null,
+      "platform": "투잡커넥트",
+      "pkey": "etc",
+      "tag": "맛집",
+      "title": "위례 남위례역 계절밥상 원이곳간 2인 식사 (34,000원)",
+      "highlight": "2인 식사 34,000원 상당",
+      "highlightSub": "모집 20명 · 신청 1명",
+      "deadline": "2026-12-31",
+      "deadlineText": null,
+      "meta": [
+        "투잡커넥트 · 방문형 (성남 위례)",
+        "계절밥상 2인분 · 12/20 오픈",
+        "사진 15장·영상 1개·1,500자"
+      ],
+      "note": "12/20 문을 여는 한식당의 오픈 기념 체험단이라 신청자가 아직 1명뿐이에요. · 2인 방문이 필수이고 방문 2~3일 전 예약 문자가 필요합니다. · 사진 15장과 영상 1개, 1,500자 이상 후기가 미션입니다.",
+      "image": null,
+      "url": "https://www.tojobcn.com/bbs/blog_go/1066378",
+      "cta": "체험단 보기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "exp-reviewnote-laponda",
+      "cat": "exp",
+      "hot": null,
+      "platform": "비트베이크(리뷰노트)",
+      "pkey": "etc",
+      "tag": "맛집",
+      "title": "라폰다 서울 방문형 체험단 (3만원 이하 자유선택)",
+      "highlight": "3만원 이하 자유 선택",
+      "highlightSub": "모집 10명 · 신청 14명",
+      "deadline": "2026-12-22",
+      "deadlineText": null,
+      "meta": [
+        "리뷰노트 캠페인 · 방문형 · 서울",
+        "3만원 이하 메뉴 자유 선택",
+        "모집 12/22 마감 · 블로그 후기"
+      ],
+      "note": "정해진 메뉴가 아니라 3만원 안에서 먹고 싶은 걸 고르는 방식이에요. · 신청 14명에 10명이라 경쟁이 거의 없습니다. · 리뷰노트에서 직접 신청해야 해요.",
+      "image": null,
+      "url": "https://bake-now.com/side-jobs/5498548",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "contest-wanju-craft-naming",
+      "cat": "contest",
+      "hot": null,
+      "platform": "완주문화관광재단",
+      "pkey": "gov",
+      "tag": "네이밍",
+      "title": "완주공예오픈스튜디오 브랜드 네이밍 공모",
+      "highlight": "최우수 20만원",
+      "highlightSub": "누구나 · 12/20 마감",
+      "deadline": "2026-12-20",
+      "deadlineText": null,
+      "meta": [
+        "완주문화관광재단 · 공예오픈스튜디오",
+        "최우수 20만원",
+        "공모 12/9~12/20"
+      ],
+      "note": "완주 공예오픈스튜디오를 대표할 새 이름을 찾는 공모전이에요. · 전문가가 아니어도 한 줄 이름만 내면 참여됩니다. · 마감이 12/20이라 이번 주 안에 정리해야 해요.",
+      "image": null,
+      "url": "https://wfac.or.kr/main/?menu=76&mode=view&no=1654",
+      "cta": "공모 보기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "contest-namhae-rainbow-naming",
+      "cat": "contest",
+      "hot": null,
+      "platform": "남해군",
+      "pkey": "gov",
+      "tag": "네이밍",
+      "title": "남해 레인보우전망대 새 이름 공모 (10자 이내)",
+      "highlight": "최우수 50만원·입선 5만원",
+      "highlightSub": "전 국민 · 1인 1개 · 12/31 18시",
+      "deadline": "2026-12-31",
+      "deadlineText": null,
+      "meta": [
+        "남해군 공고 제2026-1783호 · 네이버폼 접수",
+        "최우수 50만원 · 최종심사 9명 각 5만원 (남해사랑상품권)",
+        "1차 선호도 조사 → 2차 심사위원회"
+      ],
+      "note": "남해대교와 노량을 담은 새 이름을 10자 이내로 짓는 공모예요. · 1인 1개만 낼 수 있고, 같은 이름이 겹치면 먼저 낸 사람이 인정됩니다. · 마감이 12/31 18시이고 결과는 2027년 2월에 나와요.",
+      "image": null,
+      "url": "https://www.namhae.go.kr/modules/saeol/gosi.do?amode=_view&not_ancmt_mgt_no=37479&pageCd=SM010110000&siteGubun=socialm&scd=01",
+      "cta": "공고 보기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-aitestbed-orchestra",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "모두의 AI 실험실",
+      "pkey": "gov",
+      "tag": "AI·이벤트",
+      "title": "바이브코딩 V1.2 오픈 이벤트 (아이패드·아이폰)",
+      "highlight": "아이패드 프로·아이폰 18 PRO",
+      "highlightSub": "12/8~12/28 · 회원가입 필요",
+      "answer": [
+        "정답 없음 — 포인트 소진·개선점 응모(추첨)"
+      ],
+      "deadline": "2026-12-28",
+      "deadlineText": null,
+      "meta": [
+        "과기정통부·NIA 모두의 AI 실험실",
+        "보유 포인트 전액 소진 시 아이패드·아이폰 각 1명",
+        "개선점 작성 시 투썸 1만원 100명"
+      ],
+      "note": "무료 회원가입 후 바이브코딩으로 앱을 만들어 포인트를 다 쓰면 추첨 대상이 돼요. · 앱을 안 만들어도 개선점만 적으면 투썸 기프티콘 100명 추첨에 들어갑니다. · AI뽐내기 게시판에 올리면 애플워치 1명 추첨도 따로 있어요.",
+      "image": null,
+      "url": "https://aitestbed.kr/orchestra-event",
+      "cta": "이벤트 보기",
       "verifiedAt": "2026-12-14",
       "addedAt": "2026-12-14"
     }
