@@ -1093,6 +1093,19 @@
     } catch (e) { /* 카운터 실패는 페이지에 동작 영향 없음 */ }
   })();
 
+  /* ⏰ 기간 한정 배너 — data-from ~ data-until (한국시간) 사이에만 보이기
+     /quiz/ 연말 마감 배너는 12/16~12/31 에만 노출합니다(2026-12-15). */
+  (function () {
+    var nodes = document.querySelectorAll("[data-from][data-until]");
+    if (!nodes.length) return;
+    var today = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+    for (var i = 0; i < nodes.length; i++) {
+      var from = nodes[i].getAttribute("data-from");
+      var until = nodes[i].getAttribute("data-until");
+      if (today >= from && today <= until) nodes[i].hidden = false;
+    }
+  })();
+
   /* PWA 서비스 워커 (http/https 에서만) */
   if ("serviceWorker" in navigator && (location.protocol === "http:" || location.protocol === "https:")) {
     window.addEventListener("load", function () {
