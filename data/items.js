@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-14T10:10:00+09:00",
+  "updatedAt": "2026-12-15T06:55:00+09:00",
   "items": [
     {
       "id": "exp-rplace-daebudo-marina",
@@ -4405,6 +4405,241 @@ window.DEUKTEM_DATA = {
       "cta": "구독 신청하기",
       "verifiedAt": "2026-12-14",
       "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-gyeyang-tour-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "계양구청",
+      "pkey": "gov",
+      "tag": "설문",
+      "title": "인천 계양구 관광 활성화 설문 + 관광지 퀴즈",
+      "highlight": "네이버페이 1만원 · 투썸 커피",
+      "highlightSub": "만점 100명 + 참여 200명",
+      "answer": [
+        "계양아라온",
+        "아라마루 전망대",
+        "아라천 디자인큐브",
+        "진달래",
+        "계양산 장미원",
+        "계양산성박물관"
+      ],
+      "deadline": "2026-12-16",
+      "deadlineText": null,
+      "meta": [
+        "인천광역시 계양구 · 네이버폼",
+        "만점자 네이버페이 1만원 100명 · 참여자 투썸 커피 200명",
+        "8단계 · 약 5분"
+      ],
+      "note": "설문 12문항 뒤에 관광지 퀴즈 6문항이 붙어 있어요. · 퀴즈 답은 2·4쪽 안내 이미지에 있는 6개 명소(아라마루 전망대·아라폭포·황어동상·아라천 디자인큐브·계양아라온 수향원·빛의 거리)와 계양산 사계절 카드에서 나옵니다. · 6문제를 다 맞혀야 만점자 추첨 대상이 되니 퀴즈 답을 그대로 골라 주세요. · 마감 12/16 23:30.",
+      "image": null,
+      "url": "https://form.naver.com/response/1zoq55zrvGV",
+      "cta": "설문 참여",
+      "verifiedAt": "2026-12-15",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "quiz-busanpa-top10-vote",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "부산항만공사",
+      "pkey": "gov",
+      "tag": "투표",
+      "title": "2026년 부산항 10대 성과 온라인 투표",
+      "highlight": "커피 기프티콘",
+      "highlightSub": "15개 중 3개 선택 · 100명 추첨",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-16",
+      "deadlineText": null,
+      "meta": [
+        "부산항만공사 기획조정실",
+        "15개 후보 중 3개 선택 · 100명 무작위 추첨",
+        "경품 발송 12/21"
+      ],
+      "note": "정답이 없는 투표예요. 15개 성과 중 3개를 고르면 됩니다. · 정확히 3개를 골라야 제출되니 4개째를 누르면 안내가 뜹니다. · 마지막 칸에 휴대폰번호(숫자만)를 넣어야 커피 쿠폰 추첨 대상이 됩니다. · 마감 12/16.",
+      "image": null,
+      "url": "https://m.site.naver.com/2mstw",
+      "cta": "투표 참여",
+      "verifiedAt": "2026-12-15",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "quiz-lg-use-it-your-way",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "LG전자",
+      "pkey": "etc",
+      "tag": "영상 퀴즈",
+      "title": "[모두를 위한 모두의 LG] 「쓰는 대로 쓰다」 영상 시청 퀴즈",
+      "highlight": "배달의민족 3만원 · 네이버페이 1만원",
+      "highlightSub": "4명 추첨 · 3문항",
+      "answer": [
+        "세 번째 이야기",
+        "실시간 자막 기능",
+        "LG ThinQ"
+      ],
+      "deadline": "2026-12-16",
+      "deadlineText": null,
+      "meta": [
+        "LG전자 접근성 경험 공유 프로젝트",
+        "유튜브 영상 3분 시청 후 3문항",
+        "발표 12/18"
+      ],
+      "note": "LG전자 유튜브의 「쓰는 대로 쓰다」 영상을 보고 3문항에 답하면 돼요. · 답은 ①‘모두를 위한 모두의 LG’의 세 번째 프로젝트 ②청각장애 부부가 가장 좋다고 한 기능은 실시간 자막 ③안승준님이 광파오븐과 함께 쓴 앱은 LG ThinQ입니다. · 같은 영상의 댓글 이벤트와 중복 참여할 수 있어요. · 마감 12/16.",
+      "image": null,
+      "url": "https://forms.gle/vEcvmr8twZ6AVLWL8",
+      "cta": "퀴즈 참여",
+      "verifiedAt": "2026-12-15",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "quiz-tax-tribunal-cases",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "조세심판원",
+      "pkey": "gov",
+      "tag": "투표",
+      "title": "2026년 우수심판례 대국민 투표",
+      "highlight": "상품권 50만원 · 교보 5만원",
+      "highlightSub": "15건 중 2건 · 네이버페이 1만원 100명",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-17",
+      "deadlineText": null,
+      "meta": [
+        "조세심판원 · 국무총리실 블로그 안내",
+        "15건 중 2건 선택 + 선정 이유",
+        "1등 상품권 50만원 1명 · 교보 5만원 10명 · 네이버페이 1만원 100명"
+      ],
+      "note": "올해 우수 심판례 15건 중 2건을 고르는 투표예요. · 선정 이유를 100자 이상 쓰면 교보문고 5만원권 추첨 대상이 되니 두 칸 모두 채우는 게 좋아요. · 생활과 가까운 사례로 ‘생애최초 주택 취득세 감면(전입 지연)’과 ‘명의도용 제2차 납세의무’가 읽기 좋습니다. · 마감 12/17 23:59.",
+      "image": null,
+      "url": "https://form.naver.com/response/Ab8mFY6c0tH",
+      "cta": "투표 참여",
+      "verifiedAt": "2026-12-15",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "contest-jeju-ai-music",
+      "cat": "contest",
+      "hot": null,
+      "platform": "WASMA",
+      "pkey": "etc",
+      "tag": "AI 음악",
+      "title": "제1회 제주어 AI 음악 경진대회",
+      "highlight": "총 600만원 · 대상 300만원",
+      "highlightSub": "참가비 0원 · 음원 1개만 접수",
+      "deadline": "2026-12-20",
+      "deadlineText": null,
+      "meta": [
+        "월드 AI 사운드 마스터즈 아카데미(WASMA)",
+        "제주 신화·설화 소재 · AI 보컬 필수 3~5분",
+        "발표 12/31"
+      ],
+      "note": "제주 신화·설화를 제주어 노래로 만드는 대회예요. · 가사집·작품설명서 없이 이름·연락처·곡 제목과 MP3/WAV 하나만 올리면 접수 끝입니다. · AI 보컬이 들어간 3~5분 곡이어야 하고 연주곡은 안 됩니다. · 사이트 체험존에 제주 생성기 7종 700곡이 로그인 없이 열려 있어 소재를 고르기 쉽습니다. · 마감 12/20 24:00.",
+      "image": null,
+      "url": "https://aimusicstudio.store/contest.html",
+      "cta": "대회 보기",
+      "verifiedAt": "2026-12-15",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "contest-kvic-ai-video",
+      "cat": "contest",
+      "hot": null,
+      "platform": "한국벤처투자",
+      "pkey": "gov",
+      "tag": "AI 영상",
+      "title": "한국벤처투자 「스타트업에 날개를!」 대국민 AI 영상 공모전",
+      "highlight": "총 500만원 온누리상품권",
+      "highlightSub": "10편 시상 · 1분 세로 영상",
+      "deadline": "2026-12-29",
+      "deadlineText": null,
+      "meta": [
+        "한국벤처투자(KVIC) · 벤처투자종합포털 공고",
+        "1분 내외 9:16 세로 · 1080×1920 이상 MP4",
+        "AI 활용 문구 3초 이상 + KVIC CI 삽입 필수"
+      ],
+      "note": "모태펀드와 벤처투자를 국민 눈높이로 풀어내는 1분 세로 영상 공모예요. · 다섯 가지 세부 주제(모태펀드·벤처스튜디오·지역성장·성과확산·글로벌) 중 하나를 고르면 됩니다. · AI로 만들었다는 문구를 3초 이상 넣고 한국벤처투자 CI를 반드시 넣어야 하며 실존 기업·인물은 쓸 수 없습니다. · 1인 또는 3인 이하 팀, 1편만 낼 수 있어요. · 마감 12/29.",
+      "image": null,
+      "url": "https://www.vcs.go.kr/web/portal/bbs/notice/132008",
+      "cta": "공고 보기",
+      "verifiedAt": "2026-12-15",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "contest-nexmuse-2027",
+      "cat": "contest",
+      "hot": null,
+      "platform": "NEXMUSE",
+      "pkey": "etc",
+      "tag": "AI 뮤직비디오",
+      "title": "NEXMUSE AI Music Video Contest 2027",
+      "highlight": "총 2,100만원 · 일반부 대상 1,000만원",
+      "highlightSub": "32명 수상 · 2~4분 영상",
+      "deadline": "2027-01-31",
+      "deadlineText": null,
+      "meta": [
+        "주식회사 에이아이아트 외 공동 주관",
+        "MUSE 캐릭터 24명 중 1명 이상 필수 · 100% 생성형 AI",
+        "1차 발표 2027-02-18 · 시상식 2027-02-27"
+      ],
+      "note": "NEXMUSE가 준 24명의 MUSE 캐릭터 중 최소 1명을 주인공으로 세우고 2~4분 AI 뮤직비디오를 만드는 대회예요. · 음악과 영상 모두 생성형 AI로 만들어야 하고, 유튜브에 ‘전체 공개’로 올린 링크만 인정됩니다(일부 공개·비공개 불가). · 만 19세 이상은 일반부, 미만은 학생부이며 두 부문에 같이 낼 수는 없습니다. · 접수 마감이 2026-12-28에서 2027-01-31 24시로 연장됐어요.",
+      "image": null,
+      "url": "https://nexmuse.kr/",
+      "cta": "대회 보기",
+      "verifiedAt": "2026-12-15",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "exp-doolpick-072-stay",
+      "cat": "exp",
+      "hot": null,
+      "platform": "가보자체험단",
+      "pkey": "etc",
+      "tag": "숙박",
+      "title": "[강원 고성] 072스테이 1박 숙박권 (2인 기준)",
+      "highlight": "70만원 상당 1박",
+      "highlightSub": "모집 2명 · 신청 19명",
+      "deadline": "2026-12-17",
+      "deadlineText": null,
+      "meta": [
+        "둘픽 771732 · 가보자체험단",
+        "2인 기준 · 최대 4명·강아지 2마리까지",
+        "발표 12/18 · 리뷰 12/19~2027-01-16"
+      ],
+      "note": "강원 고성 애견동반 독채 숙소 1박권이에요. · 블로그와 네이버 클립을 둘 다 올려야 해서 클립을 할 수 있어야 신청할 수 있습니다. · 성수기·주말은 일요일만 가능하고 예약은 전화로 해야 합니다. · 모집 2명에 19명이 신청해 경쟁이 9.5:1로 높은 편입니다.",
+      "image": null,
+      "url": "https://www.doolpick.com/campaigns/771732",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-15",
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "exp-gnm-sangju-eunmorae",
+      "cat": "exp",
+      "hot": null,
+      "platform": "강남맛집",
+      "pkey": "etc",
+      "tag": "숙박",
+      "title": "[경남 남해] 상주은모래스테이 1박 숙박권 (2인 기준)",
+      "highlight": "15만원 상당 1박",
+      "highlightSub": "모집 2명 · 신청 13명",
+      "deadline": "2026-12-17",
+      "deadlineText": null,
+      "meta": [
+        "둘픽 769228 · 강남맛집 체험단",
+        "2인 기준 · 금·토 입실 불가",
+        "발표 12/18 · 리뷰 12/19~2027-01-08"
+      ],
+      "note": "남해 보리암 근처 감성 숙소 1박권이에요. · 리뷰는 블로그 하나만 쓰면 되고 사진 15장·1,000자·지도 링크·동영상 1개가 미션입니다. · 인물이 꼭 나와야 하지만 앞모습 대신 옆모습·뒷모습도 됩니다. · 네이버 클립이나 인스타를 함께 올리면 선정 확률이 높아집니다. · 마감 12/17, 경쟁 6.5:1.",
+      "image": null,
+      "url": "https://www.doolpick.com/campaigns/769228",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-15",
+      "addedAt": "2026-12-15"
     }
   ]
 };
