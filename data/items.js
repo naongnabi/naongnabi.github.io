@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-14T09:40:00+09:00",
+  "updatedAt": "2026-12-14T10:10:00+09:00",
   "items": [
     {
       "id": "exp-rplace-daebudo-marina",
@@ -4614,6 +4614,111 @@ window.DEUKTEM_DATA = {
       "image": null,
       "url": "https://aitestbed.kr/orchestra-event",
       "cta": "이벤트 보기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "apptech-shinhan-apptech-cake-2cha",
+      "cat": "apptech",
+      "hot": null,
+      "platform": "신한카드 SOL페이",
+      "pkey": "shinhan",
+      "tag": "앱테크·경품",
+      "title": "신한카드 SOL페이 앱테크 연말선물 2차 — 투썸 파베 초콜릿 케이크",
+      "highlight": "투썸 케이크 30명",
+      "highlightSub": "앱 전용 · 12/11~12/17 · 지급 12/23",
+      "deadline": "2026-12-17",
+      "deadlineText": null,
+      "meta": [
+        "SOL페이 앱 '앱테크'에서 응모 · 웹에서는 응모 불가",
+        "'인기' 뱃지 서비스(매시간황금알·포인트팡팡 등) 1회 이상 참여",
+        "마케팅 수신 동의 필요 · 경품은 쏠페이 기프트샵 보관함으로"
+      ],
+      "note": "연말 행사가 1·2·3차로 나뉘어 있고 회차마다 중복 참여할 수 있어요. · 2차는 12/17까지, 투썸 파베 초콜릿 케이크(쁘띠) 30명이고 지급은 12/23(수)입니다. · 3차는 12/21~27에 투썸 스초생 프리지에 10명을 줍니다. · 응모만 하면 끝이 아니라 그 회차 기간에 '인기' 뱃지 서비스 미션을 한 번 완료해야 당첨 대상이 되고, 마케팅 수신에 동의돼 있지 않으면 당첨 앱푸시가 오지 않습니다.",
+      "image": null,
+      "url": "https://www.shinhancard.com/pconts/html/benefit/event/2015027_2239.html",
+      "cta": "이벤트 보기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-seoul-daum-night",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "서울시·다음",
+      "pkey": "gov",
+      "tag": "치킨·상품권",
+      "title": "서울시×다음 「오늘밤 서울은?」 — 미션 3종 참여 이벤트",
+      "highlight": "치킨·커피 등 480명",
+      "highlightSub": "로그인 없음 · 12/10~12/31 · 발표 1/8",
+      "answer": [
+        "정답 없음 — 미션 3종 참여(추첨)"
+      ],
+      "deadline": "2026-12-31",
+      "deadlineText": null,
+      "meta": [
+        "로그인·회원가입 없음 · 이름과 연락처만 입력",
+        "① 스탬프 9개 ② 밤마실 1개 담기 ③ 보드게임 한 바퀴 완주",
+        "①BBQ치킨 10·투썸아메리카노 150 ②교촌치킨 10·GS25 5천원 150 ③도미노피자 10·베라 150"
+      ],
+      "note": "세 가지 미션을 각각 따로 응모하는 방식이라 셋 다 하면 세 번 응모됩니다. · 스탬프 투어는 지도 핀을 차례로 눌러 9개를 모으면 참여 버튼이 열리고, 밤마실은 테마를 고르고 코스를 하나 담으면 됩니다. · 보드게임은 주사위로 도착 칸까지 걸음을 채워야 참여 버튼이 열립니다. · 발표는 2027년 1월 8일 오전 11시이고 경품은 DK비즈니스센터에서 운영합니다.",
+      "image": null,
+      "url": "https://campaign.daum-kg.net/seoul24open/",
+      "cta": "이벤트 참여하기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-veterans-channel-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "국가보훈부",
+      "pkey": "gov",
+      "tag": "네이버페이",
+      "title": "국가보훈부 온라인 채널 만족도 조사 — 네이버페이 3만원",
+      "highlight": "네이버페이 3만원 70명",
+      "highlightSub": "오늘 24시 마감 · 설문",
+      "answer": [
+        "정답 없음 — 만족도 설문(추첨)"
+      ],
+      "deadline": "2026-12-14",
+      "deadlineText": null,
+      "meta": [
+        "국가보훈부 · 네이버폼",
+        "네이버페이 포인트 3만원 · 70명 추첨",
+        "네이버 로그인 필요"
+      ],
+      "note": "오늘 24시에 닫히는 설문이라 지금 넣어야 합니다. · 네이버 로그인이 필요해서 폰 네이버 앱으로 열면 로그인된 상태로 바로 참여됩니다. · 온라인 채널(블로그·유튜브·SNS) 만족도를 고르는 문항 위주라 몇 분이면 끝나요.",
+      "image": null,
+      "url": "https://form.naver.com/response/6U9YIulcjGH",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-14",
+      "addedAt": "2026-12-14"
+    },
+    {
+      "id": "quiz-copyright-newsletter",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "한국저작권위원회",
+      "pkey": "gov",
+      "tag": "BBQ·상품권",
+      "title": "한국저작권위원회 뉴스레터 구독 이벤트 — 총 150명",
+      "highlight": "BBQ·베라·상품권 150명",
+      "highlightSub": "이메일만 있으면 구독 · 12/15까지",
+      "answer": [
+        "정답 없음 — 뉴스레터 구독(추첨)"
+      ],
+      "deadline": "2026-12-15",
+      "deadlineText": null,
+      "meta": [
+        "저작권 기술산업 동향 뉴스레터 구독",
+        "BBQ 3명 · 베스킨라빈스 7명 · 상품권 5천원 140명",
+        "이메일 필수 · 이름·소속·휴대폰은 선택"
+      ],
+      "note": "이메일 주소만 있으면 구독 신청이 되고 이름·소속·휴대폰 번호는 선택 입력이에요. · 제출 전에 로봇 확인(캡차)이 뜰 수 있으니 체크하고 넘어가세요. · 상품권 5천원이 140명이라 당첨 폭이 넓은 편이고 마감은 12/15입니다.",
+      "image": null,
+      "url": "https://page.stibee.com/subscriptions/331543",
+      "cta": "구독 신청하기",
       "verifiedAt": "2026-12-14",
       "addedAt": "2026-12-14"
     }
