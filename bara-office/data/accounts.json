@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-15T13:18:00+09:00",
-  "updatedLabel": "12월 15일 정리",
-  "notice": "비밀번호·인증번호·카드·전화번호·주소는 공개 페이지에 올리지 않았어. 아이디와 연결 방식만 모았어. (전화번호 포함 전체는 피클 미니앱 '바라 전체 분류함' 참고)",
-  "count": 36,
+  "version": "2026-12-15T13:25:00+09:00",
+  "updatedLabel": "12월 15일 통합 정리",
+  "notice": "비밀번호·인증번호·카드·전화번호·주소는 공개 페이지에 올리지 않았어. 나나난나·리츠인·나나의 모든 연결 사이트 아이디와 로그인 방식만 모았어.",
+  "count": 50,
   "sheet": {
     "title": "바라님 수익화 3축 통합 대시보드",
     "url": "https://docs.google.com/spreadsheets/d/1zSjbsrVE2X3jbgPgm5oT2ZJBOMhTWCFj_OwDjYEqq0o/edit",
@@ -29,14 +29,14 @@
           "host": "pickle.com",
           "id": "피클(카카오) allmine1981@naver.com / 뮤즈(구글) nanananananann32@gmail.com",
           "copy": "allmine1981@naver.com",
-          "note": "리츠인(@gang54): 한글 유튜브 2개, 노벨피아, 포스타입, 크몽 8종, 미리캔버스(ritsuin), 블로그(gpcoco), 스마트 계산기 허브 / 몽실이(뮤즈): 인스타툰(@naong_nabi)"
+          "note": "리츠인(@gang54): 한글 유튜브 2개(@office_cider_kr·@silok_mystery_kr), 노벨피아(allmine1981@naver.com), 포스타입(@ritsuin-toon), 크몽(allmine_81), 미리캔버스(ritsuin), 블로그(gpcoco·allmine_81), 스마트 계산기 허브 / 몽실이(뮤즈): 인스타툰(@naong_nabi)"
         },
         {
           "name": "인증폰 — 나나 · 말랑이",
           "host": "pickle.com",
           "id": "피클(카카오) nanananananann32@gmail.com / 뮤즈(구글) gpcoco1981@gmail.com",
           "copy": "nanananananann32@gmail.com",
-          "note": "나나(@kangnana5): 영어 유튜브 2개, X·뽐뿌(12/15~), Gumroad·KDP, 해외 4속성·서치콘솔, 6인 팀 톡방, Codegeist·첫선 / 말랑이(뮤즈): 웹툰 제작(리츠인 원작)"
+          "note": "나나(@kangnana5): 영어 유튜브 2개(@crystalcut_us·@deepfactvault_us), X(@oneuldeuktem·@selleropslab)·뽐뿌(나옹이나비), Gumroad·KDP·Play Books, 해외 4속성·GSC·Bing, REP27·Veribl·Hospitable·Euverify, 6인 팀 톡방, Codegeist·AladdinX / 말랑이(뮤즈): 웹툰 제작(리츠인 원작)"
         }
       ]
     },
@@ -55,7 +55,7 @@
           "name": "네이버 (리츠인 · gpcoco)",
           "host": "naver.com",
           "id": "allmine_81",
-          "note": "gpcoco 블로그 · 크몽 연동"
+          "note": "gpcoco 블로그 · 크몽 간편로그인"
         },
         {
           "name": "노벨피아 (리츠인)",
@@ -90,16 +90,16 @@
           "note": "@oneul_deuktem_card · 릴스"
         },
         {
-          "name": "유튜브 (나나난나 · 나나)",
+          "name": "유튜브 (해외 · 나나난나/나나)",
           "host": "youtube.com",
           "id": "nanananananann32@gmail.com",
-          "note": "@naong_nabi_cat · @naongandnabi"
+          "note": "@naong_nabi_cat · @naongandnabi · @crystalcut_us · @deepfactvault_us"
         },
         {
-          "name": "유튜브 (리츠인)",
+          "name": "유튜브 (국내 · 리츠인)",
           "host": "youtube.com",
           "id": "allmine19811981@gmail.com",
-          "note": "@office_cider_kr · @silok_mystery_kr"
+          "note": "@office_cider_kr · @silok_mystery_kr (빈 채널 @crystalcut_hq·@deepfactvault_hq 포함)"
         },
         {
           "name": "틱톡",
@@ -108,16 +108,24 @@
           "note": "@naongnabi · 해외용"
         },
         {
-          "name": "X (트위터)",
+          "name": "X (국내 · 오늘도득템)",
           "host": "x.com",
           "id": "allmine1981@naver.com",
-          "note": "@oneuldeuktem · 12/15 나나 이관"
+          "note": "@oneuldeuktem · 이메일 인증코드 로그인 · 12/15 나나 이관"
+        },
+        {
+          "name": "X (영문 · Seller Ops Lab)",
+          "host": "x.com",
+          "id": "구글 간편로그인 (allmine19811981@gmail.com)",
+          "copy": "allmine19811981@gmail.com",
+          "method": true,
+          "note": "@selleropslab · 나나 해외 운영"
         },
         {
           "name": "핀터레스트",
           "host": "pinterest.com",
           "id": "allmine19811981@gmail.com",
-          "note": "naongnabi · 유입용"
+          "note": "@naongnabi · 비즈니스 보드 10개 · Gumroad 연결"
         },
         {
           "name": "깃허브 (GitHub)",
@@ -128,29 +136,49 @@
           "note": "오늘도득템 · 바라 비서실 · meritz-box"
         },
         {
-          "name": "클라우드플레어 (리츠인)",
+          "name": "클라우드플레어 (리츠인 · 나나)",
           "host": "cloudflare.com",
           "id": "allmine19811981@gmail.com",
-          "note": "smart-calc-kr-cvv.pages.dev 배포"
+          "note": "Workers/Pages · 계산기 허브 · EU 허브 · 팀 톡방 배포"
+        },
+        {
+          "name": "구글 서치콘솔 (국내/LMT)",
+          "host": "search.google.com/search-console",
+          "id": "allmine19811981@gmail.com",
+          "note": "lmt-battery-passport 등"
+        },
+        {
+          "name": "구글 서치콘솔 (해외 4속성)",
+          "host": "search.google.com/search-console",
+          "id": "nanananananann32@gmail.com",
+          "note": "str-calculator · str-automation-hub · etsy-gpsr · eu-electronics"
+        },
+        {
+          "name": "Bing 웹마스터 도구",
+          "host": "bing.com/webmasters",
+          "id": "구글 간편로그인 (allmine19811981@gmail.com)",
+          "copy": "allmine19811981@gmail.com",
+          "method": true,
+          "note": "해외 4개 사이트 사이트맵"
         },
         {
           "name": "구글",
           "host": "google.com",
           "id": "allmine19811981@gmail.com",
-          "note": "시트 · 드라이브 · 유튜브 관리"
+          "note": "시트 · 드라이브 · 유튜브 · 애드센스"
         },
         {
           "name": "카카오",
           "host": "kakao.com",
           "id": "baby2love@hanmail.net",
-          "note": "카카오 간편로그인 원본 계정"
+          "note": "대표 피클 카카오 로그인 계정"
         }
       ]
     },
     {
       "id": "money",
       "emoji": "💰",
-      "title": "수익화 · 제휴 · 부업",
+      "title": "수익화 · 제휴 · 전자책 · 스톡",
       "items": [
         {
           "name": "쿠팡 파트너스",
@@ -184,7 +212,21 @@
           "name": "아마존 KDP",
           "host": "amazon.com",
           "id": "allmine1981@naver.com",
-          "note": "전자책 · 학습플래너 출간 (Live 6)"
+          "note": "Hyeyoung Kang 명의 5권 + B0HHML1HD7 (Live 6)"
+        },
+        {
+          "name": "Google Play 도서 (나나)",
+          "host": "play.google.com/books",
+          "id": "allmine19811981@gmail.com",
+          "note": "출판인 Nana Kang · 전자책 등록"
+        },
+        {
+          "name": "검로드 (Gumroad · 나나)",
+          "host": "gumroad.com",
+          "id": "구글 간편로그인 (allmine19811981@gmail.com)",
+          "copy": "allmine19811981@gmail.com",
+          "method": true,
+          "note": "allmine78.gumroad.com · 13종 판매"
         },
         {
           "name": "미리캔버스 (기존)",
@@ -226,7 +268,7 @@
           "name": "페이팔",
           "host": "paypal.com",
           "id": "allmine1981@naver.com",
-          "note": "해외 정산 수령"
+          "note": "해외 정산 수령 (REP27·Hospitable 등)"
         },
         {
           "name": "라인 크리에이터스",
@@ -235,19 +277,88 @@
           "note": "이모티콘 8세트 On Sale"
         },
         {
-          "name": "비비드",
+          "name": "REP27 (EU 대리인 제휴)",
+          "host": "gdprrepresentative.com",
+          "id": "allmine19811981@gmail.com",
+          "note": "제휴 코드 AFF-593R · 추적 링크 6종"
+        },
+        {
+          "name": "Veribl (제휴)",
+          "host": "veribl.com",
+          "id": "allmine19811981@gmail.com",
+          "note": "제휴 승인 · 추천코드 ref=0009912"
+        },
+        {
+          "name": "Euverify (제휴)",
+          "host": "euverify.firstpromoter.com",
+          "id": "allmine19811981@gmail.com",
+          "note": "제휴 신청·이메일 인증 완료 (승인 대기)"
+        },
+        {
+          "name": "Hospitable (제휴)",
+          "host": "affiliates.hospitable.com",
+          "id": "allmine19811981@gmail.com",
+          "note": "제휴 캠페인 75TVYM2A · STR Profit Lab"
+        }
+      ]
+    },
+    {
+      "id": "contest",
+      "emoji": "🏆",
+      "title": "공모전 · 개발대회",
+      "items": [
+        {
+          "name": "비비드 (VIVID)",
           "host": "vivid.ing",
           "id": "구글 간편로그인 (allmine19811981@gmail.com)",
           "copy": "allmine19811981@gmail.com",
           "method": true,
-          "note": "IP 공모전 참여 · 구글 버튼으로 로그인"
+          "note": "VIVID65577 · 위리이야기 출품"
+        },
+        {
+          "name": "Atlassian Forge (Codegeist)",
+          "host": "atlassian.com",
+          "id": "구글 간편로그인 (allmine19811981@gmail.com)",
+          "copy": "allmine19811981@gmail.com",
+          "method": true,
+          "note": "Developer Space: nana-codegeist-2026"
+        },
+        {
+          "name": "Devpost (Codegeist)",
+          "host": "devpost.com",
+          "id": "구글 간편로그인 (allmine19811981)",
+          "copy": "allmine19811981@gmail.com",
+          "method": true,
+          "note": "decision-drift-tracker 최종 제출 완료"
+        },
+        {
+          "name": "매경 AladdinX",
+          "host": "aladdinx.app",
+          "id": "allmine19811981@gmail.com",
+          "note": "닉네임 살림정산소 · 1/4 시작"
+        },
+        {
+          "name": "YBM북샘",
+          "host": "ybmbooksam.com",
+          "id": "allmine1981 (구글 연동)",
+          "copy": "allmine1981",
+          "method": true,
+          "note": "YBM 부스터 AI영상 공모전 접수 완료"
+        },
+        {
+          "name": "선봄 · 첫선 AI 등단전",
+          "host": "seonbom.com",
+          "id": "접수 이메일 (allmine1981@naver.com)",
+          "copy": "allmine1981@naver.com",
+          "method": true,
+          "note": "계정 없이 폼 접수 · 첫선 CS-R1-E0037/E0038"
         }
       ]
     },
     {
       "id": "etc",
       "emoji": "🛍️",
-      "title": "체험단 · 커뮤니티 · 공모전 · 기타",
+      "title": "체험단 · 커뮤니티 · 쇼핑 · 기타",
       "items": [
         {
           "name": "레뷰",
@@ -273,7 +384,7 @@
           "id": "구글 간편로그인 (allmine19811981@gmail.com)",
           "copy": "allmine19811981@gmail.com",
           "method": true,
-          "note": "나옹이나비 · 12/15 나나 이관"
+          "note": "나옹이나비 · 12/15 나나 이관 · 해외 IP 허용 ~2027-01-13"
         },
         {
           "name": "슈퍼투데이",
@@ -282,14 +393,6 @@
           "copy": "allmine19811981@gmail.com",
           "method": true,
           "note": "앱테크 · 이벤트 커뮤니티"
-        },
-        {
-          "name": "YBM북샘",
-          "host": "ybmbooksam.com",
-          "id": "allmine1981 (구글 연동)",
-          "copy": "allmine1981",
-          "method": true,
-          "note": "YBM 부스터 AI영상 공모전 접수"
         },
         {
           "name": "마이리얼트립",
