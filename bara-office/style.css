@@ -119,6 +119,10 @@ body{
 .acctgroup.hide{display:none}
 .acct-top{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
 .acct-name{font-size:13.5px;font-weight:800;letter-spacing:-.2px}
+.acct-namelink{display:inline-flex;align-items:center;gap:3px;color:inherit;text-decoration:none;border-radius:6px}
+.acct-namelink:hover{text-decoration:underline;text-underline-offset:2px;text-decoration-color:#EDB6B3}
+.acct-namelink:active{opacity:.6}
+.acct-go{font-size:9.5px;font-weight:900;color:var(--red);opacity:.7;line-height:1}
 .acct-host{font-size:10.5px;font-weight:700;color:#C0A29D}
 .acct-bot{display:flex;align-items:center;gap:7px;margin-top:5px}
 .acct-id{
@@ -138,6 +142,14 @@ body{
 }
 .copy-btn:active{transform:scale(.97);background:#FFE4E1}
 .copy-ico{font-size:12px}
+.open-btn{
+  flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;text-decoration:none;
+  font-family:inherit;font-size:11.5px;font-weight:800;color:var(--ink-2);
+  background:var(--cream-2);border:1px solid var(--line);border-radius:10px;
+  padding:7px 10px;
+}
+.open-btn:active{transform:scale(.97);background:#FFF2F0}
+.open-ico{font-size:11px;line-height:1}
 .acct-note{font-size:11px;color:var(--muted);font-weight:600;margin-top:5px}
 
 .toast{
@@ -393,6 +405,7 @@ body{
   .tab{padding:8px 9px;font-size:12.5px}
   .tabs.many .tab{font-size:11px;padding:8px 3px}
   .acct-id{font-size:12px}
+  .copy-btn,.open-btn{padding:7px 8px;font-size:11px}
 }
 
 /* ---------- 🎨 작업물 보관함 ---------- */

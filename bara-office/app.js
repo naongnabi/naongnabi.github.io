@@ -259,7 +259,7 @@
     var h = el("div", "card-head");
     var left = el("div");
     left.appendChild(el("div", "card-title", (g.emoji ? g.emoji + " " : "") + (g.title || "")));
-    left.appendChild(el("div", "card-sub", ((g.items || []).length) + "곳 · 아이디를 누르면 복사"));
+    left.appendChild(el("div", "card-sub", ((g.items || []).length) + "곳 · 사이트명을 누르면 새 탭으로 열려"));
     h.appendChild(left);
     card.appendChild(h);
     var list = el("div", "acct-list");
@@ -270,11 +270,23 @@
 
   function acctRow(it) {
     var copyValue = it.copy || it.id || "";
+    var url = it.url || "";
     var row = el("div", "acct-row");
-    row.dataset.search = [it.name, it.host, it.id, copyValue, it.note].join(" ").toLowerCase();
+    row.dataset.search = [it.name, it.host, url, it.id, copyValue, it.note].join(" ").toLowerCase();
 
     var top = el("div", "acct-top");
-    top.appendChild(el("div", "acct-name", it.name || ""));
+    if (url) {
+      var nameLink = el("a", "acct-name acct-namelink");
+      nameLink.appendChild(el("span", "", it.name || ""));
+      nameLink.appendChild(el("span", "acct-go", "↗"));
+      nameLink.href = url;
+      nameLink.target = "_blank";
+      nameLink.rel = "noopener noreferrer";
+      nameLink.title = (it.name || "") + " 사이트 새 탭에서 열기";
+      top.appendChild(nameLink);
+    } else {
+      top.appendChild(el("div", "acct-name", it.name || ""));
+    }
     if (it.host) top.appendChild(el("div", "acct-host", it.host));
     row.appendChild(top);
 
@@ -292,6 +304,17 @@
     cb.appendChild(el("span", "", "복사"));
     cb.onclick = function () { copyText(copyValue); };
     bot.appendChild(cb);
+
+    if (url) {
+      var ob = el("a", "open-btn");
+      ob.href = url;
+      ob.target = "_blank";
+      ob.rel = "noopener noreferrer";
+      ob.setAttribute("aria-label", (it.name || "") + " 사이트 새 탭에서 열기");
+      ob.appendChild(el("span", "open-ico", "🔗"));
+      ob.appendChild(el("span", "", "열기"));
+      bot.appendChild(ob);
+    }
     row.appendChild(bot);
 
     if (it.note) row.appendChild(el("div", "acct-note", it.note));
