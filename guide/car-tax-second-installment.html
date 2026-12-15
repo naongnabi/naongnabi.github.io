@@ -171,7 +171,11 @@
     if (!b) return;
     var u = b.getAttribute("data-ext") || "";
     if (!/^https?:\/\//.test(u)) return;
-    window.open(u, "_blank", "noopener");
+    e.preventDefault();
+    var w = null;
+    try { w = window.open(u, "_blank"); } catch (err) { w = null; }
+    if (w) { try { w.opener = null; } catch (err2) {} }
+    else { window.location.href = u; }
   });
 })();
 </script>
