@@ -1,7 +1,7 @@
 {
  "title": "메리츠 이미지 보관함",
  "updated": "2026-12-15",
- "updatedLabel": "12월 15일 · 122장",
+ "updatedLabel": "12월 15일 · 126장",
  "categories": [
   {
    "id": "all",
@@ -45,6 +45,89 @@
   }
  ],
  "items": [
+  {
+   "id": "silson-45-1",
+   "cat": "tips",
+   "title": "실손 4세대 vs 5세대 변경 정리 1/4",
+   "desc": "구조 2층→3층 · 자기부담률 (급여 20 · 중증 30 · 비중증 50%)",
+   "tags": [
+    "실손",
+    "5세대",
+    "4세대",
+    "자기부담률",
+    "구조",
+    "시험대비",
+    "모바일"
+   ],
+   "thumb": "assets/thumbs/silson-45-1.webp",
+   "full": "assets/silson-45-1.png",
+   "file": "실손-4세대-vs-5세대-1.png",
+   "date": "2026-12-15",
+   "fit": "tall"
+  },
+  {
+   "id": "silson-45-2",
+   "cat": "tips",
+   "title": "실손 4세대 vs 5세대 변경 정리 2/4",
+   "desc": "보상한도 (비중증 5천만→1천만) · 입원 자기부담 연 200만 / 특약1 500만",
+   "tags": [
+    "실손",
+    "5세대",
+    "보상한도",
+    "자기부담한도",
+    "통원 100회",
+    "시험대비",
+    "모바일"
+   ],
+   "thumb": "assets/thumbs/silson-45-2.webp",
+   "full": "assets/silson-45-2.png",
+   "file": "실손-4세대-vs-5세대-2.png",
+   "date": "2026-12-15",
+   "fit": "tall"
+  },
+  {
+   "id": "silson-45-3",
+   "cat": "tips",
+   "title": "실손 4세대 vs 5세대 변경 정리 3/4",
+   "desc": "3대 비급여(도수·주사·MRI) · 임신·출산 신규 보장 · 상급병실료 차액",
+   "tags": [
+    "실손",
+    "5세대",
+    "3대비급여",
+    "도수",
+    "체외충격파",
+    "MRI",
+    "임신출산",
+    "상급병실료",
+    "시험대비",
+    "모바일"
+   ],
+   "thumb": "assets/thumbs/silson-45-3.webp",
+   "full": "assets/silson-45-3.png",
+   "file": "실손-4세대-vs-5세대-3.png",
+   "date": "2026-12-15",
+   "fit": "tall"
+  },
+  {
+   "id": "silson-45-4",
+   "cat": "tips",
+   "title": "실손 4세대 vs 5세대 변경 정리 4/4",
+   "desc": "보험료 할인·할증 5단계 · 재가입 5년 · 시험에서 이렇게 틀린다 6가지",
+   "tags": [
+    "실손",
+    "5세대",
+    "할인할증",
+    "재가입 5년",
+    "시험 함정",
+    "시험대비",
+    "모바일"
+   ],
+   "thumb": "assets/thumbs/silson-45-4.webp",
+   "full": "assets/silson-45-4.png",
+   "file": "실손-4세대-vs-5세대-4.png",
+   "date": "2026-12-15",
+   "fit": "tall"
+  },
   {
    "id": "quiz-20",
    "cat": "quiz",
@@ -2066,5 +2149,5 @@
    "date": "2026-11-26"
   }
  ],
- "updatedAt": "2026-12-02T06:50:00+09:00"
+ "updatedAt": "2026-12-15T16:40:00+09:00"
 }
