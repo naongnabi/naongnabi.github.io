@@ -699,6 +699,9 @@ h1,h2,h3,p{margin:0}
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#8A3B12;
 }
 .vb-txt b{font-weight:900;color:#B4391C}
+/* 좁은 화면에서는 말줄임 대신 긴 수식어('출품작')를 서서히 덜어 둡니다 — 390px 에서는 전문이 들어갑니다 */
+@media (max-width:380px){ .vb-mid{display:none} }
+@media (max-width:340px){ .vb-txt{font-size:10.5px} }
 .vb-go{
   flex:none;display:flex;align-items:center;gap:2px;
   height:24px;padding:0 8px;border-radius:8px;
