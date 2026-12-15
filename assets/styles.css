@@ -682,34 +682,50 @@ h1,h2,h3,p{margin:0}
 /* ───────── 🏆 첫선 AI 등단전 '오늘의 1표' 슬림 배너 (2026-12-15)
    첫선(cheotseon.com) 등단관에 올린 출품작의 응원 투표로 바로 보냅니다.
    목록을 밀지 않도록 1줄(약 34px) 높이로 두고, 390px·320px 에서 줄바꿈 없이
-   말줄임으로 줄어듭니다(투표 칩은 항상 남습니다). 문구에는 단계·순위를 쓰지 않습니다. */
+   말줄임으로 줄어듭니다(투표 칩은 항상 남습니다). 문구에는 단계·순위를 쓰지 않습니다.
+   2026-12-15 고대비 개편(바라님 지시 "배경색과 비슷해 눈에 안 띈다") — 연한 살구색을 버리고
+   딥레드 바탕 위 굵은 흰 글씨 + 레몬옐로 칩(#FDE047 + #7C2D12). 밝은 오렌지는 글자가 없는
+   오른쪽 끝(칩 뒤)에만 둡니다 — 흰 글씨가 놓이는 구간은 모두 #D92D18 이하라 대비 4.8:1 이상,
+   칩 글씨는 7:1 이상입니다.
+   바로 아래 타로(진보라)·연말정산(로즈핑크) 배너와 색상 계열이 겹치지 않아 첫 화면에서 제일 먼저 눈에 들어옵니다. */
 .vote-banner{
+  position:relative;overflow:hidden;
   display:flex;align-items:center;gap:7px;
   margin:10px 16px 0;padding:6px 7px 6px 9px;min-height:34px;
   border-radius:12px;
-  background:linear-gradient(100deg,#FFF7EE 0%,#FFEEE2 62%,#FFE6D5 100%);
-  border:1px solid #FFD6C0;
-  box-shadow:0 8px 16px -16px rgba(180,57,28,.9);
-  color:#8A3B12;
+  background:linear-gradient(100deg,#C21B1B 0%,#B3161C 48%,#D32A18 78%,#F4650E 100%);
+  border:1px solid rgba(255,255,255,.34);
+  box-shadow:0 10px 18px -13px rgba(150,20,20,.85), inset 0 1px 0 rgba(255,255,255,.28);
+  color:#fff;
 }
-.vote-banner:active{background:#FFF3E7}
-.vb-ico{flex:none;font-size:14px;line-height:1}
+.vote-banner::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(circle at 88% -10%, rgba(255,255,255,.3), transparent 46%),
+    radial-gradient(1.2px 1.2px at 30% 26%, rgba(255,255,255,.85), transparent),
+    radial-gradient(1.1px 1.1px at 58% 76%, rgba(255,246,214,.7), transparent),
+    radial-gradient(1.3px 1.3px at 78% 34%, rgba(255,255,255,.6), transparent);
+}
+.vote-banner:active{filter:brightness(1.08)}
+.vb-ico{position:relative;z-index:1;flex:none;font-size:14px;line-height:1}
 .vb-txt{
-  flex:1;min-width:0;font-size:11px;font-weight:700;letter-spacing:-.35px;line-height:1.3;
-  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#8A3B12;
+  position:relative;z-index:1;
+  flex:1;min-width:0;font-size:11px;font-weight:700;letter-spacing:-.4px;line-height:1.3;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#fff;
+  text-shadow:0 1px 2px rgba(96,8,8,.35);
 }
-.vb-txt b{font-weight:900;color:#B4391C}
+.vb-txt b{font-weight:900;color:#fff;letter-spacing:-.45px}
 /* 좁은 화면에서는 말줄임 대신 긴 수식어('출품작')를 서서히 덜어 둡니다 — 390px 에서는 전문이 들어갑니다 */
 @media (max-width:380px){ .vb-mid{display:none} }
 @media (max-width:340px){ .vb-txt{font-size:10.5px} }
 .vb-go{
-  flex:none;display:flex;align-items:center;gap:2px;
+  position:relative;z-index:1;flex:none;display:flex;align-items:center;gap:2px;
   height:24px;padding:0 8px;border-radius:8px;
-  background:#FF5A36;color:#fff;
+  background:#FDE047;color:#7C2D12;
   font-size:10.5px;font-weight:900;letter-spacing:-.25px;
-  box-shadow:0 3px 8px -5px rgba(180,57,28,.9);
+  box-shadow:0 3px 9px -4px rgba(70,10,10,.7), inset 0 0 0 1px rgba(255,255,255,.55);
 }
-.vb-go .ic{width:11px;height:11px;color:#fff}
+.vb-go .ic{width:11px;height:11px;color:#7C2D12}
 @media (max-width:340px){
   .vote-banner{margin-left:12px;margin-right:12px;padding-left:8px}
   .vb-txt{font-size:10.5px}
