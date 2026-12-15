@@ -11,30 +11,6 @@ window.DEUKTEM_DATA = {
   "updatedAt": "2026-12-15T07:05:00+09:00",
   "items": [
     {
-      "id": "exp-rplace-daebudo-marina",
-      "cat": "exp",
-      "hot": null,
-      "platform": "리뷰플레이스",
-      "pkey": "etc",
-      "tag": "여행·숙박",
-      "title": "[경기/안산] 대부도 마리나 관광 호텔 더블룸 (2인)",
-      "highlight": "0원 숙박",
-      "highlightSub": "모집 10명 · 신청 20명",
-      "deadline": "2026-12-15",
-      "deadlineText": null,
-      "meta": [
-        "경기 안산 대부도 · 방아머리 해수욕장 도보권",
-        "더블룸 2인 기준 · 일~목 15시 입실, 금·토 불가",
-        "발표 12/16 · 콘텐츠 12/17~12/30"
-      ],
-      "note": "경쟁률 1:2로 이번 주 숙박 캠페인 중 가장 낮아요. · 서울에서 차로 1시간 남짓이라 당일 출발도 편합니다. · 금·토는 방문이 안 되고 일요일부터 목요일까지만 가능하니 일정을 먼저 확인하세요. · 조식은 없고, 네이버 예약 후 방문자 리뷰까지 남겨야 하는 미션이 하나 더 있습니다.",
-      "image": null,
-      "url": "https://www.reviewplace.co.kr/pr/?id=325929",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-11",
-      "addedAt": "2026-12-11"
-    },
-    {
       "id": "exp-revu-suwon-instar",
       "cat": "exp",
       "hot": null,
@@ -126,30 +102,6 @@ window.DEUKTEM_DATA = {
       "note": "감성 풀빌라와 글램핑이 같이 있는 단지라 사진이 잘 나오는 곳이에요. · 체험은 1월 4일부터 11일까지 평일만 가능해서 연말 일정과 겹치지 않게 잡아야 합니다. · 바비큐 2인 2만원, 장작 한 망 1만5천원은 현장 결제로 본인 부담이에요. · 모집 마감이 12/27이라 다른 후보보다 여유가 있습니다.",
       "image": null,
       "url": "https://www.revu.net/campaign/1451544",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-11",
-      "addedAt": "2026-12-11"
-    },
-    {
-      "id": "exp-revu-gunsan-sinsido",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "여행·숙박",
-      "title": "[군산] 신시도해랑 1박 + 3식 + 유람선 투어 (2인)",
-      "highlight": "0원 숙박",
-      "highlightSub": "모집 3명 · 신청 33명",
-      "deadline": "2026-12-15",
-      "deadlineText": null,
-      "meta": [
-        "전북 군산 옥도면 신시도 · 배 타고 들어가는 섬 민박",
-        "2인 제한 · 12/21(월) 또는 12/27(일)만 방문",
-        "발표 12/17 · 콘텐츠 12/21~12/29"
-      ],
-      "note": "1박에 점심·저녁·아침 세 끼와 유람선 투어까지 붙은 구성이에요. · 방문일이 12월 21일이나 27일 둘 중 하나로 고정이라 신청할 때 고른 날짜를 바꿀 수 없습니다. · 날씨에 따라 유람선은 못 탈 수 있어요. · 최근 1년 안에 신시도 근처 비슷한 1박3식 숙소 체험단 후기를 썼다면 신청이 제한됩니다.",
-      "image": null,
-      "url": "https://www.revu.net/campaign/1450824",
       "cta": "캠페인 보기",
       "verifiedAt": "2026-12-11",
       "addedAt": "2026-12-11"
@@ -3517,30 +3469,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-12-07"
     },
     {
-      "id": "exp-rplace-daebudo-marina-hotel",
-      "cat": "exp",
-      "hot": null,
-      "platform": "리뷰플레이스",
-      "pkey": "etc",
-      "tag": "여행·숙박",
-      "title": "[경기/안산] 대부도 마리나 관광호텔 더블룸 1박 (2인 기준)",
-      "highlight": "0원 숙박",
-      "highlightSub": "모집 10명 · 신청 4명",
-      "deadline": "2026-12-15",
-      "deadlineText": null,
-      "meta": [
-        "경기 안산 대부도",
-        "2인 기준 더블룸 · 일~목 15~23시 방문 (금·토 불가)",
-        "발표 12/16 · 리뷰 12/17~12/30"
-      ],
-      "note": "경쟁률 1:0.4로 이번 주 숙박 중 가장 유리해요. · 네이버 예약 리뷰가 필수 미션이에요. · 신청이 모집 인원보다 적어 지금은 신청만 하면 되는 상태예요. · 금·토는 방문할 수 없고 15~23시 사이 체크인입니다. · 대부도는 차가 있어야 움직이기 편하고, 주차 가능 여부를 공고에서 확인하세요.",
-      "image": null,
-      "url": "https://reviewplace.co.kr/pr/?id=325929",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-09",
-      "addedAt": "2026-12-09"
-    },
-    {
       "id": "quiz-happyprices-survey",
       "cat": "quiz",
       "hot": null,
@@ -3611,54 +3539,6 @@ window.DEUKTEM_DATA = {
       "note": "20명을 뽑아 경쟁률 1:2.7로 낮은 편이에요. · 다만 서울에서 KTX로 3시간 안팎이라 하루를 통으로 비워야 합니다. · 마산·진해 쪽 일정을 같이 묶으면 이동이 덜 아깝습니다. · 미션은 사진 20장과 짧은 영상이 포함돼 있어요.",
       "image": null,
       "url": "https://www.revu.net/campaign/1451119",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-10",
-      "addedAt": "2026-12-10"
-    },
-    {
-      "id": "exp-revu-yangpyeong-gonggan-ao",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "여행·숙박",
-      "title": "[양평] 공간AO 펜션 숙박권 (최대 4인)",
-      "highlight": "0원 숙박",
-      "highlightSub": "모집 5명 · 신청 131명",
-      "deadline": "2026-12-15",
-      "deadlineText": null,
-      "meta": [
-        "경기 양평 서종면 · 최대 4인",
-        "A자형 독채 펜션 1박",
-        "발표 12/17 · 콘텐츠 12/18~12/31"
-      ],
-      "note": "서울에서 한 시간 거리라 주말에 다녀오기 좋은 독채 펜션이에요. · 주말·공휴일 예약은 안 되고 평일만, 3일 전까지 예약해야 합니다. · 131명이 몰려 경쟁률 1:26로 높으니 기대는 낮춰 두세요. · 네 명까지 잘 수 있어 가족·친구와 함께 쓰기 좋습니다.",
-      "image": null,
-      "url": "https://www.revu.net/campaign/1451178",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-10",
-      "addedAt": "2026-12-10"
-    },
-    {
-      "id": "exp-revu-anyang-everden-hotel",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "여행·숙박",
-      "title": "[안양] 에버덴호텔 1박 숙박권 또는 대실권",
-      "highlight": "0원 숙박",
-      "highlightSub": "모집 3명 · 신청 14명",
-      "deadline": "2026-12-15",
-      "deadlineText": null,
-      "meta": [
-        "경기 안양 · 성인 2인 (아이 동반 불가)",
-        "월~목 1박 또는 월~금 대실",
-        "발표 12/17 · 콘텐츠 12/18~01/05"
-      ],
-      "note": "안양역에서 걸어서 10분이라 퇴근하고 바로 가기 좋아요. · 경쟁률 1:4.7이고 평일만 되며 아이 동반은 안 됩니다. · 리뷰 미션 항목이 7개로 많은 편이라 사진·설명을 꼼꼼히 챙겨야 합니다. · 제목 키워드가 '안양역모텔' 계열이라 분위기는 호텔보다 모텔에 가깝습니다.",
-      "image": null,
-      "url": "https://www.revu.net/campaign/1451038",
       "cta": "캠페인 보기",
       "verifiedAt": "2026-12-10",
       "addedAt": "2026-12-10"
@@ -3835,33 +3715,6 @@ window.DEUKTEM_DATA = {
       "image": null,
       "url": "https://www.reviewnote.co.kr/campaigns/1590246",
       "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-14",
-      "addedAt": "2026-12-14"
-    },
-    {
-      "id": "quiz-incheon-culture-sns",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "인천문화재단",
-      "pkey": "gov",
-      "tag": "편의점",
-      "title": "인천문화재단 SNS 만족도조사",
-      "highlight": "GS25 1만원 100명",
-      "highlightSub": "20문항 · 3분",
-      "answer": [
-        "정답 없음 — 만족도 설문(추첨)"
-      ],
-      "deadline": "2026-12-15",
-      "deadlineText": null,
-      "meta": [
-        "인천문화재단 · 스모어(smore.im)",
-        "GS25 모바일 상품권 1만원 · 100명 추첨",
-        "발표 12/22"
-      ],
-      "note": "인천에 살지 않아도 응모할 수 있는 SNS 만족도 설문이에요. · 한 화면에 한 문항씩 넘어가고, 마지막에 바라는 점을 적으면 끝납니다. · 마감이 12/15라 오늘 중에 넣어두면 좋아요.",
-      "image": null,
-      "url": "https://smore.im/form/6iFu48xpf8",
-      "cta": "설문 참여하기",
       "verifiedAt": "2026-12-14",
       "addedAt": "2026-12-14"
     },
@@ -4376,33 +4229,6 @@ window.DEUKTEM_DATA = {
       "image": null,
       "url": "https://campaign.daum-kg.net/seoul24open/",
       "cta": "이벤트 참여하기",
-      "verifiedAt": "2026-12-14",
-      "addedAt": "2026-12-14"
-    },
-    {
-      "id": "quiz-copyright-newsletter",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "한국저작권위원회",
-      "pkey": "gov",
-      "tag": "BBQ·상품권",
-      "title": "한국저작권위원회 뉴스레터 구독 이벤트 — 총 150명",
-      "highlight": "BBQ·베라·상품권 150명",
-      "highlightSub": "이메일만 있으면 구독 · 12/15까지",
-      "answer": [
-        "정답 없음 — 뉴스레터 구독(추첨)"
-      ],
-      "deadline": "2026-12-15",
-      "deadlineText": null,
-      "meta": [
-        "저작권 기술산업 동향 뉴스레터 구독",
-        "BBQ 3명 · 베스킨라빈스 7명 · 상품권 5천원 140명",
-        "이메일 필수 · 이름·소속·휴대폰은 선택"
-      ],
-      "note": "이메일 주소만 있으면 구독 신청이 되고 이름·소속·휴대폰 번호는 선택 입력이에요. · 제출 전에 로봇 확인(캡차)이 뜰 수 있으니 체크하고 넘어가세요. · 상품권 5천원이 140명이라 당첨 폭이 넓은 편이고 마감은 12/15입니다.",
-      "image": null,
-      "url": "https://page.stibee.com/subscriptions/331543",
-      "cta": "구독 신청하기",
       "verifiedAt": "2026-12-14",
       "addedAt": "2026-12-14"
     },
