@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-15T07:05:00+09:00",
+  "updatedAt": "2026-12-16T07:20:00+09:00",
   "items": [
     {
       "id": "exp-revu-suwon-instar",
@@ -4490,6 +4490,162 @@ window.DEUKTEM_DATA = {
       "cta": "캠페인 보기",
       "verifiedAt": "2026-12-15",
       "addedAt": "2026-12-15"
+    },
+    {
+      "id": "quiz-ggcouncil-homepage-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "경기도의회",
+      "pkey": "gov",
+      "tag": "설문",
+      "title": "경기도의회 홈페이지 만족도 설문조사",
+      "highlight": "커피 기프티콘 100명",
+      "highlightSub": "23문항 · 로그인 없음",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-18",
+      "deadlineText": null,
+      "meta": [
+        "경기도의회 · 네이버폼",
+        "커피 기프티콘 100명 추첨",
+        "~12/18 · 로그인·인증 없음"
+      ],
+      "note": "네이버 로그인 없이 열리는 설문이라 8단계만 넘기면 응모됩니다. · 직업·연령·휴대전화만 적고 나머지는 만족도 5점 척도라 3분이면 끝나요. · 소원AI(챗봇) 이용 여부와 개선 의견 한 칸이 들어 있어 의견란은 두세 문장 채우는 게 좋습니다. · 마감 12/18.",
+      "image": null,
+      "url": "https://form.naver.com/response/JW5aCRYrKp9",
+      "cta": "설문 참여",
+      "verifiedAt": "2026-12-16",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "quiz-mediastat-ox",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "방송통계포털",
+      "pkey": "gov",
+      "tag": "OX퀴즈",
+      "title": "12월 방송통계 OX 퀴즈 — 방송프로그램 수출액",
+      "highlight": "커피 200명 · 치킨 3명",
+      "highlightSub": "총 204명 추첨",
+      "answer": [
+        "O"
+      ],
+      "deadline": "2026-12-21",
+      "deadlineText": null,
+      "meta": [
+        "정보통신정책연구원 미디어정책연구실",
+        "통합상품권 3만원 1명 · 치킨세트 3명 · 커피 200명",
+        "발표 12/23 · 이름·휴대전화만"
+      ],
+      "note": "정답은 O예요. 2024년 방송프로그램 수출액(6억 1,158만 달러)이 수입액(7,418만 달러)보다 많습니다. · O를 골라야 응모 버튼이 넘어가고, 이름과 휴대전화만 적으면 끝납니다. · 204명 중 200명이 커피라 이번 달 공공 퀴즈 중 당첨 폭이 가장 넓어요. · 마감 12/21.",
+      "image": null,
+      "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
+      "cta": "퀴즈 참여",
+      "verifiedAt": "2026-12-16",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "quiz-mpva-culture-heroes",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "보훈문화포털",
+      "pkey": "gov",
+      "tag": "초성퀴즈",
+      "title": "12월 보훈문화 종합 포털 초성 퀴즈",
+      "highlight": "정답자 100명 선물",
+      "highlightSub": "이달의 독립운동가·6·25영웅에서 힌트",
+      "answer": [
+        "포털의 12월 이달의 독립운동가·6·25영웅 인물 이름"
+      ],
+      "deadline": "2026-12-22",
+      "deadlineText": null,
+      "meta": [
+        "국가보훈부 보훈문화 종합 포털",
+        "정답자 추첨 100명 선물(금액 미표기)",
+        "발표 12/23 공지사항 · 네이버폼"
+      ],
+      "note": "응모 폼이 네이버 로그인을 요구해 아이디로 들어가야 열립니다. · 초성 정답은 포털의 '12월 이달의 독립운동가'와 '12월 이달의 6·25전쟁영웅' 페이지 인물 이름에서 찾으면 됩니다. · 이름·연락처만 적는 짧은 폼이에요. · 마감 12/22.",
+      "image": null,
+      "url": "https://naver.me/GgUaxiw4",
+      "cta": "퀴즈 참여",
+      "verifiedAt": "2026-12-16",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "quiz-ktplaza-renewal-quiz",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "KT플라자",
+      "pkey": "etc",
+      "tag": "퀴즈",
+      "title": "KT플라자 리뉴얼 기념 온라인 퀴즈",
+      "highlight": "올리브영 1만원 100명",
+      "highlightSub": "채널 1개 이상 인증 필요",
+      "answer": [
+        "채널 공통 리뉴얼 안내 콘텐츠 안에 있음"
+      ],
+      "deadline": "2026-12-22",
+      "deadlineText": null,
+      "meta": [
+        "KT플라자 · 네이버폼 응모",
+        "올리브영 모바일상품권 1만원권 100명",
+        "발표 12/29 · 채널 인증 필수"
+      ],
+      "note": "응모하려면 KT플라자 홈페이지·네이버블로그·티스토리 중 한 채널을 구독·이웃추가한 뒤 인증해야 합니다. · 인증 채널 수가 많을수록 당첨 확률이 올라간다고 안내돼요. · 정답은 세 채널에 같은 내용으로 올라온 리뉴얼 안내 글에서 찾습니다. · 마감 12/22.",
+      "image": null,
+      "url": "https://ktplaza.co.kr/event/2026-12-renewal-quiz/",
+      "cta": "이벤트 보기",
+      "verifiedAt": "2026-12-16",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "exp-doolpick-hongcheon-maiway",
+      "cat": "exp",
+      "hot": null,
+      "platform": "둘픽",
+      "pkey": "etc",
+      "tag": "여행·숙박",
+      "title": "[강원 홍천] 홍천마이웨이펜션 1박 2인",
+      "highlight": "0원 숙박",
+      "highlightSub": "모집 2명 · 신청 11명 (5.5:1)",
+      "deadline": "2026-12-18",
+      "deadlineText": null,
+      "meta": [
+        "강원 홍천 · 2인 기준 1박 무료 숙박권",
+        "블로그 · 영상 1개 + 매장 내부 장면 + 지도·태그",
+        "발표·리뷰 일정은 원문 확인"
+      ],
+      "note": "2명만 뽑는데 지원이 11명이라 경쟁률 5.5:1로 낮은 편이에요. · 리뷰에 영상 1개와 매장 내부 장면, 지도·지정 태그를 넣어야 합니다. · 예약은 필수이고 방문 요일은 원문 공고에서 확인하세요. · 마감 12/18.",
+      "image": null,
+      "url": "https://www.doolpick.com/campaigns/730238",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-16",
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "exp-doolpick-goseong-unbongstay",
+      "cat": "exp",
+      "hot": null,
+      "platform": "둘픽",
+      "pkey": "etc",
+      "tag": "여행·숙박",
+      "title": "[강원 고성] 운봉스테이 1박 2인 (최대 4인)",
+      "highlight": "0원 숙박",
+      "highlightSub": "모집 2명 · 신청 38명 (19:1)",
+      "deadline": "2026-12-17",
+      "deadlineText": null,
+      "meta": [
+        "강원 고성 · 2인 기준 1박, 최대 4인까지",
+        "블로그 1,000자·사진 15장·영상 1개·지도",
+        "방문 2~3일 전 예약 필수"
+      ],
+      "note": "바다 가까운 독채 스테이라 4인까지 묵을 수 있어요. · 블로그 1,000자에 사진 15장, 영상 1개, 지정 키워드 3회, 지도까지 요구하는 편입니다. · 방문 2~3일 전 예약이 필수이고 당일 예약은 안 됩니다. · 마감 12/17.",
+      "image": null,
+      "url": "https://www.doolpick.com/campaigns/769210",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-16",
+      "addedAt": "2026-12-16"
     }
   ]
 };
