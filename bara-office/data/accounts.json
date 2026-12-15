@@ -46,10 +46,30 @@
       "title": "블로그 · SNS · 웹앱 · 개발",
       "items": [
         {
-          "name": "네이버",
+          "name": "네이버 (본계정)",
           "host": "naver.com",
           "id": "allmine1981",
-          "note": "블로그 · 클립 · 메일"
+          "note": "블로그(allmine1981) · 클립 · 메일"
+        },
+        {
+          "name": "네이버 (리츠인 · gpcoco)",
+          "host": "naver.com",
+          "id": "allmine_81",
+          "note": "gpcoco 블로그 · 크몽 연동"
+        },
+        {
+          "name": "노벨피아 (리츠인)",
+          "host": "novelpia.com",
+          "id": "allmine1981@naver.com",
+          "note": "웹소설 연재 · 작가 PIA4363450"
+        },
+        {
+          "name": "포스타입 (리츠인 웹툰)",
+          "host": "postype.com",
+          "id": "구글 간편로그인 (allmine19811981@gmail.com)",
+          "copy": "allmine19811981@gmail.com",
+          "method": true,
+          "note": "@ritsuin-toon · AI 웹툰 연재"
         },
         {
           "name": "쓰레드",
@@ -70,10 +90,16 @@
           "note": "@oneul_deuktem_card · 릴스"
         },
         {
-          "name": "유튜브",
+          "name": "유튜브 (나나난나 · 나나)",
           "host": "youtube.com",
           "id": "nanananananann32@gmail.com",
           "note": "@naong_nabi_cat · @naongandnabi"
+        },
+        {
+          "name": "유튜브 (리츠인)",
+          "host": "youtube.com",
+          "id": "allmine19811981@gmail.com",
+          "note": "@office_cider_kr · @silok_mystery_kr"
         },
         {
           "name": "틱톡",
@@ -102,6 +128,12 @@
           "note": "오늘도득템 · 바라 비서실 · meritz-box"
         },
         {
+          "name": "클라우드플레어 (리츠인)",
+          "host": "cloudflare.com",
+          "id": "allmine19811981@gmail.com",
+          "note": "smart-calc-kr-cvv.pages.dev 배포"
+        },
+        {
           "name": "구글",
           "host": "google.com",
           "id": "allmine19811981@gmail.com",
@@ -127,7 +159,7 @@
           "note": "파트너스 · 인플루언서"
         },
         {
-          "name": "G마켓",
+          "name": "G마켓 (큐레이터)",
           "host": "gmarket.co.kr",
           "id": "네이버 간편로그인 (allmine1981)",
           "copy": "allmine1981",
@@ -135,10 +167,16 @@
           "note": "큐레이터 · 스마일배송 · 네이버 버튼으로 로그인"
         },
         {
-          "name": "크몽",
+          "name": "G마켓 (개인 쇼핑 · 리츠인)",
+          "host": "gmarket.co.kr",
+          "id": "baby2love",
+          "note": "개인 쇼핑 (Vault 저장)"
+        },
+        {
+          "name": "크몽 (리츠인)",
           "host": "kmong.com",
-          "id": "네이버 간편로그인 (allmine1981)",
-          "copy": "allmine1981",
+          "id": "네이버 간편로그인 (allmine_81)",
+          "copy": "allmine_81",
           "method": true,
           "note": "8개 서비스 판매중 · 네이버 버튼으로 로그인"
         },
@@ -149,10 +187,16 @@
           "note": "전자책 · 학습플래너 출간 (Live 6)"
         },
         {
-          "name": "미리캔버스",
+          "name": "미리캔버스 (기존)",
           "host": "designhub.miricanvas.com",
           "id": "allmine1981@naver.com",
           "note": "템플릿 판매"
+        },
+        {
+          "name": "미리캔버스 (리츠인)",
+          "host": "designhub.miricanvas.com",
+          "id": "allmine19811981@gmail.com",
+          "note": "ritsuin 계정 · PNG 디자인 요소 20종"
         },
         {
           "name": "셔터스톡",
