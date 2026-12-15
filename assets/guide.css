@@ -179,6 +179,30 @@
 }
 .g-takeaway p{margin-top:8px;font-size:13px;font-weight:700;line-height:1.7;color:#8E3A20;letter-spacing:-.35px}
 
+/* 계산기 상호 링크 상자 — 앞머리에 calc: 주소를 넣은 글에만 (2026-12-15)
+   가이드 글은 외부 <a href> 0개 원칙이라 <button data-ext> 로 두고 글 안 스크립트가 새 탭으로 엽니다. */
+.g-calcbox{
+  margin:14px 16px 0;padding:13px 14px;
+  background:linear-gradient(180deg,#FFF9F4 0%,#FFFFFF 78%);
+  border:1px solid #FFDCCB;border-radius:16px;box-shadow:var(--shadow);
+}
+.g-calcbox-k{
+  display:inline-block;font-size:10px;font-weight:900;letter-spacing:-.2px;
+  color:#fff;background:var(--coral);border-radius:6px;padding:2px 7px;
+}
+.g-calcbox-t{margin:7px 0 0;font-size:13.5px;font-weight:900;letter-spacing:-.45px;line-height:1.45;color:var(--ink)}
+.g-calcbox-n{margin:5px 0 0;font-size:12px;line-height:1.65;color:var(--ink-3);letter-spacing:-.3px;word-break:keep-all}
+.g-calcbox-btn{
+  display:flex;align-items:center;justify-content:center;gap:5px;
+  width:100%;height:42px;margin-top:11px;border:0;border-radius:12px;
+  background:#FF5A36;color:#fff;font-family:inherit;
+  font-size:13px;font-weight:900;letter-spacing:-.35px;
+  box-shadow:0 8px 16px -12px rgba(180,57,28,.95);
+  cursor:pointer;
+}
+.g-calcbox-btn:active{background:#EE4A26}
+.g-calcbox-btn .ic{width:14px;height:14px;color:#fff}
+
 /* 이어서 읽기 */
 .g-more{margin:20px 16px 0}
 .g-more-h{font-size:12px;font-weight:800;color:var(--ink-2);letter-spacing:-.4px;padding-left:2px}

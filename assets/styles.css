@@ -679,6 +679,39 @@ h1,h2,h3,p{margin:0}
 .foot-brand strong{font-size:13.5px;font-weight:800;letter-spacing:-.5px}
 .foot-brand p{margin-top:4px;font-size:11px;color:var(--ink-3);line-height:1.55}
 
+/* ───────── 🏆 첫선 AI 등단전 '오늘의 1표' 슬림 배너 (2026-12-15)
+   첫선(cheotseon.com) 등단관에 올린 출품작의 응원 투표로 바로 보냅니다.
+   목록을 밀지 않도록 1줄(약 34px) 높이로 두고, 390px·320px 에서 줄바꿈 없이
+   말줄임으로 줄어듭니다(투표 칩은 항상 남습니다). 문구에는 단계·순위를 쓰지 않습니다. */
+.vote-banner{
+  display:flex;align-items:center;gap:7px;
+  margin:10px 16px 0;padding:6px 7px 6px 9px;min-height:34px;
+  border-radius:12px;
+  background:linear-gradient(100deg,#FFF7EE 0%,#FFEEE2 62%,#FFE6D5 100%);
+  border:1px solid #FFD6C0;
+  box-shadow:0 8px 16px -16px rgba(180,57,28,.9);
+  color:#8A3B12;
+}
+.vote-banner:active{background:#FFF3E7}
+.vb-ico{flex:none;font-size:14px;line-height:1}
+.vb-txt{
+  flex:1;min-width:0;font-size:11px;font-weight:700;letter-spacing:-.35px;line-height:1.3;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#8A3B12;
+}
+.vb-txt b{font-weight:900;color:#B4391C}
+.vb-go{
+  flex:none;display:flex;align-items:center;gap:2px;
+  height:24px;padding:0 8px;border-radius:8px;
+  background:#FF5A36;color:#fff;
+  font-size:10.5px;font-weight:900;letter-spacing:-.25px;
+  box-shadow:0 3px 8px -5px rgba(180,57,28,.9);
+}
+.vb-go .ic{width:11px;height:11px;color:#fff}
+@media (max-width:340px){
+  .vote-banner{margin-left:12px;margin-right:12px;padding-left:8px}
+  .vb-txt{font-size:10.5px}
+}
+
 /* ───────── 🏆 선봄 AI 부업 박람회 출품작 배지 (2026-12-06)
    첫 화면 한 칸 — 옛 '지금 많이 찾는 시즌 TOP 3'(약 153px) 자리를 이 배지(약 76px)로 바꿨습니다.
    선봄이 발급한 공식 배지(180×40 · seonbom.com/badge.svg)를 원래 크기로 두고,
