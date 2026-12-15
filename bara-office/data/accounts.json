@@ -1,21 +1,49 @@
 {
-  "version": "2026-12-01T03:10:00+09:00",
-  "updatedLabel": "12월 1일 정리",
-  "notice": "비밀번호·인증번호·카드·전화번호·주소는 여기에 없어. 아이디와 연결 방식만 모았어.",
-  "count": 26,
+  "version": "2026-12-15T13:18:00+09:00",
+  "updatedLabel": "12월 15일 정리",
+  "notice": "비밀번호·인증번호·카드·전화번호·주소는 공개 페이지에 올리지 않았어. 아이디와 연결 방식만 모았어. (전화번호 포함 전체는 피클 미니앱 '바라 전체 분류함' 참고)",
+  "count": 36,
   "sheet": {
     "title": "바라님 수익화 3축 통합 대시보드",
     "url": "https://docs.google.com/spreadsheets/d/1zSjbsrVE2X3jbgPgm5oT2ZJBOMhTWCFj_OwDjYEqq0o/edit",
     "account": "allmine19811981@gmail.com",
-    "tabs": ["일별_종합", "부업_승인현황", "공모전_진행현황"],
+    "tabs": ["일별_종합", "부업_승인현황", "공모전_진행현황", "계정_총정리"],
     "auto": "매일 06:17 아침 브리핑이 한 줄씩 자동 누적",
     "note": "전날 성과(쓰레드·4사 제휴·유튜브·오늘도득템)와 부업·공모전 변동이 자동으로 쌓여."
   },
   "groups": [
     {
+      "id": "pickles",
+      "emoji": "🤖",
+      "title": "피클 · 뮤즈 3계정 총정리 (전화번호 제외)",
+      "items": [
+        {
+          "name": "실사용폰 — 나나난나 · 뽀송이",
+          "host": "pickle.com",
+          "id": "피클(카카오) baby2love@hanmail.net / 뮤즈(구글) allmine19811981@gmail.com",
+          "copy": "baby2love@hanmail.net",
+          "note": "나나난나(@kanghyeyeong6): 유튜브 한·영, 틱톡, 오늘도득템, 메리츠, 체험단·공모전 / 뽀송이(뮤즈): 쓰레드, 인스타, 블로그(allmine1981)·클립, gpcoco 유튜브 3개"
+        },
+        {
+          "name": "법인폰 — 리츠인 · 몽실이",
+          "host": "pickle.com",
+          "id": "피클(카카오) allmine1981@naver.com / 뮤즈(구글) nanananananann32@gmail.com",
+          "copy": "allmine1981@naver.com",
+          "note": "리츠인(@gang54): 한글 유튜브 2개, 노벨피아, 포스타입, 크몽 8종, 미리캔버스(ritsuin), 블로그(gpcoco), 스마트 계산기 허브 / 몽실이(뮤즈): 인스타툰(@naong_nabi)"
+        },
+        {
+          "name": "인증폰 — 나나 · 말랑이",
+          "host": "pickle.com",
+          "id": "피클(카카오) nanananananann32@gmail.com / 뮤즈(구글) gpcoco1981@gmail.com",
+          "copy": "nanananananann32@gmail.com",
+          "note": "나나(@kangnana5): 영어 유튜브 2개, X·뽐뿌(12/15~), Gumroad·KDP, 해외 4속성·서치콘솔, 6인 팀 톡방, Codegeist·첫선 / 말랑이(뮤즈): 웹툰 제작(리츠인 원작)"
+        }
+      ]
+    },
+    {
       "id": "sns",
       "emoji": "📱",
-      "title": "블로그 · SNS · 웹앱",
+      "title": "블로그 · SNS · 웹앱 · 개발",
       "items": [
         {
           "name": "네이버",
@@ -27,7 +55,7 @@
           "name": "쓰레드",
           "host": "threads.com",
           "id": "naong_nabi",
-          "note": "@naong_nabi · 매일 4회 발행"
+          "note": "@naong_nabi · 매일 발행"
         },
         {
           "name": "인스타그램 (본계정)",
@@ -54,10 +82,24 @@
           "note": "@naongnabi · 해외용"
         },
         {
+          "name": "X (트위터)",
+          "host": "x.com",
+          "id": "allmine1981@naver.com",
+          "note": "@oneuldeuktem · 12/15 나나 이관"
+        },
+        {
           "name": "핀터레스트",
           "host": "pinterest.com",
           "id": "allmine19811981@gmail.com",
           "note": "naongnabi · 유입용"
+        },
+        {
+          "name": "깃허브 (GitHub)",
+          "host": "github.com",
+          "id": "구글 간편로그인 (naongnabi)",
+          "copy": "naongnabi",
+          "method": true,
+          "note": "오늘도득템 · 바라 비서실 · meritz-box"
         },
         {
           "name": "구글",
@@ -98,13 +140,13 @@
           "id": "네이버 간편로그인 (allmine1981)",
           "copy": "allmine1981",
           "method": true,
-          "note": "전자책 · 외주 판매 · 네이버 버튼으로 로그인"
+          "note": "8개 서비스 판매중 · 네이버 버튼으로 로그인"
         },
         {
           "name": "아마존 KDP",
           "host": "amazon.com",
           "id": "allmine1981@naver.com",
-          "note": "전자책 · 학습플래너 출간"
+          "note": "전자책 · 학습플래너 출간 (Live 6)"
         },
         {
           "name": "미리캔버스",
@@ -146,7 +188,7 @@
           "name": "라인 크리에이터스",
           "host": "line.me",
           "id": "allmine19811981@gmail.com",
-          "note": "이모티콘 8세트"
+          "note": "이모티콘 8세트 On Sale"
         },
         {
           "name": "비비드",
@@ -161,7 +203,7 @@
     {
       "id": "etc",
       "emoji": "🛍️",
-      "title": "체험단 · 쇼핑 · 기타",
+      "title": "체험단 · 커뮤니티 · 공모전 · 기타",
       "items": [
         {
           "name": "레뷰",
@@ -180,6 +222,46 @@
           "host": "tqueens.net",
           "id": "allmine19811981@gmail.com",
           "note": "배송형 체험단"
+        },
+        {
+          "name": "뽐뿌",
+          "host": "ppomppu.co.kr",
+          "id": "구글 간편로그인 (allmine19811981@gmail.com)",
+          "copy": "allmine19811981@gmail.com",
+          "method": true,
+          "note": "나옹이나비 · 12/15 나나 이관"
+        },
+        {
+          "name": "슈퍼투데이",
+          "host": "suto.co.kr",
+          "id": "구글 간편로그인 (allmine19811981@gmail.com)",
+          "copy": "allmine19811981@gmail.com",
+          "method": true,
+          "note": "앱테크 · 이벤트 커뮤니티"
+        },
+        {
+          "name": "YBM북샘",
+          "host": "ybmbooksam.com",
+          "id": "allmine1981 (구글 연동)",
+          "copy": "allmine1981",
+          "method": true,
+          "note": "YBM 부스터 AI영상 공모전 접수"
+        },
+        {
+          "name": "마이리얼트립",
+          "host": "myrealtrip.com",
+          "id": "네이버 간편로그인",
+          "copy": "allmine1981",
+          "method": true,
+          "note": "골든티켓 항공권 이벤트"
+        },
+        {
+          "name": "속초피크",
+          "host": "sokchopeak.com",
+          "id": "네이버 간편로그인",
+          "copy": "allmine1981",
+          "method": true,
+          "note": "여행 · 숙박"
         },
         {
           "name": "무신사",
