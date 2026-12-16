@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-15T17:55:00+09:00",
-  "updatedLabel": "12월 15일 통합 정리 · 사이트 바로가기 연결",
+  "version": "2026-12-16T13:15:00+09:00",
+  "updatedLabel": "12월 16일 · 디저트 로판 소설방 · 컴투스 Hive 추가",
   "notice": "비밀번호·인증번호·카드·전화번호·주소는 공개 페이지에 올리지 않았어. 나나난나·리츠인·나나의 모든 연결 사이트 아이디와 로그인 방식만 모았어.",
-  "count": 57,
+  "count": 59,
   "sheet": {
     "title": "바라님 수익화 3축 통합 대시보드",
     "url": "https://docs.google.com/spreadsheets/d/1zSjbsrVE2X3jbgPgm5oT2ZJBOMhTWCFj_OwDjYEqq0o/edit",
@@ -44,7 +44,7 @@
           "url": "https://pickle.com/",
           "id": "피클(카카오) nanananananann32@gmail.com / 뮤즈(구글) gpcoco1981@gmail.com",
           "copy": "nanananananann32@gmail.com",
-          "note": "나나(@kangnana5): 영어 유튜브 2개(@crystalcut_us·@deepfactvault_us), X(@oneuldeuktem·@selleropslab)·뽐뿌(나옹이나비), Gumroad·KDP·Play Books, 해외 4속성·GSC·Bing, REP27·Veribl·Hospitable·Euverify, 6인 팀 톡방, Codegeist·AladdinX / 말랑이(뮤즈): 웹툰 제작(리츠인 원작)"
+          "note": "나나(@kangnana5): 영어 유튜브 2개(@crystalcut_us·@deepfactvault_us), X(@oneuldeuktem·@selleropslab)·뽐뿌(나옹이나비), Gumroad·KDP·Play Books, 해외 4속성·GSC·Bing, REP27·Veribl·Hospitable·Euverify, 6인 팀 톡방, Codegeist·AladdinX, 디저트 로판 업로드 / 말랑이(뮤즈): 디저트 로판 〈황태자님, 디저트는 하루 한 번만요〉 집필 (웹툰 중단)"
         }
       ]
     },
@@ -81,7 +81,14 @@
           "id": "구글 간편로그인 (allmine19811981@gmail.com)",
           "copy": "allmine19811981@gmail.com",
           "method": true,
-          "note": "@ritsuin-toon · AI 웹툰 연재"
+          "note": "@ritsuin-toon · 웹툰 연재 중단 (비공개 정리)"
+        },
+        {
+          "name": "말랑이 소설방 (디저트 로판)",
+          "host": "ritsuin-muse-room.allmine19811981.workers.dev",
+          "url": "https://ritsuin-muse-room.allmine19811981.workers.dev/?key=2b7ddf41f6fefb2f2d25b40e0c18627d4a1a0a666af2aa15&as=강혜영",
+          "id": "강혜영 (혜영비서·나나·리츠인·말랑이)",
+          "note": "〈황태자님, 디저트는 하루 한 번만요〉 아침 브리핑 검수 · 나나 업로드"
         },
         {
           "name": "쓰레드",
@@ -405,6 +412,13 @@
           "copy": "allmine1981@naver.com",
           "method": true,
           "note": "계정 없이 폼 접수 · 첫선 CS-R1-E0037/E0038"
+        },
+        {
+          "name": "컴투스 Hive (제우스 공모전)",
+          "host": "withhive.com",
+          "url": "https://zeus.com2us.com/community/art",
+          "id": "allmine19811981@gmail.com",
+          "note": "컴투스 제우스 공모전용 가입 (게임 캐릭터 생성 후 글쓰기)"
         }
       ]
     },
