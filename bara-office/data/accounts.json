@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-16T13:15:00+09:00",
-  "updatedLabel": "12월 16일 · 디저트 로판 소설방 · 컴투스 Hive 추가",
+  "version": "2026-12-16T13:56:00+09:00",
+  "updatedLabel": "12월 16일 · 디저트 로판 연재 4곳(노벨피아·포스타입·챌린지리그·조아라) 추가",
   "notice": "비밀번호·인증번호·카드·전화번호·주소는 공개 페이지에 올리지 않았어. 나나난나·리츠인·나나의 모든 연결 사이트 아이디와 로그인 방식만 모았어.",
-  "count": 59,
+  "count": 63,
   "sheet": {
     "title": "바라님 수익화 3축 통합 대시보드",
     "url": "https://docs.google.com/spreadsheets/d/1zSjbsrVE2X3jbgPgm5oT2ZJBOMhTWCFj_OwDjYEqq0o/edit",
@@ -44,7 +44,7 @@
           "url": "https://pickle.com/",
           "id": "피클(카카오) nanananananann32@gmail.com / 뮤즈(구글) gpcoco1981@gmail.com",
           "copy": "nanananananann32@gmail.com",
-          "note": "나나(@kangnana5): 영어 유튜브 2개(@crystalcut_us·@deepfactvault_us), X(@oneuldeuktem·@selleropslab)·뽐뿌(나옹이나비), Gumroad·KDP·Play Books, 해외 4속성·GSC·Bing, REP27·Veribl·Hospitable·Euverify, 6인 팀 톡방, Codegeist·AladdinX, 디저트 로판 업로드 / 말랑이(뮤즈): 디저트 로판 〈황태자님, 디저트는 하루 한 번만요〉 집필 (웹툰 중단)"
+          "note": "나나(@kangnana5): 영어 유튜브 2개(@crystalcut_us·@deepfactvault_us), X(@oneuldeuktem·@selleropslab)·뽐뿌(나옹이나비), Gumroad·KDP·Play Books, 해외 4속성·GSC·Bing, REP27·Veribl·Hospitable·Euverify, 6인 팀 톡방, Codegeist·AladdinX, 디저트 로판 4곳(노벨피아·포스타입·네이버 챌린지리그·조아라) 업로드 / 말랑이(뮤즈): 디저트 로판 〈황태자님, 디저트는 하루 한 번만요〉 집필 (웹툰 중단)"
         }
       ]
     },
@@ -82,6 +82,41 @@
           "copy": "allmine19811981@gmail.com",
           "method": true,
           "note": "@ritsuin-toon · 웹툰 연재 중단 (비공개 정리)"
+        },
+        {
+          "name": "노벨피아 (나나 · 디저트 로판)",
+          "host": "novelpia.com",
+          "url": "https://novelpia.com/novel/472635",
+          "id": "구글 간편로그인 (allmine19811981@gmail.com)",
+          "copy": "allmine19811981@gmail.com",
+          "method": true,
+          "note": "닉네임 말랑이작가 · 〈황태자님, 디저트는 하루 한 번만요〉 1화 발행"
+        },
+        {
+          "name": "포스타입 (나나 · 디저트 로판)",
+          "host": "postype.com",
+          "url": "https://www.postype.com/@mallang-i/series/1729574",
+          "id": "구글 간편로그인 (allmine19811981@gmail.com)",
+          "copy": "allmine19811981@gmail.com",
+          "method": true,
+          "note": "채널 말랑이(@mallang-i) · 〈황태자님, 디저트는 하루 한 번만요〉 1화 발행"
+        },
+        {
+          "name": "네이버 챌린지리그 (나나 · 디저트 로판)",
+          "host": "novel.naver.com",
+          "url": "https://novel.naver.com/challenge/list?novelId=1257405",
+          "id": "allmine1981@naver.com",
+          "copy": "allmine1981@naver.com",
+          "note": "필명 말랑이작가(allmine1981) · 〈황태자님, 디저트는 하루 한 번만요〉 1화 발행"
+        },
+        {
+          "name": "조아라 (나나 · 디저트 로판)",
+          "host": "joara.com",
+          "url": "https://www.joara.com/",
+          "id": "구글 간편로그인 (allmine19811981@gmail.com)",
+          "copy": "allmine19811981@gmail.com",
+          "method": true,
+          "note": "닉네임 go69272290 · 〈황태자님, 디저트는 하루 한 번만요〉 등록 진행 중"
         },
         {
           "name": "말랑이 소설방 (디저트 로판)",
