@@ -8,8 +8,83 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-17T07:05:00+09:00",
+  "updatedAt": "2026-12-18T06:50:00+09:00",
   "items": [
+    {
+      "id": "exp-rplace-xxo-smartwatch",
+      "cat": "exp",
+      "hot": null,
+      "platform": "리뷰플레이스",
+      "pkey": "etc",
+      "tag": "가전·디지털",
+      "title": "[xxo] 스마트워치 블로그 체험단 (0원 배송형)",
+      "highlight": "0원 배송형",
+      "highlightSub": "모집 10명 · 신청 568명",
+      "deadline": "2026-12-20",
+      "deadlineText": null,
+      "meta": [
+        "리뷰플레이스 326302",
+        "블로그 1,000자 + 사진 15장 + 짧은 영상 1개",
+        "발표 12/21 · 리뷰 12/22~2027-01-03"
+      ],
+      "note": "0원 무료배송 스마트워치 체험단이에요. · 40~60대 대상 캠페인이고 짧은 영상 1개는 본문에 넣는 방식이에요. · 신청 시 동의서 받을 메일 주소를 적어야 해요.",
+      "image": null,
+      "url": "https://www.reviewplace.co.kr/pr/?id=326302",
+      "cta": "캠페인 보기",
+      "verifiedAt": "2026-12-18",
+      "addedAt": "2026-12-18"
+    },
+    {
+      "id": "exp-play-2hosun-tenant",
+      "cat": "exp",
+      "hot": null,
+      "platform": "요즘것들",
+      "pkey": "etc",
+      "tag": "공연·영화",
+      "title": "연극 '2호선세입자' 초대권 이벤트 (1매 2인)",
+      "highlight": "초대권 2인",
+      "highlightSub": "회차별 5쌍 · 신청 11명",
+      "deadline": "2026-12-20",
+      "deadlineText": null,
+      "meta": [
+        "JS아트홀(송파) 12/25~12/27 회차 선택",
+        "1매 2인 · 회차별 5쌍 추첨",
+        "발표 12/21 · 요즘것들 로그인 필요"
+      ],
+      "note": "연극 초대권 이벤트예요. · 12/25(금) 20시·12/26(토) 20시·12/27(일) 17시 중 회차를 골라 신청해요. · 경쟁이 낮은 편이라(회차별 11명 응모) 노려볼 만해요.",
+      "image": null,
+      "url": "https://www.allforyoung.com/events/%EC%97%B0%EA%B7%B9-2%ED%98%B8%EC%84%A0%EC%84%B8%EC%9E%85%EC%9E%90-%EC%B4%88%EB%8C%80%EA%B6%8C-%EC%9D%B4%EB%B2%A4%ED%8A%B8-6g2bui1t",
+      "cta": "이벤트 보기",
+      "verifiedAt": "2026-12-18",
+      "addedAt": "2026-12-18"
+    },
+    {
+      "id": "quiz-hamkke-school-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "교육부·EBS",
+      "pkey": "gov",
+      "tag": "편의점",
+      "title": "2026년 함께학교 이용자 만족도 조사 — 편의점 5천원 100명",
+      "highlight": "편의점 5천원 100명",
+      "highlightSub": "11문항 · 발표 12/22",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-21",
+      "deadlineText": null,
+      "meta": [
+        "교육부·EBS 함께학교",
+        "구글폼 11문항 · 약 3분",
+        "발표 12/22 · 로그인 불필요"
+      ],
+      "note": "교육 소통 플랫폼 '함께학교' 만족도 조사예요. · 회원 유형에서 '일반'을 골라도 참여할 수 있어요. · 경품은 편의점 모바일 상품권 5,000원권 100명이에요.",
+      "image": null,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdN4V48Uu7FZbzPlMogxyxXrI4RCx31qIGQZ5ve9L1_ZxNAsw/viewform",
+      "cta": "설문 참여",
+      "verifiedAt": "2026-12-18",
+      "addedAt": "2026-12-18"
+    },
     {
       "id": "exp-revu-suwon-instar",
       "cat": "exp",
@@ -3368,33 +3443,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-12-04"
     },
     {
-      "id": "quiz-energy-e2u-campaign",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "가전·디지털",
-      "title": "에너지정보문화재단 웹사이트·E2U 홍보캠페인 이벤트",
-      "highlight": "맥북 네오·에어팟 프로3 등 313명",
-      "highlightSub": "5단계 · 5분",
-      "answer": [
-        "에너지정책소통센터"
-      ],
-      "deadline": "2026-12-17",
-      "deadlineText": null,
-      "meta": [
-        "한국에너지정보문화재단",
-        "맥북 네오·에어팟 프로3·올리브영 3만원·메가커피 · 313명 추첨",
-        "퀴즈 1문항 + 만족도 조사"
-      ],
-      "note": "구글폼 5단계예요. · 사이트 안내의 '에너지정책소통센터'가 정답이고, 3페이지부터 만족도 문항이 많아 5분쯤 걸려요. · 5단계 5분이 걸리지만 313명 추첨에 노트북·이어폰까지 있어 경품 규모가 큰 편이에요.",
-      "image": null,
-      "url": "https://forms.gle/H2HsF2KXPA2Kn7Z8A",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-09",
-      "addedAt": "2026-12-07"
-    },
-    {
       "id": "quiz-gsis-dec-quiz",
       "cat": "quiz",
       "hot": null,
@@ -3421,54 +3469,6 @@ window.DEUKTEM_DATA = {
       "cta": "퀴즈 풀기",
       "verifiedAt": "2026-12-10",
       "addedAt": "2026-12-10"
-    },
-    {
-      "id": "exp-revu-damyang-unknown-hotel",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "여행·숙박",
-      "title": "[담양] 언노운호텔 1박 숙박권 (4인까지)",
-      "highlight": "0원 숙박",
-      "highlightSub": "모집 6명 · 신청 13명",
-      "deadline": "2026-12-17",
-      "deadlineText": null,
-      "meta": [
-        "전남 담양읍 · 죽녹원·관방제림 근처",
-        "4인 제한 · 금·토·공휴일 전날 불가",
-        "발표 12/18 · 콘텐츠 12/19~1/2"
-      ],
-      "note": "경쟁률 1:2로 지금 열린 숙박 캠페인 중 가장 낮아요. · 금요일·토요일·공휴일 전날은 체험할 수 없어서 평일 일정이 필요합니다. · 블로그 1,000자에 사진 15장, 15초 영상, 지도까지 넣는 미션이에요. · 100% 예약제라 예약 후 노쇼하면 숙박비를 물어야 하니 날짜를 확정하고 신청하세요.",
-      "image": null,
-      "url": "https://www.revu.net/campaign/1451434",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-12",
-      "addedAt": "2026-12-12"
-    },
-    {
-      "id": "exp-revu-bucheon-ever-hotel",
-      "cat": "exp",
-      "hot": null,
-      "platform": "레뷰",
-      "pkey": "revu",
-      "tag": "여행·숙박",
-      "title": "[부천] 에버호텔 숙박 또는 대실 이용권 (2인)",
-      "highlight": "0원 숙박",
-      "highlightSub": "모집 3명 · 신청 20명",
-      "deadline": "2026-12-17",
-      "deadlineText": null,
-      "meta": [
-        "경기 부천 상동역 도보 10분 · 서울에서 지하철로 이동",
-        "2인 제한 · 일~목 숙박 / 월~금 대실",
-        "발표 12/21 · 콘텐츠 12/22~1/7"
-      ],
-      "note": "서울에서 가까워서 부담 없이 다녀올 수 있는 숙박 캠페인이에요. · 12/24와 12/31, 공휴일 전날은 체험할 수 없습니다. · 객실 장면을 15초 이상 찍는 영상 미션이 하나 들어 있어요. · 예약 후 당일 취소하면 숙박비를 100% 물어야 하니 일정을 먼저 정하세요.",
-      "image": null,
-      "url": "https://www.revu.net/campaign/1452561",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-12",
-      "addedAt": "2026-12-12"
     },
     {
       "id": "quiz-ktxmag-reader-survey",
@@ -3982,30 +3982,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-12-14"
     },
     {
-      "id": "apptech-shinhan-apptech-cake-2cha",
-      "cat": "apptech",
-      "hot": null,
-      "platform": "신한카드 SOL페이",
-      "pkey": "shinhan",
-      "tag": "앱테크·경품",
-      "title": "신한카드 SOL페이 앱테크 연말선물 2차 — 투썸 파베 초콜릿 케이크",
-      "highlight": "투썸 케이크 30명",
-      "highlightSub": "앱 전용 · 12/11~12/17 · 지급 12/23",
-      "deadline": "2026-12-17",
-      "deadlineText": null,
-      "meta": [
-        "SOL페이 앱 '앱테크'에서 응모 · 웹에서는 응모 불가",
-        "'인기' 뱃지 서비스(매시간황금알·포인트팡팡 등) 1회 이상 참여",
-        "마케팅 수신 동의 필요 · 경품은 쏠페이 기프트샵 보관함으로"
-      ],
-      "note": "연말 행사가 1·2·3차로 나뉘어 있고 회차마다 중복 참여할 수 있어요. · 2차는 12/17까지, 투썸 파베 초콜릿 케이크(쁘띠) 30명이고 지급은 12/23(수)입니다. · 3차는 12/21~27에 투썸 스초생 프리지에 10명을 줍니다. · 응모만 하면 끝이 아니라 그 회차 기간에 '인기' 뱃지 서비스 미션을 한 번 완료해야 당첨 대상이 되고, 마케팅 수신에 동의돼 있지 않으면 당첨 앱푸시가 오지 않습니다.",
-      "image": null,
-      "url": "https://www.shinhancard.com/pconts/html/benefit/event/2015027_2239.html",
-      "cta": "이벤트 보기",
-      "verifiedAt": "2026-12-14",
-      "addedAt": "2026-12-14"
-    },
-    {
       "id": "quiz-seoul-daum-night",
       "cat": "quiz",
       "hot": null,
@@ -4031,33 +4007,6 @@ window.DEUKTEM_DATA = {
       "cta": "이벤트 참여하기",
       "verifiedAt": "2026-12-14",
       "addedAt": "2026-12-14"
-    },
-    {
-      "id": "quiz-tax-tribunal-cases",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "조세심판원",
-      "pkey": "gov",
-      "tag": "투표",
-      "title": "2026년 우수심판례 대국민 투표",
-      "highlight": "상품권 50만원 · 교보 5만원",
-      "highlightSub": "15건 중 2건 · 네이버페이 1만원 100명",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-17",
-      "deadlineText": null,
-      "meta": [
-        "조세심판원 · 국무총리실 블로그 안내",
-        "15건 중 2건 선택 + 선정 이유",
-        "1등 상품권 50만원 1명 · 교보 5만원 10명 · 네이버페이 1만원 100명"
-      ],
-      "note": "올해 우수 심판례 15건 중 2건을 고르는 투표예요. · 선정 이유를 100자 이상 쓰면 교보문고 5만원권 추첨 대상이 되니 두 칸 모두 채우는 게 좋아요. · 생활과 가까운 사례로 ‘생애최초 주택 취득세 감면(전입 지연)’과 ‘명의도용 제2차 납세의무’가 읽기 좋습니다. · 마감 12/17 23:59.",
-      "image": null,
-      "url": "https://form.naver.com/response/Ab8mFY6c0tH",
-      "cta": "투표 참여",
-      "verifiedAt": "2026-12-15",
-      "addedAt": "2026-12-15"
     },
     {
       "id": "contest-jeju-ai-music",
@@ -4128,78 +4077,6 @@ window.DEUKTEM_DATA = {
       "image": null,
       "url": "https://nexmuse.kr/",
       "cta": "대회 보기",
-      "verifiedAt": "2026-12-15",
-      "addedAt": "2026-12-15"
-    },
-    {
-      "id": "exp-doolpick-072-stay",
-      "cat": "exp",
-      "hot": null,
-      "platform": "가보자체험단",
-      "pkey": "etc",
-      "tag": "숙박",
-      "title": "[강원 고성] 072스테이 1박 숙박권 (2인 기준)",
-      "highlight": "70만원 상당 1박",
-      "highlightSub": "모집 2명 · 신청 19명",
-      "deadline": "2026-12-17",
-      "deadlineText": null,
-      "meta": [
-        "둘픽 771732 · 가보자체험단",
-        "2인 기준 · 최대 4명·강아지 2마리까지",
-        "발표 12/18 · 리뷰 12/19~2027-01-16"
-      ],
-      "note": "강원 고성 애견동반 독채 숙소 1박권이에요. · 블로그와 네이버 클립을 둘 다 올려야 해서 클립을 할 수 있어야 신청할 수 있습니다. · 성수기·주말은 일요일만 가능하고 예약은 전화로 해야 합니다. · 모집 2명에 19명이 신청해 경쟁이 9.5:1로 높은 편입니다.",
-      "image": null,
-      "url": "https://www.doolpick.com/campaigns/771732",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-15",
-      "addedAt": "2026-12-15"
-    },
-    {
-      "id": "exp-gnm-sangju-eunmorae",
-      "cat": "exp",
-      "hot": null,
-      "platform": "강남맛집",
-      "pkey": "etc",
-      "tag": "숙박",
-      "title": "[경남 남해] 상주은모래스테이 1박 숙박권 (2인 기준)",
-      "highlight": "15만원 상당 1박",
-      "highlightSub": "모집 2명 · 신청 13명",
-      "deadline": "2026-12-17",
-      "deadlineText": null,
-      "meta": [
-        "둘픽 769228 · 강남맛집 체험단",
-        "2인 기준 · 금·토 입실 불가",
-        "발표 12/18 · 리뷰 12/19~2027-01-08"
-      ],
-      "note": "남해 보리암 근처 감성 숙소 1박권이에요. · 리뷰는 블로그 하나만 쓰면 되고 사진 15장·1,000자·지도 링크·동영상 1개가 미션입니다. · 인물이 꼭 나와야 하지만 앞모습 대신 옆모습·뒷모습도 됩니다. · 네이버 클립이나 인스타를 함께 올리면 선정 확률이 높아집니다. · 마감 12/17, 경쟁 6.5:1.",
-      "image": null,
-      "url": "https://www.doolpick.com/campaigns/769228",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-15",
-      "addedAt": "2026-12-15"
-    },
-    {
-      "id": "exp-tqueens-renpho-scale",
-      "cat": "exp",
-      "hot": null,
-      "platform": "택배의여왕",
-      "pkey": "etc",
-      "tag": "가전·디지털",
-      "title": "렌포 무드등 스마트 체중계 (87,000원 상당)",
-      "highlight": "0원 배송",
-      "highlightSub": "모집 10명 · 신청 457명",
-      "deadline": "2026-12-17",
-      "deadlineText": null,
-      "meta": [
-        "택배의여왕(디너의여왕 통합) · 배송형",
-        "블로그 800자↑·사진 15장↑·영상 1개·배너·링크",
-        "발표 12/18 · 리뷰 12/19~2027-01-02"
-      ],
-      "note": "무드등이 달린 스마트 체중계라 거실 인테리어 소품처럼 두고 매일 몸무게를 재기 좋아요. · 블로그 하나면 되고 영상 1개까지라 집에서 찍기 편합니다. · 키워드 ‘렌포·체중계·스마트체중계’를 제목과 본문, 해시태그에 정확히 넣어야 합니다. · 신청 457명에 10명이라 경쟁은 세지만 0원 배송형이에요.",
-      "image": null,
-      "url": "https://tqueens.net/taste/1697026",
-      "cta": "캠페인 보기",
       "verifiedAt": "2026-12-15",
       "addedAt": "2026-12-15"
     },
@@ -4331,30 +4208,6 @@ window.DEUKTEM_DATA = {
       "note": "2명만 뽑는데 지원이 11명이라 경쟁률 5.5:1로 낮은 편이에요. · 리뷰에 영상 1개와 매장 내부 장면, 지도·지정 태그를 넣어야 합니다. · 예약은 필수이고 방문 요일은 원문 공고에서 확인하세요. · 마감 12/18.",
       "image": null,
       "url": "https://www.doolpick.com/campaigns/730238",
-      "cta": "캠페인 보기",
-      "verifiedAt": "2026-12-16",
-      "addedAt": "2026-12-16"
-    },
-    {
-      "id": "exp-doolpick-goseong-unbongstay",
-      "cat": "exp",
-      "hot": null,
-      "platform": "둘픽",
-      "pkey": "etc",
-      "tag": "여행·숙박",
-      "title": "[강원 고성] 운봉스테이 1박 2인 (최대 4인)",
-      "highlight": "0원 숙박",
-      "highlightSub": "모집 2명 · 신청 38명 (19:1)",
-      "deadline": "2026-12-17",
-      "deadlineText": null,
-      "meta": [
-        "강원 고성 · 2인 기준 1박, 최대 4인까지",
-        "블로그 1,000자·사진 15장·영상 1개·지도",
-        "방문 2~3일 전 예약 필수"
-      ],
-      "note": "바다 가까운 독채 스테이라 4인까지 묵을 수 있어요. · 블로그 1,000자에 사진 15장, 영상 1개, 지정 키워드 3회, 지도까지 요구하는 편입니다. · 방문 2~3일 전 예약이 필수이고 당일 예약은 안 됩니다. · 마감 12/17.",
-      "image": null,
-      "url": "https://www.doolpick.com/campaigns/769210",
       "cta": "캠페인 보기",
       "verifiedAt": "2026-12-16",
       "addedAt": "2026-12-16"
