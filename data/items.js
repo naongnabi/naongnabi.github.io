@@ -243,7 +243,7 @@ window.DEUKTEM_DATA = {
         "2027-01-05~01-08 17:00 · 4회차 중 선택",
         "발표 12/29 · 기대평 남기고 응모"
       ],
-      "note": "대학로에서 오래 공연한 코미디 연극이에요. · 회차를 골라 응모하고 1인 2매를 받아요. · 새해 첫 주 평일 17시 공연이라 퇴근 전에 보기 좋아요.",
+      "note": "대학로에서 오래 공연한 코미디 연극이에요. · 회차를 골라 응모하고 1인 2매를 받아요. · 새해 첫 주 평일 17시 공연 4회차 중 하나를 골라요.",
       "image": null,
       "url": "https://www.culture.go.kr/portal/cltBnf/cltInvEvt/cltInvEvtAplyPopup.do?ivtEvntSn=2040&menuNo=200106",
       "cta": "응모하기",
