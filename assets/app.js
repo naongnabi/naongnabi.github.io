@@ -13,11 +13,19 @@
 
   var CAT = {
     deal: { label: "오늘의 특가", icon: "🔥" },
-    exp: { label: "무료 체험단", icon: "🎁" },
+    invite: { label: "초대권", icon: "🎟️" },
     quiz: { label: "경품 퀴즈", icon: "🎯" },
     contest: { label: "공모전", icon: "🏆" },
     apptech: { label: "앱테크", icon: "💸" }
   };
+
+  /* 🎟️ 초대권 탭의 묶음 — data/items.json 의 tag 값 그대로 (tools/prerender.py 의 INVITE_GROUPS 와 같아야 함) */
+  var INVITE_GROUPS = [
+    ["연극·뮤지컬", "🎭"],
+    ["클래식·공연", "🎵"],
+    ["영화", "🎬"],
+    ["전시·기타", "🖼️"]
+  ];
 
   /* ───────── 찜 (localStorage) ───────── */
   var favs = new Set(loadFavs());
@@ -72,6 +80,9 @@
      탭별 페이지(/quiz/ 등)는 <html data-default-tab="quiz"> 로 첫 탭을 지정합니다.
      기존 ?tab=… 주소도 그대로 동작합니다(주소의 tab 이 페이지 기본값보다 우선). */
   var startTab = new URLSearchParams(location.search).get("tab");
+  /* 2026-12-18 바라님 지시 — '무료 체험단'(exp) 탭을 '🎟️ 초대권'(invite)으로 바꿨습니다.
+     예전에 공유된 ?tab=exp 주소도 초대권 페이지로 이어지게 옮겨 줍니다. */
+  if (startTab === "exp") startTab = "invite";
   var PAGE_TAB = document.documentElement.getAttribute("data-default-tab");
   var TAB_PAGE = CAT[PAGE_TAB] ? PAGE_TAB : null;
   /* 예전에 공유된 /?tab=quiz 같은 주소 → 그 카테고리 페이지로 보냅니다.
@@ -158,7 +169,7 @@
   /* ───────── 상품 사진 ─────────
      데이터의 image 값(assets/thumbs/… 또는 상품 이미지 주소)이 있으면 사진을 넣고,
      없거나 불러오지 못하면 같은 자리에 카테고리 아이콘만 남겨 깨진 이미지가 보이지 않게 합니다. */
-  var CAT_ICO = { deal: "🛒", exp: "🎁", quiz: "🎯", contest: "🏆", apptech: "💸" };
+  var CAT_ICO = { deal: "🛒", invite: "🎟️", quiz: "🎯", contest: "🏆", apptech: "💸" };
 
   function thumbHTML(it, cls, lazy) {
     if (!it.image) return "";
@@ -328,7 +339,7 @@
 
   /* ───────── 자체 콘텐츠(꿀팁 가이드 카드 줄·가이드 미리 읽기·FAQ·이용 안내) 노출 ─────────
      홈 '전체' 탭에서만 목록 위에 두어 사이트 안에서 읽을 거리를 먼저 보여 주고,
-     카테고리 탭(특가·체험단·퀴즈·공모전·앱테크)에서는 카드 목록만 깔끔하게 보이도록
+     카테고리 탭(특가·초대권·퀴즈·공모전·앱테크)에서는 카드 목록만 깔끔하게 보이도록
      네 블록을 아예 숨깁니다('전체'로 돌아오면 다시 보입니다).
      · #guideStrip(가로 꿀팁 카드 줄)도 같은 규칙 — 2026-11-27 혜영 님 요청으로 카테고리 탭에서는 뺐습니다.
      탭별 페이지(/quiz/ 등)는 tools/build_tabs.py 가 이 네 블록을 HTML 에서 빼고 만들므로
@@ -355,7 +366,7 @@
     var searching = state.q.trim() !== "" || state.onlyFav;
     /* 홈(/) 첫 화면 — 카드 목록을 그리지 않습니다(2026-12-09 바라님 지시).
        첫 화면은 꿀팁 가이드·자주 묻는 질문·체류 도구(타로·계산기)만 남기고,
-       특가·체험단·퀴즈·공모전·앱테크 카드는 카테고리 페이지(/deal/ 등)에서 봅니다.
+       특가·초대권·퀴즈·공모전·앱테크 카드는 카테고리 페이지(/deal/ 등)에서 봅니다.
        검색어를 넣거나 '찜한 항목만 보기'를 켜면 그때만 164건을 대상으로 목록이 열립니다.
        (tools/prerender.py 의 LIST_AREA 의 hidden 과 짝을 맞춘 분기입니다) */
     var homePlain = !TAB_PAGE && !searching;
@@ -376,18 +387,22 @@
       }
     } else if (state.tab === "all") {
       /* 홈이 아닌데 '전체' 탭이 남아 있는 경우(주소 ?tab=all 등)는 카테고리별로 묶어 보여 줍니다. */
-      ["deal", "exp", "quiz", "contest", "apptech"].forEach(function (cat) {
+      ["deal", "invite", "quiz", "contest", "apptech"].forEach(function (cat) {
         var sub = items.filter(function (it) { return it.cat === cat; });
         if (!sub.length) return;
         groups.push({ icon: CAT[cat].icon, label: CAT[cat].label,
           items: sub, total: sub.length, head: true, cat: cat });
       });
-    } else if (state.tab === "exp") {
-      // 체험단 탭: 가전·IT 를 위로 (혜영 님 요청)
-      var isIt = function (it) { return it.tag === "가전·디지털"; };
-      var it1 = items.filter(isIt), it2 = items.filter(function (it) { return !isIt(it); });
-      if (it1.length) groups.push({ icon: "📺", label: "가전·IT 체험단", items: it1, head: true });
-      if (it2.length) groups.push({ icon: "🧺", label: "생활·뷰티·식품", items: it2, head: true });
+    } else if (state.tab === "invite") {
+      // 초대권 탭: 연극·뮤지컬 → 클래식·공연 → 영화 → 전시·기타 순 (tools/prerender.py 와 같아야 함)
+      var known = [];
+      INVITE_GROUPS.forEach(function (g) {
+        known.push(g[0]);
+        var sub = items.filter(function (it) { return (it.tag || "") === g[0]; });
+        if (sub.length) groups.push({ icon: g[1], label: g[0], items: sub, head: true });
+      });
+      var restInvite = items.filter(function (it) { return known.indexOf(it.tag || "") === -1; });
+      if (restInvite.length) groups.push({ icon: "🖼️", label: "전시·기타", items: restInvite, head: true });
     } else if (items.length) {
       groups.push({ icon: "", label: "", items: items, head: false });
     }
@@ -445,7 +460,7 @@
     var nAll = $("#n-all");
     if (nAll) nAll.textContent = all.length;   // 홈에서 '전체' 버튼을 없앴습니다(2026-12-09)
     $("#n-deal").textContent = all.filter(function (i) { return i.cat === "deal"; }).length;
-    $("#n-exp").textContent = all.filter(function (i) { return i.cat === "exp"; }).length;
+    $("#n-invite").textContent = all.filter(function (i) { return i.cat === "invite"; }).length;
     $("#n-quiz").textContent = all.filter(function (i) { return i.cat === "quiz"; }).length;
     $("#n-contest").textContent = all.filter(function (i) { return i.cat === "contest"; }).length;
     $("#n-apptech").textContent = all.filter(function (i) { return i.cat === "apptech"; }).length;
@@ -551,9 +566,8 @@
       ["lowest-price-checklist", "온라인 최저가·특가 비교 체크리스트 7단계"],
       ["coupon-stacking-order", "쿠폰·포인트·카드할인 겹쳐 쓰는 순서"]
     ],
-    exp: [
-      ["first-experience-campaign", "무료 체험단 첫 선정 받는 법"],
-      ["experience-campaign-mission", "체험단 미션 체크리스트 — 사진·글자수·표기"]
+    invite: [
+      ["quiz-win-tips", "경품 퀴즈 당첨 확률 높이는 실전 팁 7가지"]
     ],
     quiz: [["quiz-win-tips", "경품 퀴즈 당첨 확률 높이는 실전 팁 7가지"]],
     contest: [["contest-entry-checklist", "공모전 응모 전 확인할 다섯 가지"]],
@@ -570,13 +584,13 @@
         "가격은 자주 바뀌어요. 카드에 적힌 확인 날짜를 기준으로 판단해 주세요."
       ]
     },
-    exp: {
-      head: "신청 순서와 체크리스트",
+    invite: {
+      head: "응모 순서와 당첨 뒤 할 일",
       steps: [
-        "모집처에서 내 블로그·인스타 주소와 최근 글을 먼저 볼 수 있게 정리해 둬요.",
-        "신청서에 쓰는 이유와 후기 계획을 구체적으로 적어요 — 같은 상품에 여러 명이 몰리면 여기서 갈려요.",
-        "선정되면 안내된 사진 장수·글자수·필수 문구를 꼭 지켜요.",
-        "후기 마감을 놓치면 재선정이 어려우니 제품을 받은 날 일정을 먼저 잡아 두세요."
+        "응모처(문화포털·씨네21·요즘것들 등)에 로그인하고 초대 일시와 장소를 먼저 확인해요.",
+        "관람할 회차가 여러 개면 하나를 골라요 — 같은 공연이라도 회차마다 따로 뽑아요.",
+        "기대평·댓글처럼 요구한 참여 방법을 마저 채워야 응모가 완료돼요.",
+        "당첨되면 안내된 기한 안에 이름·연락처를 회신하고, 공연 당일 신분증을 챙겨 가요."
       ]
     },
     quiz: {

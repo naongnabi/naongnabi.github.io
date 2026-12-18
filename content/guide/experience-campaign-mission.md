@@ -1,6 +1,6 @@
 ---
 slug: experience-campaign-mission
-order: 3
+order: 91
 emoji: "📸"
 category: "무료 체험단"
 title: 체험단 선정 뒤 미션 체크리스트 — 사진·글자수·표기

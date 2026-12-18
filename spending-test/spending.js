@@ -1,6 +1,6 @@
 /* 오늘도득템 — 🧠 내 소비 성향 5문항 테스트 (/spending-test/)
-   5문항 × 6유형 점수 → 결과 카드 + 유형 무드에 맞는 실제 특가·체험단 2건 + 결과 복사.
-   추천은 window.DEUKTEM_DATA(data/items.js)의 마감 지나지 않은 deal·exp 만 씁니다(하드코딩 없음). */
+   5문항 × 6유형 점수 → 결과 카드 + 유형 무드에 맞는 실제 특가·초대권 2건 + 결과 복사.
+   추천은 window.DEUKTEM_DATA(data/items.js)의 마감 지나지 않은 deal·invite 만 씁니다(하드코딩 없음). */
 (function () {
   "use strict";
 
@@ -119,7 +119,7 @@
         "기념일은 한 달 전에 달력에 넣고, 미리 사서 배송비를 아끼기.",
         "비싼 것보다 쓰는 사람의 생활에 맞는 것 — 현금영수증·교환 조건도 함께 확인하세요."
       ],
-      tags: ["크리스마스", "선물세트", "뷰티"],
+      tags: ["크리스마스", "영화", "전시·기타", "선물세트", "뷰티"],
       galleryMood: "선물·크리스마스"
     },
     {
@@ -129,15 +129,15 @@
       read: [
         "안 사는 걸로 버는 타입이에요. 충동이 와도 '다음에'라고 말할 수 있는 게 가장 큰 강점입니다.",
         "다만 아끼는 데만 익숙해져서, 정작 써야 할 곳(건강·배움)에서도 미루는 경우가 있어요.",
-        "0원 체험단이나 무료 강의처럼 '안 쓰고 얻는' 방법을 쓰면 이 유형이 제일 유리합니다."
+        "무료 초대권이나 무료 강의처럼 '안 쓰고 얻는' 방법을 쓰면 이 유형이 제일 유리합니다."
       ],
       leak: "아끼는 습관이 건강·배움까지 미루게 하는 것. 나중에 더 큰 지출로 돌아와요.",
       fix: [
         "한 달에 '나를 위한 1만 원'은 반드시 쓰기 — 지출이 아니라 유지비예요.",
-        "무료 체험단·공모전처럼 0원으로 얻는 기회를 먼저 찾기.",
+        "무료 초대권·공모전처럼 0원으로 얻는 기회를 먼저 찾기.",
         "아낀 돈의 용도를 정해 두기. 목적이 없으면 결국 한 번에 나가요."
       ],
-      tags: ["체험·클래스", "도서", "건강·위생", "생활"],
+      tags: ["연극·뮤지컬", "클래식·공연", "체험·클래스", "도서", "생활"],
       galleryMood: "배움·체험"
     }
   ];
@@ -283,13 +283,13 @@
     }, 230);
   }
 
-  /* ── 실제 특가·체험단 추천 ── */
+  /* ── 실제 특가·초대권 추천 ── */
   function allItems() {
     var d = window.DEUKTEM_DATA;
     if (!d || !d.items) return [];
     var today = ymd();
     return d.items.filter(function (it) {
-      if (it.cat !== "deal" && it.cat !== "exp") return false;
+      if (it.cat !== "deal" && it.cat !== "invite") return false;
       if (it.deadline && it.deadline < today) return false;
       return typeof it.url === "string" && /^https?:\/\//.test(it.url);
     });
@@ -307,7 +307,7 @@
       var idx = (type.tags || []).indexOf(it.tag);
       if (idx < 0) return;
       var score = 100 - idx * 10;
-      if (it.cat === "exp") score += 4;                  // 0원 체험단 살짝 우대
+      if (it.cat === "invite") score += 4;               // 무료 초대권 살짝 우대
       var d = daysAgo(it.verifiedAt);
       if (d === 0) score += 10;
       else if (d <= 2) score += 5;
@@ -350,7 +350,7 @@
             '<span class="sp-item-tag">' + esc(it.tag || "") + '</span>' +
           '</span>' +
           '<strong>' + esc(it.title) + '</strong>' +
-          '<span class="sp-item-price">' + esc(it.highlight || "") + (it.cat === "exp" ? "<em>체험단</em>" : "") + '</span>' +
+          '<span class="sp-item-price">' + esc(it.highlight || "") + (it.cat === "invite" ? "<em>초대권</em>" : "") + '</span>' +
         '</span>' +
         '<span class="sp-item-go">보기<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>' +
       '</a>';
@@ -361,11 +361,11 @@
     if (!box) return;
     var items = pickItems(type, 2);
     if (!items.length) {
-      box.innerHTML = '<p class="sp-note">지금은 이 취향에 맞는 특가·체험단이 없어요. <a href="../deal/">오늘의 특가</a>에서 직접 골라 보세요.</p>';
+      box.innerHTML = '<p class="sp-note">지금은 이 취향에 맞는 특가·초대권이 없어요. <a href="../deal/">오늘의 특가</a>에서 직접 골라 보세요.</p>';
       return;
     }
     box.innerHTML = items.map(itemHTML).join("") +
-      '<p class="sp-note">' + esc(type.galleryMood) + ' 무드에 맞춰 <b>오늘 확인된 특가·체험단</b>에서 골랐어요. 광고비를 받고 순서를 정하지 않았고, 가격·마감은 바뀔 수 있으니 결제 전에 확인해 주세요. (제휴 링크)</p>';
+      '<p class="sp-note">' + esc(type.galleryMood) + ' 무드에 맞춰 <b>오늘 확인된 특가·초대권</b>에서 골랐어요. 광고비를 받고 순서를 정하지 않았고, 가격·마감은 바뀔 수 있으니 결제 전에 확인해 주세요. (제휴 링크)</p>';
   }
 
   /* ── 결과 ── */

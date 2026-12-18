@@ -1,7 +1,7 @@
 {
-  "name": "오늘도득템 — 오늘의 특가·무료 체험단·경품 퀴즈",
+  "name": "오늘도득템 — 오늘의 특가·초대권·경품 퀴즈",
   "short_name": "오늘도득템",
-  "description": "오늘 살 만한 특가, 0원 무료 체험단, 마감 임박 경품 퀴즈를 한 화면에 모았습니다. 매일 저녁 새로 확인해서 올려요.",
+  "description": "오늘 살 만한 특가, 영화 시사회·연극·뮤지컬 초대권, 마감 임박 경품 퀴즈를 한 화면에 모았습니다. 매일 저녁 새로 확인해서 올려요.",
   "lang": "ko",
   "dir": "ltr",
   "start_url": "./index.html",
@@ -22,7 +22,7 @@
   ],
   "shortcuts": [
     { "name": "오늘의 특가", "url": "./index.html?tab=deal", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
-    { "name": "무료 체험단", "url": "./index.html?tab=exp" },
+    { "name": "초대권", "url": "./invite/" },
     { "name": "경품 퀴즈", "url": "./index.html?tab=quiz" }
   ]
 }

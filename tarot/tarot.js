@@ -1,5 +1,5 @@
 /* 오늘도득템 — 🔮 오늘의 금전운·득템 타로 (/tarot/)
-   16장 카드 데이터 + 카드 뽑기/기억(localStorage) + 실제 특가·체험단 매칭.
+   16장 카드 데이터 + 카드 뽑기/기억(localStorage) + 실제 특가·초대권 매칭.
    카드 데이터는 아래 CARDS_START ~ CARDS_END 표시 사이가 JSON 그대로라서
    index.html 의 '카드 도감'도 같은 내용으로 만들 수 있습니다. */
 (function () {
@@ -77,14 +77,14 @@
       "key": ["협업", "리뷰", "손품"],
       "money": [
         "혼자 아끼는 것보다 같이 아끼는 게 큰 날이에요. 가족·친구와 공동구매를 꺼내 보세요.",
-        "체험단·리뷰로 받는 물건은 미션을 먼저 읽어야 손해가 없어요. 사진 장수·글자 수까지 확인하세요.",
+        "초대권은 응모할 때 회차와 매수를 먼저 읽어야 당첨 뒤 헛걸음이 없어요. 관람 날짜·시간까지 확인하세요.",
         "기술이나 손재주를 파는 일이 돈이 되는 날이에요. 작은 외주·클래스부터 시작해 보세요.",
         "남의 후기를 볼 때는 별점보다 내 용도와 같은지를 먼저 보세요."
       ],
-      "save": "리뷰 미션 조건을 캡처해 두면 나중에 정산·재선정에서 손해 보지 않아요.",
+      "save": "초대권 응모는 마감일과 발표일을 달력에 옮겨 두면 놓치지 않아요.",
       "lucky": { "n": 3, "color": "오커", "hex": "#C08A3E" },
-      "tags": ["체험·클래스", "가전·디지털", "도서", "생활용품"],
-      "mood": "체험단·리뷰",
+      "tags": ["연극·뮤지컬", "체험·클래스", "가전·디지털", "도서", "생활용품"],
+      "mood": "공연·초대권",
       "one": "함께 아끼고 손품을 파는 날"
     },
     {
@@ -143,7 +143,7 @@
       ],
       "save": "매일 1분이면 되는 앱테크부터 시작해 보세요. 습관이 돈이 돼요.",
       "lucky": { "n": 17, "color": "스카이", "hex": "#6E9BD6" },
-      "tags": ["도서", "체험·클래스", "건강·위생", "생활용품"],
+      "tags": ["클래식·공연", "도서", "체험·클래스", "건강·위생", "생활용품"],
       "mood": "소액 적립·자기계발",
       "one": "조금씩 쌓아 회복하는 날"
     },
@@ -183,7 +183,7 @@
       ],
       "save": "무료 체험을 시작했다면 해지 예정일을 오늘 캘린더에 먼저 넣어 두세요.",
       "lucky": { "n": 0, "color": "라이트 옐로", "hex": "#E8D06A" },
-      "tags": ["체험·클래스", "가전·디지털", "도서"],
+      "tags": ["영화", "체험·클래스", "가전·디지털", "도서"],
       "mood": "새 취미·무료 체험",
       "one": "작게 시도하고 빨리 접는 날"
     },
@@ -303,7 +303,7 @@
       ],
       "save": "선물 예산을 2만 원으로 정하고, 그 안에서 가장 오래 기억될 것을 고르세요.",
       "lucky": { "n": 6, "color": "핑크", "hex": "#D6738E" },
-      "tags": ["크리스마스", "선물세트", "상품권", "뷰티"],
+      "tags": ["크리스마스", "전시·기타", "선물세트", "상품권", "뷰티"],
       "mood": "선물·함께 쓰는 돈",
       "one": "예산 안에서 고르는 선물의 날"
     },
@@ -338,7 +338,8 @@
     "침구": "🛏️", "겨울살림": "🧣", "살림템": "🧽", "주방": "🍳", "주방용품": "🍳",
     "생필품": "🧻", "생활용품": "🧺", "생활": "🧺", "반려동물": "🐾", "고양이": "🐱",
     "고양이용품": "🐱", "크리스마스": "🎄", "선물세트": "🎁", "상품권": "🎟️",
-    "도서": "📚", "체험·클래스": "🎨"
+    "도서": "📚", "체험·클래스": "🎨",
+    "연극·뮤지컬": "🎭", "클래식·공연": "🎵", "영화": "🎬", "전시·기타": "🖼️"
   };
 
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
@@ -537,13 +538,13 @@
     box.hidden = false;
   }
 
-  /* ── 실제 특가·체험단에서 고르기 ── */
+  /* ── 실제 특가·초대권에서 고르기 ── */
   function allItems() {
     var d = window.DEUKTEM_DATA;
     if (!d || !d.items) return [];
     var today = ymd();
     return d.items.filter(function (it) {
-      if (it.cat !== "deal" && it.cat !== "exp") return false;
+      if (it.cat !== "deal" && it.cat !== "invite") return false;
       if (it.deadline && it.deadline < today) return false;   // 마감 지난 것 제외
       return !!it.url;
     });
@@ -563,7 +564,7 @@
       var idx = (card.tags || []).indexOf(it.tag);
       if (idx < 0) return;
       var score = 100 - idx * 12;
-      if (it.cat === "exp") score += 4;                 // 0원 체험단을 살짝 우대
+      if (it.cat === "invite") score += 4;              // 무료 초대권을 살짝 우대
       var d = daysAgo(it.verifiedAt);
       if (d === 0) score += 10;
       else if (d <= 2) score += 5;
@@ -606,7 +607,7 @@
             '<span class="t-item-tag">' + esc(it.tag || "") + '</span>' +
           '</span>' +
           '<strong>' + esc(it.title) + '</strong>' +
-          '<span class="t-item-price">' + esc(price) + (it.cat === "exp" ? '<em>체험단</em>' : '') + '</span>' +
+          '<span class="t-item-price">' + esc(price) + (it.cat === "invite" ? '<em>초대권</em>' : '') + '</span>' +
         '</span>' +
         '<span class="t-item-go">보기<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>' +
       '</a>';
@@ -617,11 +618,11 @@
     var items = pickItems(card, n, usedItems);
     items.forEach(function (it) { usedItems.push(it.id); });
     if (!items.length) {
-      box.innerHTML = '<p class="t-note">지금은 카드 분위기에 맞는 특가·체험단이 없어요. <a href="../deal/">오늘의 특가</a>에서 직접 골라 보세요.</p>';
+      box.innerHTML = '<p class="t-note">지금은 카드 분위기에 맞는 특가·초대권이 없어요. <a href="../deal/">오늘의 특가</a>에서 직접 골라 보세요.</p>';
       return;
     }
     box.innerHTML = items.map(itemHTML).join("") +
-      '<p class="t-note">' + esc(card.mood) + ' 무드에 맞춰 <b>오늘 확인된 특가·체험단</b>에서 골랐어요. 가격·마감은 바뀔 수 있으니 결제 전에 확인해 주세요. (제휴 링크)</p>';
+      '<p class="t-note">' + esc(card.mood) + ' 무드에 맞춰 <b>오늘 확인된 특가·초대권</b>에서 골랐어요. 가격·마감은 바뀔 수 있으니 결제 전에 확인해 주세요. (제휴 링크)</p>';
   }
 
   /* ── 상태 ── */
