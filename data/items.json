@@ -6,7 +6,7 @@
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-19T06:45:00+09:00",
+  "updatedAt": "2026-12-20T06:55:00+09:00",
   "items": [
     {
       "id": "invite-thinkyou-wildwood",
@@ -4341,6 +4341,353 @@
       "cta": "응모하기",
       "verifiedAt": "2026-12-19",
       "addedAt": "2026-12-19"
+    },
+    {
+      "id": "invite-timeus-yeonmo",
+      "cat": "invite",
+      "hot": null,
+      "platform": "타임티켓",
+      "pkey": "etc",
+      "tag": "연극·뮤지컬",
+      "title": "연극 〈연모〉 초대권 (1인 2매, 총 20명)",
+      "highlight": "1인 2매 · 20명",
+      "highlightSub": "1/2(토)·1/3(일) 12:00 · 12/27 마감",
+      "deadline": "2026-12-27",
+      "deadlineText": null,
+      "meta": [
+        "열린극장(종로구 창경궁로 258-12)",
+        "1/1(금) 12:00·18:00 · 1/2(토) 12:00 · 1/3(일) 12:00",
+        "발표 12/28 · 회차별 5명(10매) · 타임티켓 로그인 필요"
+      ],
+      "note": "타임티켓 회원으로 로그인해 회차를 고르고 응모해요. · 회차는 1/1(금·신정) 12:00·18:00, 1/2(토) 12:00, 1/3(일) 12:00 네 개이고 회차마다 5명씩 뽑아요. · 1인 2매, 만 11세 이상이에요. · 당첨되면 신분증으로 본인 확인 후 받고, 양도는 안 돼요.",
+      "image": null,
+      "url": "https://timeticket.co.kr/invitation/41",
+      "cta": "응모하기",
+      "verifiedAt": "2026-12-20",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "invite-onoffmix-matryoshka-jan",
+      "cat": "invite",
+      "hot": null,
+      "platform": "온오프믹스",
+      "pkey": "etc",
+      "tag": "연극·뮤지컬",
+      "title": "연극 〈마트로시카〉 1월 무료 초대 (1인 2매, 회차별 5명)",
+      "highlight": "1인 2매 · 회차별 5명",
+      "highlightSub": "1/1~1/3 14:00·17:30 · 12/25 마감",
+      "deadline": "2026-12-25",
+      "deadlineText": null,
+      "meta": [
+        "명보아트홀 3층 라온홀(중구 초동)",
+        "1/1(금) 14:00·17:30 · 1/2(토) 14:00·17:30 · 1/3(일) 14:00",
+        "발표 12/28 09~12시 · 회차별 5명(10매)"
+      ],
+      "note": "1명이 응모하면 2명이 관람하는 1인 2매예요. · 회차는 5개, 회차마다 5명씩 뽑아요. · 온오프믹스 로그인 후 회차를 골라 응모하고, 12/28 오전 9시~12시에 메일·앱으로 당첨 안내가 와요. · 기존 노쇼 이력이 있으면 당첨에서 빠지고, 본인 확인과 신분증 지참이 필요해요.",
+      "image": null,
+      "url": "https://onoffmix.com/event/355004",
+      "cta": "응모하기",
+      "verifiedAt": "2026-12-20",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "invite-onoffmix-chatjip",
+      "cat": "invite",
+      "hot": null,
+      "platform": "온오프믹스",
+      "pkey": "etc",
+      "tag": "연극·뮤지컬",
+      "title": "연극 〈찻집〉 무료 초대 (1인 2매, 회차별 10명)",
+      "highlight": "1인 2매 · 회차별 10명",
+      "highlightSub": "12/25~27 15:00 · 오늘 23:59 마감",
+      "deadline": "2026-12-20",
+      "deadlineText": null,
+      "meta": [
+        "아르코예술극장 대극장(종로구 대학로8길 7)",
+        "12/25(금) 15:00 · 12/26(토) 15:00 · 12/27(일) 15:00",
+        "발표 12/21 09~12시 · 회차별 10명(20매)"
+      ],
+      "note": "1명이 응모하면 2명이 관람하는 1인 2매예요. · 라오서 원작 〈찻집〉 국내 초연, 회차마다 10명(20매)씩 뽑아요. · 온오프믹스 로그인 후 회차를 골라 응모하고 발표는 12/21 오전 9시~12시 사이예요. · 마감이 오늘(12/20) 23:59까지예요.",
+      "image": null,
+      "url": "https://onoffmix.com/event/355078",
+      "cta": "응모하기",
+      "verifiedAt": "2026-12-20",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "invite-onoffmix-wildwood-immersive",
+      "cat": "invite",
+      "hot": null,
+      "platform": "온오프믹스",
+      "pkey": "etc",
+      "tag": "영화",
+      "title": "〈와일드우드〉 완벽 몰입 시사 초대 (30명, 1인 2석)",
+      "highlight": "1인 2석 · 30명",
+      "highlightSub": "12/28(월) 19:00 롯데시네마 월드타워",
+      "deadline": "2026-12-22",
+      "deadlineText": null,
+      "meta": [
+        "롯데시네마 월드타워(송파)",
+        "시사 12/28(월) 19:00 · 1인 2석(총 60석)",
+        "온오프믹스 마감 12/22 23:59 · 개설자 선정"
+      ],
+      "note": "온오프믹스에서 응모하고 개설자가 30명을 뽑아요. · 1인 2석(총 60석)이고 시사회는 12/28(월) 19:00 롯데시네마 월드타워예요. · 공지 본문에는 응모 12/20까지로 적혀 있으니 조기 마감될 수 있어요. · 당첨 문자와 신분증 확인이 있어요.",
+      "image": null,
+      "url": "https://onoffmix.com/event/355106",
+      "cta": "응모하기",
+      "verifiedAt": "2026-12-20",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "quiz-khf-channel-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "한국건강가정진흥원",
+      "pkey": "gov",
+      "tag": "커피",
+      "title": "한국건강가정진흥원 온라인 홍보 채널 만족도 조사 — 컴포즈커피 5,000원 60명",
+      "highlight": "컴포즈커피 5,000원 60명",
+      "highlightSub": "채널 만족도 설문 · 12/21 12시 마감",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-21",
+      "deadlineText": null,
+      "meta": [
+        "한국건강가정진흥원",
+        "구글폼 약 3분 · 인스타·유튜브·블로그 구독 여부와 만족도",
+        "마감 12/21(월) 12:00 · 당첨자 개별 발송"
+      ],
+      "note": "구글폼 설문이에요. 경품을 원하면 이름·휴대전화번호를 넣고 개인정보 수집에 동의하면 돼요. · 로그인은 필요 없어요. · 마감은 12/21(월) 낮 12시예요.",
+      "image": null,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ/viewform",
+      "cta": "설문 참여",
+      "verifiedAt": "2026-12-20",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "quiz-thesool-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "한국농수산식품유통공사",
+      "pkey": "gov",
+      "tag": "네이버페이",
+      "title": "2026 더술닷컴 채널 이용자 만족도 조사 — 네이버페이 5,000원 120명",
+      "highlight": "네이버페이 5,000원 120명",
+      "highlightSub": "더술닷컴 만족도 · 12/21 마감",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-21",
+      "deadlineText": null,
+      "meta": [
+        "한국농수산식품유통공사(더술닷컴)",
+        "만 19세 이상 · 구글폼 약 5분",
+        "발표 12/24 · 로그인 없음"
+      ],
+      "note": "더술닷컴 홈페이지에서 '우리술 찾기'를 써 보고 편의성과 채널 만족도를 답해요. · 마지막에 '응모하겠습니다'를 고르고 이름·휴대전화번호를 적으면 응모돼요. · 로그인은 없어요. · 마감 12/21.",
+      "image": null,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfS-5HoZ1e7IwYzDIHXnVUz_8XmH5_TPGEI_pfabdebPp3nNA/viewform",
+      "cta": "설문 참여",
+      "verifiedAt": "2026-12-20",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "quiz-gg-hot-quiz4",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "경기도",
+      "pkey": "gov",
+      "tag": "네이버페이",
+      "title": "경기도 뉴스레터 「나의 경기도 핫」 4주차 퀴즈 — 네이버페이 5,000원 50명",
+      "highlight": "네이버페이 5,000원 50명",
+      "highlightSub": "정답 철도망 · 12/21 23:30 마감",
+      "answer": [
+        "철도망"
+      ],
+      "deadline": "2026-12-21",
+      "deadlineText": null,
+      "meta": [
+        "경기도 뉴스레터 '나의 경기도 핫'",
+        "초성 퀴즈 정답 제출(네이버폼)",
+        "발표 12/30 · 매주 50명"
+      ],
+      "note": "정답은 '철도망'이에요. · 정답 제출 폼에 이름·휴대전화번호를 넣고 동의를 체크해 제출하면 돼요. · 뉴스레터 구독자는 당첨 확률이 우대돼요(구독 이메일 인증은 선택). · 마감 12/21(월) 23:30.",
+      "image": null,
+      "url": "https://www.gg.go.kr/myggd_hot/user/event26.do",
+      "cta": "퀴즈 풀기",
+      "verifiedAt": "2026-12-20",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "quiz-kead-disability-quiz",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "한국장애인고용공단",
+      "pkey": "gov",
+      "tag": "음료 기프티콘",
+      "title": "장애인과 일터 12월호 초성퀴즈 — 음료 기프티콘 10명",
+      "highlight": "음료 기프티콘 10명",
+      "highlightSub": "정답 실질적 평등 · 12/21 마감",
+      "answer": [
+        "실질적 평등"
+      ],
+      "deadline": "2026-12-21",
+      "deadlineText": null,
+      "meta": [
+        "한국장애인고용공단 웹진 '장애인과 일터'",
+        "12월호 기사 「의무고용 위에 쌓는 실질적 평등」",
+        "마감 12/21 23:30 · 당첨자 개별 연락"
+      ],
+      "note": "정답은 '실질적 평등'이에요. · 네이버폼에 정답·이름·연락처를 넣고 개인정보 동의를 체크하면 돼요. · 로그인은 없어요. · 마감 12/21 23:30.",
+      "image": null,
+      "url": "https://www.kead-webzine.or.kr/2026/vol380/pc/sub_03_04.html",
+      "cta": "퀴즈 풀기",
+      "verifiedAt": "2026-12-20",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "quiz-kepco-power-quiz2",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "한국전력",
+      "pkey": "gov",
+      "tag": "투썸플레이스",
+      "title": "한국전력 「전력을 다해 맞혀라! 전력퀴즈」 2차 — 투썸 아메리카노 100명",
+      "highlight": "투썸 아메리카노 100명",
+      "highlightSub": "3문항 · 12/31 마감",
+      "answer": [
+        "11년",
+        "약 9분",
+        "혁신상 5관왕"
+      ],
+      "deadline": "2026-12-31",
+      "deadlineText": null,
+      "meta": [
+        "한국전력",
+        "3문항 모두 맞히면 응모 · 무로그인",
+        "발표 2027-01-07 개별 문자"
+      ],
+      "note": "정답은 ① 평균 정전 11년에 한 번 ② 연간 정전시간 약 9분 ③ CES 2026 혁신상 5관왕이에요. · 세 문제를 모두 맞히고 이름·휴대전화번호를 넣으면 응모돼요. · 로그인은 없어요. · 마감 12/31.",
+      "image": null,
+      "url": "https://kepcoquiz.kr/",
+      "cta": "퀴즈 풀기",
+      "verifiedAt": "2026-12-20",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "quiz-airkorea-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "한국환경공단 에어코리아",
+      "pkey": "gov",
+      "tag": "GS25",
+      "title": "2026 에어코리아 고객만족도 조사 — GS25 5,000원 200명",
+      "highlight": "GS25 5,000원 200명",
+      "highlightSub": "16문항 · 12/31 마감",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-31",
+      "deadlineText": null,
+      "meta": [
+        "한국환경공단 에어코리아",
+        "16문항 · 약 3분 · 무로그인",
+        "중복 참여 불가 · 당첨자 개별 연락"
+      ],
+      "note": "에어코리아 누리집·앱·OpenAPI 만족도와 대기환경 인식도를 묻는 설문이에요. · 개인정보 수집에 동의하고 이름·휴대전화번호를 적으면 추첨 대상에 들어요. · 로그인은 없어요. · 마감 12/31.",
+      "image": null,
+      "url": "https://www.airkorea.or.kr/web/eventPopup",
+      "cta": "설문 참여",
+      "verifiedAt": "2026-12-20",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "quiz-seoul-edu-basic-campaign",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "서울시교육청×다음",
+      "pkey": "gov",
+      "tag": "치킨·커피",
+      "title": "서울시교육청 「서울, 모두를 위한 기본교육」 공익캠페인 3종 — 총 495명",
+      "highlight": "치킨·케이크·피자·커피 495명",
+      "highlightSub": "3개 코너 각각 응모 · 12/31 마감",
+      "answer": [
+        "EVENT01 기본·협력",
+        "EVENT02 시작은 촘촘하게·기본은 탄탄하게·성장은 다양하게",
+        "EVENT03 정책방향 선택 (정답 없음)"
+      ],
+      "deadline": "2026-12-31",
+      "deadlineText": null,
+      "meta": [
+        "서울특별시교육청·다음(Daum)",
+        "코너별 미션 후 이름·휴대전화번호 입력 · 무로그인",
+        "발표 2027-01-08 11시 캠페인 페이지"
+      ],
+      "note": "세 코너가 각각 따로 응모돼요. · EVENT01은 빈칸에 '기본'·'협력', EVENT02는 짝꿍 맞추기(시작은-촘촘하게, 기본은-탄탄하게, 성장은-다양하게), EVENT03은 5대 정책방향 중 하나를 고르면 돼요. · 코너마다 이름과 휴대전화번호를 따로 넣어야 하고, 결과는 2027-01-08 오전 11시 캠페인 페이지에 게시돼요. · 마감 12/31.",
+      "image": null,
+      "url": "https://campaign.daum-kg.net/edu4all/",
+      "cta": "참여하기",
+      "verifiedAt": "2026-12-20",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "quiz-jeju-tour-data-quiz",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "제주관광공사",
+      "pkey": "gov",
+      "tag": "네이버페이",
+      "title": "12월 제주 관광 데이터 한 판 퀴즈 — 네이버페이 1만원 50명",
+      "highlight": "네이버페이 1만원 50명",
+      "highlightSub": "5문항 만점자 추첨 · 12/27 마감",
+      "answer": [
+        "① 자연경관 감상",
+        "② 가족/친지",
+        "③ 일반 렌터카",
+        "④ 3.75일",
+        "⑤ 산/오름/올레길 트레킹"
+      ],
+      "deadline": "2026-12-27",
+      "deadlineText": null,
+      "meta": [
+        "제주관광공사 제주관광빅데이터플랫폼",
+        "5문항 퀴즈 + 설문 2문항 · 무로그인",
+        "발표 12/28 누리집 공지"
+      ],
+      "note": "정답은 ① 자연경관 감상 ② 가족/친지 ③ 일반 렌터카 ④ 3.75일 ⑤ 산/오름/올레길 트레킹이에요(2025년 제주 방문관광객 실태조사 내국인 기준). · 만점자 중 50명을 추첨해요. · 로그인은 없어요. · 마감 12/27.",
+      "image": null,
+      "url": "https://form.naver.com/response/6HNYBNx9kx1",
+      "cta": "퀴즈 풀기",
+      "verifiedAt": "2026-12-20",
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "quiz-moe-shine-youth",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "교육부×다음",
+      "pkey": "gov",
+      "tag": "이디야 커피",
+      "title": "교육부 청년정책 확인 이벤트 — 이디야 커피 100명",
+      "highlight": "이디야 커피 100명",
+      "highlightSub": "청년정책 1가지 확인 · 12/27 마감",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-27",
+      "deadlineText": null,
+      "meta": [
+        "교육부·다음(Daum) 공익캠페인",
+        "청년정책 1가지 이상 확인 후 참여 · 무로그인",
+        "발표 12/31"
+      ],
+      "note": "청년정책 4가지(장학금·학자금대출, 대학생 첫경력 프로젝트, 대학생 AI 공동구독 지원, 첨단산업 인재양성 부트캠프) 중 하나를 열어 확인한 뒤 '이벤트 바로보기'에서 참여하기를 누르고 이름·연락처를 넣으면 돼요. · 로그인은 없어요. · 마감 12/27.",
+      "image": null,
+      "url": "https://campaign.daum-kg.net/shineyouth/",
+      "cta": "참여하기",
+      "verifiedAt": "2026-12-20",
+      "addedAt": "2026-12-20"
     }
   ]
 }
