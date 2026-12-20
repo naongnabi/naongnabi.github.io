@@ -8,80 +8,8 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-20T06:55:00+09:00",
+  "updatedAt": "2026-12-21T07:40:00+09:00",
   "items": [
-    {
-      "id": "invite-thinkyou-wildwood",
-      "cat": "invite",
-      "hot": null,
-      "platform": "씽유",
-      "pkey": "etc",
-      "tag": "영화",
-      "title": "영화 〈와일드우드〉 시사회 초대 (20명, 1인 2매)",
-      "highlight": "시사회 20명 초대",
-      "highlightSub": "1인 2매 · 12/28(월) 19:00",
-      "deadline": "2026-12-20",
-      "deadlineText": null,
-      "meta": [
-        "롯데시네마 월드타워",
-        "12/28(월) 19:00 · 1인 2석(총 40석)",
-        "발표 12/22 · 현장 배부(신분증 확인)"
-      ],
-      "note": "예고편 기대평을 남기면 응모돼요. · 휴대폰 인증이 안 된 계정은 당첨에서 빠져요. · AI 비서 대행 응모는 공지에서 제외 대상이라 직접 응모해야 해요.",
-      "image": null,
-      "url": "https://thinkyou.co.kr/event/7835/",
-      "cta": "응모하기",
-      "verifiedAt": "2026-12-18",
-      "addedAt": "2026-12-18"
-    },
-    {
-      "id": "invite-yozm-2hosun-tenant",
-      "cat": "invite",
-      "hot": null,
-      "platform": "요즘것들",
-      "pkey": "etc",
-      "tag": "연극·뮤지컬",
-      "title": "연극 〈2호선세입자〉 초대권 (1매 2인)",
-      "highlight": "1매로 2인 관람",
-      "highlightSub": "회차별 5쌍 · 총 10쌍",
-      "deadline": "2026-12-20",
-      "deadlineText": null,
-      "meta": [
-        "JS아트홀(종로구 동숭길 94) · 대학로",
-        "12/25(금) 20:00 · 12/26(토) 20:00 · 12/27(일) 17:00 중 선택",
-        "발표 12/21 · 회차별 5명 당첨"
-      ],
-      "note": "회차를 고르고 기대평을 남기면 응모돼요. · 1매로 두 사람이 함께 봐요. · 12/18 기준 회차별 11~13명이 응모해 경쟁이 낮아요.",
-      "image": null,
-      "url": "https://www.allforyoung.com/events/%EC%97%B0%EA%B7%B9-2%ED%98%B8%EC%84%A0%EC%84%B8%EC%9E%85%EC%9E%90-%EC%B4%88%EB%8C%80%EA%B6%8C-%EC%9D%B4%EB%B2%A4%ED%8A%B8-6g2bui1t",
-      "cta": "응모하기",
-      "verifiedAt": "2026-12-18",
-      "addedAt": "2026-12-18"
-    },
-    {
-      "id": "invite-culture-yujerin-piano",
-      "cat": "invite",
-      "hot": null,
-      "platform": "문화포털",
-      "pkey": "gov",
-      "tag": "클래식·공연",
-      "title": "클래식 〈유예린 피아노 독주회〉 초대권 (10쌍)",
-      "highlight": "1인 2매 · 10쌍",
-      "highlightSub": "12/29(화) 19:30 일신홀",
-      "deadline": "2026-12-20",
-      "deadlineText": null,
-      "meta": [
-        "일신홀(용산구 한남대로 98)",
-        "12/29(화) 19:30 · 전석 2만원 공연",
-        "발표 12/21 · 문화포털 로그인 후 응모"
-      ],
-      "note": "문화포털에 로그인하고 기대평을 남기면 응모돼요. · 초대일이 12/29 한 회차로 정해져 있어요. · 당첨되면 공연장에서 1인 2매를 받아요.",
-      "image": null,
-      "url": "https://www.culture.go.kr/portal/cltBnf/cltInvEvt/cltInvEvtAplyPopup.do?ivtEvntSn=2033&menuNo=200106",
-      "cta": "응모하기",
-      "verifiedAt": "2026-12-18",
-      "addedAt": "2026-12-18"
-    },
     {
       "id": "invite-cine21-eojjeoda",
       "cat": "invite",
@@ -276,33 +204,6 @@ window.DEUKTEM_DATA = {
       "cta": "설문 참여",
       "verifiedAt": "2026-12-18",
       "addedAt": "2026-12-18"
-    },
-    {
-      "id": "quiz-mogef-homepage-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "커피·제과",
-      "title": "2026년도 성평등가족부 대표 누리집 이용 만족도 조사",
-      "highlight": "커피·제과 1만원 300명",
-      "highlightSub": "설문 13문항 · 2분",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-20",
-      "deadlineText": null,
-      "meta": [
-        "성평등가족부",
-        "커피·제과상품권 1만원권 상당 · 300명 추첨",
-        "발표 12/24 · 로그인 없음"
-      ],
-      "note": "구글폼이라 로그인 없이 바로 참여되고, 마지막에 이름·휴대전화만 적으면 추첨 대상이 돼요. · 13문항이 대부분 선택형이라 2분이면 끝나고 로그인 없이 구글폼으로 참여해요. · 300명 추첨이라 커피 쿠폰 이벤트 중 당첨 폭이 넓은 편입니다. · 만족도 문항 위주라 짧게 답해도 응모되고, 마지막에 연락처를 남기면 됩니다.",
-      "image": null,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ/viewform",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-09",
-      "addedAt": "2026-12-05"
     },
     {
       "id": "deal-naver-kuksosu-budaejjigae-1",
@@ -3642,61 +3543,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-12-14"
     },
     {
-      "id": "quiz-junggu-character-event",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "서울 중구청",
-      "pkey": "gov",
-      "tag": "디저트",
-      "title": "순신의 동작에 한마디! 캐릭터 대사 이벤트",
-      "highlight": "투썸 500명",
-      "highlightSub": "한 줄 아이디어 공모",
-      "answer": [
-        "정답 없음 — 창의 문구 응모(추첨)"
-      ],
-      "deadline": "2026-12-20",
-      "deadlineText": null,
-      "meta": [
-        "서울 중구청 · 네이버폼",
-        "투썸플레이스 상품권 · 500명 추첨",
-        "이벤트 12/8~12/20 23:30"
-      ],
-      "note": "중구 캐릭터 '순신' 그림에 어울리는 대사를 한 줄 적는 이벤트예요. · 주최 쪽이 AI 자동 응모를 금지하고 있어 직접 손으로 쓰고 제출해야 합니다. · 당첨자가 500명이라 상대적으로 확률이 높아요.",
-      "image": null,
-      "url": "https://form.naver.com/response/1LECB8YvJHR",
-      "cta": "이벤트 보기",
-      "verifiedAt": "2026-12-14",
-      "addedAt": "2026-12-14"
-    },
-    {
-      "id": "quiz-1q-coveredcall-quiz",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "하나자산운용",
-      "pkey": "etc",
-      "tag": "음료",
-      "title": "1Q 200커버드콜액티브 ETF 상장 퀴즈",
-      "highlight": "이디야 딸기주스 100명",
-      "highlightSub": "빈칸 2개 · 1분",
-      "answer": [
-        "(1) 주도산업",
-        "(2) 주주환원"
-      ],
-      "deadline": "2026-12-20",
-      "deadlineText": null,
-      "meta": [
-        "하나자산운용 · 네이버폼",
-        "이디야 딸기주스 · 100명 추첨",
-        "이벤트 12/4~12/20"
-      ],
-      "note": "ETF 상품 설명에서 두 군데 빈칸을 채우는 퀴즈로, 답은 '주도산업'과 '주주환원'이에요. · 성함·연락처와 동의 두 칸을 채우면 바로 제출됩니다. · 투자 권유가 아니라 상장 기념 이벤트예요.",
-      "image": null,
-      "url": "https://form.naver.com/response/BHYVR6InSQX",
-      "cta": "퀴즈 풀기",
-      "verifiedAt": "2026-12-14",
-      "addedAt": "2026-12-14"
-    },
-    {
       "id": "quiz-kra-brand-survey",
       "cat": "quiz",
       "hot": null,
@@ -3778,30 +3624,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-12-14"
     },
     {
-      "id": "contest-wanju-craft-naming",
-      "cat": "contest",
-      "hot": null,
-      "platform": "완주문화관광재단",
-      "pkey": "gov",
-      "tag": "네이밍",
-      "title": "완주공예오픈스튜디오 브랜드 네이밍 공모",
-      "highlight": "최우수 20만원",
-      "highlightSub": "누구나 · 12/20 마감",
-      "deadline": "2026-12-20",
-      "deadlineText": null,
-      "meta": [
-        "완주문화관광재단 · 공예오픈스튜디오",
-        "최우수 20만원",
-        "공모 12/9~12/20"
-      ],
-      "note": "완주 공예오픈스튜디오를 대표할 새 이름을 찾는 공모전이에요. · 전문가가 아니어도 한 줄 이름만 내면 참여됩니다. · 마감이 12/20이라 이번 주 안에 정리해야 해요.",
-      "image": null,
-      "url": "https://wfac.or.kr/main/?menu=76&mode=view&no=1654",
-      "cta": "공모 보기",
-      "verifiedAt": "2026-12-14",
-      "addedAt": "2026-12-14"
-    },
-    {
       "id": "contest-namhae-rainbow-naming",
       "cat": "contest",
       "hot": null,
@@ -3878,30 +3700,6 @@ window.DEUKTEM_DATA = {
       "cta": "이벤트 참여하기",
       "verifiedAt": "2026-12-14",
       "addedAt": "2026-12-14"
-    },
-    {
-      "id": "contest-jeju-ai-music",
-      "cat": "contest",
-      "hot": null,
-      "platform": "WASMA",
-      "pkey": "etc",
-      "tag": "AI 음악",
-      "title": "제1회 제주어 AI 음악 경진대회",
-      "highlight": "총 600만원 · 대상 300만원",
-      "highlightSub": "참가비 0원 · 음원 1개만 접수",
-      "deadline": "2026-12-20",
-      "deadlineText": null,
-      "meta": [
-        "월드 AI 사운드 마스터즈 아카데미(WASMA)",
-        "제주 신화·설화 소재 · AI 보컬 필수 3~5분",
-        "발표 12/31"
-      ],
-      "note": "제주 신화·설화를 제주어 노래로 만드는 대회예요. · 가사집·작품설명서 없이 이름·연락처·곡 제목과 MP3/WAV 하나만 올리면 접수 끝입니다. · AI 보컬이 들어간 3~5분 곡이어야 하고 연주곡은 안 됩니다. · 사이트 체험존에 제주 생성기 7종 700곡이 로그인 없이 열려 있어 소재를 고르기 쉽습니다. · 마감 12/20 24:00.",
-      "image": null,
-      "url": "https://aimusicstudio.store/contest.html",
-      "cta": "대회 보기",
-      "verifiedAt": "2026-12-15",
-      "addedAt": "2026-12-15"
     },
     {
       "id": "contest-kvic-ai-video",
@@ -4111,33 +3909,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-12-17"
     },
     {
-      "id": "quiz-publicdesign-pilot",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공디자인 종합정보시스템",
-      "pkey": "gov",
-      "tag": "편의점·올리브영",
-      "title": "「공공디자인 파일럿」 국민수요 발굴 캠페인 — 편의점 5,000원 150명",
-      "highlight": "편의점 5천원 150명",
-      "highlightSub": "우수 10명 올리브영 5만원",
-      "answer": [
-        "정답 없음 — 설문 참여형"
-      ],
-      "deadline": "2026-12-20",
-      "deadlineText": null,
-      "meta": [
-        "KCDF 공공디자인 종합정보시스템",
-        "참여 추첨 150명 편의점 5,000원 · 우수 10명 올리브영 5만원",
-        "발표 12/24 · 설문 약 3분"
-      ],
-      "note": "공공 공간·시설·서비스에서 겪은 불편을 적어 내는 국민수요 발굴 캠페인이에요. · 어디서·무엇을 하다가·어떤 점이 불편했는지 고르고 경험담을 적으면 돼요. · 구글폼이라 Google 로그인이 필요해요. · 마감 12/20.",
-      "image": null,
-      "url": "https://www.publicdesign.kr/brd/board/767/L/menu/1157?brdType=R&thisPage=1&bbIdx=1360&searchField=&searchText=",
-      "cta": "참여하기",
-      "verifiedAt": "2026-12-17",
-      "addedAt": "2026-12-17"
-    },
-    {
       "id": "quiz-mois-earthquake-dec",
       "cat": "quiz",
       "hot": null,
@@ -4190,85 +3961,6 @@ window.DEUKTEM_DATA = {
       "image": null,
       "url": "https://happyedu.moe.go.kr/happyEduMain.do",
       "cta": "퀴즈 풀기",
-      "verifiedAt": "2026-12-19",
-      "addedAt": "2026-12-19"
-    },
-    {
-      "id": "quiz-kjw-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "한국잡월드",
-      "pkey": "gov",
-      "tag": "올리브영",
-      "title": "2026년 한국잡월드 누리집 만족도 조사 — 올리브영 2만원 30명",
-      "highlight": "올리브영 2만원 30명",
-      "highlightSub": "4페이지 설문 · 발표 12/23",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-20",
-      "deadlineText": null,
-      "meta": [
-        "한국잡월드",
-        "구글폼 4페이지 · 약 2분",
-        "발표 12/23 · 로그인 없이 참여"
-      ],
-      "note": "잡월드 누리집을 써 본 경험을 묻는 만족도 조사예요. · 해당 없음(회원 아님·거의 방문하지 않음)으로 골라도 참여됩니다. · 구글폼 첫 화면에 'AI를 활용한 자동 응답은 경품 제외' 안내가 있으니 직접 답변을 적어 제출하세요. · 마감 12/20.",
-      "image": null,
-      "url": "https://forms.gle/MuyzeYMAJNfoFamU7",
-      "cta": "설문 참여",
-      "verifiedAt": "2026-12-19",
-      "addedAt": "2026-12-19"
-    },
-    {
-      "id": "quiz-mois-daum-sse",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "행정안전부×다음",
-      "pkey": "gov",
-      "tag": "치킨·커피",
-      "title": "행안부×다음 「쉽게 배우는 사회연대경제」 공익캠페인 3종 — 총 360명",
-      "highlight": "BBQ·BHC 치킨 · 커피 300명",
-      "highlightSub": "3종 참여 · 발표 12/24",
-      "answer": [
-        "능력고사: 4·2·3·1·2",
-        "이벤트 2·3은 정답 없는 타입테스트·퍼즐"
-      ],
-      "deadline": "2026-12-20",
-      "deadlineText": null,
-      "meta": [
-        "행정안전부·다음(DK비즈니스센터) 공익캠페인",
-        "능력고사 5문항 + 타입 테스트 8문항 + 퍼즐 4조각",
-        "이벤트별 이름·연락처 입력 · 발표 12/24"
-      ],
-      "note": "능력고사 정답은 4·2·3·1·2예요(사회연대경제 정의→청년 일자리·창업→공동육아·노인돌봄→주거 안정→주민 에너지협동조합). · 세 이벤트를 각각 마치면 이름·연락처를 적고 참여할 수 있어요. · 로그인 없이 참여돼요. · 마감 12/20.",
-      "image": null,
-      "url": "https://campaign.daum-kg.net/2026sse/",
-      "cta": "참여하기",
-      "verifiedAt": "2026-12-19",
-      "addedAt": "2026-12-19"
-    },
-    {
-      "id": "invite-yozm-shinbyung-movie",
-      "cat": "invite",
-      "hot": null,
-      "platform": "요즘것들",
-      "pkey": "etc",
-      "tag": "영화",
-      "title": "영화 〈신병 더 무비: 군병원에 귀신이 산다〉 시사회 초대 (30명, 1인 2석)",
-      "highlight": "시사회 30명 초대",
-      "highlightSub": "1인 2석 · 12/23(수) 19:00",
-      "deadline": "2026-12-20",
-      "deadlineText": null,
-      "meta": [
-        "롯데시네마 월드타워",
-        "12/23(수) 19:00 · 1인 2석 제공",
-        "발표 12/21 · 응모 마감 12/20"
-      ],
-      "note": "요즘것들 로그인 후 회차를 고르고 응모해요. · 12/23 수요일 저녁 7시, 롯데시네마 월드타워점이에요. · 정원 30명이고 12/19 기준 70명이 응모했어요. · 당첨되면 신분증으로 현장 확인을 해요.",
-      "image": null,
-      "url": "https://www.allforyoung.com/events/%EC%8B%A0%EB%B3%91-%EB%8D%94-%EB%AC%B4%EB%B9%84-%EA%B5%B0%EB%B3%91%EC%9B%90%EC%97%90-%EA%B7%80%EC%8B%A0%EC%9D%B4-%EC%82%B0%EB%8B%A4-%EB%B8%94%EB%A1%9D%EB%B2%84%EC%8A%A4%ED%84%B0%EA%B8%89-%EC%97%B0%EB%A7%90-%EC%8B%9C%EC%82%AC%ED%9A%8C-%EC%B4%88%EB%8C%80%EC%9D%B4%EB%B2%A4%ED%8A%B8-sxceftst",
-      "cta": "응모하기",
       "verifiedAt": "2026-12-19",
       "addedAt": "2026-12-19"
     },
@@ -4388,30 +4080,6 @@ window.DEUKTEM_DATA = {
       "note": "1명이 응모하면 2명이 관람하는 1인 2매예요. · 회차는 5개, 회차마다 5명씩 뽑아요. · 온오프믹스 로그인 후 회차를 골라 응모하고, 12/28 오전 9시~12시에 메일·앱으로 당첨 안내가 와요. · 기존 노쇼 이력이 있으면 당첨에서 빠지고, 본인 확인과 신분증 지참이 필요해요.",
       "image": null,
       "url": "https://onoffmix.com/event/355004",
-      "cta": "응모하기",
-      "verifiedAt": "2026-12-20",
-      "addedAt": "2026-12-20"
-    },
-    {
-      "id": "invite-onoffmix-chatjip",
-      "cat": "invite",
-      "hot": null,
-      "platform": "온오프믹스",
-      "pkey": "etc",
-      "tag": "연극·뮤지컬",
-      "title": "연극 〈찻집〉 무료 초대 (1인 2매, 회차별 10명)",
-      "highlight": "1인 2매 · 회차별 10명",
-      "highlightSub": "12/25~27 15:00 · 오늘 23:59 마감",
-      "deadline": "2026-12-20",
-      "deadlineText": null,
-      "meta": [
-        "아르코예술극장 대극장(종로구 대학로8길 7)",
-        "12/25(금) 15:00 · 12/26(토) 15:00 · 12/27(일) 15:00",
-        "발표 12/21 09~12시 · 회차별 10명(20매)"
-      ],
-      "note": "1명이 응모하면 2명이 관람하는 1인 2매예요. · 라오서 원작 〈찻집〉 국내 초연, 회차마다 10명(20매)씩 뽑아요. · 온오프믹스 로그인 후 회차를 골라 응모하고 발표는 12/21 오전 9시~12시 사이예요. · 마감이 오늘(12/20) 23:59까지예요.",
-      "image": null,
-      "url": "https://onoffmix.com/event/355078",
       "cta": "응모하기",
       "verifiedAt": "2026-12-20",
       "addedAt": "2026-12-20"
@@ -4690,6 +4358,112 @@ window.DEUKTEM_DATA = {
       "cta": "참여하기",
       "verifiedAt": "2026-12-20",
       "addedAt": "2026-12-20"
+    },
+    {
+      "id": "quiz-nl-koreanmemory-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "국립중앙도서관",
+      "pkey": "gov",
+      "tag": "커피",
+      "title": "「코리안메모리·온나루」 이용 만족도 조사 — 커피 상품권 100명",
+      "highlight": "커피 상품권 100명",
+      "highlightSub": "약 10분 · 12/21 마감",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-21",
+      "deadlineText": null,
+      "meta": [
+        "국립중앙도서관 · 구글폼(구글 로그인)",
+        "코리안메모리 15문항 + 온나루 13문항 + 이용형태",
+        "발표 12/29 코리안메모리 플랫폼 공지"
+      ],
+      "note": "코리안메모리·온나루(지식정보 통합검색) 두 서비스의 만족도를 묻는 5점 척도 설문이에요. · 두 서비스를 안 써 봤어도 '처음 방문'으로 응답할 수 있어요. · 마지막에 연령대·휴대전화번호와 개인정보 동의를 넣으면 추첨 대상이 돼요. · 로그인은 구글 계정으로 해요. · 마감 12/21.",
+      "image": null,
+      "url": "https://forms.gle/cV9t8FCJhVwjMgQj8",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-21",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "quiz-olympic-sports-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "한국체육산업개발",
+      "pkey": "gov",
+      "tag": "배달의민족",
+      "title": "2026년 하반기 분당올림픽스포츠센터 홍보효과성 설문조사 — 배민 1만원 40명",
+      "highlight": "배민 1만원 40명",
+      "highlightSub": "약 5분 · 12/21 마감",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-21",
+      "deadlineText": null,
+      "meta": [
+        "한국체육산업개발 분당올림픽스포츠센터",
+        "네이버폼 10단계 21문항 · 무로그인",
+        "발표 개별 안내"
+      ],
+      "note": "스포츠센터를 이용하지 않아도 '현재 이용 센터 없음'을 고르면 참여할 수 있어요(전 국민 대상). · 홍보 채널·콘텐츠 선호, 만족도, SNS 이용 여부를 묻고 성함·연락처를 넣어요. · 로그인은 없어요. · 마감 12/21.",
+      "image": null,
+      "url": "https://form.naver.com/response/JP2bBVAwEOb",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-21",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "quiz-gg-agri-demand-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "경기도농수산진흥원",
+      "pkey": "gov",
+      "tag": "커피",
+      "title": "경기도농수산진흥원 10대 사업 선정·2027년 수요조사 — 메가커피 50명",
+      "highlight": "메가커피 50명",
+      "highlightSub": "약 3분 · 12/21 마감",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-21",
+      "deadlineText": null,
+      "meta": [
+        "경기도농수산진흥원 · 구글폼",
+        "10대 사업 선택·이유·2027 중점 분야·개선 의견",
+        "발표 12/23 · 개인정보 동의 후 성명·연락처"
+      ],
+      "note": "올해 가장 의미 있었던 사업(최대 5개)과 이유, 2027년 중점 분야·개선 의견을 묻는 설문이에요. · 구글 계정으로 참여하고 마지막에 동의·성함·연락처를 넣어요. · 마감 12/21.",
+      "image": null,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg/viewform",
+      "cta": "설문 참여하기",
+      "verifiedAt": "2026-12-21",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "id": "invite-cine21-wildwood-ticket",
+      "cat": "invite",
+      "hot": null,
+      "platform": "씨네21",
+      "pkey": "etc",
+      "tag": "영화",
+      "title": "영화 〈와일드 우드〉 예매권 증정 기대평 이벤트 (25명)",
+      "highlight": "예매권 25명",
+      "highlightSub": "기대평 응모 · 12/22 마감",
+      "answer": null,
+      "deadline": "2026-12-22",
+      "deadlineText": null,
+      "meta": [
+        "씨네21 · 로그인 후 응모",
+        "기대평 등록하면 추첨 25명",
+        "발표 12/23 12:00"
+      ],
+      "note": "영화 〈와일드 우드〉 기대평을 남기면 추첨으로 예매권을 25명에게 줘요. · 씨네21 로그인 후 응모 창에서 기대평을 등록해요. · 1인 매수 표기는 없어요. · 발표는 12/23 12시예요.",
+      "image": null,
+      "url": "https://cine21.com/event/view/?event_no=8759",
+      "cta": "응모하기",
+      "verifiedAt": "2026-12-21",
+      "addedAt": "2026-12-21"
     }
   ]
 };
