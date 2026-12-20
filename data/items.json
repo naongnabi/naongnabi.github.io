@@ -6,7 +6,7 @@
   "threads": "https://www.threads.com/@naong_nabi",
   "youtube": "https://www.youtube.com/@naong_nabi_cat"
  },
- "updatedAt": "2026-12-21T07:40:00+09:00",
+ "updatedAt": "2026-12-21T06:45:00+09:00",
  "items": [
   {
    "id": "invite-cine21-eojjeoda",
@@ -4460,6 +4460,60 @@
    "image": null,
    "url": "https://cine21.com/event/view/?event_no=8759",
    "cta": "응모하기",
+   "verifiedAt": "2026-12-21",
+   "addedAt": "2026-12-21"
+  },
+  {
+   "id": "quiz-nia-onewindow-survey",
+   "cat": "quiz",
+   "hot": null,
+   "platform": "한국지능정보사회진흥원(NIA)",
+   "pkey": "gov",
+   "tag": "모바일 상품권",
+   "title": "국가통합데이터플랫폼(원-윈도우) 홈페이지 만족도 설문조사 — 모바일 상품권 5천원 100명",
+   "highlight": "모바일 상품권 5천원 100명",
+   "highlightSub": "약 10분 · 12/27 마감",
+   "answer": [
+    "설문 참여형 (정답 없음)"
+   ],
+   "deadline": "2026-12-27",
+   "deadlineText": null,
+   "meta": [
+    "한국지능정보사회진흥원 · 구글폼(구글 로그인)",
+    "원-윈도우(data1window.kr) 검색·활용 경험 설문",
+    "발표 개별 안내 · 개인정보 동의자에 한해 지급"
+   ],
+   "note": "국가통합데이터플랫폼 원-윈도우의 검색·활용 경험과 만족도를 묻는 설문이에요. · 원-윈도우를 처음 써 봐도 '처음 방문'으로 응답할 수 있어요. · 구글 계정으로 로그인해 응답하고, 마지막에 개인정보 동의·성함·휴대폰 번호를 넣어야 추첨 대상이 돼요. · 마감 12/27.",
+   "image": null,
+   "url": "https://forms.gle/1bMQJ13RPqagvbxS8",
+   "cta": "설문 참여하기",
+   "verifiedAt": "2026-12-21",
+   "addedAt": "2026-12-21"
+  },
+  {
+   "id": "quiz-soil-50th-quiz",
+   "cat": "quiz",
+   "hot": null,
+   "platform": "에쓰오일(S-OIL)",
+   "pkey": "etc",
+   "tag": "주유쿠폰",
+   "title": "에쓰오일 창립 50주년 고객 감사 퀴즈 — 매일 선착순 4,000명 주유쿠폰 5천원",
+   "highlight": "주유쿠폰 5천원 선착순 4,000명",
+   "highlightSub": "매일 낮 12시 · 12/31 마감",
+   "answer": [
+    "사이트에서 퀴즈 확인 (정답 미공개)"
+   ],
+   "deadline": "2026-12-31",
+   "deadlineText": null,
+   "meta": [
+    "S-OIL 보너스카드 회원 전용 · MY S-OIL 앱/홈페이지",
+    "창립 50년 역사·미래 비전 퀴즈 · 1인 1회",
+    "매일 선착순 4,000명 · 기간 총 20만명 · 발표 개별 안내"
+   ],
+   "note": "S-OIL 창립 50주년 기념 고객 감사 이벤트예요. · 보너스카드 회원이 MY S-OIL 앱 또는 홈페이지(s-oilbonus.com)에서 퀴즈에 참여하면 매일 선착순 4,000명에게 모바일 주유쿠폰 5,000원권을 줘요. · 퀴즈는 행사 기간 1인 1회예요. · 누적 10만원 이상 주유·적립 고객은 갤럭시 폴드8 등 추가 경품 응모 기회도 있어요. · 마감 12/31.",
+   "image": null,
+   "url": "https://www.s-oil.com/relation/NewsView.aspx?BoardDataIndex=15630",
+   "cta": "자세히 보기",
    "verifiedAt": "2026-12-21",
    "addedAt": "2026-12-21"
   }
