@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-21T06:45:00+09:00",
+  "updatedAt": "2026-12-22T06:50:00+09:00",
   "items": [
     {
       "id": "invite-cine21-eojjeoda",
@@ -175,33 +175,6 @@ window.DEUKTEM_DATA = {
       "image": null,
       "url": "https://www.culture.go.kr/portal/cltBnf/cltInvEvt/cltInvEvtAplyPopup.do?ivtEvntSn=2040&menuNo=200106",
       "cta": "응모하기",
-      "verifiedAt": "2026-12-18",
-      "addedAt": "2026-12-18"
-    },
-    {
-      "id": "quiz-hamkke-school-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "교육부·EBS",
-      "pkey": "gov",
-      "tag": "편의점",
-      "title": "2026년 함께학교 이용자 만족도 조사 — 편의점 5천원 100명",
-      "highlight": "편의점 5천원 100명",
-      "highlightSub": "11문항 · 발표 12/22",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-21",
-      "deadlineText": null,
-      "meta": [
-        "교육부·EBS 함께학교",
-        "구글폼 11문항 · 약 3분",
-        "발표 12/22 · 로그인 불필요"
-      ],
-      "note": "교육 소통 플랫폼 '함께학교' 만족도 조사예요. · 회원 유형에서 '일반'을 골라도 참여할 수 있어요. · 경품은 편의점 모바일 상품권 5,000원권 100명이에요.",
-      "image": null,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdN4V48Uu7FZbzPlMogxyxXrI4RCx31qIGQZ5ve9L1_ZxNAsw/viewform",
-      "cta": "설문 참여",
       "verifiedAt": "2026-12-18",
       "addedAt": "2026-12-18"
     },
@@ -3750,33 +3723,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-12-15"
     },
     {
-      "id": "quiz-mediastat-ox",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "방송통계포털",
-      "pkey": "gov",
-      "tag": "OX퀴즈",
-      "title": "12월 방송통계 OX 퀴즈 — 방송프로그램 수출액",
-      "highlight": "커피 200명 · 치킨 3명",
-      "highlightSub": "총 204명 추첨",
-      "answer": [
-        "O"
-      ],
-      "deadline": "2026-12-21",
-      "deadlineText": null,
-      "meta": [
-        "정보통신정책연구원 미디어정책연구실",
-        "통합상품권 3만원 1명 · 치킨세트 3명 · 커피 200명",
-        "발표 12/23 · 이름·휴대전화만"
-      ],
-      "note": "정답은 O예요. 2024년 방송프로그램 수출액(6억 1,158만 달러)이 수입액(7,418만 달러)보다 많습니다. · O를 골라야 응모 버튼이 넘어가고, 이름과 휴대전화만 적으면 끝납니다. · 204명 중 200명이 커피라 이번 달 공공 퀴즈 중 당첨 폭이 가장 넓어요. · 마감 12/21.",
-      "image": null,
-      "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
-      "cta": "퀴즈 참여",
-      "verifiedAt": "2026-12-16",
-      "addedAt": "2026-12-16"
-    },
-    {
       "id": "quiz-mpva-culture-heroes",
       "cat": "quiz",
       "hot": null,
@@ -4101,119 +4047,11 @@ window.DEUKTEM_DATA = {
         "시사 12/28(월) 19:00 · 1인 2석(총 60석)",
         "온오프믹스 마감 12/22 23:59 · 개설자 선정"
       ],
-      "note": "온오프믹스에서 응모하고 개설자가 30명을 뽑아요. · 1인 2석(총 60석)이고 시사회는 12/28(월) 19:00 롯데시네마 월드타워예요. · 공지 본문에는 응모 12/20까지로 적혀 있으니 조기 마감될 수 있어요. · 당첨 문자와 신분증 확인이 있어요.",
+      "note": "온오프믹스에서 12/22 23:59까지 신청을 받아요(개설자 선정 30명, 1인 2석). · 시사회는 12/28(월) 19:00 롯데시네마 월드타워예요. · 신청 페이지에서 기대평을 남기고 휴대전화 인증 후 신청해요. · 당첨되면 당첨 문자와 신분증 확인이 있어요.",
       "image": null,
       "url": "https://onoffmix.com/event/355106",
       "cta": "응모하기",
-      "verifiedAt": "2026-12-20",
-      "addedAt": "2026-12-20"
-    },
-    {
-      "id": "quiz-khf-channel-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "한국건강가정진흥원",
-      "pkey": "gov",
-      "tag": "커피",
-      "title": "한국건강가정진흥원 온라인 홍보 채널 만족도 조사 — 컴포즈커피 5,000원 60명",
-      "highlight": "컴포즈커피 5,000원 60명",
-      "highlightSub": "채널 만족도 설문 · 12/21 12시 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-21",
-      "deadlineText": null,
-      "meta": [
-        "한국건강가정진흥원",
-        "구글폼 약 3분 · 인스타·유튜브·블로그 구독 여부와 만족도",
-        "마감 12/21(월) 12:00 · 당첨자 개별 발송"
-      ],
-      "note": "구글폼 설문이에요. 경품을 원하면 이름·휴대전화번호를 넣고 개인정보 수집에 동의하면 돼요. · 로그인은 필요 없어요. · 마감은 12/21(월) 낮 12시예요.",
-      "image": null,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ/viewform",
-      "cta": "설문 참여",
-      "verifiedAt": "2026-12-20",
-      "addedAt": "2026-12-20"
-    },
-    {
-      "id": "quiz-thesool-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "한국농수산식품유통공사",
-      "pkey": "gov",
-      "tag": "네이버페이",
-      "title": "2026 더술닷컴 채널 이용자 만족도 조사 — 네이버페이 5,000원 120명",
-      "highlight": "네이버페이 5,000원 120명",
-      "highlightSub": "더술닷컴 만족도 · 12/21 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-21",
-      "deadlineText": null,
-      "meta": [
-        "한국농수산식품유통공사(더술닷컴)",
-        "만 19세 이상 · 구글폼 약 5분",
-        "발표 12/24 · 로그인 없음"
-      ],
-      "note": "더술닷컴 홈페이지에서 '우리술 찾기'를 써 보고 편의성과 채널 만족도를 답해요. · 마지막에 '응모하겠습니다'를 고르고 이름·휴대전화번호를 적으면 응모돼요. · 로그인은 없어요. · 마감 12/21.",
-      "image": null,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfS-5HoZ1e7IwYzDIHXnVUz_8XmH5_TPGEI_pfabdebPp3nNA/viewform",
-      "cta": "설문 참여",
-      "verifiedAt": "2026-12-20",
-      "addedAt": "2026-12-20"
-    },
-    {
-      "id": "quiz-gg-hot-quiz4",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "경기도",
-      "pkey": "gov",
-      "tag": "네이버페이",
-      "title": "경기도 뉴스레터 「나의 경기도 핫」 4주차 퀴즈 — 네이버페이 5,000원 50명",
-      "highlight": "네이버페이 5,000원 50명",
-      "highlightSub": "정답 철도망 · 12/21 23:30 마감",
-      "answer": [
-        "철도망"
-      ],
-      "deadline": "2026-12-21",
-      "deadlineText": null,
-      "meta": [
-        "경기도 뉴스레터 '나의 경기도 핫'",
-        "초성 퀴즈 정답 제출(네이버폼)",
-        "발표 12/30 · 매주 50명"
-      ],
-      "note": "정답은 '철도망'이에요. · 정답 제출 폼에 이름·휴대전화번호를 넣고 동의를 체크해 제출하면 돼요. · 뉴스레터 구독자는 당첨 확률이 우대돼요(구독 이메일 인증은 선택). · 마감 12/21(월) 23:30.",
-      "image": null,
-      "url": "https://www.gg.go.kr/myggd_hot/user/event26.do",
-      "cta": "퀴즈 풀기",
-      "verifiedAt": "2026-12-20",
-      "addedAt": "2026-12-20"
-    },
-    {
-      "id": "quiz-kead-disability-quiz",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "한국장애인고용공단",
-      "pkey": "gov",
-      "tag": "음료 기프티콘",
-      "title": "장애인과 일터 12월호 초성퀴즈 — 음료 기프티콘 10명",
-      "highlight": "음료 기프티콘 10명",
-      "highlightSub": "정답 실질적 평등 · 12/21 마감",
-      "answer": [
-        "실질적 평등"
-      ],
-      "deadline": "2026-12-21",
-      "deadlineText": null,
-      "meta": [
-        "한국장애인고용공단 웹진 '장애인과 일터'",
-        "12월호 기사 「의무고용 위에 쌓는 실질적 평등」",
-        "마감 12/21 23:30 · 당첨자 개별 연락"
-      ],
-      "note": "정답은 '실질적 평등'이에요. · 네이버폼에 정답·이름·연락처를 넣고 개인정보 동의를 체크하면 돼요. · 로그인은 없어요. · 마감 12/21 23:30.",
-      "image": null,
-      "url": "https://www.kead-webzine.or.kr/2026/vol380/pc/sub_03_04.html",
-      "cta": "퀴즈 풀기",
-      "verifiedAt": "2026-12-20",
+      "verifiedAt": "2026-12-22",
       "addedAt": "2026-12-20"
     },
     {
@@ -4360,87 +4198,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-12-20"
     },
     {
-      "id": "quiz-nl-koreanmemory-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "국립중앙도서관",
-      "pkey": "gov",
-      "tag": "커피",
-      "title": "「코리안메모리·온나루」 이용 만족도 조사 — 커피 상품권 100명",
-      "highlight": "커피 상품권 100명",
-      "highlightSub": "약 10분 · 12/21 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-21",
-      "deadlineText": null,
-      "meta": [
-        "국립중앙도서관 · 구글폼(구글 로그인)",
-        "코리안메모리 15문항 + 온나루 13문항 + 이용형태",
-        "발표 12/29 코리안메모리 플랫폼 공지"
-      ],
-      "note": "코리안메모리·온나루(지식정보 통합검색) 두 서비스의 만족도를 묻는 5점 척도 설문이에요. · 두 서비스를 안 써 봤어도 '처음 방문'으로 응답할 수 있어요. · 마지막에 연령대·휴대전화번호와 개인정보 동의를 넣으면 추첨 대상이 돼요. · 로그인은 구글 계정으로 해요. · 마감 12/21.",
-      "image": null,
-      "url": "https://forms.gle/cV9t8FCJhVwjMgQj8",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-21",
-      "addedAt": "2026-12-21"
-    },
-    {
-      "id": "quiz-olympic-sports-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "한국체육산업개발",
-      "pkey": "gov",
-      "tag": "배달의민족",
-      "title": "2026년 하반기 분당올림픽스포츠센터 홍보효과성 설문조사 — 배민 1만원 40명",
-      "highlight": "배민 1만원 40명",
-      "highlightSub": "약 5분 · 12/21 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-21",
-      "deadlineText": null,
-      "meta": [
-        "한국체육산업개발 분당올림픽스포츠센터",
-        "네이버폼 10단계 21문항 · 무로그인",
-        "발표 개별 안내"
-      ],
-      "note": "스포츠센터를 이용하지 않아도 '현재 이용 센터 없음'을 고르면 참여할 수 있어요(전 국민 대상). · 홍보 채널·콘텐츠 선호, 만족도, SNS 이용 여부를 묻고 성함·연락처를 넣어요. · 로그인은 없어요. · 마감 12/21.",
-      "image": null,
-      "url": "https://form.naver.com/response/JP2bBVAwEOb",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-21",
-      "addedAt": "2026-12-21"
-    },
-    {
-      "id": "quiz-gg-agri-demand-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "경기도농수산진흥원",
-      "pkey": "gov",
-      "tag": "커피",
-      "title": "경기도농수산진흥원 10대 사업 선정·2027년 수요조사 — 메가커피 50명",
-      "highlight": "메가커피 50명",
-      "highlightSub": "약 3분 · 12/21 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-21",
-      "deadlineText": null,
-      "meta": [
-        "경기도농수산진흥원 · 구글폼",
-        "10대 사업 선택·이유·2027 중점 분야·개선 의견",
-        "발표 12/23 · 개인정보 동의 후 성명·연락처"
-      ],
-      "note": "올해 가장 의미 있었던 사업(최대 5개)과 이유, 2027년 중점 분야·개선 의견을 묻는 설문이에요. · 구글 계정으로 참여하고 마지막에 동의·성함·연락처를 넣어요. · 마감 12/21.",
-      "image": null,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg/viewform",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-21",
-      "addedAt": "2026-12-21"
-    },
-    {
       "id": "invite-cine21-wildwood-ticket",
       "cat": "invite",
       "hot": null,
@@ -4518,6 +4275,573 @@ window.DEUKTEM_DATA = {
       "cta": "자세히 보기",
       "verifiedAt": "2026-12-21",
       "addedAt": "2026-12-21"
+    },
+    {
+      "id": "invite-culture-hiddenpuzzle",
+      "cat": "invite",
+      "hot": null,
+      "platform": "문화포털",
+      "pkey": "gov",
+      "tag": "연극·뮤지컬",
+      "title": "그레잇코미디추리극 〈히든퍼즐〉 초대 이벤트 (1인 2매·회차당 5쌍)",
+      "highlight": "1인 2매 · 5쌍×2회",
+      "highlightSub": "1/24(일)·1/31(일) 16:30 컬쳐씨어터",
+      "deadline": "2027-01-13",
+      "deadlineText": null,
+      "meta": [
+        "문화포털 문화초대이벤트 · 컬쳐씨어터(대학로)",
+        "1/24(일)·1/31(일) 16:30 · 1인 2매(회차당 5쌍)",
+        "응모 12/21~2027-01-13 · 발표 2027-01-14"
+      ],
+      "note": "문화포털 회원으로 로그인한 뒤 회차를 고르고 기대평을 남겨야 응모가 끝나요. · 일요일 오후 회차라 1월 평일 19시 이전 회차 제외 조건에 해당하지 않아요. · 한 회차만 골라서 응모해요.",
+      "image": null,
+      "url": "https://www.culture.go.kr/portal/cltBnf/cltInvEvt/list.do?menuNo=200106",
+      "cta": "응모하기",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "invite-culture-melo-chajil",
+      "cat": "invite",
+      "hot": null,
+      "platform": "문화포털",
+      "pkey": "gov",
+      "tag": "연극·뮤지컬",
+      "title": "연극 〈멜로에 차질〉 초대 이벤트 (1인 2매·회차당 5쌍)",
+      "highlight": "1인 2매 · 5쌍×2회",
+      "highlightSub": "1/23(토) 15:30 · 1/25(월) 14:40 나인진홀 2관",
+      "deadline": "2027-01-12",
+      "deadlineText": null,
+      "meta": [
+        "문화포털 문화초대이벤트 · 나인진홀 2관",
+        "1/23(토) 15:30 · 1/25(월) 14:40 · 1인 2매(회차당 5쌍)",
+        "응모 12/21~2027-01-12 · 발표 2027-01-13"
+      ],
+      "note": "1/25(월) 14:40 회차는 1월 평일 19시 이전 회차라 패스하고, 주말인 1/23(토) 15:30 회차만 응모하는 걸 추천해요. · 문화포털 회원 로그인 후 회차를 고르고 기대평을 남겨요. · 발표는 2027-01-13이에요.",
+      "image": null,
+      "url": "https://www.culture.go.kr/portal/cltBnf/cltInvEvt/list.do?menuNo=200106",
+      "cta": "응모하기",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "invite-culture-salbeolhan-hyeongje",
+      "cat": "invite",
+      "hot": null,
+      "platform": "문화포털",
+      "pkey": "gov",
+      "tag": "연극·뮤지컬",
+      "title": "[대구] 코미디 연극 〈살벌한형제〉 초대 이벤트 (1인 2매·회차당 5쌍)",
+      "highlight": "1인 2매 · 5쌍×4회",
+      "highlightSub": "1/19(화)~1/22(금) 19:30 · 대구 아트플러스씨어터",
+      "deadline": "2027-01-11",
+      "deadlineText": null,
+      "meta": [
+        "문화포털 문화초대이벤트 · 아트플러스씨어터(대구 동성로)",
+        "1/19(화)~1/22(금) 19:30 · 1인 2매(회차당 5쌍)",
+        "응모 12/21~2027-01-11 · 발표 2027-01-12"
+      ],
+      "note": "대구 동성로 공연이라 대구까지 이동이 가능한 분만 응모하세요. · 1월 평일이지만 19:30 시작이라 시간 조건은 괜찮아요. · 문화포털 회원 로그인 후 회차를 고르고 기대평을 남겨요.",
+      "image": null,
+      "url": "https://www.culture.go.kr/portal/cltBnf/cltInvEvt/list.do?menuNo=200106",
+      "cta": "응모하기",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "invite-onoffmix-namtang",
+      "cat": "invite",
+      "hot": null,
+      "platform": "온오프믹스",
+      "pkey": "etc",
+      "tag": "연극·뮤지컬",
+      "title": "[대학로] 연극 〈남탕하숙집〉 초대 (2인 관람권, 회차당 5명)",
+      "highlight": "2인 관람권",
+      "highlightSub": "1/4~1/8(월~금) 16:30 샤봉디씨어터",
+      "deadline": "2026-12-31",
+      "deadlineText": null,
+      "meta": [
+        "샤봉디씨어터(대학로) · 정가 10만원 상당 2인 관람권",
+        "1/4(월)~1/8(금) 16:30 · 회차당 5명 · 개설자 선정",
+        "온오프믹스 마감 12/31 23:59"
+      ],
+      "note": "1월 평일 16:30 회차라 1월 평일 19시 이전 회차는 패스하는 기준에 걸려요(구경만 해 두세요). · 1/4(월) 회차는 대기자 신청만 받고, 1/5~1/8 회차는 개설자 선정 5명이에요. · 온오프믹스 로그인 후 신청해요.",
+      "image": null,
+      "url": "https://onoffmix.com/event/355407",
+      "cta": "보기",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "quiz-itstat-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "ICT 통계포털(ITSTAT)",
+      "pkey": "gov",
+      "tag": "커피 기프티콘",
+      "title": "2026년 ICT 통계포털(ITSTAT) 이용자 만족도 조사 — 커피 기프티콘 120명",
+      "highlight": "커피 기프티콘 120명",
+      "highlightSub": "약 30문항 · 오늘 12/22 마감",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-22",
+      "deadlineText": null,
+      "meta": [
+        "정보통신정책연구원(ITSTAT)",
+        "기간 ~12/22 23:59 · 누리집에서 바로 응답(회원가입 불필요)",
+        "발표 미공지"
+      ],
+      "note": "ICT 통계포털 누리집의 설문 페이지에서 30문항 안팎에 답하고 이름·연락처·이메일을 적어요. · 유형별 만족도 문항은 1~5점 척도예요. · 마감 12/22.",
+      "image": null,
+      "url": "https://www.itstat.go.kr/itstat/kor/svy/SurveyDetail.html",
+      "cta": "설문 참여",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "quiz-yongin-culture-vote",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "용인문화재단",
+      "pkey": "gov",
+      "tag": "이디야 밀크티",
+      "title": "2026 용인문화재단 5대사업 투표 — 이디야 밀크티 50명",
+      "highlight": "이디야 밀크티 50명",
+      "highlightSub": "1분 투표 · 발표 12/28",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-22",
+      "deadlineText": null,
+      "meta": [
+        "용인문화재단",
+        "기간 12/7~12/22 · 구글폼(로그인 없음)",
+        "발표 12/28"
+      ],
+      "note": "올해 가장 우수했던 용인문화재단 사업(제도) 하나를 고르고 성함·연락처를 적는 1분 투표예요. · 마감 12/22.",
+      "image": null,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform",
+      "cta": "투표 참여",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "quiz-incheon-urbanregen-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "인천 도시재생지원센터",
+      "pkey": "gov",
+      "tag": "메가커피",
+      "title": "2026 인천 도시재생지원센터 홈페이지 이용자 만족도 조사 — 메가커피 아메리카노 (전원)",
+      "highlight": "메가커피 아메리카노 증정",
+      "highlightSub": "참여자 전원·소진 시까지 · 12/26 마감",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-26",
+      "deadlineText": null,
+      "meta": [
+        "인천광역시 도시재생지원센터",
+        "기간 12/12~12/26 · 구글폼 12문항(약 3분)",
+        "참여자 전원 증정 · 소진 시 조기 마감"
+      ],
+      "note": "홈페이지를 이용해 본 적이 없어도 '이용 경험 없음'으로 참여할 수 있어요. · 마지막에 기프티콘 받을 휴대전화번호를 적어요. · 전원 증정이라 소진되면 조기 마감돼요.",
+      "image": null,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdzwkwUrIJh2NfisZKHkHhlDrXH4zSYcRmJUzfjItnSk8-xfQ/viewform",
+      "cta": "설문 참여",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "quiz-korail-best-service-vote",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "한국철도공사(코레일)",
+      "pkey": "gov",
+      "tag": "아메리카노",
+      "title": "2026 코레일 베스트 서비스 국민투표 — 아메리카노 500명",
+      "highlight": "아메리카노 500명",
+      "highlightSub": "3개 선택 · 발표 2027-01-08",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-31",
+      "deadlineText": null,
+      "meta": [
+        "한국철도공사(코레일) · 네이버폼",
+        "기간 12/17~12/31 14:00",
+        "발표 2027-01-08"
+      ],
+      "note": "10개 서비스 중 베스트 3개를 고르고 개인정보 수집·이용에 동의한 뒤 이름·연락처를 적어요. · 마감 12/31 14:00이에요.",
+      "image": null,
+      "url": "https://form.naver.com/response/1sMoU0ZbSt3",
+      "cta": "투표 참여",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "quiz-culture-taste-event",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "문화포털",
+      "pkey": "gov",
+      "tag": "네이버페이",
+      "title": "문화포털 문화취향·관심정보 등록 이벤트 — 네이버페이 1만원 350명",
+      "highlight": "네이버페이 1만원 350명",
+      "highlightSub": "회원 1회 · 오늘 12/22 마감",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-22",
+      "deadlineText": null,
+      "meta": [
+        "문화체육관광부 문화포털",
+        "기간 12/9~12/22 · 문화포털 회원 로그인 후 응모",
+        "발표 이벤트 종료 후 10일 이내"
+      ],
+      "note": "문화포털에 로그인한 뒤 [응모하기]에서 관심 분야·지역·서비스를 고르고 응모완료를 누르면 돼요. · 경품은 회원정보의 휴대전화 번호로 발송돼요. · 마감 12/22.",
+      "image": null,
+      "url": "https://www.culture.go.kr/portal/event/eventDec2026/list.do?menuNo=200182",
+      "cta": "응모하기",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "quiz-kncap-kia-ev5-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "KNCAP × 기아",
+      "pkey": "gov",
+      "tag": "배달의민족",
+      "title": "KNCAP×기아 자동차안전도평가 만족도 설문(2027 EV5) — 배민 1만원 50명",
+      "highlight": "배민 1만원 50명",
+      "highlightSub": "4문항 1분 · 발표 12/24",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-22",
+      "deadlineText": null,
+      "meta": [
+        "한국자동차안전평가연구원(KNCAP) × 기아",
+        "기간 12/14~12/22 23:59 · 로그인 없음 4문항",
+        "발표 12/24 개별 연락"
+      ],
+      "note": "2027년형 기아 EV5의 자동차안전도평가 결과를 확인하고 4문항에 답한 뒤 이름·휴대전화를 적어요. · 평가를 본 적 없으면 '확인한 적 없다'를 고르면 돼요. · 마감 12/22 23:59.",
+      "image": null,
+      "url": "https://newsletter1.cafe24.com/kncap/kia-ev5.html",
+      "cta": "설문 참여",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "quiz-gunpo-youth-sns2",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "군포시청소년재단",
+      "pkey": "gov",
+      "tag": "온누리상품권",
+      "title": "군포시청소년재단 온라인 소통채널 2차 만족도 조사 — 온누리상품권 1만원 30명",
+      "highlight": "온누리상품권 1만원 30명",
+      "highlightSub": "약 5분 · 12/27 마감",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-27",
+      "deadlineText": null,
+      "meta": [
+        "군포시청소년재단(군포시청소년상담복지센터)",
+        "기간 12/14~12/27 · 구글폼",
+        "발표 미정"
+      ],
+      "note": "청소년·청년·학부모·시민 누구나 참여할 수 있고 거주지 선택란에 '관외'가 있어 타 지역도 응모돼요. · SNS 팔로우 조건은 없어요. · 마감 12/27.",
+      "image": null,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ/viewform",
+      "cta": "설문 참여",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "quiz-visit-gangwon-sns",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "강원특별자치도",
+      "pkey": "gov",
+      "tag": "투썸 아메리카노",
+      "title": "2026 비짓강원 SNS 만족도 설문조사 — 투썸플레이스 아메리카노 (20명)",
+      "highlight": "투썸 아메리카노 20명",
+      "highlightSub": "발표 12/30",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-27",
+      "deadlineText": null,
+      "meta": [
+        "강원특별자치도 비짓강원",
+        "기간 12/15~12/27 · 네이버폼",
+        "발표 12/30"
+      ],
+      "note": "네이버폼으로 이름·연락처·이메일을 적고 9쪽 설문에 답해요. · 경품 인원이 첫 화면 20명, 설문 안쪽 50명으로 다르게 적혀 있어요. · 마감 12/27.",
+      "image": null,
+      "url": "https://form.naver.com/response/12Gs1ftPefJ",
+      "cta": "설문 참여",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "quiz-fira-content-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "한국수산자원공단(FIRA)",
+      "pkey": "gov",
+      "tag": "커피 쿠폰",
+      "title": "한국수산자원공단(FIRA) 콘텐츠 만족도 조사 — 커피 쿠폰 30명",
+      "highlight": "커피 쿠폰 30명",
+      "highlightSub": "약 5~10분 · 12/27 마감",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-27",
+      "deadlineText": null,
+      "meta": [
+        "한국수산자원공단(FIRA)",
+        "기간 12/15~12/27 · 구글폼",
+        "발표 미정"
+      ],
+      "note": "기관 인지도와 SNS 채널별 만족도, 개선 의견을 묻는 설문이에요. · 채널 구독 여부 문항은 실제로 구독한 곳만 고르면 돼요. · 마감 12/27.",
+      "image": null,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeSlLE-1vvtmiibKz3KdaGo_nnvn5nK6UT7SMPJJo0XHsz3kw/viewform",
+      "cta": "설문 참여",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "quiz-newsmin-awards-vote",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "뉴스민",
+      "pkey": "etc",
+      "tag": "커피 쿠폰",
+      "title": "제11회 뉴스민 어워즈 2026 '올해의 좋은 기사' 투표 — 커피 쿠폰 30명",
+      "highlight": "커피 쿠폰 30명+도서 10명",
+      "highlightSub": "발표 12/28",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-27",
+      "deadlineText": null,
+      "meta": [
+        "뉴스민",
+        "기간 12/13~12/27 · 구글폼",
+        "발표 12/28"
+      ],
+      "note": "올해의 좋은 기사·좋은 칼럼·좋은 영상 콘텐츠를 각각 고르고 휴대전화번호를 적어요. · 커피 쿠폰 30명, 그중 10명에게 도서를 함께 줘요. · 마감 12/27.",
+      "image": null,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScEd2wRZv07p-0UR0O0ubrRNfEkvxvEXkItsqRJkCCKVSPQxQ/viewform",
+      "cta": "투표 참여",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "quiz-gangnam-culture-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "강남문화재단",
+      "pkey": "gov",
+      "tag": "모바일 기프티콘",
+      "title": "2026년 12월 강남문화재단 홍보 이벤트 만족도 조사 — 모바일 기프티콘 추첨",
+      "highlight": "모바일 기프티콘 추첨",
+      "highlightSub": "약 3분 · 12/27 23:30 마감",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-27",
+      "deadlineText": null,
+      "meta": [
+        "강남문화재단",
+        "기간 12/14~12/27 23:30 · 네이버폼",
+        "발표 12/28 개별 연락"
+      ],
+      "note": "홍보 채널·공연 전시 소식 인지 경로를 묻는 약 3분 설문이에요. · 로그인 없이 응답하고 마감 12/27 23:30이에요.",
+      "image": null,
+      "url": "https://form.naver.com/response/JWE3vkc5d1B",
+      "cta": "설문 참여",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "quiz-farmdata-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "농림축산식품부",
+      "pkey": "gov",
+      "tag": "커피 쿠폰",
+      "title": "농식품 공공데이터 활용 만족도 및 신규개방 수요조사 — 커피 쿠폰 5천원 100명",
+      "highlight": "커피 쿠폰 5천원 100명",
+      "highlightSub": "약 15분(34문항) · 12/24 마감",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2026-12-24",
+      "deadlineText": null,
+      "meta": [
+        "농림축산식품부·농림수산식품교육문화정보원",
+        "기간 ~12/24 23:59 · 구글폼",
+        "발표 미공지"
+      ],
+      "note": "이용 경험이 없으면 '없다'를 선택해 3단계로 짧게 끝낼 수 있어요. · 문항이 많은 편이라 여유 있을 때 참여하세요. · 마감 12/24.",
+      "image": null,
+      "url": "https://forms.gle/XTnEtYx66NSn94hB6",
+      "cta": "설문 참여",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "quiz-ace-etf-quiz",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "ACE ETF",
+      "pkey": "etc",
+      "tag": "투썸플레이스",
+      "title": "ACE 미국AI TOP6 Plus 초성 퀴즈 — 투썸 망고생 케이크·아메리카노 (총 100명)",
+      "highlight": "투썸 케이크·음료 100명",
+      "highlightSub": "정답 앤트로픽 · 발표 1/7",
+      "answer": [
+        "앤트로픽"
+      ],
+      "deadline": "2026-12-31",
+      "deadlineText": null,
+      "meta": [
+        "한국투자신탁운용(ACE ETF)",
+        "기간 12/8~12/31 · 공지 하단 응모란에 기업명·이름·휴대폰 입력",
+        "발표 2027-01-07"
+      ],
+      "note": "MANGOS(Meta·Anthropic·NVIDIA·Google·OpenAI·SpaceX)에서 A에 해당하는 기업은 앤트로픽이에요. · 공지 하단 응모란에 기업명과 이름·휴대폰 번호를 적으면 돼요.",
+      "image": null,
+      "url": "https://www.aceetf.co.kr/cs/notice/7544",
+      "cta": "퀴즈 풀기",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "contest-dobogo-ai-series-2027",
+      "cat": "contest",
+      "hot": null,
+      "platform": "Dobogó",
+      "pkey": "etc",
+      "tag": "AI 웹드라마",
+      "title": "Dobogó AI Series Awards 2027 — AI 웹드라마 시리즈 공모",
+      "highlight": "총상금 $30,000",
+      "highlightSub": "파일럿 1화+시놉시스 · 만 19세 이상",
+      "deadline": "2026-12-31",
+      "deadlineText": null,
+      "meta": [
+        "운영 Fanaai, Inc. · studio.dobogo.app",
+        "접수 12/16~12/30(PT) = 한국시간 12/31 16:59 · 무료",
+        "예선 1/4~18 · 본선 1/25~2/9 · 결선 2/16~3/1 · 시상 3/5"
+      ],
+      "note": "AI로 만든 가로 16:9(1920px 이상) 시리즈를 파일럿 1화와 시놉시스로 내는 공모예요. · 디렉터 스튜디오 가입 후 파일럿 1화·시놉시스를 올리고, 본선은 1~2화, 결선은 1화를 더해요. · 새 작품뿐 아니라 이미 공개한 작품도 출품할 수 있어요. · 실존 인물·권리 없는 음악·캐릭터는 쓸 수 없어요. · 대상 1팀 $15,000 등 6팀 수상.",
+      "image": null,
+      "url": "https://studio.dobogo.app/awards/",
+      "cta": "공고 보기",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "contest-specs-learn-ar-r3",
+      "cat": "contest",
+      "hot": null,
+      "platform": "Devpost × Snap",
+      "pkey": "etc",
+      "tag": "AR",
+      "title": "Learn AR with SPECS Round 3 — 안경용 AR 앱 해커톤",
+      "highlight": "총 $2,500",
+      "highlightSub": "Round 3 · 12/22~1/25",
+      "deadline": "2027-01-26",
+      "deadlineText": null,
+      "meta": [
+        "Devpost · Snap(Spectacles)",
+        "접수 2026-12-22~2027-01-25(한국시간 1/26 07:00 마감으로 표기)",
+        "AI 코딩 에이전트로 Lens Studio용 Lens를 만드는 온라인 해커톤"
+      ],
+      "note": "실제 안경이 없어도 Lens Studio 미리보기로 AR 앱을 만들 수 있어요. · Devpost Learn 스킬 팩을 코딩 에이전트에 설치해 아이디어를 브리프로 정리하고 Lens를 만들어요. · 라운드 3 공모 시작이 12/22예요.",
+      "image": null,
+      "url": "https://learn-specs.devpost.com/",
+      "cta": "공고 보기",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "contest-namiseom-ai-winter",
+      "cat": "contest",
+      "hot": null,
+      "platform": "남이섬",
+      "pkey": "etc",
+      "tag": "AI 영상",
+      "title": "남이섬 AI 영상 광고 숏폼 겨울 공모전",
+      "highlight": "남이섬 이용권·호텔 숙박권",
+      "highlightSub": "30~90초 · 만 14세 이상",
+      "deadline": "2027-01-31",
+      "deadlineText": null,
+      "meta": [
+        "(주)남이섬 · 씽유 접수",
+        "접수 12/18~2027-01-31 · 발표 2027-02-08 개별 연락",
+        "겨울 남이섬·윈터원더·나무정령 중 택 1 · HD 이상 mp4"
+      ],
+      "note": "AI로 해석한 남이섬 겨울 풍경이나 윈터원더를 30~90초 릴스·쇼츠용 영상으로 만들어요. · 기술성 30점·창의성 30점·작품성 40점으로 심사해요. · 시상은 남이섬 이용권·호텔 숙박권·식음료 이용권 등이에요.",
+      "image": null,
+      "url": "https://thinkyou.co.kr/contest/68648/",
+      "cta": "공고 보기",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "contest-wanggeon-curry-ai",
+      "cat": "contest",
+      "hot": null,
+      "platform": "왕건카레",
+      "pkey": "etc",
+      "tag": "AI 영상",
+      "title": "왕건카레 AI 숏폼 공모전",
+      "highlight": "총 200만원",
+      "highlightSub": "대상 100만원 · ~2027-01-11",
+      "deadline": "2027-01-11",
+      "deadlineText": null,
+      "meta": [
+        "(주)왕건카레 · 주관 킨다그로스",
+        "접수 12/15~2027-01-11 23:59",
+        "본선 10편 2027-01-15 · 최종 발표 2027-01-22"
+      ],
+      "note": "AI로 왕건카레 홍보 영상을 만들어 개인 SNS에 전체공개로 올리고(@wanggeon_curry 태그·지정 해시태그) 구글폼으로 제출해요. · 가로·세로 모두 길이 제한이 없어요. · 대상 100만원·최우수 50만원 등 총 200만원이에요.",
+      "image": null,
+      "url": "https://thinkyou.co.kr/contest/68619/",
+      "cta": "공고 보기",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
+    },
+    {
+      "id": "contest-aimmovie-ai-film",
+      "cat": "contest",
+      "hot": null,
+      "platform": "AIMMOVIE",
+      "pkey": "etc",
+      "tag": "AI 영화",
+      "title": "제1회 에임무비 AI 영화 공모전 'POP YOUR STORY'",
+      "highlight": "총상금 약 1,000만원",
+      "highlightSub": "5~30분 AI 영화 · 만 18세 이상",
+      "deadline": "2027-01-10",
+      "deadlineText": null,
+      "meta": [
+        "스튜디오에임 · AIMMOVIE",
+        "접수 2026-12-18~2027-01-10 23:59",
+        "본선 15편 · 관객 투표 70% + 전문가 심사 30% · 수상 1월 말"
+      ],
+      "note": "AI로 만든 5~30분 영화를 감상 링크로 내는 공모전이에요. · 2026년 1월 이후 제작작이면 되고 다른 공모전 출품작·수상작도 권리만 확보했으면 낼 수 있어요. · 대상 300만원·최우수 100만원 등 총 15편에 약 1,000만원 상당(현금 730만원+TapNow 크레딧)을 줘요.",
+      "image": null,
+      "url": "https://awards.aimmovie.com/",
+      "cta": "공고 보기",
+      "verifiedAt": "2026-12-22",
+      "addedAt": "2026-12-22"
     }
   ]
 };
