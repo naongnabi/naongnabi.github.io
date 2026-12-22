@@ -933,6 +933,11 @@ h1,h2,h3,p{margin:0}
 .foot-trust a+a::before{content:"";position:absolute;left:-7px;top:50%;width:1px;height:9px;margin-top:-4.5px;background:var(--line-2)}
 .foot-trust a:active{color:#E8431C}
 
+/* 제휴·협업 문의 (푸터) — 이메일 하나만, 좁은 화면에서도 줄바꿈만 되고 잘리지 않게 */
+.foot-contact{margin-top:8px;font-size:11px;color:var(--ink-3);letter-spacing:-.2px;line-height:1.55;overflow-wrap:anywhere;word-break:break-word}
+.foot-contact a{font-weight:700;color:#B4391C;text-decoration:underline;text-underline-offset:2px}
+.foot-contact a:active{color:#E8431C}
+
 /* ───────── 📖 꿀팁 가이드 (자체 콘텐츠) ─────────
    상단 스토어·애드핏 아래에 놓는 가로 스와이프 카드. 외부 이탈 없이 /guide/ 로 이동합니다. */
 .brand-txt strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
