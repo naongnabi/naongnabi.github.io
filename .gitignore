@@ -10,3 +10,6 @@ __pycache__/
 *.pyc
 # QA 스크린샷(라이브 확인용)
 live_*.png
+
+# 바라 비서실 개인 계정 목록 — 개인정보라 공개 저장소에 올리지 않음 (로컬 apps/bara-office/data/accounts.json에만 보관)
+bara-office/data/accounts.json

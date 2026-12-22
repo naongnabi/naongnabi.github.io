@@ -71,6 +71,8 @@
         }
         if (accounts && accounts.groups) {
           sections = sections.concat([accountsSection(accounts)]);
+        } else {
+          sections = sections.concat([accountsPrivateSection()]);
         }
         data.sections = sections;
         render(data);
@@ -183,6 +185,22 @@
   }
 
   /* ---------- 아이디 · 구글 시트 ---------- */
+  /* 개인 계정 목록(data/accounts.json)은 2026-12-23부터 공개 저장소에서 제외 — 서버에 없으면 비공개 안내만 보여준다. */
+  function accountsPrivateSection() {
+    return {
+      id: "accounts",
+      emoji: "🔒",
+      title: "아이디 · 구글 시트",
+      tabLabel: "아이디·시트",
+      sub: "🔒 보안을 위해 비공개 전환됨 (로컬 보관)",
+      cards: [{
+        type: "note",
+        title: "🔒 보안을 위해 비공개 전환됨 (로컬 보관)",
+        text: "개인 계정 아이디·이메일·로그인 방식 목록은 공개 페이지에 올리지 않고 내 컴퓨터(로컬)에만 보관하고 있어. 필요하면 나나난나에게 불러달라고 해!"
+      }]
+    };
+  }
+
   function accountsSection(acc) {
     var cards = [{ type: "sheet", sheet: acc.sheet || {} }];
     cards.push({ type: "search" });

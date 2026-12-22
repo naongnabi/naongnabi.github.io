@@ -14,7 +14,7 @@
 - `app.js` 렌더링 (탭·카드·이미지 확대/저장)
 - `sw.js` 서비스 워커 (홈 화면 앱처럼 열리게)
 - `data/dashboard.json` 오늘의 브리핑 데이터 (여기만 갱신하면 화면 반영)
-- `data/accounts.json` 사이트별 아이디·연결 방식 목록 + 수익화 구글 시트 링크 (`아이디·시트` 탭, 2026-12-01 추가)
+- `data/accounts.json` 사이트별 아이디·연결 방식 목록 + 수익화 구글 시트 링크 (`아이디·시트` 탭, 2026-12-01 추가 → **2026-12-23 비공개 전환**: 공개 저장소에 올리지 않고 로컬에만 보관. 배포 화면에는 "비공개 전환됨" 안내만 표시)
 - `assets/` 비서실 일러스트, 메리츠 자료 이미지(원본 + thumbs)
 - `icons/` 홈 화면 아이콘, `manifest.json` PWA 설정
 
@@ -32,6 +32,9 @@
 - 이미지 카드는 `{"type":"gallery","items":[{"thumb":…,"full":…,"title":…,"caption":…}]}` 형태로 추가합니다.
 
 ## 아이디·시트 탭 (`data/accounts.json`, 2026-12-01 추가)
+- **🔒 2026-12-23 비공개 전환**: 개인 계정 아이디·이메일 목록이 담긴 `data/accounts.json`은 공개 저장소(`naongnabi/naongnabi.github.io`·`naongnabi/onen1-deuktem`) 추적에서 제거하고 `.gitignore`로 다시 올라가지 않게 막았다. `publish.sh`도 이 파일을 복사·푸시하지 않는다(라이브 클론에 남아 있으면 삭제). 원본은 로컬 `apps/bara-office/data/accounts.json`(백업 `state/bara-office-private/`)에만 보관한다.
+- 배포된 화면에서는 `data/accounts.json`이 404라 `아이디·시트` 탭이 **"🔒 보안을 위해 비공개 전환됨 (로컬 보관)"** 안내 카드만 보여준다. 로컬에 파일이 있을 때만 예전처럼 아이디 목록이 보인다.
+- **다시 공개하지 말 것**: 비밀번호·인증번호·카드·전화번호·주소가 없어도 이메일·아이디가 개인정보이므로 공개 주소(또는 다른 이름의 공개 파일)로 옮기지 않는다.
 - `dashboard.json`과 **별도 파일**입니다. 아침 브리핑이 `dashboard.json`을 통째로 다시 써도 이 탭은 그대로 남습니다. 두 파일을 합치지 마세요.
 - 구조: `sheet`(시트 제목·링크·연동 계정·탭 이름·자동 누적 문구) + `groups[]`(카테고리별 `{id, emoji, title, items[]}`) + `count` + `notice`.
 - 항목: `{name, host, url, id, note}`. `url`은 그 사이트의 공식 주소(예: `https://kmong.com/`). 간편로그인처럼 실제 입력값이 다른 경우 `copy`에 복사할 값을 넣고 `method: true`를 준다(예: G마켓 = 네이버 간편로그인, `copy: "allmine1981"`).
