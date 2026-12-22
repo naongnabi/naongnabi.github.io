@@ -3,6 +3,8 @@
 바라님의 하루를 한 장에 모은 모바일 브리핑 대시보드.
 매일 06:17 브리핑이 `data/dashboard.json`만 갱신하면 화면이 자동으로 새로 채워집니다.
 
+**🔒 비공개 전환 (2026-12-23)**: 개인 계정 목록(`data/accounts.json`)·일일 브리핑(`data/dashboard.json`)·질환 가이드 PDF(`assets/works/cancer-guide/endometrial_cancer_guide.pdf`)는 공개 저장소에 올리지 않고 로컬(`apps/bara-office/`, 백업 `state/bara-office-private/20261223/`)에만 보관합니다. 배포 화면에는 "🔒 비공개 전환됨 (로컬 보관)" 안내만 표시됩니다. 다시 공개하지 말 것.
+
 - 라이브: https://naongnabi.github.io/bara-office/
 - 배포 위치: `naongnabi/naongnabi.github.io` 저장소의 `bara-office/` 폴더
   (깃허브 연동에 저장소 생성 권한이 없어 별도 저장소 대신 같은 주소가 나오는 이 경로를 씁니다)
@@ -13,7 +15,7 @@
 - `style.css` 디자인
 - `app.js` 렌더링 (탭·카드·이미지 확대/저장)
 - `sw.js` 서비스 워커 (홈 화면 앱처럼 열리게)
-- `data/dashboard.json` 오늘의 브리핑 데이터 (여기만 갱신하면 화면 반영)
+- `data/dashboard.json` 오늘의 브리핑 데이터 (여기만 갱신하면 화면 반영) — **🔒 2026-12-23 비공개 전환**: 로컬에만 보관, 공개 저장소 추적 제외. 배포본에서는 404라 `app.js`가 "🔒 브리핑은 보안을 위해 비공개 전환됨 (로컬 보관)" 안내 탭을 보여준다.
 - `data/accounts.json` 사이트별 아이디·연결 방식 목록 + 수익화 구글 시트 링크 (`아이디·시트` 탭, 2026-12-01 추가 → **2026-12-23 비공개 전환**: 공개 저장소에 올리지 않고 로컬에만 보관. 배포 화면에는 "비공개 전환됨" 안내만 표시)
 - `assets/` 비서실 일러스트, 메리츠 자료 이미지(원본 + thumbs)
 - `icons/` 홈 화면 아이콘, `manifest.json` PWA 설정
@@ -53,3 +55,11 @@
 - 이미지 규칙: 카드 썸네일 360px·큰 이미지 820px WebP(q78), 세트물 커버는 1,400px 격자 시트. 원본 원본은 만들지 않는다(공개 주소라 용량·개인정보 주의).
 - 다시 만들 때: `work/bara-works/build_works.py`가 원본 경로 목록을 갖고 `assets/works/`와 `data/works.json`을 통째로 다시 씁니다. 원본을 옮기면 이 스크립트의 경로만 고치면 됩니다.
 - 개인정보(주민번호·계좌·주소·전화번호·비밀번호)가 들어간 파일은 올리지 않습니다. 메리츠 학습자료는 `meritz-box`로 분리되어 여기에 넣지 않습니다.
+- **🔒 2026-12-23 비공개 전환**: `cancer-guide`(전자책 「어쩌다 암 환자, 1,700만 원짜리 생존기」)의 PDF 원본 `assets/works/cancer-guide/endometrial_cancer_guide.pdf`는 공개 저장소 추적에서 제거하고 로컬에만 보관합니다. `works.json`의 해당 항목은 표지·설명만 남기고 PDF 링크를 빼고 `note`에 "🔒 가이드 PDF 원본은 보안을 위해 비공개 전환됨 (로컬 보관)" 안내를 붙였습니다. `work/bara-works/build_works.py`의 `pdfs`에도 다시 넣지 마세요(빌드하면 공개 링크가 다시 생깁니다).
+
+## 🔒 비공개 파일 (공개 저장소 제외)
+- 대상: `data/accounts.json` · `data/dashboard.json` · `assets/works/cancer-guide/endometrial_cancer_guide.pdf` (예전 사본 `bara-office/dashboard.json`도 제거)
+- 공개 저장소(`naongnabi/naongnabi.github.io`·`naongnabi/onen1-deuktem`)의 `.gitignore`와 `publish.sh` tar 제외·푸시 전 가드로 다시 올라가지 않게 막았습니다.
+- 원본은 삭제하지 않고 `apps/bara-office/`와 `state/bara-office-private/20261223/`(권한 700/600)에 백업합니다.
+- 프런트엔드는 404를 받으면 에러 화면 대신 안내 카드를 보여줍니다(`app.js`의 `briefingPrivateSection`·`accountsPrivateSection`).
+- 커밋 히스토리에는 남아 있음(force push 안 함) — 완전 삭제는 별도 승인 필요.

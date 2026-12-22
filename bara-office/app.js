@@ -48,6 +48,8 @@
     var stamp = "?v=" + Date.now();
     Promise.all([
       fetch(DATA_URL + stamp, { cache: "no-store" }).then(function (r) {
+        /* 일일 브리핑(data/dashboard.json)은 2026-12-23부터 공개 저장소에서 제외 — 404면 에러 대신 비공개 안내를 띄운다. */
+        if (r.status === 404) return null;
         if (!r.ok) throw new Error("HTTP " + r.status);
         return r.json();
       }),
@@ -62,6 +64,7 @@
         var data = res[0];
         var accounts = res[1];
         var works = res[2];
+        if (!data) data = briefingPrivateData();
         state.data = data;
         state.accounts = accounts;
         state.works = works;
@@ -102,6 +105,7 @@
     /* badges */
     var badges = $("#badges");
     badges.innerHTML = "";
+    badges.style.display = (data.badges && data.badges.length) ? "" : "none";
     (data.badges || []).forEach(function (b) {
       var card = el("div", "badge " + (b.tone || ""));
       card.appendChild(el("div", "b-emoji", b.emoji || ""));
@@ -182,6 +186,34 @@
       case "accounts": return cardAccounts(c);
       default: return cardNote(c);
     }
+  }
+
+  /* ---------- 🔒 비공개 전환된 일일 브리핑 ---------- */
+  /* 일일 브리핑(data/dashboard.json)은 2026-12-23부터 공개 저장소에서 제외 — 서버에 없으면(404) 에러 대신 비공개 안내만 보여준다.
+     작업물(data/works.json)과 아이디·시트 안내는 그대로 아래 탭에 붙는다. */
+  function briefingPrivateSection() {
+    return {
+      id: "briefing",
+      emoji: "🔒",
+      title: "오늘의 브리핑",
+      tabLabel: "브리핑",
+      sub: "🔒 브리핑은 보안을 위해 비공개 전환됨 (로컬 보관)",
+      cards: [{
+        type: "note",
+        title: "🔒 브리핑은 보안을 위해 비공개 전환됨 (로컬 보관)",
+        text: "일일 브리핑(오늘 일정·응모 현황·개인 메모)은 공개 페이지에 올리지 않고 내 컴퓨터(로컬)에만 보관하고 있어. 오늘 브리핑이 필요하면 나나난나에게 물어봐!"
+      }]
+    };
+  }
+
+  function briefingPrivateData() {
+    return {
+      today: null,
+      updatedLabel: "",
+      bubble: "오늘 브리핑은 🔒 비공개 전환됐어. 아래 탭에서 작업물 보관함과 아이디·시트 안내는 그대로 볼 수 있어!",
+      badges: [],
+      sections: [briefingPrivateSection()]
+    };
   }
 
   /* ---------- 아이디 · 구글 시트 ---------- */

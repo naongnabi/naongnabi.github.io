@@ -13,3 +13,8 @@ live_*.png
 
 # 바라 비서실 개인 계정 목록 — 개인정보라 공개 저장소에 올리지 않음 (로컬 apps/bara-office/data/accounts.json에만 보관)
 bara-office/data/accounts.json
+
+# 바라 비서실 개인 콘텐츠 — 2026-12-23 비공개 전환 (로컬 apps/bara-office/·state/bara-office-private/에만 보관)
+bara-office/data/dashboard.json
+bara-office/dashboard.json
+bara-office/assets/works/cancer-guide/endometrial_cancer_guide.pdf

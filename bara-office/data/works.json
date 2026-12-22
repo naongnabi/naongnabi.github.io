@@ -1,5 +1,5 @@
 {
- "updatedLabel": "2026-12-03",
+ "updatedLabel": "2026-12-23 · 암 가이드 PDF 비공개 전환",
  "intro": "지금까지 만든 이모티콘·인스타툰·책·스톡·굿즈·공모전 작업물을 한곳에 모았어. 카드를 누르면 크게 볼 수 있어.",
  "categories": [
   {
@@ -1686,20 +1686,14 @@
    ],
    "thumb": "assets/works/cancer-guide/cover_t.webp",
    "cover": "assets/works/cancer-guide/cover.webp",
-   "pdfs": [
-    {
-     "label": "가이드 PDF",
-     "href": "assets/works/cancer-guide/endometrial_cancer_guide.pdf",
-     "size": "2.6MB"
-    }
-   ],
    "images": [
     {
      "src": "assets/works/cancer-guide/cover.webp",
      "thumb": "assets/works/cancer-guide/cover_t.webp",
-     "caption": "표지 (PDF 1페이지)"
+     "caption": "표지"
     }
-   ]
+   ],
+   "note": "🔒 가이드 PDF 원본은 보안을 위해 비공개 전환됨 (로컬 보관)"
   },
   {
    "id": "adobe-stock",
