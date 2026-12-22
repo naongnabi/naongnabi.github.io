@@ -140,7 +140,7 @@ python3 -m http.server 8000
 |---|---|---|
 | 사이트 소개 | `/about.html` | 무엇을 어떤 기준으로 검수해 정리하는지·운영 채널·제휴 고지 |
 | 개인정보처리방침 | `/privacy.html` | 애드센스·GA4(`G-7X9PJ9433D`)·애드핏 쿠키, 맞춤형 광고 끄는 법, 제휴 링크, 회원가입·개인정보 수집 없음 |
-| 문의하기 | `/contact.html` | 오류 제보·정보 수정·제휴·권리 침해 신고 창구(`allmine1981@naver.com`) |
+| 문의하기 | `/contact.html` | 오류 제보·정보 수정·제휴·권리 침해 신고 창구(`allmine19811981@gmail.com`) |
 
 > 원본은 `content/pages/*.md` 이고 `python3 tools/build_pages.py` 가 루트에 3장을 만듭니다.
 > 푸터의 세 링크는 `build_guide.foot_trust()` 가 홈·탭 5장·가이드 22장·안내 3장 모두에 넣습니다.

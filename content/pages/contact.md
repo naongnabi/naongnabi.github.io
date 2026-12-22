@@ -31,7 +31,7 @@ updated: 2026-11-26
 
 ## 연락 방법
 
-- **이메일 allmine1981@naver.com** — 가장 빠릅니다. 파일·캡처를 함께 보낼 수 있어요.
+- **이메일 [allmine19811981@gmail.com](mailto:allmine19811981@gmail.com)** — 가장 빠릅니다. 파일·캡처를 함께 보낼 수 있어요.
 - **인스타그램 @naong_nabi DM** — 짧은 제보에 편해요.
 - **쓰레드 @naong_nabi** — 카드 캡처를 올려 주시면 확인이 빠릅니다.
 

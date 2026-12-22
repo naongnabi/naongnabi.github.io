@@ -101,7 +101,7 @@ updated: 2026-11-26
 
 ## 문의처
 
-- 이메일: **allmine1981@naver.com**
+- 이메일: **[allmine19811981@gmail.com](mailto:allmine19811981@gmail.com)**
 - 인스타그램 **@naong_nabi** DM, 쓰레드 **@naong_nabi**
 
 > 회원가입도, 개인정보 입력도 없습니다. 쿠키는 광고와 방문 통계에만 쓰이고, 브라우저 설정에서 언제든 끌 수 있어요.
