@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-25T07:00:00+09:00",
+  "updatedAt": "2026-12-25T07:05:00+09:00",
   "items": [
     {
       "id": "invite-culture-neulgeun-doduk",
@@ -4273,9 +4273,9 @@ window.DEUKTEM_DATA = {
       ],
       "note": "올해의 좋은 기사·좋은 칼럼·좋은 영상 콘텐츠를 각각 고르고 휴대전화번호를 적어요. · 커피 쿠폰 30명, 그중 10명에게 도서를 함께 줘요. · 마감 12/27.",
       "image": null,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScEd2wRZv07p-0UR0O0ubrRNfEkvxvEXkItsqRJkCCKVSPQxQ/viewform",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeSlLE-1vvtmiibKz3KdaGo_nnvn5nK6UT7SMPJJo0XHsz3kw/viewform",
       "cta": "투표 참여",
-      "verifiedAt": "2026-12-22",
+      "verifiedAt": "2026-12-25",
       "addedAt": "2026-12-22"
     },
     {
