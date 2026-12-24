@@ -1,7 +1,7 @@
 {
  "title": "메리츠 이미지 보관함",
  "updated": "2026-12-24",
- "updatedLabel": "12월 24일 · 145장",
+ "updatedLabel": "12월 24일 · 146장",
  "categories": [
   {
    "id": "all",
@@ -45,6 +45,27 @@
   }
  ],
  "items": [
+  {
+   "id": "xmas-study-20261224",
+   "cat": "notice",
+   "title": "메리 크리스마스! 파티 후엔 꼭 공부하기",
+   "desc": "크리스마스 공부 격려 · 맛있는 거 듬뿍 드시고, 딱 30분만 문제 풀고 주무세요",
+   "tags": [
+    "크리스마스",
+    "메리 크리스마스",
+    "산타",
+    "공부",
+    "파티",
+    "30분",
+    "격려",
+    "연말",
+    "12월"
+   ],
+   "thumb": "assets/thumbs/meritz-christmas-study-20261224.webp",
+   "full": "assets/meritz-christmas-study-20261224.png",
+   "file": "메리츠-크리스마스-공부격려-20261224.png",
+   "date": "2026-12-24"
+  },
   {
    "id": "quiz-29",
    "cat": "quiz",
@@ -2625,5 +2646,5 @@
    "date": "2026-11-26"
   }
  ],
- "updatedAt": "2026-12-24T06:35:00+09:00"
+ "updatedAt": "2026-12-24T16:56:00+09:00"
 }
