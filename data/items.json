@@ -6,7 +6,7 @@
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-23T06:55:00+09:00",
+  "updatedAt": "2026-12-25T07:00:00+09:00",
   "items": [
     {
       "id": "invite-culture-neulgeun-doduk",
@@ -3411,34 +3411,6 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "quiz-gsis-dec-quiz",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "문화상품권",
-      "title": "2026년 12월 성인지통계 퀴즈이벤트",
-      "highlight": "문화상품권 30명",
-      "highlightSub": "2문항 · 2분",
-      "answer": [
-        "2. 특정직/51.7",
-        "O (GII 0.038 · 193개국 중 12위)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "한국여성정책연구원 성인지통계",
-        "온라인 문화상품권 · 30명 추첨",
-        "발표 2027-01-04 (누리집 표기)"
-      ],
-      "note": "매달 나오는 성인지통계 퀴즈로 2문항이면 끝나요. · 1번은 직급별 여성비율(특정직 51.7%), 2번은 GII 0.038·193개국 중 12위라 '상위권'이 맞아 O입니다. · 정답을 넣고 이름·휴대폰·이메일만 적으면 응모가 끝납니다. · 당첨자는 문자로 문화상품권이 오니 번호를 정확히 넣어 주세요.",
-      "image": null,
-      "url": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html",
-      "cta": "퀴즈 풀기",
-      "verifiedAt": "2026-12-10",
-      "addedAt": "2026-12-10"
-    },
-    {
       "id": "quiz-ktxmag-reader-survey",
       "cat": "quiz",
       "hot": null,
@@ -4243,11 +4215,11 @@
         "기간 12/15~12/27 · 네이버폼",
         "발표 12/30"
       ],
-      "note": "네이버폼으로 이름·연락처·이메일을 적고 9쪽 설문에 답해요. · 경품 인원이 첫 화면 20명, 설문 안쪽 50명으로 다르게 적혀 있어요. · 마감 12/27.",
+      "note": "네이버폼으로 이름·연락처·이메일을 적고 9쪽 설문에 답해요. · 경품 인원이 첫 화면 20명, 2쪽 안내 50명으로 다르게 적혀 있어요. · 마감 12/27.",
       "image": null,
       "url": "https://form.naver.com/response/12Gs1ftPefJ",
       "cta": "설문 참여",
-      "verifiedAt": "2026-12-22",
+      "verifiedAt": "2026-12-25",
       "addedAt": "2026-12-22"
     },
     {
@@ -4272,9 +4244,9 @@
       ],
       "note": "기관 인지도와 SNS 채널별 만족도, 개선 의견을 묻는 설문이에요. · 채널 구독 여부 문항은 실제로 구독한 곳만 고르면 돼요. · 마감 12/27.",
       "image": null,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeSlLE-1vvtmiibKz3KdaGo_nnvn5nK6UT7SMPJJo0XHsz3kw/viewform",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScEd2wRZv07p-0UR0O0ubrRNfEkvxvEXkItsqRJkCCKVSPQxQ/viewform",
       "cta": "설문 참여",
-      "verifiedAt": "2026-12-22",
+      "verifiedAt": "2026-12-25",
       "addedAt": "2026-12-22"
     },
     {
