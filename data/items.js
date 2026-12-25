@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-25T18:30:00+09:00",
+  "updatedAt": "2026-12-26T06:50:00+09:00",
   "items": [
     {
       "id": "invite-culture-choiyein-piano",
@@ -2910,32 +2910,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-11-18"
     },
     {
-      "id": "quiz-nps-initial",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "커피",
-      "title": "〈내 곁에 국민연금〉 초성 퀴즈",
-      "highlight": "커피 기프티콘 15명",
-      "highlightSub": "초성 12자 1문항",
-      "deadline": "2026-12-25",
-      "deadlineText": null,
-      "meta": [
-        "국민연금공단",
-        "발표 12/31 17:00",
-        "하반기호 웹진"
-      ],
-      "note": "2026년 시범사업으로 시작한 신탁 서비스 이름이에요. · 마감이 12/25라 여유 있게 넣어둘 수 있습니다. · 발표는 12/31 17시 웹진 공지입니다. · 초성 12자라 힌트 없이도 풀 수 있고, 답은 하반기호 웹진 기사 안에 있습니다.",
-      "url": "https://www.npswebzine.kr/html/vol206/event-02.php",
-      "cta": "퀴즈 풀러 가기",
-      "verifiedAt": "2026-12-09",
-      "answer": [
-        "치매안심 재산관리서비스"
-      ],
-      "addedAt": "2026-11-18"
-    },
-    {
       "id": "contest-alona-webnovel",
       "cat": "contest",
       "hot": null,
@@ -3143,34 +3117,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-11-18"
     },
     {
-      "id": "quiz-nps-ox",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "편의점",
-      "title": "국민연금을 맞혀라! OX 퀴즈 (하반기호)",
-      "highlight": "편의점 기프티콘 15명",
-      "highlightSub": "OX 3문항",
-      "deadline": "2026-12-25",
-      "deadlineText": null,
-      "meta": [
-        "국민연금공단",
-        "발표 12/31 17:00",
-        "네이버폼 응모"
-      ],
-      "note": "세 문항 모두 웹진 기사 내용 그대로라 정답이에요. · 제출하면 바로 응모 완료됩니다. · 편의점 기프티콘 15명이라 경쟁이 있는 편이니 마감 전에 미리 넣어 두세요. · 국민연금 웹진 하반기호를 먼저 읽으면 세 문항 답이 그대로 나옵니다.",
-      "url": "https://www.npswebzine.kr/html/vol206/event-03.php",
-      "cta": "퀴즈 풀러 가기",
-      "verifiedAt": "2026-12-09",
-      "answer": [
-        "1번 O",
-        "2번 O",
-        "3번 O"
-      ],
-      "addedAt": "2026-11-18"
-    },
-    {
       "id": "deal-coupang-homeplanet-humidifier-4l",
       "cat": "deal",
       "hot": null,
@@ -3363,33 +3309,6 @@ window.DEUKTEM_DATA = {
       "cta": "이벤트 보기",
       "verifiedAt": "2026-12-09",
       "addedAt": "2026-12-04"
-    },
-    {
-      "id": "quiz-ktxmag-reader-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "공공",
-      "pkey": "gov",
-      "tag": "여행·숙박",
-      "title": "KTX매거진 독자 설문 — 호텔 숙박권 이벤트",
-      "highlight": "2인 숙박권 + 2인 조식",
-      "highlightSub": "14명 추첨 · 3분",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-25",
-      "deadlineText": null,
-      "meta": [
-        "KTX매거진 독자 설문 조사",
-        "포타리카 낙산비치웰니스 1박+2인 조식·웰니스(2명) 등 14명",
-        "발표 2027-01-27"
-      ],
-      "note": "9문항 설문이에요. 정답은 없고 여행 목적·연령대·선호 지역·테마를 고르면 됩니다. · 경품은 강원 양양 포타리카 낙산비치웰니스 1박 숙박권 + 2인 조식·웰니스 체험(2명)이라 2인 기준으로 쓸 수 있어요. · 마지막 8번 칸에 이름과 전화번호를 함께 적어야 추첨 대상이 됩니다.",
-      "image": null,
-      "url": "https://form.naver.com/response/6eFCHQ72qRf",
-      "cta": "설문 참여",
-      "verifiedAt": "2026-12-14",
-      "addedAt": "2026-12-14"
     },
     {
       "id": "quiz-mpm-citizen-recommend",
@@ -3696,30 +3615,6 @@ window.DEUKTEM_DATA = {
       "note": "타임티켓 회원으로 로그인해 회차를 고르고 응모해요. · 회차는 1/1(금·신정) 12:00·18:00, 1/2(토) 12:00, 1/3(일) 12:00 네 개이고 회차마다 5명씩 뽑아요. · 1인 2매, 만 11세 이상이에요. · 당첨되면 신분증으로 본인 확인 후 받고, 양도는 안 돼요.",
       "image": null,
       "url": "https://timeticket.co.kr/invitation/41",
-      "cta": "응모하기",
-      "verifiedAt": "2026-12-20",
-      "addedAt": "2026-12-20"
-    },
-    {
-      "id": "invite-onoffmix-matryoshka-jan",
-      "cat": "invite",
-      "hot": null,
-      "platform": "온오프믹스",
-      "pkey": "etc",
-      "tag": "연극·뮤지컬",
-      "title": "연극 〈마트로시카〉 1월 무료 초대 (1인 2매, 회차별 5명)",
-      "highlight": "1인 2매 · 회차별 5명",
-      "highlightSub": "1/1~1/3 14:00·17:30 · 12/25 마감",
-      "deadline": "2026-12-25",
-      "deadlineText": null,
-      "meta": [
-        "명보아트홀 3층 라온홀(중구 초동)",
-        "1/1(금) 14:00·17:30 · 1/2(토) 14:00·17:30 · 1/3(일) 14:00",
-        "발표 12/28 09~12시 · 회차별 5명(10매)"
-      ],
-      "note": "1명이 응모하면 2명이 관람하는 1인 2매예요. · 회차는 5개, 회차마다 5명씩 뽑아요. · 온오프믹스 로그인 후 회차를 골라 응모하고, 12/28 오전 9시~12시에 메일·앱으로 당첨 안내가 와요. · 기존 노쇼 이력이 있으면 당첨에서 빠지고, 본인 확인과 신분증 지참이 필요해요.",
-      "image": null,
-      "url": "https://onoffmix.com/event/355004",
       "cta": "응모하기",
       "verifiedAt": "2026-12-20",
       "addedAt": "2026-12-20"
@@ -4684,61 +4579,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-12-25"
     },
     {
-      "id": "quiz-apptech-answers-1225",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "앱테크 퀴즈",
-      "pkey": "etc",
-      "tag": "포인트",
-      "title": "오늘의 앱테크 퀴즈 정답 (12/25) — 신한 쏠퀴즈·SOL페이·비트버니·KB·카카오뱅크",
-      "highlight": "8개 퀴즈 정답",
-      "highlightSub": "12/25(금) 기준 · 날마다 바뀜",
-      "answer": [
-        "쏠퀴즈 · 구단 주도 합동훈련",
-        "SOL페이 퀴즈팡팡 · 단골형 빵집",
-        "비트버니 · 토큰증권 / OX · X",
-        "KB스타뱅킹 · 전나무 / KB Pay · 메가MGC커피(HOT) 아메리카노",
-        "카카오뱅크 이모지 · 성운(8시)·복리(12시) / 카카오페이 · 금융워크북"
-      ],
-      "deadline": "2026-12-25",
-      "deadlineText": null,
-      "meta": [
-        "신한 쏠퀴즈 · SOL페이 · 비트버니 · KB스타뱅킹·KB Pay · 카카오뱅크·카카오페이",
-        "교차 출처: karmas.tistory.com/35 · ewlb.tistory.com/2743 · apptechking.com/quiz",
-        "문제는 보통 자정에 다음 날 것으로 바뀜"
-      ],
-      "note": "쏠퀴즈 정답은 '구단 주도 합동훈련', SOL페이 퀴즈팡팡은 '단골형 빵집'이에요. · 비트버니 상식은 '토큰증권', OX는 'X'예요. · KB스타뱅킹 스타퀴즈는 '전나무'(1번), 한국사 매일퀴즈는 '일본의 황무지 개간권 요구에 반대하는 보안회 회원'(4번), KB Pay 오늘의 퀴즈는 '메가MGC커피(HOT) 아메리카노'예요. · 카카오뱅크 AI 이모지는 오전 8시 '성운'·낮 12시 '복리', 카카오페이 퀴즈타임은 '금융워크북'이에요. · 토스 행운퀴즈 '플랜'은 한 곳에서만 확인된 후보예요. · 앱테크 앱 퀴즈는 보통 자정에 다음 문제로 바뀌니 오늘 안에 풀어 주세요.",
-      "image": null,
-      "url": "https://apptechking.com/quiz",
-      "cta": "오늘의 퀴즈 정답 보기",
-      "verifiedAt": "2026-12-25",
-      "addedAt": "2026-12-25"
-    },
-    {
-      "id": "contest-ycu-shortform-2027",
-      "cat": "contest",
-      "hot": null,
-      "platform": "영진사이버대학교",
-      "pkey": "etc",
-      "tag": "숏폼",
-      "title": "영진사이버대 「YCU 숏폼 공모전」 — 총상금 425만원",
-      "highlight": "총상금 425만원 · 9점",
-      "highlightSub": "15~60초 세로 영상 · 오늘(12/25) 마감",
-      "deadline": "2026-12-25",
-      "deadlineText": null,
-      "meta": [
-        "영진사이버대 · 전 국민 누구나(개인·팀, 1인 1작품)",
-        "접수 12/4~12/25 · 발표 2027-01-11 15:00",
-        "대상 200만·최우수 100만·우수 2편 각 50만·특별상 5편 올리브영 5만"
-      ],
-      "note": "영진사이버대를 소재로 한 15~60초 세로형(9:16) 숏폼을 만들어 지정 해시태그(#영진사이버대학교 #YCU숏폼공모전)와 함께 개인 SNS에 올려요. · 신청서·서약서(HWP)와 영상 원본(MP4)을 ipsiwithycu@gmail.com으로 보내야 접수가 끝나요. · AI로 만든 장면이 있으면 영상 안에 AI 사용 문구를 꼭 표시해야 해요. · 오늘(12/25) 마감이에요.",
-      "image": null,
-      "url": "https://www.ycc.ac.kr/kor/CMS/Board/Board.do?mCode=MN198&mode=view&mgr_seq=31&board_seq=55600",
-      "cta": "공고 보기",
-      "verifiedAt": "2026-12-25",
-      "addedAt": "2026-12-25"
-    },
-    {
       "id": "contest-daesung-ai-ad-2027",
       "cat": "contest",
       "hot": null,
@@ -4881,6 +4721,171 @@ window.DEUKTEM_DATA = {
       "cta": "공고 보기",
       "verifiedAt": "2026-12-25",
       "addedAt": "2026-12-25"
+    },
+    {
+      "id": "quiz-apptech-answers-1226",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "앱테크 퀴즈",
+      "pkey": "etc",
+      "tag": "포인트",
+      "title": "오늘의 앱테크 퀴즈 정답 (12/26) — 신한 쏠퀴즈·캐시워크·비트버니·카카오뱅크·케이뱅크",
+      "highlight": "9개 퀴즈 정답",
+      "highlightSub": "12/26(토) 기준 · 날마다 바뀜",
+      "answer": [
+        "쏠퀴즈 · 마이클 로렌젠 / 캐시워크 · 건강한당",
+        "비트버니 · 추후납부 / OX · O",
+        "카카오뱅크 OX · X / 케이뱅크 · 박싱데이",
+        "하나원큐 · 크로스 / 금융 OX · O",
+        "모니모 모니스쿨 · X / H포인트 · 별별책상",
+        "예스24 출석퀴즈 · 아툴 가완디"
+      ],
+      "deadline": "2026-12-26",
+      "deadlineText": null,
+      "meta": [
+        "신한 쏠퀴즈 · 캐시워크(리얼마이즈 알룰로스) · 비트버니 · 카카오뱅크 · 케이뱅크",
+        "하나원큐 · 모니모 · H포인트 · 예스24",
+        "교차 출처: apptechking.com/quiz · 문제는 보통 자정에 다음 날 것으로 바뀜"
+      ],
+      "note": "신한 쏠퀴즈 정답은 '마이클 로렌젠', 캐시워크 돈버는퀴즈(리얼마이즈 알룰로스)는 '건강한당'이에요. · 비트버니 상식은 '추후납부'·OX는 'O', 카카오뱅크 OX는 'X', 케이뱅크 AI퀴즈는 '박싱데이'예요. · 하나원큐 축구퀴즈는 '크로스'·금융 OX는 'O', 모니모 모니스쿨은 'X', H포인트는 '별별책상', 예스24 출석퀴즈는 '아툴 가완디'예요. · 앱테크 앱 퀴즈는 보통 자정에 다음 문제로 바뀌니 오늘 안에 풀어 주세요.",
+      "image": null,
+      "url": "https://apptechking.com/quiz",
+      "cta": "오늘의 퀴즈 정답 보기",
+      "verifiedAt": "2026-12-26",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "invite-timeticket-tf-romance",
+      "cat": "invite",
+      "hot": null,
+      "platform": "타임티켓",
+      "pkey": "etc",
+      "tag": "연극·뮤지컬",
+      "title": "연극 〈T와 F의 로맨스〉 초대권 (1인 2매, 총 20명)",
+      "highlight": "1인 2매 · 20명",
+      "highlightSub": "1/8~1/11 20:10 나인진홀 1관 · 2027-01-03 마감",
+      "deadline": "2027-01-03",
+      "deadlineText": null,
+      "meta": [
+        "나인진홀 1관(종로구 동숭길 47) · 만 10세 이상",
+        "1/8(금)~1/11(월) 매일 20:10 · 회차별 5명(1인 2매)",
+        "발표 2027-01-04(월) 알림톡 · 타임티켓 로그인 필요"
+      ],
+      "note": "타임티켓 회원으로 로그인해 회차를 고르고 응모해요. · 회차는 1/8(금)·1/9(토)·1/10(일)·1/11(월) 네 번 모두 20:10이고 회차마다 5명씩 1인 2매를 뽑아요. · 만 10세 이상 관람이고, 초대권 판매·양도·대리수령과 날짜·시간 변경은 안 돼요. · 관람 당일 본인 신분증을 꼭 가져가세요. · 마감 2027-01-03, 발표 2027-01-04 알림톡.",
+      "image": null,
+      "url": "https://timeticket.co.kr/invitation/43",
+      "cta": "응모하기",
+      "verifiedAt": "2026-12-26",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "invite-aladin-jeonggane",
+      "cat": "invite",
+      "hot": null,
+      "platform": "알라딘",
+      "pkey": "etc",
+      "tag": "영화",
+      "title": "영화 〈정가네〉 알라딘 새해 첫 입소문 시사회 — 50명(1인 2석)",
+      "highlight": "1인 2석 · 50명",
+      "highlightSub": "1/5(화) 19:30 CGV 용산아이파크몰 · 12/27 마감",
+      "deadline": "2026-12-27",
+      "deadlineText": null,
+      "meta": [
+        "알라딘 이벤트 · 댓글로 기대평 응모",
+        "시사회 2027-01-05(화) 19:30 CGV 용산아이파크몰",
+        "발표 2026-12-28(월) 50명 추첨 · 1인 2석",
+        "AI로 작성된 댓글은 추첨 제외될 수 있음"
+      ],
+      "note": "알라딘 이벤트 페이지에 영화 〈정가네〉 기대평을 댓글로 남기면 응모돼요. · 추첨으로 50명에게 1인 2석 시사회 초대권을 줘요. · 씽유에서도 같은 시사회를 40명 따로 뽑아요(별도 이벤트). · 이벤트 취지와 맞지 않거나 AI로 작성된 댓글은 추첨에서 빠질 수 있으니 직접 써 주세요. · 마감 12/27, 발표 12/28.",
+      "image": null,
+      "url": "https://www.aladin.co.kr/events/wevent.aspx?EventId=319891",
+      "cta": "이벤트 보기",
+      "verifiedAt": "2026-12-26",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "quiz-busan-winter-prescription",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "부산관광공사 비짓부산",
+      "pkey": "gov",
+      "tag": "부산 온기 꾸러미",
+      "title": "「올 겨울, 나에게 필요한 부산처방은?」 — 부산 온기 꾸러미 150명",
+      "highlight": "부산 온기 꾸러미 · 150명",
+      "highlightSub": "네이버폼 한 줄 응모 · 2027-01-04 23:55 마감",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2027-01-04",
+      "deadlineText": null,
+      "meta": [
+        "부산관광공사 · 비짓부산(visitbusan.net) · 네이버폼",
+        "이벤트 2026-12-02~2027-01-04 23:55 · 발표 2027-01-07",
+        "온기 꾸러미: 부기 파우치·때타월·핸드타월·핸드메이드 비누·미니 문어 괄사"
+      ],
+      "note": "비짓부산 'Warm Up in Busan' 겨울 특화 페이지에서 마음에 드는 처방(온천·미식·야경 등)을 고르고, 가장 가보고 싶은 장소와 이유를 네이버폼(naver.me/xhPp6ZQZ)에 한 줄로 남기면 응모돼요. · 추첨으로 150명에게 부기 파우치·때타월·핸드타월·부산 핸드메이드 비누·미니 문어 괄사로 구성된 '부산 온기 꾸러미'를 보내줘요. · 경품은 네이버폼에 입력한 주소로 발송돼요. · 마감 2027-01-04 23:55, 발표 2027-01-07.",
+      "image": null,
+      "url": "https://www.visitbusan.net/index.do?menuCd=DOM_000000204002001000&ueb_seq=733",
+      "cta": "이벤트 보기",
+      "verifiedAt": "2026-12-26",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "quiz-mmca-2026-exhibition-awards",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "국립현대미술관(MMCA)",
+      "pkey": "gov",
+      "tag": "다이소 3천원",
+      "title": "국립현대미술관 「2026 나만의 전시 어워즈」 — 다이소 모바일 금액권 3,000원 100명",
+      "highlight": "다이소 3천원권 · 100명",
+      "highlightSub": "후보작 15편 중 선택 · 2027-01-10 마감",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2027-01-10",
+      "deadlineText": null,
+      "meta": [
+        "국립현대미술관(MMCA) · 네이버폼(naver.me/GIIkf5jK)",
+        "이벤트 2026-12-15~2027-01-10 · 발표 2027-01-13 개별 연락",
+        "후보작 15편 중 시상 부문에 어울리는 전시 선택 · 중복 참여 자제"
+      ],
+      "note": "2026년 국립현대미술관 전시 15편(소멸의 시학, 데이미언 허스트, MMCA 다원예술 2026, 올해의 작가상 2026, 서도호, 로드 무비 등) 중 각 시상 부문에 어울리는 전시를 골라 답변을 제출해요. · 페이지의 「응모하기」 버튼을 누르면 네이버폼으로 이어져요. · 추첨으로 100명에게 다이소 모바일 금액권 3,000원권을 줘요. · 발표는 2027-01-13 개별 연락이에요.",
+      "image": null,
+      "url": "https://mmca.go.kr/artResearch/newsLetterInfo.do?nlId=202612110001503",
+      "cta": "응모하기",
+      "verifiedAt": "2026-12-26",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "quiz-seoul-mvoting-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "서울특별시 엠보팅",
+      "pkey": "gov",
+      "tag": "커피 기프티콘",
+      "title": "서울시 엠보팅 퀴즈 이벤트 · 서비스 이용 의견 조사 — 커피 기프티콘 500명",
+      "highlight": "커피 기프티콘 · 500명",
+      "highlightSub": "퀴즈 3문항+의견 조사 · 서울시민 확인·로그인 필요 · 1/5 23:59",
+      "answer": [
+        "퀴즈 1 · 서울온",
+        "퀴즈 2 · 카카오, 네이버",
+        "퀴즈 3 · 서울시 정책에 대한 시민 의견수렴 및 투표"
+      ],
+      "deadline": "2027-01-05",
+      "deadlineText": null,
+      "meta": [
+        "서울특별시 디지털정책과 · 엠보팅(mvoting.seoul.go.kr)",
+        "투표 2026-12-16 05:00~2027-01-05 23:59 · 당첨 2027년 1월 중 개별 안내",
+        "퀴즈 3문항 모두 맞힌 참여자 중 500명 추첨 · 의견 조사 8문항도 필수",
+        "서울시민 확인 서약·본인확인(로그인) 필요 · AI·매크로 참여 제외"
+      ],
+      "note": "서울온 안에 엠보팅이 새로 열린 걸 기념해 퀴즈 3문항과 서비스 이용 의견 조사(문항 4~9)를 묻는 이벤트예요. · 퀴즈 정답은 ① 서울온 ② 카카오·네이버 ③ 서울시 정책에 대한 시민 의견수렴 및 투표예요. · 참여하려면 서울시민 확인 서약(서울 거주·근무·사업체·재학생)과 본인확인·로그인이 필요하고, 의견 조사 8문항도 다 답해야 응모가 끝나요. · 퀴즈 3문항을 모두 맞힌 참여자 중 500명을 추첨해 커피 기프티콘을 줘요. · AI·매크로로 참여하면 추첨에서 제외돼요. · 마감 2027-01-05 23:59.",
+      "image": null,
+      "url": "https://mvoting.seoul.go.kr/mvoting/voting/hotissue/selectHotissue.do?vote_no=100157",
+      "cta": "퀴즈·설문 참여",
+      "verifiedAt": "2026-12-26",
+      "addedAt": "2026-12-26"
     }
   ]
 };
