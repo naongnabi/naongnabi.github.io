@@ -6,7 +6,7 @@
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-26T06:50:00+09:00",
+  "updatedAt": "2026-12-26T08:50:00+09:00",
   "items": [
     {
       "id": "invite-culture-choiyein-piano",
@@ -4882,6 +4882,31 @@
       "image": null,
       "url": "https://mvoting.seoul.go.kr/mvoting/voting/hotissue/selectHotissue.do?vote_no=100157",
       "cta": "퀴즈·설문 참여",
+      "verifiedAt": "2026-12-26",
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "contest-tcs-trilateral-photo-2027",
+      "cat": "contest",
+      "hot": null,
+      "platform": "한중일3국협력사무국(TCS)",
+      "pkey": "gov",
+      "tag": "사진·AI 이미지",
+      "title": "한중일3국협력사무국 한중일 사진 공모전",
+      "highlight": "일반 대상 USD 500 · AI 특별상 3명 USD 80",
+      "highlightSub": "2,000px 이상 · 1장 또는 3장 · ~2027-01-04 23:59",
+      "deadline": "2027-01-04",
+      "deadlineText": null,
+      "meta": [
+        "한중일3국협력사무국(TCS) · 한·중·일 국적 만 14세 이상 개인",
+        "접수 2026-11-25~2027-01-04 23:59 · 발표 2027-01-22",
+        "일반 대상 500·최우수 3명 250·우수 4명 100 · AI 특별상 3명 80·추첨상 20명 15달러",
+        "참가 등록 폼: forms.cloud.microsoft/r/zVtCrVLXNz"
+      ],
+      "note": "한국·중국·일본 세 나라의 문화·여행·건축·풍경·음식·스포츠·산업·우정·일상을 담은 사진을 내는 공모전이에요. · 일반 사진 부문과 AI 생성 이미지 부문으로 나뉘어요. · 한 나라당 1장씩 3장 이상 내거나, 3국 요소를 한 장에 담아 1장만 내도 돼요. · 긴 변 2,000px 이상이어야 하고 부문별 1회, 같은 작품 중복 제출은 안 돼요. · AI 부문은 게시물 본문에 [AI-Generated]를 표기하고 참가 신청서에 프롬프트와 작업 과정을 적어야 해요. · prteam@tcs-asia.org로 이메일을 보내거나 필수 해시태그(#한중일사진공모전 #TCS #한중일협력)를 달아 전체 공개 SNS에 올린 뒤 참가 등록 폼(https://forms.cloud.microsoft/r/zVtCrVLXNz)을 내면 접수가 끝나요. · 사람 얼굴이 식별되는 사진은 동의를 받아야 하고, 수상작은 TCS가 전시·홍보 목적으로 쓸 수 있어요. · 참가비 무료, 발표는 2027-01-22예요.",
+      "image": null,
+      "url": "https://tcs-asia.org/ko/board/upcoming_view.php?idx=165",
+      "cta": "공모 요강 보기",
       "verifiedAt": "2026-12-26",
       "addedAt": "2026-12-26"
     }
