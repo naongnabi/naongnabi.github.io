@@ -38,7 +38,7 @@
 <meta name="twitter:title" content="경품 퀴즈 정답 모음 · 오늘의 경품퀴즈 정답 바로 보기 | 오늘도득템" />
 <meta name="twitter:description" content="경품 퀴즈 정답을 카드마다 바로 보여 드려요. 오늘의 경품퀴즈 정답과 마감일을 한 화면에서 확인하고 바로 응모하세요." />
 
-<link rel="stylesheet" href="../assets/styles.css?v=20261223a" />
+<link rel="stylesheet" href="../assets/styles.css?v=20261225a" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -284,6 +284,22 @@
         <a class="tab-link tab-link--grape tab-link--spend" href="../spending-test/">🧠 소비 성향 테스트</a>
       </nav>
     </div>
+
+    <!-- 🧾 영수증 칼컷 · 만 원 맞추기 — 게임 진입 배너 (2026-12-25 바라님 지시 #81644 · #81647)
+         방금 라이브 오픈한 웹 게임 https://naongnabi.github.io/receipt-cut/ 로 보냅니다.
+         같은 도메인(naongnabi.github.io) 안 링크라 외부 <a> 를 늘리지 않고(validate.py check_outbound 통과),
+         탭 페이지처럼 같은 창에서 이동합니다(뒤로 가기 → 오늘도득템 홈).
+         카테고리 버튼(tabbar) 바로 아래 · 쿠팡 스토어 배너 위 — 첫 화면(390×844)에서 다 보이는 자리.
+         탭별 페이지(/quiz/ 등)는 tools/build_tabs.py 가 이 구역을 그대로 복사합니다 — 여기만 고치면 됩니다. -->
+    <a class="receipt-banner" href="https://naongnabi.github.io/receipt-cut/?utm_source=oneuldeuktem&amp;utm_medium=home&amp;utm_campaign=receipt_cut" aria-label="영수증 칼컷 · 만 원 맞추기 — 30초 안에 딱 10,000원, 전국 실시간 랭킹 도전">
+      <span class="rb-ico" aria-hidden="true">🧾</span>
+      <span class="rb-text">
+        <span class="rb-kicker">30초 타임어택 게임 · 로그인 없이 바로</span>
+        <strong>영수증 칼컷 · 만 원 맞추기</strong>
+        <span class="rb-sub">30초 안에 딱 10,000원! 전국 <span class="rb-sub-live">실시간 </span>랭킹 도전</span>
+      </span>
+      <span class="rb-go">도전<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+    </a>
 
     <!-- 쿠팡 인플루언서 내 스토어 바로가기 (혜영 님 스토어 · 2026-11-23 추가) -->
     <section class="store-banner" id="storeBanner" aria-label="쿠팡 대란템 모음 스토어">
