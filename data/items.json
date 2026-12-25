@@ -6,56 +6,8 @@
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-25T07:05:00+09:00",
+  "updatedAt": "2026-12-25T18:17:00+09:00",
   "items": [
-    {
-      "id": "invite-culture-neulgeun-doduk",
-      "cat": "invite",
-      "hot": null,
-      "platform": "문화포털",
-      "pkey": "gov",
-      "tag": "연극·뮤지컬",
-      "title": "연극 〈늘근도둑이야기〉 초대권 (10쌍)",
-      "highlight": "1인 2매 · 10쌍",
-      "highlightSub": "12/31(목) 14:00 아트포레스트 1관",
-      "deadline": "2026-12-23",
-      "deadlineText": null,
-      "meta": [
-        "대학로 아트포레스트 1관",
-        "12/31(목) 14:00 공연",
-        "발표 12/24 · 기대평 남기고 응모"
-      ],
-      "note": "문화포털 로그인 후 기대평을 남기면 응모돼요. · 연말 마지막 날 낮 공연 한 회차예요. · 당첨되면 공연장에서 1인 2매를 받아요.",
-      "image": null,
-      "url": "https://www.culture.go.kr/portal/cltBnf/cltInvEvt/cltInvEvtAplyPopup.do?ivtEvntSn=2037&menuNo=200106",
-      "cta": "응모하기",
-      "verifiedAt": "2026-12-18",
-      "addedAt": "2026-12-18"
-    },
-    {
-      "id": "invite-culture-doraonda",
-      "cat": "invite",
-      "hot": null,
-      "platform": "문화포털",
-      "pkey": "gov",
-      "tag": "연극·뮤지컬",
-      "title": "연극 〈돌아온다〉 초대권 (10쌍)",
-      "highlight": "1인 2매 · 10쌍",
-      "highlightSub": "12/31(목) 20:00 드림아트센터 4관",
-      "deadline": "2026-12-23",
-      "deadlineText": null,
-      "meta": [
-        "대학로 드림아트센터 4관",
-        "12/31(목) 20:00 공연",
-        "발표 12/24 · 기대평 남기고 응모"
-      ],
-      "note": "문화포털 로그인 후 기대평을 남기면 응모돼요. · 12/31 저녁 공연 한 회차로 초대해요. · 같은 날 14:00 〈늘근도둑이야기〉와 함께 응모해도 돼요.",
-      "image": null,
-      "url": "https://www.culture.go.kr/portal/cltBnf/cltInvEvt/cltInvEvtAplyPopup.do?ivtEvntSn=2035&menuNo=200106",
-      "cta": "응모하기",
-      "verifiedAt": "2026-12-18",
-      "addedAt": "2026-12-18"
-    },
     {
       "id": "invite-culture-choiyein-piano",
       "cat": "invite",
@@ -3438,33 +3390,6 @@
       "addedAt": "2026-12-14"
     },
     {
-      "id": "quiz-kra-brand-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "국민체육진흥공단",
-      "pkey": "gov",
-      "tag": "포인트",
-      "title": "2026 경륜·경정 브랜드 공감도 조사",
-      "highlight": "네이버페이 5천원 200명",
-      "highlightSub": "5페이지 20문항",
-      "answer": [
-        "정답 없음 — 공감도 조사(추첨)"
-      ],
-      "deadline": "2026-12-24",
-      "deadlineText": null,
-      "meta": [
-        "국민체육진흥공단 · 네이버폼",
-        "네이버페이 포인트 5천원 · 200명 추첨",
-        "이벤트 12/11~12/24"
-      ],
-      "note": "경륜·경정을 몰라도 '보통'으로 답하며 끝낼 수 있는 브랜드 조사예요. · 5페이지 20문항이지만 모두 선택형이라 3분이면 끝납니다. · 당첨자가 200명이라 커피 이벤트보다 확률이 높아요.",
-      "image": null,
-      "url": "https://form.naver.com/response/JrXZLp8092S",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-14",
-      "addedAt": "2026-12-14"
-    },
-    {
       "id": "quiz-mpm-citizen-recommend",
       "cat": "quiz",
       "hot": null,
@@ -3746,30 +3671,6 @@
       "image": null,
       "url": "https://happyedu.moe.go.kr/happyEduMain.do",
       "cta": "퀴즈 풀기",
-      "verifiedAt": "2026-12-19",
-      "addedAt": "2026-12-19"
-    },
-    {
-      "id": "invite-onoffmix-naenamsachin",
-      "cat": "invite",
-      "hot": null,
-      "platform": "온오프믹스",
-      "pkey": "etc",
-      "tag": "연극·뮤지컬",
-      "title": "연극 [내 남사친이 변했다] 크리스마스 초대 (회차별 정원 20명)",
-      "highlight": "크리스마스 무료 초대",
-      "highlightSub": "문래창작소극장 · 12/22·26",
-      "deadline": "2026-12-24",
-      "deadlineText": null,
-      "meta": [
-        "문래창작소극장(영등포)",
-        "12/22(화) 18:00 · 12/26(토) 15:20·16:30",
-        "기대평 댓글 + SNS 인증 조건 · 개설자 선정"
-      ],
-      "note": "기대평을 남기고 응모하면 개설자가 골라요. · 당첨되면 예고 사진과 기대평을 SNS 게시글로 올리고 링크를 붙여야 해요. · 1인 매수는 공지에 따로 적혀 있지 않아요. · 회차별 마감 12/20·12/24, 온오프믹스 로그인이 필요해요.",
-      "image": null,
-      "url": "https://onoffmix.com/event/354685",
-      "cta": "응모하기",
       "verifiedAt": "2026-12-19",
       "addedAt": "2026-12-19"
     },
@@ -4304,33 +4205,6 @@
       "addedAt": "2026-12-22"
     },
     {
-      "id": "quiz-farmdata-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "농림축산식품부",
-      "pkey": "gov",
-      "tag": "커피 쿠폰",
-      "title": "농식품 공공데이터 활용 만족도 및 신규개방 수요조사 — 커피 쿠폰 5천원 100명",
-      "highlight": "커피 쿠폰 5천원 100명",
-      "highlightSub": "약 15분(34문항) · 12/24 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-24",
-      "deadlineText": null,
-      "meta": [
-        "농림축산식품부·농림수산식품교육문화정보원",
-        "기간 ~12/24 23:59 · 구글폼",
-        "발표 미공지"
-      ],
-      "note": "이용 경험이 없으면 '없다'를 선택해 3단계로 짧게 끝낼 수 있어요. · 문항이 많은 편이라 여유 있을 때 참여하세요. · 마감 12/24.",
-      "image": null,
-      "url": "https://forms.gle/XTnEtYx66NSn94hB6",
-      "cta": "설문 참여",
-      "verifiedAt": "2026-12-22",
-      "addedAt": "2026-12-22"
-    },
-    {
       "id": "quiz-ace-etf-quiz",
       "cat": "quiz",
       "hot": null,
@@ -4594,192 +4468,6 @@
       "image": null,
       "url": "https://www.mimint.co.kr/bbs/view/event/3742?cate=1",
       "cta": "응모하기",
-      "verifiedAt": "2026-12-23",
-      "addedAt": "2026-12-23"
-    },
-    {
-      "id": "invite-megabox-geninfluencer",
-      "cat": "invite",
-      "hot": null,
-      "platform": "메가박스",
-      "pkey": "etc",
-      "tag": "영화",
-      "title": "〈젠플루언서〉 메가박스 회원시사 (기대평 응모)",
-      "highlight": "무료 회원시사",
-      "highlightSub": "12/29(화) 19:30 코엑스·홍대(아니메) 등",
-      "deadline": "2026-12-23",
-      "deadlineText": null,
-      "meta": [
-        "메가박스 · 12/29(화) 19:30 · 발표 12/28(월)",
-        "지점: 코엑스·홍대(아니메)·수원AK플라자·대전중앙로",
-        "응모 12/10~12/23 · 지점 선택 후 기대평 댓글"
-      ],
-      "note": "메가박스 회원으로 로그인해 참석할 지점을 고르고 기대평을 남기는 회원시사예요. · 홍대(아니메)·코엑스·수원AK플라자(수원역)·대전중앙로 4개 지점에서 열려요. · 지점마다 댓글이 따로 모이니 갈 수 있는 지점을 골라 남기세요.",
-      "image": null,
-      "url": "https://www.megabox.co.kr/event/detail?eventNo=21860",
-      "cta": "응모하기",
-      "verifiedAt": "2026-12-23",
-      "addedAt": "2026-12-23"
-    },
-    {
-      "id": "invite-instiz-woorineun-oegyein",
-      "cat": "invite",
-      "hot": null,
-      "platform": "인스티즈",
-      "pkey": "etc",
-      "tag": "영화",
-      "title": "영화 〈우리는 외계인〉 시사회 초대 (25명·1인 2석)",
-      "highlight": "1인 2석 · 25명",
-      "highlightSub": "12/29(화) 20:00 CGV 용산아이파크몰",
-      "deadline": "2026-12-23",
-      "deadlineText": null,
-      "meta": [
-        "인스티즈 · 12/29(화) 20:00 (1시간 전 도착)",
-        "25명(1인 2석, 총 50석) · 발표 12/24(목) 푸시 알림",
-        "응모 12/16~12/23 · 예고편 보고 기대평 댓글"
-      ],
-      "note": "인스티즈 회원으로 로그인해 예고편을 보고 기대평을 댓글로 남겨요. · 씨네21 〈우리는 외계인〉 시사회와는 다른 응모처예요. · 당첨 후 불참하면 1년간 인스티즈 이벤트에 참여할 수 없다고 안내하고 있어요.",
-      "image": null,
-      "url": "https://www.instiz.net/notice/3058",
-      "cta": "응모하기",
-      "verifiedAt": "2026-12-23",
-      "addedAt": "2026-12-23"
-    },
-    {
-      "id": "quiz-hwaseong-youtube-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "화성특례시",
-      "pkey": "gov",
-      "tag": "커피",
-      "title": "2026 화성시 유튜브 채널 운영 만족도 조사 — 투썸 아이스 아메리카노 50명",
-      "highlight": "투썸 아이스 아메리카노 50명",
-      "highlightSub": "구글폼 16문항 · 12/23 마감",
-      "deadline": "2026-12-23",
-      "deadlineText": null,
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "meta": [
-        "화성특례시 · 구글폼 16문항",
-        "설문 12/15~12/23 · 발표 12/25",
-        "로그인 불필요"
-      ],
-      "note": "화성시 공식 유튜브 채널 콘텐츠의 만족도와 개선 의견을 묻는 조사예요. · 구글 계정 로그인 없이 참여할 수 있어요. · 추첨으로 투썸플레이스 아이스 아메리카노 기프티콘을 50명에게 줘요.",
-      "image": null,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfZVCAHtryHFDgpOGm1pAlaDXdMN5LVH0ZTsc4O640Oz-otLw/viewform",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-23",
-      "addedAt": "2026-12-23"
-    },
-    {
-      "id": "quiz-kywa-global-youth-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "한국청소년활동진흥원",
-      "pkey": "gov",
-      "tag": "편의점",
-      "title": "청소년 글로벌 역량강화 사업 인지도 및 수요조사 — 편의점 5,000원 100명",
-      "highlight": "편의점 5,000원 100명",
-      "highlightSub": "약 3~5분 · 12/23 23:59 마감",
-      "deadline": "2026-12-23",
-      "deadlineText": null,
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "meta": [
-        "한국청소년활동진흥원 · 네이버폼 8단계",
-        "설문 12/17 13:52~12/24 00:00",
-        "청소년·학부모 등 청소년 국제교류에 관심 있는 국민"
-      ],
-      "note": "청소년 국제교류 프로그램에 대한 인지도와 수요를 묻는 설문이에요. · 청소년·학부모가 아니어도 청소년 국제교류에 관심 있는 국민이면 참여할 수 있어요. · 네이버폼 8단계로 약 3~5분이면 끝나고, 편의점 5,000원권을 100명에게 줘요.",
-      "image": null,
-      "url": "https://form.naver.com/response/FolmPOA1eyh",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-23",
-      "addedAt": "2026-12-23"
-    },
-    {
-      "id": "quiz-mpb-policy-mvp-2026",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "기획예산처",
-      "pkey": "gov",
-      "tag": "기프티콘",
-      "title": "2026 국민의 선택 — 기획예산처 정책 MVP 투표 (기프티콘 2만원 100명)",
-      "highlight": "기프티콘 2만원 100명",
-      "highlightSub": "정책 3개 선택 · 12/24 마감",
-      "deadline": "2026-12-24",
-      "deadlineText": null,
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "meta": [
-        "기획예산처 · mpb.opentest.kr",
-        "기간 12/15~12/24 · 발표 12/30~31",
-        "정책 3개 선택 후 성함·연락처 입력"
-      ],
-      "note": "기획예산처가 올해 마련한 정책 중 MVP를 뽑는 투표예요. · 관심 있는 정책 3개를 고르고, 경품 추첨을 위해 성함과 휴대폰 번호를 넣어요. · 2만원 상당의 기프티콘을 100명에게 줘요.",
-      "image": null,
-      "url": "https://mpb.opentest.kr/",
-      "cta": "투표 참여하기",
-      "verifiedAt": "2026-12-23",
-      "addedAt": "2026-12-23"
-    },
-    {
-      "id": "quiz-sh-integrity-factchecker",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "SH 서울주택도시개발공사",
-      "pkey": "gov",
-      "tag": "커피",
-      "title": "SH 청렴일보 「도전! 시민 팩트체커」 — 메가커피 카페라떼 100명",
-      "highlight": "메가커피 카페라떼 100명",
-      "highlightSub": "퀴즈 3문제 · 12/24 18:00 마감",
-      "deadline": "2026-12-24",
-      "deadlineText": null,
-      "answer": [
-        "퀴즈 3문항 · 정답은 SH 청렴일보 기사 안에"
-      ],
-      "meta": [
-        "SH 서울주택도시개발공사 · 네이버폼",
-        "기간 12/10~12/24 18:00",
-        "메가커피 카페라떼 기프티콘 100명 · 개별 연락"
-      ],
-      "note": "SH 청렴일보 기사를 읽고 퀴즈 3문제를 푼 뒤 네이버폼으로 응모해요. · 청렴일보에는 ISO 통합인증, 기관장 청렴특강, 제도개선 등 올해 청렴활동이 정리돼 있어요. · 당첨되면 입력한 휴대폰으로 개별 연락해요.",
-      "image": null,
-      "url": "https://form.naver.com/response/IMG7wP92VsG",
-      "cta": "퀴즈 풀러 가기",
-      "verifiedAt": "2026-12-23",
-      "addedAt": "2026-12-23"
-    },
-    {
-      "id": "quiz-apptech-answers-1223",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "앱테크 퀴즈",
-      "pkey": "etc",
-      "tag": "포인트",
-      "title": "오늘의 앱테크 퀴즈 정답 (12/23) — 신한 쏠퀴즈·SOL페이·비트버니·모니모",
-      "highlight": "4개 앱 정답",
-      "highlightSub": "12/23(수) 오전 기준 · 날마다 바뀜",
-      "deadline": "2026-12-23",
-      "deadlineText": null,
-      "answer": [
-        "쏠퀴즈 · 키움 히어로즈",
-        "SOL페이 퀴즈팡팡 · 사일런트 소셜링",
-        "비트버니 · 스태그플레이션 / OX · X",
-        "모니모 O/X · X"
-      ],
-      "meta": [
-        "신한 쏠퀴즈 · 신한 SOL페이 · 비트버니 · 모니모",
-        "교차 출처: quiz.jjyu.co.kr · ewlb.tistory.com",
-        "문제는 보통 자정에 다음 날 것으로 바뀜"
-      ],
-      "note": "쏠퀴즈 오늘 정답은 '키움 히어로즈'예요. · SOL페이 퀴즈팡팡은 '사일런트 소셜링', 비트버니 오늘의 상식은 '스태그플레이션'·OX는 'X', 모니모 모니스쿨 O/X는 'X'예요. · 앱테크 앱 퀴즈는 보통 자정에 다음 문제로 바뀌니 오늘 안에 풀어 주세요. · 정답은 출제 당일 오전 기준이에요.",
-      "image": null,
-      "url": "https://quiz.jjyu.co.kr/today/",
-      "cta": "오늘의 퀴즈 정답 보기",
       "verifiedAt": "2026-12-23",
       "addedAt": "2026-12-23"
     },
