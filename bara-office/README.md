@@ -5,7 +5,7 @@
 
 **🔒 비공개 전환 (2026-12-23)**: 개인 계정 목록(`data/accounts.json`)·일일 브리핑(`data/dashboard.json`)·질환 가이드 PDF(`assets/works/cancer-guide/endometrial_cancer_guide.pdf`)는 공개 저장소에 올리지 않고 로컬(`apps/bara-office/`, 백업 `state/bara-office-private/20261223/`)에만 보관합니다. 배포 화면에는 "🔒 비공개 전환됨 (로컬 보관)" 안내만 표시됩니다. 다시 공개하지 말 것.
 
-- 라이브: https://naongnabi.github.io/bara-office/
+- 라이브: https://oneuldeuktem.com/bara-office/
 - 배포 위치: `naongnabi/naongnabi.github.io` 저장소의 `bara-office/` 폴더
   (깃허브 연동에 저장소 생성 권한이 없어 별도 저장소 대신 같은 주소가 나오는 이 경로를 씁니다)
 - 배포: 작업 폴더 `apps/bara-office`에서 `sh publish.sh` → 사이트 저장소로 복사·푸시

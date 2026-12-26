@@ -6,7 +6,7 @@
       · 데스크톱·미지원·공유 실패: '내 결과 한 줄 + 비교를 부르는 한 줄 + 시작 주소'를
         클립보드에 복사하고 토스트로 안내합니다.
       · 공유 주소 규격(세 페이지 공통):
-        https://naongnabi.github.io/<페이지>/?utm_source=kakao_share&utm_medium=viral
+        https://oneuldeuktem.com/<페이지>/?utm_source=kakao_share&utm_medium=viral
           &utm_campaign=<캠페인>&utm_content=<결과 id>&ref=<결과 라벨>
         ref 에는 유형명·카드명·개수처럼 화면에 그대로 보이는 짧은 라벨만 담습니다.
         (이름·연락처 같은 개인정보는 넣지 않습니다)
@@ -19,7 +19,7 @@
 (function () {
   "use strict";
 
-  var SITE = "https://naongnabi.github.io";
+  var SITE = "https://oneuldeuktem.com";
   var TOAST_MS = 2600;
   var toastEl = null, timer = null;
 

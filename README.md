@@ -117,12 +117,12 @@ python3 -m http.server 8000
 
 | 항목 | 값 |
 |---|---|
-| 공개 주소(검색 노출) | **https://naongnabi.github.io/** (루트 저장소 `naongnabi.github.io`) |
-| 미러 주소 | **https://naongnabi.github.io/onen1-deuktem/** (저장소 `naongnabi/onen1-deuktem`, 같은 파일) |
+| 공개 주소(검색 노출) | **https://oneuldeuktem.com/** (루트 저장소 `naongnabi.github.io`) |
+| 미러 주소 | **https://oneuldeuktem.com/onen1-deuktem/** (저장소 `naongnabi/onen1-deuktem`, 같은 파일) |
 | 저장소 | `naongnabi/onen1-deuktem` (public) · 브랜치 `main` · 폴더 `/ (root)` |
 | 배포용 로컬 경로 | `apps/oneul-deuktem` (이 폴더 자체가 git 저장소, origin = 위 저장소) |
 
-> 저장소 이름을 `oneul-deuktem`으로 바꾸면 주소도 `https://naongnabi.github.io/oneul-deuktem/` 가 됩니다(로컬 origin URL도 함께 수정).
+> 저장소 이름을 `oneul-deuktem`으로 바꾸면 주소도 `https://oneuldeuktem.com/oneul-deuktem/` 가 됩니다(로컬 origin URL도 함께 수정).
 
 ### 참여형 페이지 — 숨은 돈 체크 · 소비 성향 테스트 · 2026-11-29 추가
 | 페이지 | 주소 | 내용 |
@@ -151,7 +151,7 @@ python3 -m http.server 8000
 | 항목 | 값 |
 |---|---|
 | 계정 / 속성 | `오늘도득템` (시간대 대한민국·통화 KRW) |
-| 측정 ID | **`G-7X9PJ9433D`** (웹 스트림 `오늘도득템` · `https://naongnabi.github.io`) |
+| 측정 ID | **`G-7X9PJ9433D`** (웹 스트림 `오늘도득템` · `https://oneuldeuktem.com`) |
 | 대시보드 | https://analytics.google.com/analytics/web/#/a417375684p565718283/reports/intelligenthome |
 
 > 스니펫은 **`index.html` 의 `<head>`**(탭 5장은 `build_tabs.py` 가 이 파일에서 복사)와
@@ -338,7 +338,7 @@ cd icons && python3 make_icons.py    # 512·192·maskable·apple-touch 전부 �
 
 | 항목 | 값 |
 |---|---|
-| 목록 | `guide/index.html` (`https://naongnabi.github.io/guide/`) |
+| 목록 | `guide/index.html` (`https://oneuldeuktem.com/guide/`) |
 | 글 | `guide/<slug>.html` — 14편, 편당 본문 약 900~1,100자(공백 제외) |
 | 원본 | `content/guide/*.md` — 앞머리(메타) + 마크다운. **여기만 고치면 됩니다** |
 | 생성 | `python3 tools/build_guide.py` (또는 `validate.py --sync` 한 번으로 함께 갱신) |
@@ -392,7 +392,7 @@ cd icons && python3 make_icons.py    # 512·192·maskable·apple-touch 전부 �
 
 | 항목 | 값 |
 |---|---|
-| 주소 | `https://naongnabi.github.io/tarot/` (미러 `/onen1-deuktem/tarot/` 도 동작) |
+| 주소 | `https://oneuldeuktem.com/tarot/` (미러 `/onen1-deuktem/tarot/` 도 동작) |
 | 파일 | `tarot/index.html` · `tarot/tarot.css` · `tarot/tarot.js` |
 | 카드 | **16장**(태양·금화 에이스/3/10·황제·여황제·별·달·바보·마법사·힘·수레바퀴·정의·은둔자·연인·탑) — 카드마다 키워드 3개 · 금전운 4줄 · 짠테크 1개 · 행운 숫자·색 · 분위기 태그 |
 | 카드 데이터 | `tarot/tarot.js` 의 `/*CARDS_START*/ ~ /*CARDS_END*/` 사이가 **JSON 그대로** — 카드 도감(HTML)도 이 내용과 맞춰 둡니다 |
@@ -422,7 +422,7 @@ cd icons && python3 make_icons.py    # 512·192·maskable·apple-touch 전부 �
 | 붙는 곳 | `/tarot/` 결과 아래(`#tShare`) · `/spending-test/` 결과 맨 아래(`#spShare`) · `/refund-check/` 진행률 패널 아래(`#rfShare`) — 모두 `💬 카톡에 보내고 친구랑 비교하기` |
 | 동작 | 휴대폰은 **`navigator.share`** 로 카톡·쓰레드 공유 창 → 취소하면 아무 안내도 띄우지 않음. 데스크톱·미지원·실패는 **클립보드 복사 + 토스트** `결과가 복사됐어요! 카톡에 붙여넣기 해보세요` |
 | 복사되는 문장 (비교 훅) | ① 내 결과 한 줄 ② 비교를 부르는 한 줄 ③ 시작 화면 주소 — 타로 `오늘 내 금전운 타로 뽑았는데 '황금 열쇠' 떴어 ✨ … 너도 오늘 운세 뭐 나오는지 뽑아봐! 👀` · 소비 성향 `내 소비 유형은 '가성비 헌터' 🔍 나왔는데, 너는 무슨 유형 나와? … 5문항 1분이면 비교 끝 👀` · 숨은 돈 `숨은 돈 체크해 보니 12개 중 5개 챙겼어! · 지금까지 카드 포인트 통합조회·통신비 미환급금 챙겼어 · 너는 12개 중 몇 개 나올까?` |
-| 공유 주소 규격 | `https://naongnabi.github.io/<페이지>/?utm_source=kakao_share&utm_medium=viral&utm_campaign=<캠페인>&utm_content=<결과 id>&ref=<결과 라벨>` — 세 페이지가 `DeuktemShare.shareUrl(page, {campaign, content, ref})` 하나로 만듭니다. `ref` 에는 **카드명·유형명·개수** 같은 화면 라벨만 넣고 이름·연락처 같은 개인정보는 넣지 않습니다 |
+| 공유 주소 규격 | `https://oneuldeuktem.com/<페이지>/?utm_source=kakao_share&utm_medium=viral&utm_campaign=<캠페인>&utm_content=<결과 id>&ref=<결과 라벨>` — 세 페이지가 `DeuktemShare.shareUrl(page, {campaign, content, ref})` 하나로 만듭니다. `ref` 에는 **카드명·유형명·개수** 같은 화면 라벨만 넣고 이름·연락처 같은 개인정보는 넣지 않습니다 |
 | 착지 | 링크를 받은 사람은 결과 화면이 아니라 **시작 화면**(카드 뽑기 3장·1번 문항·0/12)으로 들어오고, 위에 **비교 배너**가 먼저 뜹니다 |
 | 통계 | `gtag('event','share_result',{page, method:'web_share'\|'clipboard'})` · 착지 배너 `share_landing` · 배너 버튼 `share_landing_cta` |
 | OG | 세 페이지 `og:title`·`og:description`·`twitter:*` 를 공유용 문구로 다듬음(결과·1분·호기심) |

@@ -1003,7 +1003,7 @@
      · 즐겨찾기(북마크) 방법 한 줄 안내
      · 홈 화면 아이콘 추가 (지원 브라우저에서는 1탭으로 바로 호출)
      · 주소 복사 */
-  var HOME_URL = "https://naongnabi.github.io/";
+  var HOME_URL = "https://oneuldeuktem.com/";
 
   (function shortcut() {
     var sheet = $("#shortcutSheet");
@@ -1055,7 +1055,7 @@
         copyText(HOME_URL).then(function () {
           copyBtn.textContent = "주소를 복사했어요";
           toast("주소를 복사했어요 · 붙여넣기만 하면 돼요");
-          setTimeout(function () { copyBtn.textContent = "naongnabi.github.io 주소 복사"; }, 2200);
+          setTimeout(function () { copyBtn.textContent = "oneuldeuktem.com 주소 복사"; }, 2200);
         }).catch(function () {
           copyBtn.textContent = HOME_URL;
         });
