@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-27T06:45:00+09:00",
+  "updatedAt": "2026-12-27T06:55:00+09:00",
   "items": [
     {
       "id": "invite-culture-choiyein-piano",
@@ -4933,6 +4933,109 @@ window.DEUKTEM_DATA = {
       "image": null,
       "url": "https://zeus.com2us.com/events/aidea-awards",
       "cta": "공모 요강 보기",
+      "verifiedAt": "2026-12-27",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "contest-aws-amplify-hackathon-2027",
+      "cat": "contest",
+      "hot": null,
+      "platform": "AWS Builder Center",
+      "pkey": "etc",
+      "tag": "앱 해커톤",
+      "title": "AWS 「Amplify Your Ideas」 앱 해커톤 — 총상금 $100,000",
+      "highlight": "총상금 $100,000 · 5개 부문",
+      "highlightSub": "Amplify 앱 빌드 · 무료 티어 · ~2027-01-16 16:59 KST",
+      "deadline": "2027-01-16",
+      "deadlineText": "2027-01-15 23:59 PST",
+      "meta": [
+        "AWS Builder Center · 만 18세 이상 + builder.aws.com 프로필(한국 참가 가능·참가비 0원)",
+        "접수 2026-12-07~2027-01-15 23:59 PST(= 2027-01-16 16:59 KST)",
+        "5개 부문 Champion 각 $15,000 · Runner-up 각 $5,000 (+ 부문별 $5,000 AWS 크레딧)",
+        "제출: Amplify 앱 배포·공개 라이브 URL·GitHub 저장소·3분 이내 데모 영상·500단어 이상 글"
+      ],
+      "note": "AWS Amplify 무료 티어로 웹 앱을 만들어 내는 해커톤이에요. · 부문은 업무 효율·일상 편의·상업 잠재력·사회 공헌·개인 표현 5개예요. · 제출하려면 AWS Agent Toolkit에 Amplify 스킬을 설치해 앱을 빌드한 증빙, AWS Amplify에 배포한 공개 라이브 URL, GitHub 저장소, 3분 이내 데모 영상, 500단어 이상 작업 글, 부문 태그가 필요해요. · Gate 1 AI·사람 심사로 100팀 → Gate 2 50팀 → 파이널리스트 10팀을 뽑고, 10팀 중 부문별 Champion·Runner-up을 시상해요. · 직접 만든 새 앱이어야 하고 이미 발표한 앱은 낼 수 없어요. · 마감은 2027-01-15 23:59 PST(한국시간 2027-01-16 16:59)예요.",
+      "image": null,
+      "url": "https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae",
+      "cta": "공모 요강 보기",
+      "verifiedAt": "2026-12-27",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "contest-chroma-awards-s2",
+      "cat": "contest",
+      "hot": null,
+      "platform": "Chroma Awards",
+      "pkey": "etc",
+      "tag": "AI 영화·영상",
+      "title": "Chroma Awards Season 2 — AI 영화·뮤직비디오·광고·게임 공모전 (총상금 $450,000+)",
+      "highlight": "총상금 $450,000+",
+      "highlightSub": "Film·Music Video·Game·Ad·BTS · ~2027-01-08 16:45 KST",
+      "deadline": "2027-01-08",
+      "deadlineText": "2027-01-07 23:45 PST",
+      "meta": [
+        "Chroma Awards · 만 18세 이상·전 세계(제재국 제외) · 참가비 0원",
+        "접수 2026-10-19~2027-01-07 23:45 PST(= 2027-01-08 16:45 KST) · 발표 2027-02-11",
+        "Film & TV $38,000 · Ad $35,000 · Music Video $24,000 · Game $20,500 · BTS $17,000 · ElevenLabs Awards $22,000",
+        "제출 submit.chromaawards.com · 공개 링크+다운로드 링크·썸네일 · 출품 수 제한 없음"
+      ],
+      "note": "AI 영화·영상·뮤직비디오·광고·게임 등을 겨루는 Chroma Awards 시즌 2예요. · 공개된 웹 링크와 다운로드 링크·썸네일을 내면 되고, 한 작품은 한 카테고리에만 낼 수 있어요(작품 수 제한 없음). · 이전에 만든 작품도 이전 시즌이나 Project Odyssey에 낸 적이 없으면 낼 수 있어요. · 발표는 2027-02-11, 시상식은 2027-04월 예정이에요. · ElevenLabs Awards $22,000이 더해져 총상금이 $450,000 이상이에요.",
+      "image": null,
+      "url": "https://chromaawards.com/faq",
+      "cta": "공모 요강 보기",
+      "verifiedAt": "2026-12-27",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "invite-culture-sono-duo-2027",
+      "cat": "invite",
+      "hot": null,
+      "platform": "문화포털",
+      "pkey": "etc",
+      "tag": "클래식",
+      "title": "피아노 듀오 소노 제2회 정기연주회 「Lebensstürme」 초대권 (3쌍·1인 2매)",
+      "highlight": "1인 2매 · 3쌍",
+      "highlightSub": "1/23(토) 20:00 예술의전당 리사이틀홀 · 1/14 마감 · 1/23 제외일",
+      "deadline": "2027-01-14",
+      "deadlineText": null,
+      "meta": [
+        "문화포털 · 피아노 듀오 소노 · 예술의전당 리사이틀홀(서초구 남부순환로 2406)",
+        "공연 2027-01-23(토) 20:00 · 115분(인터미션 15분) · 전석 30,000원",
+        "이벤트 2026-12-24~2027-01-14 · 발표 2027-01-15",
+        "문화포털 회원 로그인 후 기대평 작성 · 1인 1이벤트만 응모 가능"
+      ],
+      "note": "피아노 듀오 소노의 두 번째 정기연주회 「Lebensstürme - 삶의 격정」 초대 이벤트예요. · 2027-01-23(토) 20:00 예술의전당 리사이틀홀 공연이고 3쌍에게 1인 2매를 줘요. · 1/23(토)은 신청 제외일(약속)이라 응모는 보류하고 등재만 해 둬요. · 문화포털 회원으로 로그인해 기대평을 남기면 응모돼요. · 마감 2027-01-14, 발표 2027-01-15.",
+      "image": null,
+      "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=414483",
+      "cta": "이벤트 보기",
+      "verifiedAt": "2026-12-27",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "quiz-gj-jain-webzine-survey",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "광주인재평생교육진흥원",
+      "pkey": "gov",
+      "tag": "커피·배민·올리브영",
+      "title": "웹진 「무돌씨의 마르지 않는 샘」 만족도 조사 — 배민 5만원·올리브영 1만원·커피 200명 (220명)",
+      "highlight": "배민 5만원 · 올리브영 1만원 · 커피 200명",
+      "highlightSub": "네이버폼 무로그인 · 2027-01-05 23:30 마감 · 발표 1/11",
+      "answer": [
+        "설문 참여형 (정답 없음)"
+      ],
+      "deadline": "2027-01-05",
+      "deadlineText": null,
+      "meta": [
+        "광주인재평생교육진흥원 · 카카오톡 채널 공지(pf.kakao.com/_nxjTxej/posts)",
+        "참여 2026-12-22~2027-01-05 · 발표 2027-01-11 개별 문자",
+        "배달의민족 5만원권 10명 · 올리브영 1만원권 10명 · 커피 쿠폰 200명 = 총 220명",
+        "네이버폼 무로그인 · 웹진 만족도 25문항 + 이벤트 6문항"
+      ],
+      "note": "광주인재평생교육진흥원이 웹진 「무돌씨의 마르지 않는 샘」 독자 의견을 묻는 만족도 조사예요. · 카카오톡 채널의 프로필 링크나 QR코드로 들어가 네이버폼 설문에 답하면 응모돼요(로그인 필요 없음). · 추첨으로 220명에게 배달의민족 5만원권 10명·올리브영 1만원권 10명·커피 쿠폰 200명을 줘요. · 발표는 2027-01-11 개별 문자예요. · 마감 2027-01-05.",
+      "image": null,
+      "url": "https://pf.kakao.com/_nxjTxej/posts",
+      "cta": "이벤트 보기",
       "verifiedAt": "2026-12-27",
       "addedAt": "2026-12-27"
     }
