@@ -6,56 +6,8 @@
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-27T06:55:00+09:00",
+  "updatedAt": "2026-12-28T06:40:00+09:00",
   "items": [
-    {
-      "id": "invite-culture-choiyein-piano",
-      "cat": "invite",
-      "hot": null,
-      "platform": "문화포털",
-      "pkey": "gov",
-      "tag": "클래식·공연",
-      "title": "클래식 〈최예인 피아노 독주회〉 초대권 (10쌍)",
-      "highlight": "1인 2매 · 10쌍",
-      "highlightSub": "1/6(수) 19:30 금호아트홀 연세",
-      "deadline": "2026-12-27",
-      "deadlineText": null,
-      "meta": [
-        "금호아트홀 연세",
-        "2027-01-06(수) 19:30 공연",
-        "발표 12/28 · 문화포털 로그인 후 응모"
-      ],
-      "note": "새해 첫 주 수요일 저녁 공연이에요. · 문화포털 로그인 후 기대평을 남기면 응모돼요. · 당첨되면 공연장에서 1인 2매를 받아요.",
-      "image": null,
-      "url": "https://www.culture.go.kr/portal/cltBnf/cltInvEvt/cltInvEvtAplyPopup.do?ivtEvntSn=2031&menuNo=200106",
-      "cta": "응모하기",
-      "verifiedAt": "2026-12-18",
-      "addedAt": "2026-12-18"
-    },
-    {
-      "id": "invite-cine21-woorineun-oegyein",
-      "cat": "invite",
-      "hot": null,
-      "platform": "씨네21",
-      "pkey": "etc",
-      "tag": "영화",
-      "title": "영화 〈우리는 외계인〉 시사회 초대 (15명)",
-      "highlight": "시사회 15명 초대",
-      "highlightSub": "12/29(화) 20:00 · CGV 용산아이파크몰",
-      "deadline": "2026-12-27",
-      "deadlineText": null,
-      "meta": [
-        "CGV 용산아이파크몰",
-        "12/29(화) 20:00 상영",
-        "발표 12/28 12:00 · 씨네21 로그인 후 응모"
-      ],
-      "note": "개봉 전 시사회라 상영관·좌석은 당첨 안내를 따라요. · 씨네21 로그인 후 응모 버튼을 누르면 돼요. · 당첨되면 현장에서 이름 확인 후 입장해요.",
-      "image": null,
-      "url": "https://cine21.com/event/view/?event_no=8761",
-      "cta": "응모하기",
-      "verifiedAt": "2026-12-18",
-      "addedAt": "2026-12-18"
-    },
     {
       "id": "invite-culture-obaek-samsip",
       "cat": "invite",
@@ -3594,30 +3546,6 @@
       "addedAt": "2026-12-19"
     },
     {
-      "id": "invite-timeus-yeonmo",
-      "cat": "invite",
-      "hot": null,
-      "platform": "타임티켓",
-      "pkey": "etc",
-      "tag": "연극·뮤지컬",
-      "title": "연극 〈연모〉 초대권 (1인 2매, 총 20명)",
-      "highlight": "1인 2매 · 20명",
-      "highlightSub": "1/2(토)·1/3(일) 12:00 · 12/27 마감",
-      "deadline": "2026-12-27",
-      "deadlineText": null,
-      "meta": [
-        "열린극장(종로구 창경궁로 258-12)",
-        "1/1(금) 12:00·18:00 · 1/2(토) 12:00 · 1/3(일) 12:00",
-        "발표 12/28 · 회차별 5명(10매) · 타임티켓 로그인 필요"
-      ],
-      "note": "타임티켓 회원으로 로그인해 회차를 고르고 응모해요. · 회차는 1/1(금·신정) 12:00·18:00, 1/2(토) 12:00, 1/3(일) 12:00 네 개이고 회차마다 5명씩 뽑아요. · 1인 2매, 만 11세 이상이에요. · 당첨되면 신분증으로 본인 확인 후 받고, 양도는 안 돼요.",
-      "image": null,
-      "url": "https://timeticket.co.kr/invitation/41",
-      "cta": "응모하기",
-      "verifiedAt": "2026-12-20",
-      "addedAt": "2026-12-20"
-    },
-    {
       "id": "quiz-kepco-power-quiz2",
       "cat": "quiz",
       "hot": null,
@@ -3701,91 +3629,6 @@
       "cta": "참여하기",
       "verifiedAt": "2026-12-20",
       "addedAt": "2026-12-20"
-    },
-    {
-      "id": "quiz-jeju-tour-data-quiz",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "제주관광공사",
-      "pkey": "gov",
-      "tag": "네이버페이",
-      "title": "12월 제주 관광 데이터 한 판 퀴즈 — 네이버페이 1만원 50명",
-      "highlight": "네이버페이 1만원 50명",
-      "highlightSub": "5문항 만점자 추첨 · 12/27 마감",
-      "answer": [
-        "① 자연경관 감상",
-        "② 가족/친지",
-        "③ 일반 렌터카",
-        "④ 3.75일",
-        "⑤ 산/오름/올레길 트레킹"
-      ],
-      "deadline": "2026-12-27",
-      "deadlineText": null,
-      "meta": [
-        "제주관광공사 제주관광빅데이터플랫폼",
-        "5문항 퀴즈 + 설문 2문항 · 무로그인",
-        "발표 12/28 누리집 공지"
-      ],
-      "note": "정답은 ① 자연경관 감상 ② 가족/친지 ③ 일반 렌터카 ④ 3.75일 ⑤ 산/오름/올레길 트레킹이에요(2025년 제주 방문관광객 실태조사 내국인 기준). · 만점자 중 50명을 추첨해요. · 로그인은 없어요. · 마감 12/27.",
-      "image": null,
-      "url": "https://form.naver.com/response/6HNYBNx9kx1",
-      "cta": "퀴즈 풀기",
-      "verifiedAt": "2026-12-20",
-      "addedAt": "2026-12-20"
-    },
-    {
-      "id": "quiz-moe-shine-youth",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "교육부×다음",
-      "pkey": "gov",
-      "tag": "이디야 커피",
-      "title": "교육부 청년정책 확인 이벤트 — 이디야 커피 100명",
-      "highlight": "이디야 커피 100명",
-      "highlightSub": "청년정책 1가지 확인 · 12/27 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-27",
-      "deadlineText": null,
-      "meta": [
-        "교육부·다음(Daum) 공익캠페인",
-        "청년정책 1가지 이상 확인 후 참여 · 무로그인",
-        "발표 12/31"
-      ],
-      "note": "청년정책 4가지(장학금·학자금대출, 대학생 첫경력 프로젝트, 대학생 AI 공동구독 지원, 첨단산업 인재양성 부트캠프) 중 하나를 열어 확인한 뒤 '이벤트 바로보기'에서 참여하기를 누르고 이름·연락처를 넣으면 돼요. · 로그인은 없어요. · 마감 12/27.",
-      "image": null,
-      "url": "https://campaign.daum-kg.net/shineyouth/",
-      "cta": "참여하기",
-      "verifiedAt": "2026-12-20",
-      "addedAt": "2026-12-20"
-    },
-    {
-      "id": "quiz-nia-onewindow-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "한국지능정보사회진흥원(NIA)",
-      "pkey": "gov",
-      "tag": "모바일 상품권",
-      "title": "국가통합데이터플랫폼(원-윈도우) 홈페이지 만족도 설문조사 — 모바일 상품권 5천원 100명",
-      "highlight": "모바일 상품권 5천원 100명",
-      "highlightSub": "약 10분 · 12/27 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-27",
-      "deadlineText": null,
-      "meta": [
-        "한국지능정보사회진흥원 · 구글폼(구글 로그인)",
-        "원-윈도우(data1window.kr) 검색·활용 경험 설문",
-        "발표 개별 안내 · 개인정보 동의자에 한해 지급"
-      ],
-      "note": "국가통합데이터플랫폼 원-윈도우의 검색·활용 경험과 만족도를 묻는 설문이에요. · 원-윈도우를 처음 써 봐도 '처음 방문'으로 응답할 수 있어요. · 구글 계정으로 로그인해 응답하고, 마지막에 개인정보 동의·성함·휴대폰 번호를 넣어야 추첨 대상이 돼요. · 마감 12/27.",
-      "image": null,
-      "url": "https://forms.gle/1bMQJ13RPqagvbxS8",
-      "cta": "설문 참여하기",
-      "verifiedAt": "2026-12-21",
-      "addedAt": "2026-12-21"
     },
     {
       "id": "quiz-soil-50th-quiz",
@@ -3934,141 +3777,6 @@
       "image": null,
       "url": "https://form.naver.com/response/1sMoU0ZbSt3",
       "cta": "투표 참여",
-      "verifiedAt": "2026-12-22",
-      "addedAt": "2026-12-22"
-    },
-    {
-      "id": "quiz-gunpo-youth-sns2",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "군포시청소년재단",
-      "pkey": "gov",
-      "tag": "온누리상품권",
-      "title": "군포시청소년재단 온라인 소통채널 2차 만족도 조사 — 온누리상품권 1만원 30명",
-      "highlight": "온누리상품권 1만원 30명",
-      "highlightSub": "약 5분 · 12/27 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-27",
-      "deadlineText": null,
-      "meta": [
-        "군포시청소년재단(군포시청소년상담복지센터)",
-        "기간 12/14~12/27 · 구글폼",
-        "발표 미정"
-      ],
-      "note": "청소년·청년·학부모·시민 누구나 참여할 수 있고 거주지 선택란에 '관외'가 있어 타 지역도 응모돼요. · SNS 팔로우 조건은 없어요. · 마감 12/27.",
-      "image": null,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ/viewform",
-      "cta": "설문 참여",
-      "verifiedAt": "2026-12-22",
-      "addedAt": "2026-12-22"
-    },
-    {
-      "id": "quiz-visit-gangwon-sns",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "강원특별자치도",
-      "pkey": "gov",
-      "tag": "투썸 아메리카노",
-      "title": "2026 비짓강원 SNS 만족도 설문조사 — 투썸플레이스 아메리카노 (20명)",
-      "highlight": "투썸 아메리카노 20명",
-      "highlightSub": "발표 12/30",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-27",
-      "deadlineText": null,
-      "meta": [
-        "강원특별자치도 비짓강원",
-        "기간 12/15~12/27 · 네이버폼",
-        "발표 12/30"
-      ],
-      "note": "네이버폼으로 이름·연락처·이메일을 적고 9쪽 설문에 답해요. · 경품 인원이 첫 화면 20명, 2쪽 안내 50명으로 다르게 적혀 있어요. · 마감 12/27.",
-      "image": null,
-      "url": "https://form.naver.com/response/12Gs1ftPefJ",
-      "cta": "설문 참여",
-      "verifiedAt": "2026-12-25",
-      "addedAt": "2026-12-22"
-    },
-    {
-      "id": "quiz-fira-content-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "한국수산자원공단(FIRA)",
-      "pkey": "gov",
-      "tag": "커피 쿠폰",
-      "title": "한국수산자원공단(FIRA) 콘텐츠 만족도 조사 — 커피 쿠폰 30명",
-      "highlight": "커피 쿠폰 30명",
-      "highlightSub": "약 5~10분 · 12/27 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-27",
-      "deadlineText": null,
-      "meta": [
-        "한국수산자원공단(FIRA)",
-        "기간 12/15~12/27 · 구글폼",
-        "발표 미정"
-      ],
-      "note": "기관 인지도와 SNS 채널별 만족도, 개선 의견을 묻는 설문이에요. · 채널 구독 여부 문항은 실제로 구독한 곳만 고르면 돼요. · 마감 12/27.",
-      "image": null,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScEd2wRZv07p-0UR0O0ubrRNfEkvxvEXkItsqRJkCCKVSPQxQ/viewform",
-      "cta": "설문 참여",
-      "verifiedAt": "2026-12-25",
-      "addedAt": "2026-12-22"
-    },
-    {
-      "id": "quiz-newsmin-awards-vote",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "뉴스민",
-      "pkey": "etc",
-      "tag": "커피 쿠폰",
-      "title": "제11회 뉴스민 어워즈 2026 '올해의 좋은 기사' 투표 — 커피 쿠폰 30명",
-      "highlight": "커피 쿠폰 30명+도서 10명",
-      "highlightSub": "발표 12/28",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-27",
-      "deadlineText": null,
-      "meta": [
-        "뉴스민",
-        "기간 12/13~12/27 · 구글폼",
-        "발표 12/28"
-      ],
-      "note": "올해의 좋은 기사·좋은 칼럼·좋은 영상 콘텐츠를 각각 고르고 휴대전화번호를 적어요. · 커피 쿠폰 30명, 그중 10명에게 도서를 함께 줘요. · 마감 12/27.",
-      "image": null,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeSlLE-1vvtmiibKz3KdaGo_nnvn5nK6UT7SMPJJo0XHsz3kw/viewform",
-      "cta": "투표 참여",
-      "verifiedAt": "2026-12-25",
-      "addedAt": "2026-12-22"
-    },
-    {
-      "id": "quiz-gangnam-culture-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "강남문화재단",
-      "pkey": "gov",
-      "tag": "모바일 기프티콘",
-      "title": "2026년 12월 강남문화재단 홍보 이벤트 만족도 조사 — 모바일 기프티콘 추첨",
-      "highlight": "모바일 기프티콘 추첨",
-      "highlightSub": "약 3분 · 12/27 23:30 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-27",
-      "deadlineText": null,
-      "meta": [
-        "강남문화재단",
-        "기간 12/14~12/27 23:30 · 네이버폼",
-        "발표 12/28 개별 연락"
-      ],
-      "note": "홍보 채널·공연 전시 소식 인지 경로를 묻는 약 3분 설문이에요. · 로그인 없이 응답하고 마감 12/27 23:30이에요.",
-      "image": null,
-      "url": "https://form.naver.com/response/JWE3vkc5d1B",
-      "cta": "설문 참여",
       "verifiedAt": "2026-12-22",
       "addedAt": "2026-12-22"
     },
@@ -4239,78 +3947,6 @@
       "note": "극단 소년 10주년 기념 공연이에요. · 문화포털 회원 로그인 후 회차를 고르고 기대평을 남기면 응모돼요. · 두 회차 모두 20:00이라 1월 평일 19시 이전 회차 제외 조건에 해당하지 않아요. · 회차를 골라 1인 2매를 받아요.",
       "image": null,
       "url": "https://www.culture.go.kr/portal/cltBnf/cltInvEvt/list.do?menuNo=200106",
-      "cta": "응모하기",
-      "verifiedAt": "2026-12-23",
-      "addedAt": "2026-12-23"
-    },
-    {
-      "id": "invite-thinkyou-jeonggane",
-      "cat": "invite",
-      "hot": null,
-      "platform": "씽유",
-      "pkey": "etc",
-      "tag": "영화",
-      "title": "영화 〈정가네〉 시사회 초대권 (40명·1인 2석)",
-      "highlight": "1인 2석 · 40명",
-      "highlightSub": "1/5(화) 19:30 CGV 용산아이파크몰",
-      "deadline": "2026-12-27",
-      "deadlineText": null,
-      "meta": [
-        "씽유 · 시사회 1/5(화) 19:30 CGV 용산아이파크몰",
-        "40명(1인 2석, 총 80석) · 발표 12/29(화)",
-        "응모 12/21~12/27 · 예고편 감상 후 기대평"
-      ],
-      "note": "류승룡·박해준 주연 영화 〈정가네〉 개봉 전 시사회예요. · 씽유 회원가입(네이버·카카오·구글 등)과 휴대폰번호 인증 후 예고편을 보고 기대평을 남겨요. · 씽유는 AI·AI비서를 이용한 응모는 당첨에서 제외한다고 명시하고 있어요. 직접 응모해야 해요.",
-      "image": null,
-      "url": "https://thinkyou.co.kr/event/7894/",
-      "cta": "응모하기",
-      "verifiedAt": "2026-12-23",
-      "addedAt": "2026-12-23"
-    },
-    {
-      "id": "invite-thinkyou-wildwood-ticket",
-      "cat": "invite",
-      "hot": null,
-      "platform": "씽유",
-      "pkey": "etc",
-      "tag": "영화",
-      "title": "영화 〈와일드우드〉 예매권 증정 (25명·1인 2매)",
-      "highlight": "1인 2매 · 25명",
-      "highlightSub": "CGV 전용 예매권 · 발표 12/29(화)",
-      "deadline": "2026-12-27",
-      "deadlineText": null,
-      "meta": [
-        "씽유 · CGV 전용 예매권 25명(1인 2매, 총 50매)",
-        "응모 12/18~12/27 · 발표 12/29(화)",
-        "예고편 감상 후 기대평 남기고 응모"
-      ],
-      "note": "영화 〈와일드우드〉 기대평을 남기면 추첨으로 CGV 전용 예매권을 1인 2매까지 줘요. · 씽유 회원가입과 휴대폰번호 인증이 필요해요. · 씽유는 AI·AI비서를 이용한 응모는 당첨에서 제외한다고 명시하고 있어요. 직접 응모해야 해요.",
-      "image": null,
-      "url": "https://thinkyou.co.kr/event/7880/",
-      "cta": "응모하기",
-      "verifiedAt": "2026-12-23",
-      "addedAt": "2026-12-23"
-    },
-    {
-      "id": "invite-thinkyou-siljeon-jochan",
-      "cat": "invite",
-      "hot": null,
-      "platform": "씽유",
-      "pkey": "etc",
-      "tag": "영화",
-      "title": "영화 〈실연당한 사람들을 위한 일곱 시 조찬모임〉 예매권 증정 (10명·1인 2매)",
-      "highlight": "1인 2매 · 10명",
-      "highlightSub": "롯데시네마 전용 예매권 · 발표 12/29(화)",
-      "deadline": "2026-12-27",
-      "deadlineText": null,
-      "meta": [
-        "씽유 · 롯데시네마 전용 예매권 10명(1인 2매, 총 20매)",
-        "응모 12/17~12/27 · 발표 12/29(화)",
-        "예고편 감상 후 기대평 남기고 응모"
-      ],
-      "note": "백영옥 장편소설 원작 영화 〈실연당한 사람들을 위한 일곱 시 조찬모임〉(〈실조찬〉) 예매권 이벤트예요. · 씽유 회원가입과 휴대폰번호 인증 후 예고편을 보고 기대평을 남겨요. · 씽유는 AI·AI비서를 이용한 응모는 당첨에서 제외한다고 명시하고 있어요. 직접 응모해야 해요.",
-      "image": null,
-      "url": "https://thinkyou.co.kr/event/7866/",
       "cta": "응모하기",
       "verifiedAt": "2026-12-23",
       "addedAt": "2026-12-23"
@@ -4718,31 +4354,6 @@
       "addedAt": "2026-12-26"
     },
     {
-      "id": "invite-aladin-jeonggane",
-      "cat": "invite",
-      "hot": null,
-      "platform": "알라딘",
-      "pkey": "etc",
-      "tag": "영화",
-      "title": "영화 〈정가네〉 알라딘 새해 첫 입소문 시사회 — 50명(1인 2석)",
-      "highlight": "1인 2석 · 50명",
-      "highlightSub": "1/5(화) 19:30 CGV 용산아이파크몰 · 12/27 마감",
-      "deadline": "2026-12-27",
-      "deadlineText": null,
-      "meta": [
-        "알라딘 이벤트 · 댓글로 기대평 응모",
-        "시사회 2027-01-05(화) 19:30 CGV 용산아이파크몰",
-        "발표 2026-12-28(월) 50명 추첨 · 1인 2석",
-        "AI로 작성된 댓글은 추첨 제외될 수 있음"
-      ],
-      "note": "알라딘 이벤트 페이지에 영화 〈정가네〉 기대평을 댓글로 남기면 응모돼요. · 추첨으로 50명에게 1인 2석 시사회 초대권을 줘요. · 씽유에서도 같은 시사회를 40명 따로 뽑아요(별도 이벤트). · 이벤트 취지와 맞지 않거나 AI로 작성된 댓글은 추첨에서 빠질 수 있으니 직접 써 주세요. · 마감 12/27, 발표 12/28.",
-      "image": null,
-      "url": "https://www.aladin.co.kr/events/wevent.aspx?EventId=319891",
-      "cta": "이벤트 보기",
-      "verifiedAt": "2026-12-26",
-      "addedAt": "2026-12-26"
-    },
-    {
       "id": "quiz-busan-winter-prescription",
       "cat": "quiz",
       "hot": null,
@@ -4850,64 +4461,6 @@
       "cta": "공모 요강 보기",
       "verifiedAt": "2026-12-26",
       "addedAt": "2026-12-26"
-    },
-    {
-      "id": "quiz-apptech-answers-1227",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "앱테크 퀴즈",
-      "pkey": "etc",
-      "tag": "포인트",
-      "title": "오늘의 앱테크 퀴즈 정답 (12/27) — 신한 쏠퀴즈·비트버니·KB·카카오뱅크·캐시워크",
-      "highlight": "15개 퀴즈 정답",
-      "highlightSub": "12/27(일) 기준 · 날마다 바뀜",
-      "answer": [
-        "쏠퀴즈 · 양의지 / SOL페이 퀴즈팡팡 · 오픈뱅킹",
-        "비트버니 · 세이프가드 / OX · X / KB스타뱅킹 · 반려새",
-        "KB 별별퀴즈 · 한국사 신흥 강습소 / 상식 확증편향",
-        "카카오뱅크 OX · O / 케이뱅크 · 단수가격 전략 / 하나원큐 · 코너킥",
-        "하나원큐 금융 OX · O / H.Point · 70% / 캐시워크 · 첫예약캐치",
-        "예스24 · 아툴 가완디 / 닥터나우·요잇·모니모 · X / 토스 · 플랜"
-      ],
-      "deadline": "2026-12-27",
-      "deadlineText": null,
-      "meta": [
-        "신한 쏠퀴즈·SOL페이 · 비트버니 · KB스타뱅킹·별별퀴즈 · 카카오뱅크 · 케이뱅크",
-        "하나원큐 · H.Point · 캐시워크 · 예스24 · 닥터나우 · 요잇 · 모니모 · 토스",
-        "교차 출처: apptechking.com/quiz · ji-hun.tistory.com/1377 · bntnews.co.kr",
-        "KB Pay·카카오뱅크 이모지·카카오페이는 오전 8~10시 공개 · 일부 앱은 정답 확인 중"
-      ],
-      "note": "신한 쏠퀴즈 정답은 '양의지', SOL페이 퀴즈팡팡은 '오픈뱅킹'이에요. · 비트버니 상식은 '세이프가드'·OX는 'X', KB스타뱅킹 스타퀴즈는 '반려새', KB 별별퀴즈 한국사는 '신흥 강습소'·상식은 '확증편향'이에요. · 카카오뱅크 OX는 'O', 케이뱅크 AI퀴즈챌린지는 '단수가격 전략', 하나원큐 축구Play는 '코너킥'·금융생활 OX는 'O'예요. · H.Point는 '70%', 캐시워크 돈버는퀴즈는 '첫예약캐치', 예스24는 '아툴 가완디', 닥터나우·요잇·모니모는 'X'예요. · 토스 행운퀴즈 '플랜'은 한 곳에서만 확인된 후보예요. · KB Pay·카카오뱅크 이모지·카카오페이는 오전 8~10시에 열리고, 오퀴즈·신한 SOL 출석·패널나우 등은 정답이 아직 확인 중이에요. · 앱테크 앱 퀴즈는 보통 자정에 다음 문제로 바뀌니 오늘 안에 풀어 주세요.",
-      "image": null,
-      "url": "https://apptechking.com/quiz",
-      "cta": "오늘의 퀴즈 정답 보기",
-      "verifiedAt": "2026-12-27",
-      "addedAt": "2026-12-27"
-    },
-    {
-      "id": "invite-mqday-haitai-10th",
-      "cat": "invite",
-      "hot": null,
-      "platform": "엠큐데이(MQDAY)",
-      "pkey": "etc",
-      "tag": "연극·뮤지컬",
-      "title": "연극 〈하이타이〉 10주년 초대권 (회차당 4명·1인 2매)",
-      "highlight": "1인 2매 · 회차당 4명",
-      "highlightSub": "12/29~1/3 대학로 물빛극장 · 12/27 마감 · 인스타 댓글 응모",
-      "deadline": "2026-12-27",
-      "deadlineText": null,
-      "meta": [
-        "엠큐데이 MQDAY · 대학로 미마지아트센터 물빛극장(종로구 대학로8가길 129 지하 1층)",
-        "회차 12/29·30·31 19:30 / 1/2·1/3 16:00 · 회차당 4명(1인 2매) · 만 8세 이상",
-        "응모: 인스타그램 @mqtoday 게시물에 '친구 소환'+기대 댓글(날짜·시간 기재) · 발표 개별 DM",
-        "초대권 모바일 발송 · 날짜 변경·중복 신청 불가"
-      ],
-      "note": "10주년을 맞은 연극 〈하이타이〉 초대권 이벤트예요. · 인스타그램 @mqtoday 게시물에서 '친구를 소환'해 공연 기대 댓글을 달면 응모돼요(관람하고 싶은 날짜와 시간도 함께 적어요). · 회차는 12/29(화)·12/30(수)·12/31(목) 19:30, 1/2(토)·1/3(일) 16:00이고 회차마다 4명에게 1인 2매(총 8매)를 줘요. · 인스타그램 로그인이 필요해 대리 응모는 어려워요. · 당첨은 인스타그램 DM으로 개별 연락하고 초대권은 모바일로 보내줘요. · 마감 12/27.",
-      "image": null,
-      "url": "https://mqday.com/1274?category=1207618",
-      "cta": "이벤트 보기",
-      "verifiedAt": "2026-12-27",
-      "addedAt": "2026-12-27"
     },
     {
       "id": "contest-com2us-zeus-aidea-awards",
@@ -5036,6 +4589,32 @@
       "cta": "이벤트 보기",
       "verifiedAt": "2026-12-27",
       "addedAt": "2026-12-27"
+    },
+    {
+      "id": "contest-kstoryai-storybook-challenge",
+      "cat": "contest",
+      "hot": null,
+      "platform": "Kstory.ai (틸론소프트)",
+      "pkey": "etc",
+      "tag": "AI 창작",
+      "title": "Kstory.ai AI 동화책 만들기 공모전 — 베스트스토리상 10편 HP 노트북",
+      "highlight": "HP 노트북 10편 · 제세공과금·배송비 주최사 부담",
+      "highlightSub": "연말연시 따뜻한 이야기 · 종이책·1:1 비율 · ~2026-12-31 23:59",
+      "deadline": "2026-12-31",
+      "deadlineText": null,
+      "meta": [
+        "Kstory.ai(틸론소프트) · 전국 누구나 · 무료 · 1인 1작품",
+        "응모 2026-12-17 00:00~12-31 23:59 · 발표 2027-01-11(월) 공식 인스타·블로그 + 개별 SMS",
+        "베스트스토리상 10편: HP 노트북(제세공과금·배송비 주최사 전액 부담)",
+        "주제 연말연시 따뜻한 이야기 · 종이책 「예」·그림 비율 「1:1」 필수 · SMS 수신 동의 필수",
+        "심사 100%: 주제 적합성·스토리와 감동·완성도·진정성 · 문의 tilonsoft@tilon.com"
+      ],
+      "note": "Kstory.ai가 '연말연시의 따뜻한 이야기'를 주제로 여는 AI 동화책 공모전이에요. · 가족·친구·소중한 사람과의 추억이나 감사·응원의 마음을 AI 동화책으로 만들면 돼요. · Kstory.ai에 로그인해 공모전 토리를 신청하면 70토리를 무료로 주고(가입 토리 30토리는 별도), 그 토리로 동화책을 만들어요. · 반드시 종이책 제작 「예」, 그림 비율 「1:1」로 만들고 공모전 기간(12/17~12/31)에 만든 책만 낼 수 있어요. · 책 보기 화면 아래 「공모전 응모하기」에서 만들게 된 계기와 SMS 수신 동의를 마치면 제출 완료돼요. · 베스트스토리상 10편에 HP 노트북을 주고, 제세공과금과 배송비는 주최사가 전액 부담해요. · 당첨자 발표는 2027-01-11, 배송 정보 회신은 01-17까지, 경품 발송은 01-20부터예요. · 로그인과 책 제작이 필요해 대리 응모는 어려워요.",
+      "image": null,
+      "url": "https://kstory.ai/event/challenge",
+      "cta": "공모 요강 보기",
+      "verifiedAt": "2026-12-28",
+      "addedAt": "2026-12-28"
     }
   ]
 }
