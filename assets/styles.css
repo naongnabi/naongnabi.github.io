@@ -632,19 +632,28 @@ h1,h2,h3,p{margin:0}
 
 /* ───────── 광고 (카카오 애드핏 상단 1자리) ─────────
    2026-12-10 바라님 지시로 목록 속 텐핑·애드픽 카드와 중간·하단 슬롯을 뺐습니다.
-   남은 것은 스토어 배너 아래 상단 320×100 배너 하나입니다. */
-.adslot{margin:4px 0 0}
-.adslot-head{display:flex;align-items:center;gap:4px;margin-bottom:6px;padding-left:2px}
+   남은 것은 스토어 배너 아래 상단 320×100 배너 하나입니다.
+   2026-12-30 AdSense 「사이트 행동: 탐색」 대응 —
+     위아래 다른 배너·버튼과 28px 이상 띄우고, 테두리·배경으로 카드처럼 분리하고,
+     위에 'AD · 광고' 라벨, 아래에 '외부 광고' 안내를 붙여 자체 배너·탐색 도구로 오인되지 않게 합니다. */
+.adslot{margin:28px 0}
+.adslot-head{display:flex;align-items:center;gap:5px;margin-bottom:8px;padding-left:2px}
 .adslot-tag{
-  font-size:9px;font-weight:900;letter-spacing:.5px;line-height:1.2;
-  color:#968D85;border:1px solid #E2DAD3;border-radius:4px;padding:1px 3px;background:#fff;
+  font-size:10px;font-weight:900;letter-spacing:.5px;line-height:1.2;
+  color:#4A443F;border:1px solid #AFA49A;border-radius:4px;padding:1px 4px;background:#fff;
 }
-.adslot-note{font-size:10px;font-weight:600;letter-spacing:-.2px;color:#A79E96}
+.adslot-note{font-size:11px;font-weight:800;letter-spacing:-.2px;color:#4A443F}
+.adslot-by{font-size:10px;font-weight:600;letter-spacing:-.2px;color:#7E756D}
+.adslot-cap{margin:8px 0 0;font-size:10px;line-height:1.5;color:#7E756D;letter-spacing:-.2px;word-break:keep-all}
 
 /* 카카오 애드핏 배너(320×100) — 스토어 배너 아래 상단 한 곳.
-   광고가 채워지면 가운데, 비어 있으면 라벨만 남습니다. */
-.adslot--adfit{display:flex;flex-direction:column;align-items:center;margin:4px 16px}
-.adslot--adfit .adslot-head{align-self:flex-start}
+   광고가 채워지면 가운데, 비어 있으면 라벨과 안내만 남습니다. */
+.adslot--adfit{
+  display:flex;flex-direction:column;align-items:stretch;margin:28px 16px;
+  padding:12px;background:#F7F3EF;border:1px solid #E1D8CF;border-radius:16px;
+}
+.adslot--adfit .adslot-head{align-self:flex-start;margin:0 0 8px;padding-left:0}
+.adslot--adfit .adslot-cap{align-self:flex-start}
 /* 카테고리 화면(홈의 카테고리 탭 · 탭 페이지)은 상단 배너가 카드보다 먼저 보이지 않게
    푸터를 맨 아래로 보내는 순서만 잡아 둡니다. */
 .main.is-cat{display:flex;flex-direction:column}
@@ -673,6 +682,16 @@ h1,h2,h3,p{margin:0}
 
 .adslot-adfit{width:100%;display:flex;justify-content:center;overflow:hidden}
 .adslot-adfit .kakao_ad_area{max-width:100%}
+
+/* 외부 링크 표시(↗) · 제휴 배지 — 2026-12-30 AdSense 「사이트 행동: 탐색」 대응
+   외부(제휴 포함)로 나가는 버튼과 사이트 안 가이드 버튼을 모양으로 구분해 목적지를 오인하지 않게 합니다. */
+.ext-mark{font-weight:900;font-size:.92em;line-height:1;opacity:.92}
+.aff-badge{
+  display:inline-flex;align-items:center;height:17px;padding:0 5px;border-radius:5px;
+  font-size:9px;font-weight:800;letter-spacing:-.1px;color:#7A4A1B;
+  background:#FFF3E3;border:1px solid #F3D5AE;white-space:nowrap;vertical-align:middle;
+}
+.store-note .aff-badge{margin-right:4px}
 
 /* ───────── 푸터 ───────── */
 .foot{

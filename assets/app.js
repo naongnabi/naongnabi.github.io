@@ -166,6 +166,26 @@
   var HEART_FILL = '<svg class="ic" aria-hidden="true"><use href="#i-heart-fill"/></svg>';
   var ARROW = '<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>';
 
+  /* 제휴 링크 판별 — 2026-12-30 AdSense 「사이트 행동: 탐색」 대응.
+     카드·상세 시트에서 제휴 링크(쿠팡 파트너스·네이버 쇼핑 커넥트·토스 쉐어링크·알리익스프레스)로
+     나가는 버튼에는 '제휴' 배지와 ↗ 표시를 붙여 일반 정보 링크와 구분합니다.
+     (tools/validate.py 의 AFFILIATE_HOSTS 와 같은 목록) */
+  var AFFILIATE_HOSTS = {
+    "link.coupang.com": "쿠팡 파트너스",
+    "toss.shopping": "토스 쉐어링크",
+    "sharelink.toss.im": "토스 쉐어링크",
+    "naver.me": "네이버 쇼핑 커넥트",
+    "brandconnect.naver.com": "네이버 쇼핑 커넥트",
+    "s.click.aliexpress.com": "알리익스프레스 어필리에이트"
+  };
+  function itemHost(it) {
+    return String((it && it.url) || "").replace(/^https?:\/\//i, "").split("/")[0].toLowerCase();
+  }
+  function affiliateName(it) { return AFFILIATE_HOSTS[itemHost(it)] || ""; }
+  function isAffiliate(it) { return !!affiliateName(it); }
+  var EXT_MARK = '<span class="ext-mark" aria-hidden="true">↗</span>';
+  var AFF_BADGE = '<span class="aff-badge" title="제휴 링크">제휴</span>';
+
   /* ───────── 상품 사진 ─────────
      데이터의 image 값(assets/thumbs/… 또는 상품 이미지 주소)이 있으면 사진을 넣고,
      없거나 불러오지 못하면 같은 자리에 카테고리 아이콘만 남겨 깨진 이미지가 보이지 않게 합니다. */
@@ -292,6 +312,7 @@
       '<article class="card card--' + esc(it.cat) + '" data-id="' + esc(it.id) + '">' +
         '<div class="card-top">' +
           '<span class="pbadge pb-' + esc(it.pkey || "gov") + '">' + esc(it.platform) + "</span>" +
+          (isAffiliate(it) ? AFF_BADGE : "") +
           (isNew(it) ? '<span class="new-badge">NEW</span>' : "") +
           (it.tag ? '<span class="tag">' + esc(it.tag) + "</span>" : "") +
           '<span class="spacer"></span>' + ddayBadge(it) +
@@ -636,7 +657,8 @@
     var host = String(it.url || "").replace(/^https?:\/\//, "").split("/")[0];
 
     return '' +
-      '<p class="dt-kicker">' + cat.icon + " " + esc(cat.label) + " · " + esc(it.platform) + "</p>" +
+      '<p class="dt-kicker">' + cat.icon + " " + esc(cat.label) + " · " + esc(it.platform) +
+        (isAffiliate(it) ? " " + AFF_BADGE : "") + "</p>" +
       '<h3 class="dt-title">' + esc(it.title) + "</h3>" +
       '<p class="dt-benefit"><strong>' + esc(it.highlight) + "</strong>" +
         (it.highlightSub ? "<span>" + esc(it.highlightSub) + "</span>" : "") + "</p>" +
@@ -654,14 +676,20 @@
           return '<li><a href="' + ROOT_PREFIX + "guide/" + g[0] + '.html">' + esc(g[1]) + "</a></li>";
         }).join("") + "</ul></section>" : "") +
       '<div class="dt-foot">' +
-        '<button class="cta" type="button" data-open-item="' + esc(it.id) + '">' +
-          esc(it.cta || "바로 보기") + ARROW + "</button>" +
+        '<button class="cta" type="button" data-open-item="' + esc(it.id) + '" aria-label="' +
+          esc(it.cta || "바로 보기") + " — " + esc(host) + " 새 창에서 열림">" +
+          esc(it.cta || "바로 보기") + EXT_MARK + "</button>" +
         '<button class="fav' + (favs.has(it.id) ? " is-on" : "") + '" type="button" aria-pressed="' +
           favs.has(it.id) + '" aria-label="' + (favs.has(it.id) ? "찜 해제" : "찜하기") +
           '" data-fav="' + esc(it.id) + '">' + (favs.has(it.id) ? HEART_FILL : HEART) + "</button>" +
       "</div>" +
-      '<p class="dt-disc">버튼을 누르면 ' + esc(host) + " 페이지가 새 창으로 열립니다. " +
-        "일부 링크는 쿠팡 파트너스·네이버 쇼핑 커넥트·토스 쉐어링크·알리익스프레스 어필리에이트 활동의 일환으로 수수료를 받을 수 있어요.</p>";
+      '<p class="dt-disc">' +
+        (isAffiliate(it)
+          ? AFF_BADGE + " <strong>제휴 링크(" + esc(affiliateName(it)) + ")</strong> — 버튼을 누르면 " +
+            esc(host) + "(" + esc(it.platform) + ") 페이지가 새 창으로 열립니다. 이 링크로 사도 결제 금액은 똑같고, " +
+            "판매처가 오늘도득템에 일정액의 수수료를 지급합니다. 수수료 때문에 카드 순서가 정해지지 않습니다."
+          : "버튼을 누르면 " + esc(host) + " 페이지가 새 창으로 열립니다. 외부 사이트의 이용 조건·개인정보 처리에 따릅니다.") +
+        "</p>";
   }
 
   var detailSheet = $("#detailSheet"), detailBody = $("#detailBody");
