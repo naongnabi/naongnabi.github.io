@@ -38,7 +38,7 @@
 <meta name="twitter:title" content="앱테크 추천 · 하루 1분 포인트·현금 리워드 정리 | 오늘도득템" />
 <meta name="twitter:description" content="하루 1분으로 포인트·현금 리워드를 받는 앱테크 추천 목록. 가입 혜택과 조건을 한 화면에 정리했어요." />
 
-<link rel="stylesheet" href="../assets/styles.css?v=20261225a" />
+<link rel="stylesheet" href="../assets/styles.css?v=20261230a" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -176,6 +176,28 @@
 
   <main class="main" id="main">
 
+    <!-- ⚖️ 연말 D-1 vs 1/1~1/15 새해 오픈 2단 대비 카드 (2026-12-30 · 12/29 14시 3인 토의 합의 1순위)
+         왼쪽 = 12/31 마감 체크리스트(IRP 16:00~16:30 · 연금저축 23:00~23:40 · 고향사랑e음 23:30),
+         오른쪽 = 1/1~1/15 새해 오픈(1/7 국가장학금 · 1/8 청년미래적금 · 1/15 연말정산 간소화).
+         data-from~data-until 로 12/30~12/31 에만 노출(app.js) — 기간이 지나면 hidden 유지.
+         둘 다 사이트 안 가이드 링크라 외부 <a> 를 늘리지 않습니다. (탭 페이지에도 그대로 복사됩니다) -->
+    <section class="duo-board" id="yeDuoBoard" data-from="2026-12-30" data-until="2026-12-31" hidden aria-label="연말 마감 D-1과 1/1~1/15 새해 오픈 2단 대비">
+      <a class="duo-card duo-card--d1" href="../guide/yearend-d1-transfer-checklist.html?utm_source=home&amp;utm_medium=duo&amp;utm_campaign=yearend_d1">
+        <span class="duo-kicker">⏰ D-1 · 12/31(목) 마감</span>
+        <strong class="duo-title">12/31 오후 4시 전<br />이체 마감 체크리스트</strong>
+        <span class="duo-list">IRP 16:00~16:30 · 연금저축 23:00~23:40</span>
+        <span class="duo-list">고향사랑e음 23:30 · 바우처 18:00</span>
+        <span class="duo-go">마감 체크리스트 →</span>
+      </a>
+      <a class="duo-card duo-card--new" href="../guide/january-2027-money-calendar.html?utm_source=home&amp;utm_medium=duo&amp;utm_campaign=newyear_open">
+        <span class="duo-kicker">🗓️ 1/1~1/15 새해 오픈</span>
+        <strong class="duo-title">새해 첫 일정과<br />새 제도·혜택</strong>
+        <span class="duo-list">1/7 국가장학금 · 1/8 청년미래적금</span>
+        <span class="duo-list">1/15 연말정산 간소화 · 1/1 온누리 개편</span>
+        <span class="duo-go">새해 일정 보기 →</span>
+      </a>
+    </section>
+
     <!-- 🏆 첫선 AI 등단전 '오늘의 1표' 슬림 배너 (2026-12-15)
          첫선(cheotseon.com) 등단관에 올린 출품작(entry-mxlp9pbz-bdf18)의 응원 투표로 보냅니다.
          주소는 반드시 `/?booth=` 형식 — 옛 `/entry-…` 경로는 301 로 다른 사이트(404)로 넘어가므로 쓰지 않습니다.
@@ -276,7 +298,7 @@
         <button class="tab" type="button" data-tab="deal" aria-pressed="false">🔥 오늘의 특가 <span class="tab-n" id="n-deal">120</span></button>
         <button class="tab" type="button" data-tab="invite" aria-pressed="false">🎟️ 초대권 <span class="tab-n" id="n-invite">14</span></button>
         <button class="tab" type="button" data-tab="quiz" aria-pressed="false">🎯 경품 퀴즈 <span class="tab-n" id="n-quiz">23</span></button>
-        <button class="tab" type="button" data-tab="contest" aria-pressed="false">🏆 공모전 <span class="tab-n" id="n-contest">28</span></button>
+        <button class="tab" type="button" data-tab="contest" aria-pressed="false">🏆 공모전 <span class="tab-n" id="n-contest">31</span></button>
         <button class="tab is-on" type="button" data-tab="apptech" aria-pressed="true">💸 앱테크 <span class="tab-n" id="n-apptech">13</span></button>
         <a class="tab-link" href="../guide/">📖 꿀팁 가이드</a>
         <a class="tab-link tab-link--grape tab-link--tarot" href="../tarot/">🔮 금전운 타로</a>
@@ -339,15 +361,15 @@
 
     <div class="today-strip">
       <div class="today-date">
-        <strong id="todayDate">12월 29일 화요일</strong>
+        <strong id="todayDate">12월 30일 수요일</strong>
         <span>확인한 것만 올려요 · 매일 저녁 갱신</span>
       </div>
-      <p class="today-count"><span id="todayTotal">198</span>건 진행 중</p>
+      <p class="today-count"><span id="todayTotal">201</span>건 진행 중</p>
     </div>
 
     <div class="urgent-strip" id="urgentStrip">
       <span class="urgent-ic" aria-hidden="true">⏰</span>
-      <p id="urgentText">오늘 마감 2건 · 3일 안에 26건 마감이에요. 놓치지 마세요!</p>
+      <p id="urgentText">오늘 마감 3건 · 3일 안에 24건 마감이에요. 놓치지 마세요!</p>
     </div>
 
     <!-- 정렬 — 기본은 '최신순'(마지막으로 올린 날 순), 원하면 '마감임박순'으로 바로 전환 -->
@@ -471,12 +493,14 @@
       </div>
       <!-- 📖 꿀팁 가이드 전체 바로가기 — 접어 두는 내부 링크 목록.
            카테고리 페이지에서 가로 카드 줄(#guideStrip)을 빼면서 내부 링크 밀도가 떨어지지 않도록
-           푸터에서 가이드 40편 링크를 그대로 유지합니다(애드핏 '아웃 링크 위주' 재발 방지 ·
+           푸터에서 가이드 43편 링크를 그대로 유지합니다(애드핏 '아웃 링크 위주' 재발 방지 ·
            tools/validate.py 12번 검사). 목록은 tools/prerender.py 가 자동으로 채웁니다. -->
       <details class="foot-guides" id="footGuides">
         <summary>📖 꿀팁 가이드 전체 바로가기</summary>
-        <nav class="foot-guides-list" aria-label="꿀팁 가이드 전체"><!--prerender:guideFoot--><a href="../guide/quiz-win-tips.html">🎯 경품 퀴즈 당첨 확률 높이는 실전 팁 7가지</a>
+        <nav class="foot-guides-list" aria-label="꿀팁 가이드 전체"><!--prerender:guideFoot--><a href="../guide/yearend-d1-transfer-checklist.html">⏰ 12/31 오후 4시 전 이체 마감 체크리스트 — IRP 16:00·연금저축 23:00·고향사랑 23:30 vs 1/1~1/15 새해 오픈</a>
+<a href="../guide/quiz-win-tips.html">🎯 경품 퀴즈 당첨 확률 높이는 실전 팁 7가지</a>
 <a href="../guide/january-2027-money-calendar.html">🗓️ 2027년 1월 돈 되는 일정 — 국가장학금 1/7·청년미래적금 1/8·자동차세 연납 1/16</a>
+<a href="../guide/onnuri-digital-voucher-2027.html">🎫 2027 디지털 온누리상품권 개편 — 구매 5%·전통시장 10%, 2026년 충전분은 환급 제외</a>
 <a href="../guide/winter-heating-saving.html">🔥 겨울 난방비·전기요금 아끼는 5가지 생활 습관</a>
 <a href="../guide/apptech-10min-routine.html">💸 앱테크 하루 10분 출석 루틴 짜는 법</a>
 <a href="../guide/lowest-price-checklist.html">🛒 온라인 최저가·특가 비교 체크리스트 7단계</a>
@@ -514,11 +538,12 @@
 <a href="../guide/car-tax-second-installment.html">🧾 자동차세 2기분 12월 16~31일, 고지서가 안 왔다면 이유가 있어요</a>
 <a href="../guide/hometown-donation-tax-credit.html">🎁 고향사랑기부제 2026 세액공제 44%, 12월 31일까지 안 하면 올해 몫은 끝나요</a>
 <a href="../guide/flu-vaccine-winter-2026.html">💉 독감 무료접종 12월 31일까지 아니에요, 2027년 4월 30일까지 | 49주 정점 찍고 2주째 감소, 그래도 유행기준 3배</a>
-<a href="../guide/small-business-voucher-2026.html">🏪 소상공인 경영안정 바우처 25만 원, 신청 12월 31일 18시·사용 2027년 2월 26일까지 | 예산 96% 이미 나갔어요</a><!--/prerender:guideFoot--></nav>
+<a href="../guide/small-business-voucher-2026.html">🏪 소상공인 경영안정 바우처 25만 원, 신청 12월 31일 18시·사용 2027년 2월 26일까지 | 예산 96% 이미 나갔어요</a>
+<a href="../guide/hanael-newyear-benefits-3.html">🏛️ 행안부 &#39;새해 알뜰혜택 3종&#39; — 은행 앱 숨은 국세 환급금 조회·연말정산 맞춤 안내·정부24 혜택알리미 자동 신청</a><!--/prerender:guideFoot--></nav>
       </details>
 
       <p class="foot-disc">일부 링크는 쿠팡 파트너스·네이버 쇼핑 커넥트·토스 쉐어링크·알리익스프레스 어필리에이트 제휴 활동의 일환으로 일정액의 수수료를 제공받을 수 있습니다. 가격·마감일·경품은 각 사이트 사정에 따라 바뀔 수 있으니 신청 전에 꼭 확인해 주세요.</p>
-      <p class="foot-meta"><span id="updatedAt">마지막 확인 2026.12.29</span></p>
+      <p class="foot-meta"><span id="updatedAt">마지막 확인 2026.12.30</span></p>
     </footer>
   </main>
 

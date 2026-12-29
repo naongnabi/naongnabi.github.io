@@ -1370,3 +1370,28 @@ h1,h2,h3,p{margin:0}
   letter-spacing:-.2px}
 .qn-go{display:block;margin-top:10px;font-size:11.5px;font-weight:900;color:#E8451F}
 @media (max-width:400px){.qn-cards{grid-template-columns:1fr}}
+
+/* ⚖️ 연말 D-1 vs 1/1~1/15 새해 오픈 2단 대비 카드 (2026-12-30 · 12/29 14시 3인 토의 합의 1순위)
+   첫 화면 맨 위 — 왼쪽(12/31 마감 체크리스트)과 오른쪽(1/1~1/15 새해 오픈)을 나란히 두어
+   연말 마감 D-1 의 급박한 혜택과 새해 일정을 한눈에 보여 줍니다.
+   data-from~data-until 로 12/30~12/31 에만 노출됩니다(app.js). */
+.duo-board{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 16px 0}
+.duo-board[hidden]{display:none}
+.duo-card{position:relative;display:flex;flex-direction:column;gap:3px;min-width:0;
+  padding:11px 11px 10px;border-radius:16px;text-decoration:none;overflow:hidden;
+  border:1px solid transparent;box-shadow:0 10px 20px -16px rgba(0,0,0,.45)}
+.duo-card--d1{background:linear-gradient(135deg,#FFF1EC 0%,#FFDCCB 100%);border-color:#F7B79A;color:#7C2106}
+.duo-card--new{background:linear-gradient(135deg,#EDF6FF 0%,#D6E9FF 100%);border-color:#A8CCF5;color:#123B63}
+.duo-card:active{transform:scale(.995)}
+.duo-kicker{font-size:10px;font-weight:900;letter-spacing:-.2px;line-height:1.3;opacity:.95}
+.duo-title{display:block;font-size:13px;font-weight:900;letter-spacing:-.5px;line-height:1.28}
+.duo-list{display:block;font-size:10.5px;font-weight:700;letter-spacing:-.25px;line-height:1.4;opacity:.88}
+.duo-go{display:block;margin-top:5px;font-size:11px;font-weight:900;letter-spacing:-.25px}
+.duo-card--d1 .duo-go{color:#C23A12}
+.duo-card--new .duo-go{color:#1254A0}
+@media (max-width:340px){
+  .duo-board{margin-left:12px;margin-right:12px;gap:6px}
+  .duo-card{padding:9px 9px 8px;border-radius:13px}
+  .duo-title{font-size:12px}
+  .duo-list{font-size:10px}
+}
