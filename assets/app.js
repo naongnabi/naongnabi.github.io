@@ -677,7 +677,7 @@
         }).join("") + "</ul></section>" : "") +
       '<div class="dt-foot">' +
         '<button class="cta" type="button" data-open-item="' + esc(it.id) + '" aria-label="' +
-          esc(it.cta || "바로 보기") + " — " + esc(host) + " 새 창에서 열림">" +
+          esc(it.cta || "바로 보기") + " — " + esc(host) + ' 새 창에서 열림">' +
           esc(it.cta || "바로 보기") + EXT_MARK + "</button>" +
         '<button class="fav' + (favs.has(it.id) ? " is-on" : "") + '" type="button" aria-pressed="' +
           favs.has(it.id) + '" aria-label="' + (favs.has(it.id) ? "찜 해제" : "찜하기") +
