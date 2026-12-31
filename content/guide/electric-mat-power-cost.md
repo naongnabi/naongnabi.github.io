@@ -1,6 +1,6 @@
 ---
 slug: electric-mat-power-cost
-order: 28
+order: 29
 emoji: "🔌"
 category: "생활 절약"
 title: 전기요·온수매트 전기세, 한 달 얼마 나올까

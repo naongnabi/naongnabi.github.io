@@ -1,6 +1,6 @@
 ---
 slug: subscription-cleanup
-order: 20
+order: 21
 emoji: "🔁"
 category: "돈 관리"
 title: "구독 서비스 정리 — 자동결제 찾아내고 해지하는 순서"

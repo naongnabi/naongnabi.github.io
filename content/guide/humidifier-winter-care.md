@@ -1,6 +1,6 @@
 ---
 slug: humidifier-winter-care
-order: 22
+order: 23
 emoji: "💧"
 category: "건강"
 title: 겨울 가습기, 물만 갈아도 미생물 87% 줄어요

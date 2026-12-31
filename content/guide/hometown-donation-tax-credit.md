@@ -1,6 +1,6 @@
 ---
 slug: hometown-donation-tax-credit
-order: 39
+order: 40
 emoji: "🎁"
 category: "돈 관리"
 title: 고향사랑기부제 2026 세액공제 44%, 12월 31일까지 안 하면 올해 몫은 끝나요

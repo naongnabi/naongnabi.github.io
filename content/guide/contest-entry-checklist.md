@@ -1,6 +1,6 @@
 ---
 slug: contest-entry-checklist
-order: 11
+order: 12
 emoji: "🏆"
 category: "공모전"
 title: 공모전 응모 전 확인할 다섯 가지

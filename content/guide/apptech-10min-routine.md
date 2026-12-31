@@ -1,6 +1,6 @@
 ---
 slug: apptech-10min-routine
-order: 5
+order: 6
 emoji: "💸"
 category: "앱테크"
 title: 앱테크 하루 10분 출석 루틴 짜는 법

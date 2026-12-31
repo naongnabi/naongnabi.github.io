@@ -8,7 +8,7 @@ window.DEUKTEM_DATA = {
     "threads": "https://www.threads.com/@naong_nabi",
     "youtube": "https://www.youtube.com/@naong_nabi_cat"
   },
-  "updatedAt": "2026-12-31T07:05:00+09:00",
+  "updatedAt": "2027-01-01T06:45:00+09:00",
   "items": [
     {
       "id": "deal-naver-kuksosu-budaejjigae-1",
@@ -3213,137 +3213,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-11-29"
     },
     {
-      "id": "quiz-myrealtrip-golden-ticket",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "마이리얼트립",
-      "pkey": "etc",
-      "tag": "여행·커피",
-      "title": "마이리얼트립 MY GOLDEN TICKET 무료 항공권 추첨",
-      "highlight": "폴란드항공 왕복 2매 (1명)",
-      "highlightSub": "매주 수요일 추첨 · 2매",
-      "answer": [
-        "응모형 (정답 없음)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": "12/1~12/31 · 매주 수요일 17시 추첨",
-      "meta": [
-        "마이리얼트립",
-        "1주차 추첨 12/09 · 유류할증료·공항세는 당첨자 부담"
-      ],
-      "note": "12월 내내 매주 새로 응모하는 무료 항공권 추첨이에요. · 항공권은 2매라 둘이 함께 쓸 수 있고, 주차별 경품 항공사가 바뀝니다. · 매주 수요일 17시에 새로 추첨하니 응모해 두고 매주 다시 들어가 확인하면 됩니다. · 당첨돼도 유류할증료와 공항세는 따로 내야 해요.",
-      "image": null,
-      "url": "https://www.myrealtrip.com/promotions/mygoldenticket_2026",
-      "cta": "이벤트 보기",
-      "verifiedAt": "2026-12-09",
-      "addedAt": "2026-12-04"
-    },
-    {
-      "id": "quiz-mpm-citizen-recommend",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "인사혁신처",
-      "pkey": "gov",
-      "tag": "상금",
-      "title": "국민추천제 홍보문구 만들기 이벤트",
-      "highlight": "우수 10만·참가상 1만 165명",
-      "highlightSub": "문구 3줄 · 5분",
-      "answer": [
-        "정답 없음 — 홍보문구 공모(심사·추첨)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "인사혁신처 · 네이버폼",
-        "우수 10만원 · 참가상 1만원 165명",
-        "이벤트 11/23~12/31 23:30"
-      ],
-      "note": "대표 문구 20자 내외, 부가 문구 50자 내외, 작성 사유 300자를 적으면 응모됩니다. · 참가상이 165명이라 문구가 아쉬워도 상품권을 받을 확률이 있어요. · 발표는 2027년 1월입니다.",
-      "image": null,
-      "url": "https://form.naver.com/response/8KdmBcTRjYg",
-      "cta": "문구 응모하기",
-      "verifiedAt": "2026-12-14",
-      "addedAt": "2026-12-14"
-    },
-    {
-      "id": "quiz-nabo-fiscal-dec",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "국회예산정책처",
-      "pkey": "gov",
-      "tag": "커피",
-      "title": "12월 재정 퀴즈 — 유보통합 완성 목표 시점",
-      "highlight": "커피 30명",
-      "highlightSub": "객관식 1문항",
-      "answer": [
-        "③ 2030년"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "국회예산정책처 · 나보포커스 제178호",
-        "커피 기프티콘 · 30명 추첨",
-        "2026년 12월 퀴즈"
-      ],
-      "note": "2026년 8월 교육부 하반기 업무계획에서 영유아 교육·보육 일원화(유보통합) 완성 시점이 2030년으로 조정됐어요. · 정답은 ③번 2030년이고, 이름과 휴대전화 뒷자리만 넣으면 응모됩니다. · 경품이 30명이라 참여자 수 대비 확률은 낮은 편이에요.",
-      "image": null,
-      "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
-      "cta": "퀴즈 풀기",
-      "verifiedAt": "2026-12-14",
-      "addedAt": "2026-12-14"
-    },
-    {
-      "id": "contest-namhae-rainbow-naming",
-      "cat": "contest",
-      "hot": null,
-      "platform": "남해군",
-      "pkey": "gov",
-      "tag": "네이밍",
-      "title": "남해 레인보우전망대 새 이름 공모 (10자 이내)",
-      "highlight": "최우수 50만원·입선 5만원",
-      "highlightSub": "전 국민 · 1인 1개 · 12/31 18시",
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "남해군 공고 제2026-1783호 · 네이버폼 접수",
-        "최우수 50만원 · 최종심사 9명 각 5만원 (남해사랑상품권)",
-        "1차 선호도 조사 → 2차 심사위원회"
-      ],
-      "note": "남해대교와 노량을 담은 새 이름을 10자 이내로 짓는 공모예요. · 1인 1개만 낼 수 있고, 같은 이름이 겹치면 먼저 낸 사람이 인정됩니다. · 마감이 12/31 18시이고 결과는 2027년 2월에 나와요.",
-      "image": null,
-      "url": "https://www.namhae.go.kr/modules/saeol/gosi.do?amode=_view&not_ancmt_mgt_no=37479&pageCd=SM010110000&siteGubun=socialm&scd=01",
-      "cta": "공고 보기",
-      "verifiedAt": "2026-12-14",
-      "addedAt": "2026-12-14"
-    },
-    {
-      "id": "quiz-seoul-daum-night",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "서울시·다음",
-      "pkey": "gov",
-      "tag": "치킨·상품권",
-      "title": "서울시×다음 「오늘밤 서울은?」 — 미션 3종 참여 이벤트",
-      "highlight": "치킨·커피 등 480명",
-      "highlightSub": "로그인 없음 · 12/10~12/31 · 발표 1/8",
-      "answer": [
-        "정답 없음 — 미션 3종 참여(추첨)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "로그인·회원가입 없음 · 이름과 연락처만 입력",
-        "① 스탬프 9개 ② 밤마실 1개 담기 ③ 보드게임 한 바퀴 완주",
-        "①BBQ치킨 10·투썸아메리카노 150 ②교촌치킨 10·GS25 5천원 150 ③도미노피자 10·베라 150"
-      ],
-      "note": "세 가지 미션을 각각 따로 응모하는 방식이라 셋 다 하면 세 번 응모됩니다. · 스탬프 투어는 지도 핀을 차례로 눌러 9개를 모으면 참여 버튼이 열리고, 밤마실은 테마를 고르고 코스를 하나 담으면 됩니다. · 보드게임은 주사위로 도착 칸까지 걸음을 채워야 참여 버튼이 열립니다. · 발표는 2027년 1월 8일 오전 11시이고 경품은 DK비즈니스센터에서 운영합니다.",
-      "image": null,
-      "url": "https://campaign.daum-kg.net/seoul24open/",
-      "cta": "이벤트 참여하기",
-      "verifiedAt": "2026-12-14",
-      "addedAt": "2026-12-14"
-    },
-    {
       "id": "contest-nexmuse-2027",
       "cat": "contest",
       "hot": null,
@@ -3368,33 +3237,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-12-15"
     },
     {
-      "id": "quiz-ekr-webzine-quiz",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "한국농어촌공사",
-      "pkey": "gov",
-      "tag": "배달의민족·투썸",
-      "title": "한국농어촌공사 웹진 「독자마당」 퀴즈 — 배민 5만원 2명",
-      "highlight": "배민 5만원·투썸 5천원",
-      "highlightSub": "2명·20명 추첨",
-      "answer": [
-        "② 옥구서부수리조합"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "한국농어촌공사 웹진 〈흙사랑 물사랑〉 11+12월호",
-        "배달의민족 5만원권 2명 · 투썸플레이스 5천원권 20명",
-        "발표 다음 호 웹진 공지 · 이름·연락처만"
-      ],
-      "note": "정답은 ② 옥구서부수리조합이에요. 1908년 12월 8일 전북 옥구에서 설립된 공사의 뿌리 조직입니다. · 웹진 하단 '이벤트 참여하기'를 누르면 구글폼이 열려요. · 이름과 연락처만 적으면 응모돼요. · 마감 12/31.",
-      "image": null,
-      "url": "https://www.ekr.or.kr/Kkrpub/webzine/2026/11+12/event2.html",
-      "cta": "퀴즈 풀기",
-      "verifiedAt": "2026-12-17",
-      "addedAt": "2026-12-17"
-    },
-    {
       "id": "contest-twilio-voice-ai",
       "cat": "contest",
       "hot": null,
@@ -3417,145 +3259,6 @@ window.DEUKTEM_DATA = {
       "cta": "공모전 보기",
       "verifiedAt": "2026-12-17",
       "addedAt": "2026-12-17"
-    },
-    {
-      "id": "quiz-moe-happyedu-winter",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "교육부 행복한교육",
-      "pkey": "gov",
-      "tag": "모바일 상품권",
-      "title": "《행복한교육》 2026 겨울호 빈칸 퀴즈 — 모바일 상품권 추첨",
-      "highlight": "모바일 상품권 추첨",
-      "highlightSub": "빈칸 1개 · 12/31 마감",
-      "answer": [
-        "사회정서"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "교육부 디지털소통팀 《행복한교육》 2026 겨울호",
-        "첫 화면 '이벤트 참여하기' → 빈칸·이름·연락처 입력",
-        "회원가입·로그인 없이 참여 · 당첨자 추첨"
-      ],
-      "note": "정답은 '사회정서'예요. 겨울호 특집1 「이 시대 학생들에게 꼭 필요한 사회정서교육」 제목에서 확인할 수 있습니다. · 첫 화면의 '이벤트 참여하기' 팝업에서 정답, 이름, 연락처를 적으면 됩니다. · 마감 12/31.",
-      "image": null,
-      "url": "https://happyedu.moe.go.kr/happyEduMain.do",
-      "cta": "퀴즈 풀기",
-      "verifiedAt": "2026-12-19",
-      "addedAt": "2026-12-19"
-    },
-    {
-      "id": "quiz-kepco-power-quiz2",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "한국전력",
-      "pkey": "gov",
-      "tag": "투썸플레이스",
-      "title": "한국전력 「전력을 다해 맞혀라! 전력퀴즈」 2차 — 투썸 아메리카노 100명",
-      "highlight": "투썸 아메리카노 100명",
-      "highlightSub": "3문항 · 12/31 마감",
-      "answer": [
-        "11년",
-        "약 9분",
-        "혁신상 5관왕"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "한국전력",
-        "3문항 모두 맞히면 응모 · 무로그인",
-        "발표 2027-01-07 개별 문자"
-      ],
-      "note": "정답은 ① 평균 정전 11년에 한 번 ② 연간 정전시간 약 9분 ③ CES 2026 혁신상 5관왕이에요. · 세 문제를 모두 맞히고 이름·휴대전화번호를 넣으면 응모돼요. · 로그인은 없어요. · 마감 12/31.",
-      "image": null,
-      "url": "https://kepcoquiz.kr/",
-      "cta": "퀴즈 풀기",
-      "verifiedAt": "2026-12-20",
-      "addedAt": "2026-12-20"
-    },
-    {
-      "id": "quiz-airkorea-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "한국환경공단 에어코리아",
-      "pkey": "gov",
-      "tag": "GS25",
-      "title": "2026 에어코리아 고객만족도 조사 — GS25 5,000원 200명",
-      "highlight": "GS25 5,000원 200명",
-      "highlightSub": "16문항 · 12/31 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "한국환경공단 에어코리아",
-        "16문항 · 약 3분 · 무로그인",
-        "중복 참여 불가 · 당첨자 개별 연락"
-      ],
-      "note": "에어코리아 누리집·앱·OpenAPI 만족도와 대기환경 인식도를 묻는 설문이에요. · 개인정보 수집에 동의하고 이름·휴대전화번호를 적으면 추첨 대상에 들어요. · 로그인은 없어요. · 마감 12/31.",
-      "image": null,
-      "url": "https://www.airkorea.or.kr/web/eventPopup",
-      "cta": "설문 참여",
-      "verifiedAt": "2026-12-20",
-      "addedAt": "2026-12-20"
-    },
-    {
-      "id": "quiz-seoul-edu-basic-campaign",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "서울시교육청×다음",
-      "pkey": "gov",
-      "tag": "치킨·커피",
-      "title": "서울시교육청 「서울, 모두를 위한 기본교육」 공익캠페인 3종 — 총 495명",
-      "highlight": "치킨·케이크·피자·커피 495명",
-      "highlightSub": "3개 코너 각각 응모 · 12/31 마감",
-      "answer": [
-        "EVENT01 기본·협력",
-        "EVENT02 시작은 촘촘하게·기본은 탄탄하게·성장은 다양하게",
-        "EVENT03 정책방향 선택 (정답 없음)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "서울특별시교육청·다음(Daum)",
-        "코너별 미션 후 이름·휴대전화번호 입력 · 무로그인",
-        "발표 2027-01-08 11시 캠페인 페이지"
-      ],
-      "note": "세 코너가 각각 따로 응모돼요. · EVENT01은 빈칸에 '기본'·'협력', EVENT02는 짝꿍 맞추기(시작은-촘촘하게, 기본은-탄탄하게, 성장은-다양하게), EVENT03은 5대 정책방향 중 하나를 고르면 돼요. · 코너마다 이름과 휴대전화번호를 따로 넣어야 하고, 결과는 2027-01-08 오전 11시 캠페인 페이지에 게시돼요. · 마감 12/31.",
-      "image": null,
-      "url": "https://campaign.daum-kg.net/edu4all/",
-      "cta": "참여하기",
-      "verifiedAt": "2026-12-20",
-      "addedAt": "2026-12-20"
-    },
-    {
-      "id": "quiz-soil-50th-quiz",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "에쓰오일(S-OIL)",
-      "pkey": "etc",
-      "tag": "주유쿠폰",
-      "title": "에쓰오일 창립 50주년 고객 감사 퀴즈 — 매일 선착순 4,000명 주유쿠폰 5천원",
-      "highlight": "주유쿠폰 5천원 선착순 4,000명",
-      "highlightSub": "매일 낮 12시 · 12/31 마감",
-      "answer": [
-        "사이트에서 퀴즈 확인 (정답 미공개)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "S-OIL 보너스카드 회원 전용 · MY S-OIL 앱/홈페이지",
-        "창립 50년 역사·미래 비전 퀴즈 · 1인 1회",
-        "매일 선착순 4,000명 · 기간 총 20만명 · 발표 개별 안내"
-      ],
-      "note": "S-OIL 창립 50주년 기념 고객 감사 이벤트예요. · 보너스카드 회원이 MY S-OIL 앱 또는 홈페이지(s-oilbonus.com)에서 퀴즈에 참여하면 매일 선착순 4,000명에게 모바일 주유쿠폰 5,000원권을 줘요. · 퀴즈는 행사 기간 1인 1회예요. · 누적 10만원 이상 주유·적립 고객은 갤럭시 폴드8 등 추가 경품 응모 기회도 있어요. · 마감 12/31.",
-      "image": null,
-      "url": "https://www.s-oil.com/relation/NewsView.aspx?BoardDataIndex=15630",
-      "cta": "자세히 보기",
-      "verifiedAt": "2026-12-21",
-      "addedAt": "2026-12-21"
     },
     {
       "id": "invite-culture-hiddenpuzzle",
@@ -3626,108 +3329,6 @@ window.DEUKTEM_DATA = {
       "image": null,
       "url": "https://www.culture.go.kr/portal/cltBnf/cltInvEvt/list.do?menuNo=200106",
       "cta": "응모하기",
-      "verifiedAt": "2026-12-22",
-      "addedAt": "2026-12-22"
-    },
-    {
-      "id": "invite-onoffmix-namtang",
-      "cat": "invite",
-      "hot": null,
-      "platform": "온오프믹스",
-      "pkey": "etc",
-      "tag": "연극·뮤지컬",
-      "title": "[대학로] 연극 〈남탕하숙집〉 초대 (2인 관람권, 회차당 5명)",
-      "highlight": "2인 관람권",
-      "highlightSub": "1/4~1/8(월~금) 16:30 샤봉디씨어터",
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "샤봉디씨어터(대학로) · 정가 10만원 상당 2인 관람권",
-        "1/4(월)~1/8(금) 16:30 · 회차당 5명 · 개설자 선정",
-        "온오프믹스 마감 12/31 23:59"
-      ],
-      "note": "1월 평일 16:30 회차라 1월 평일 19시 이전 회차는 패스하는 기준에 걸려요(구경만 해 두세요). · 1/4(월) 회차는 대기자 신청만 받고, 1/5~1/8 회차는 개설자 선정 5명이에요. · 온오프믹스 로그인 후 신청해요.",
-      "image": null,
-      "url": "https://onoffmix.com/event/355407",
-      "cta": "보기",
-      "verifiedAt": "2026-12-22",
-      "addedAt": "2026-12-22"
-    },
-    {
-      "id": "quiz-korail-best-service-vote",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "한국철도공사(코레일)",
-      "pkey": "gov",
-      "tag": "아메리카노",
-      "title": "2026 코레일 베스트 서비스 국민투표 — 아메리카노 500명",
-      "highlight": "아메리카노 500명",
-      "highlightSub": "3개 선택 · 발표 2027-01-08",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "한국철도공사(코레일) · 네이버폼",
-        "기간 12/17~12/31 14:00",
-        "발표 2027-01-08"
-      ],
-      "note": "10개 서비스 중 베스트 3개를 고르고 개인정보 수집·이용에 동의한 뒤 이름·연락처를 적어요. · 마감 12/31 14:00이에요.",
-      "image": null,
-      "url": "https://form.naver.com/response/1sMoU0ZbSt3",
-      "cta": "투표 참여",
-      "verifiedAt": "2026-12-22",
-      "addedAt": "2026-12-22"
-    },
-    {
-      "id": "quiz-ace-etf-quiz",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "ACE ETF",
-      "pkey": "etc",
-      "tag": "투썸플레이스",
-      "title": "ACE 미국AI TOP6 Plus 초성 퀴즈 — 투썸 망고생 케이크·아메리카노 (총 100명)",
-      "highlight": "투썸 케이크·음료 100명",
-      "highlightSub": "정답 앤트로픽 · 발표 1/7",
-      "answer": [
-        "앤트로픽"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "한국투자신탁운용(ACE ETF)",
-        "기간 12/8~12/31 · 공지 하단 응모란에 기업명·이름·휴대폰 입력",
-        "발표 2027-01-07"
-      ],
-      "note": "MANGOS(Meta·Anthropic·NVIDIA·Google·OpenAI·SpaceX)에서 A에 해당하는 기업은 앤트로픽이에요. · 공지 하단 응모란에 기업명과 이름·휴대폰 번호를 적으면 돼요.",
-      "image": null,
-      "url": "https://www.aceetf.co.kr/cs/notice/7544",
-      "cta": "퀴즈 풀기",
-      "verifiedAt": "2026-12-22",
-      "addedAt": "2026-12-22"
-    },
-    {
-      "id": "contest-dobogo-ai-series-2027",
-      "cat": "contest",
-      "hot": null,
-      "platform": "Dobogó",
-      "pkey": "etc",
-      "tag": "AI 웹드라마",
-      "title": "Dobogó AI Series Awards 2027 — AI 웹드라마 시리즈 공모",
-      "highlight": "총상금 $30,000",
-      "highlightSub": "파일럿 1화+시놉시스 · 만 19세 이상",
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "운영 Fanaai, Inc. · studio.dobogo.app",
-        "접수 12/16~12/30(PT) = 한국시간 12/31 16:59 · 무료",
-        "예선 1/4~18 · 본선 1/25~2/9 · 결선 2/16~3/1 · 시상 3/5"
-      ],
-      "note": "AI로 만든 가로 16:9(1920px 이상) 시리즈를 파일럿 1화와 시놉시스로 내는 공모예요. · 디렉터 스튜디오 가입 후 파일럿 1화·시놉시스를 올리고, 본선은 1~2화, 결선은 1화를 더해요. · 새 작품뿐 아니라 이미 공개한 작품도 출품할 수 있어요. · 실존 인물·권리 없는 음악·캐릭터는 쓸 수 없어요. · 대상 1팀 $15,000 등 6팀 수상.",
-      "image": null,
-      "url": "https://studio.dobogo.app/awards/",
-      "cta": "공고 보기",
       "verifiedAt": "2026-12-22",
       "addedAt": "2026-12-22"
     },
@@ -3924,141 +3525,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-12-23"
     },
     {
-      "id": "quiz-gov-normalization-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "대한민국 정부",
-      "pkey": "gov",
-      "tag": "상품권",
-      "title": "〈국가정상화 프로젝트〉 캠페인 만족도 조사 — 상품권 총 200명",
-      "highlight": "상품권 최대 1만원 · 200명",
-      "highlightSub": "영상 3종 시청 후 설문 · 12/31 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "대한민국 정부 공식블로그 · 네이버폼",
-        "장보기 1만원 5명 · 문화 5천원 20명 · 편의점 2천원 175명",
-        "설문 12/7~12/31 · 발표 2027-01-08 개별 안내"
-      ],
-      "note": "〈국가정상화 프로젝트〉 영상 3종(바이럴·숏폼·단편 드라마)을 본 뒤 캠페인과 정책에 대한 생각을 남기는 약 5분 설문이에요. · 정성스럽게 답변한 200명을 추첨해 장보기 상품권 1만원(5명)·문화상품권 5천원(20명)·편의점 이용권 2천원(175명)을 줘요. · 1인 1회만 참여할 수 있고 경품 발송을 위해 연락처를 정확히 적어야 해요. · 마감 12/31.",
-      "image": null,
-      "url": "https://form.naver.com/response/ELzF1DEjgGU",
-      "cta": "설문 참여",
-      "verifiedAt": "2026-12-25",
-      "addedAt": "2026-12-25"
-    },
-    {
-      "id": "quiz-visit-jeonnam-gwangju-sns",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "광주관광공사 비짓전남광주",
-      "pkey": "gov",
-      "tag": "상품권·메가커피",
-      "title": "2026 비짓전남광주 SNS 만족도 조사 — 신세계상품권 5만원 등 133명",
-      "highlight": "신세계 5만원·메가커피 120명",
-      "highlightSub": "인스타 팔로우 필수 · 12/31 오전 10시 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "광주관광공사 · 비짓전남광주 인스타그램(@gwangju_city)",
-        "1등 신세계 5만원 5명 · 2등 배민 3만원 8명 · 3등 메가커피 아이스아메리카노 120명",
-        "설문 12/8~12/31 10:00 · 당첨 발표 12/31"
-      ],
-      "note": "비짓전남광주 SNS를 팔로우한 뒤 22문항 설문에 답해요. · 설문에 팔로우한 SNS 계정 아이디를 적어야 하고, 12/31까지 팔로우를 유지해야 당첨돼요. · 12/31 오전 10시에 마감돼 다른 설문보다 빨라요. · 1등 신세계 상품권 5만원(5명), 2등 배달의민족 상품권 3만원(8명), 3등 메가커피 아메리카노(120명).",
-      "image": null,
-      "url": "https://form.naver.com/response/4IyIhfQp9cF",
-      "cta": "설문 참여",
-      "verifiedAt": "2026-12-25",
-      "addedAt": "2026-12-25"
-    },
-    {
-      "id": "quiz-kepco-enc-sns-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "한국전력기술",
-      "pkey": "gov",
-      "tag": "올리브영",
-      "title": "한국전력기술 2026 SNS 만족도 조사 — 올리브영 상품권 1만원 30명",
-      "highlight": "올리브영 1만원 · 30명",
-      "highlightSub": "네이버 로그인 필요 · 12/31 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "한국전력기술 · 네이버폼(네이버 로그인 필요)",
-        "설문 12/15~12/31 · 발표 2027-01-05",
-        "당첨자는 성함 일부·연락처 뒤 4자리로 발표"
-      ],
-      "note": "한국전력기술 SNS 콘텐츠와 운영에 대한 만족도를 묻는 약 5분 설문이에요. · 설문 링크가 네이버 로그인 화면으로 넘어가서 네이버 계정으로 로그인해야 열려요. · 추첨으로 30명에게 올리브영 상품권 1만원권을 줘요(경품은 카카오톡으로 발송). · 마감 12/31, 발표 2027-01-05.",
-      "image": null,
-      "url": "https://form.naver.com/response/2qAFTy4CL17",
-      "cta": "설문 참여",
-      "verifiedAt": "2026-12-25",
-      "addedAt": "2026-12-25"
-    },
-    {
-      "id": "quiz-moef-polarization-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "재정경제부",
-      "pkey": "gov",
-      "tag": "문화상품권",
-      "title": "재정경제부 「양극화 완화 국민 정책제안 공모」 — 문화상품권 2만원 200명",
-      "highlight": "문화상품권 2만원 · 200명",
-      "highlightSub": "15세 이상 · 12/31 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "재정경제부 · 소통24(모두의 광장) · 네이버폼",
-        "설문 12/18~12/31 · 15세 이상 국민 누구나 1인 1회",
-        "5개 분야 16개 정책과제 중 선택 후 의견 제출"
-      ],
-      "note": "양극화 대응 TF의 5개 분야(노동·산업기업·지역·세대·사회) 과제 중 중요한 분야를 고르고 보완 의견·격차 사례·새 정책 아이디어를 자유롭게 적는 설문이에요. · 정책제안은 '혁신제안톡' 게시판이 아니라 공지 안의 설문 링크(네이버폼)로 참여해요. · 참여자 200명을 추첨해 2만원 상당 문화상품권을 줘요. · 마감 12/31.",
-      "image": null,
-      "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?qustnr_id=1151d62f47f6435093f8bf4f2b5beff2",
-      "cta": "공고·설문 보기",
-      "verifiedAt": "2026-12-25",
-      "addedAt": "2026-12-25"
-    },
-    {
-      "id": "quiz-unipluscenter-survey",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "통일부 통일플러스센터",
-      "pkey": "gov",
-      "tag": "스타벅스",
-      "title": "통일플러스센터 홈페이지 2026년도 만족도 설문조사 — 스타벅스 Tall 50명",
-      "highlight": "스타벅스 아메리카노 50명",
-      "highlightSub": "설문 12/23~12/31 · 발표 1/4",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "통일부 통일플러스센터 · 네이버폼",
-        "설문 12/23~12/31 · 발표 2027-01-04 홈페이지 공지",
-        "참여 대상: 통일플러스센터 홈페이지 방문자"
-      ],
-      "note": "통일플러스센터 홈페이지 이용자를 대상으로 한 9일짜리 만족도 설문이에요. · 추첨으로 50명에게 스타벅스 아메리카노(Tall) 모바일 상품권 1매를 줘요. · 당첨자는 2027-01-04 홈페이지 공지사항에 발표돼요. · 마감 12/31.",
-      "image": null,
-      "url": "https://form.naver.com/response/59eD6Nhi0bG",
-      "cta": "설문 참여",
-      "verifiedAt": "2026-12-25",
-      "addedAt": "2026-12-25"
-    },
-    {
       "id": "contest-daesung-ai-ad-2027",
       "cat": "contest",
       "hot": null,
@@ -4150,30 +3616,6 @@ window.DEUKTEM_DATA = {
       "note": "'2027년의 상상'을 주제(미래의 일상·사람과 연결·도시와 공간·나만의 2027)로 15~60초 AI 숏폼을 만들어요. · adobaRo AIGC Studio로 만든 장면이 반드시 들어가야 하고, 후반 편집·자막·음원은 외부 도구도 돼요. · PC에서 adobaRo 가입·로그인 후 공식 홈페이지로 제출해요. · 무료 참가예요.",
       "image": null,
       "url": "https://aigc.adobaro.com/events",
-      "cta": "공고 보기",
-      "verifiedAt": "2026-12-25",
-      "addedAt": "2026-12-25"
-    },
-    {
-      "id": "contest-naivy-best-2026-12",
-      "cat": "contest",
-      "hot": null,
-      "platform": "nAIvy",
-      "pkey": "etc",
-      "tag": "AI 영상",
-      "title": "12월 nAIver 베스트 AI 영상 — 상금 총 100만원 + 아메리카노 10명",
-      "highlight": "1등 50만·2등 30만·3등 20만",
-      "highlightSub": "AI 영상 아무거나 · ~12/31 23:59",
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "nAIvy · 유튜브·쇼츠·릴스·틱톡·스레드·X 영상",
-        "접수 2026-11-29~2026-12-31 23:59 · 발표 2027-01-08",
-        "참가상 10명 아메리카노 쿠폰 · 예전에 만든 영상도 가능"
-      ],
-      "note": "AI로 만든 영상이면 장르 제한 없이 참여할 수 있어요. · naivy.io에 '1분 만에 참여하기'로 구글·네이버 가입 후 영상 주소를 붙여넣으면 자동으로 참여돼요. · 예전에 만든 영상도 이 기간에 올리면 되고, 한 사람이 여러 편 올려도 돼요. · 올린 날짜나 좋아요 수는 선발에 반영하지 않아요.",
-      "image": null,
-      "url": "https://www.naivy.io/contests/best-2026-12",
       "cta": "공고 보기",
       "verifiedAt": "2026-12-25",
       "addedAt": "2026-12-25"
@@ -4336,31 +3778,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-12-26"
     },
     {
-      "id": "contest-com2us-zeus-aidea-awards",
-      "cat": "contest",
-      "hot": null,
-      "platform": "컴투스 〈제우스: 오만의 신〉",
-      "pkey": "etc",
-      "tag": "AI 창작",
-      "title": "컴투스 〈제우스: 오만의 신〉 아르콘의 AI디어 어워즈 — 총상금 1,000만원",
-      "highlight": "총상금 1,000만원 · 대상 300만",
-      "highlightSub": "AI 모드 매력 표현 · 이미지·4컷·영상 · ~2026-12-31 23:59",
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "컴투스 · 만 19세 이상 누구나(국내 거주) · 무료",
-        "접수 2026-12-10~12-31 23:59 · 수상자 발표 2027-01-07 공식 홈페이지",
-        "대상 300만·최우수 200만·우수상 각 100만·특별상 총 200만 + 인게임 보상·구글 기프트카드",
-        "AI 심사(창의성 40·주제 적합성 30·AI 활용도 20·완성도 10) · 팬아트 게시판에 [응모] 제목으로 등록"
-      ],
-      "note": "MMORPG 〈제우스: 오만의 신〉의 'AI 모드' 매력을 AI로 표현해 내는 팬아트 공모전이에요. · 이미지, 4컷 만화, 짧은 영상 등 형식은 자유이고 권장 비율은 이미지 1:1·4:5, 영상 16:9·9:16이에요. · 공식 홈페이지 팬아트 게시판에 제목 앞에 [응모]를 붙여 작품을 올리면 참여 완료예요. · 대상 1명 300만원, 최우수상 200만원, 우수상 3명 각 100만원이고 특별상과 인게임 보상·구글 기프트카드도 있어요. · 영상은 유튜브 링크를 첨부하고 수상작 발표일까지 전체 공개로 유지해야 해요. · 수상자 발표는 2027-01-07 공식 홈페이지예요.",
-      "image": null,
-      "url": "https://zeus.com2us.com/events/aidea-awards",
-      "cta": "공모 요강 보기",
-      "verifiedAt": "2026-12-27",
-      "addedAt": "2026-12-27"
-    },
-    {
       "id": "contest-aws-amplify-hackathon-2027",
       "cat": "contest",
       "hot": null,
@@ -4462,32 +3879,6 @@ window.DEUKTEM_DATA = {
       "cta": "이벤트 보기",
       "verifiedAt": "2026-12-30",
       "addedAt": "2026-12-27"
-    },
-    {
-      "id": "contest-kstoryai-storybook-challenge",
-      "cat": "contest",
-      "hot": null,
-      "platform": "Kstory.ai (틸론소프트)",
-      "pkey": "etc",
-      "tag": "AI 창작",
-      "title": "Kstory.ai AI 동화책 만들기 공모전 — 베스트스토리상 10편 HP 노트북",
-      "highlight": "HP 노트북 10편 · 제세공과금·배송비 주최사 부담",
-      "highlightSub": "연말연시 따뜻한 이야기 · 종이책·1:1 비율 · ~2026-12-31 23:59",
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "Kstory.ai(틸론소프트) · 전국 누구나 · 무료 · 1인 1작품",
-        "응모 2026-12-17 00:00~12-31 23:59 · 발표 2027-01-11(월) 공식 인스타·블로그 + 개별 SMS",
-        "베스트스토리상 10편: HP 노트북(제세공과금·배송비 주최사 전액 부담)",
-        "주제 연말연시 따뜻한 이야기 · 종이책 「예」·그림 비율 「1:1」 필수 · SMS 수신 동의 필수",
-        "심사 100%: 주제 적합성·스토리와 감동·완성도·진정성 · 문의 tilonsoft@tilon.com"
-      ],
-      "note": "Kstory.ai가 '연말연시의 따뜻한 이야기'를 주제로 여는 AI 동화책 공모전이에요. · 가족·친구·소중한 사람과의 추억이나 감사·응원의 마음을 AI 동화책으로 만들면 돼요. · Kstory.ai에 로그인해 공모전 토리를 신청하면 70토리를 무료로 주고(가입 토리 30토리는 별도), 그 토리로 동화책을 만들어요. · 반드시 종이책 제작 「예」, 그림 비율 「1:1」로 만들고 공모전 기간(12/17~12/31)에 만든 책만 낼 수 있어요. · 책 보기 화면 아래 「공모전 응모하기」에서 만들게 된 계기와 SMS 수신 동의를 마치면 제출 완료돼요. · 베스트스토리상 10편에 HP 노트북을 주고, 제세공과금과 배송비는 주최사가 전액 부담해요. · 당첨자 발표는 2027-01-11, 배송 정보 회신은 01-17까지, 경품 발송은 01-20부터예요. · 로그인과 책 제작이 필요해 대리 응모는 어려워요.",
-      "image": null,
-      "url": "https://kstory.ai/event/challenge",
-      "cta": "공모 요강 보기",
-      "verifiedAt": "2026-12-28",
-      "addedAt": "2026-12-28"
     },
     {
       "id": "contest-newtake-on-ai-2027",
@@ -4857,313 +4248,6 @@ window.DEUKTEM_DATA = {
       "addedAt": "2026-12-30"
     },
     {
-      "id": "quiz-apptech-answers-1231",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "앱테크 퀴즈",
-      "pkey": "etc",
-      "tag": "포인트",
-      "title": "오늘의 앱테크 퀴즈 정답 (12/31) — 신한 쏠야구·SOL페이·KB스타뱅킹·H.Point",
-      "highlight": "16개 퀴즈 정답",
-      "highlightSub": "12/31(목) 기준 · 날마다 바뀜",
-      "answer": [
-        "신한 쏠야구 · 대전 한화생명 볼파크 / SOL페이 · 카드 분실·피싱 피해",
-        "KB 스타퀴즈 · ① 송구영신 / 카카오뱅크 OX · X",
-        "H.Point · 방송 중 구매 고객 전원 5만 H.Point 적립",
-        "NH올원뱅크 · ① 로버트 번스 / 비트버니 OX X · 상식 청약철회권",
-        "케이뱅크 AI퀴즈 · ④ 정미년 · 데일리 · 포도 / 모니모 · X(아니다)",
-        "토스 · 패트로누스·해리포터 / 하나원큐 · ① 주장 / 예스24 · 삶이"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "신한 쏠야구·SOL페이 퀴즈팡팡 · KB스타뱅킹 스타퀴즈 · 카카오뱅크 OX · H.Point · NH올원뱅크 디깅",
-        "비트버니 OX·상식 · 케이뱅크 AI퀴즈·데일리 · 모니모 모니스쿨 · 토스 행운퀴즈 · 하나원큐 2종 · 예스24 · 요잇",
-        "교차 출처: apptechking.com/quiz(06:38) · tipistip.com(12/31) · quiz.jjyu.co.kr(12/31) · pointlog(12/31)",
-        "확인 중: OK캐쉬백 오퀴즈 · 캐시워크 · 캐시닥 · 머니워크 · 패널나우 · 신한 SOL 출석 · 칩스 · 경기도 기후행동 · 나만의닥터 · 닥터나우",
-        "10:00 열림: KB Pay 오늘의 퀴즈·카카오페이 퀴즈타임 / 08:00 열림: 카카오뱅크 AI 이모지"
-      ],
-      "note": "신한 쏠야구 퀴즈는 '대전 한화생명 볼파크', SOL페이 퀴즈팡팡은 '카드 분실 및 피싱(금융) 피해'예요. · KB스타뱅킹 스타퀴즈는 '① 송구영신', 카카오뱅크 OX는 'X', H.Point는 '방송 중 구매 고객 전원 5만 H.Point 적립'이에요. · NH올원뱅크 디깅은 '① 로버트 번스', 비트버니 OX는 'X'·상식은 '청약철회권'이에요. · 케이뱅크 AI퀴즈는 '④ 정미년', 케이뱅크 데일리 퀴즈는 '포도', 모니모 모니스쿨은 'X (아니다)'예요. · 토스 행운퀴즈는 '패트로누스·해리포터', 하나원큐 축구Play는 '① 주장'·슬기로운 금융생활 OX는 'X (아니다)', 예스24는 '삶이', 요잇은 'X'예요. · 어댑터 데일리 퀴즈는 4·2·4(참고값)예요. · OK캐쉬백 오퀴즈·캐시워크·캐시닥 등은 정답이 아직 확인 중이에요. · KB Pay·카카오페이는 10시에 열리고, 카카오뱅크 AI 이모지는 8시에 열려요. · 앱테크 앱 퀴즈는 보통 자정에 다음 문제로 바뀌니 오늘 안에 풀어 주세요.",
-      "image": null,
-      "url": "https://apptechking.com/quiz",
-      "cta": "오늘의 퀴즈 정답 보기",
-      "verifiedAt": "2026-12-31",
-      "addedAt": "2026-12-31"
-    },
-    {
-      "id": "quiz-jeju-tour-survey-2026",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "제주관광공사",
-      "pkey": "gov",
-      "tag": "네이버페이",
-      "title": "제주관광공사 연구조사 보고서 만족도 조사 — 네이버페이 포인트 1만원 300명",
-      "highlight": "네이버페이 1만원 · 300명",
-      "highlightSub": "구글폼 16쪽 약 5분 · 12/31 마감 · 발표 1/5",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "제주관광공사 · 구글폼(로그인 없음)",
-        "이벤트 2026-12-21~12-31 · 발표 2027-01-05 개별 연락·발송",
-        "16쪽 약 5분 · 동일인 1회 · 성실 응답자 추첨"
-      ],
-      "note": "제주관광공사가 발간한 연구조사 보고서를 읽고 의견을 묻는 만족도 조사예요. · 구글폼 16쪽짜리로 약 5분 걸리고 로그인은 없어요. · 성실하게 응답한 분 중 300명을 뽑아 네이버페이 포인트 1만원을 줘요. · 발표는 2027-01-05 개별 연락·발송이에요. · 마감은 12/31까지예요.",
-      "image": null,
-      "url": "https://forms.gle/ymCaqDiAke5FqVLj6",
-      "cta": "설문 참여",
-      "verifiedAt": "2026-12-31",
-      "addedAt": "2026-12-31"
-    },
-    {
-      "id": "quiz-suncheon-newsletter-survey-2026",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "순천시",
-      "pkey": "gov",
-      "tag": "기프티콘",
-      "title": "순천시 2026년 순천소식지 만족도 설문조사 — 모바일 기프티콘 1만원 50명",
-      "highlight": "기프티콘 1만원 · 50명",
-      "highlightSub": "12문항 약 5분 · 12/31 24시 마감 · 발표 1/8",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "순천시 · 네이버폼(로그인 없음)",
-        "설문 2026-12-01~2027-01-01 00:00 · 발표 2027-01-08",
-        "전국 누구나 · 12문항 약 5분 · 제작 의견은 정성껏"
-      ],
-      "note": "순천시가 2026년 순천소식지를 읽은 분들의 의견을 묻는 만족도 설문조사예요. · 네이버폼 12문항, 약 5분이면 되고 로그인은 없어요. · 거주지와 상관없이 전국 누구나 참여할 수 있어요. · 제작 의견을 정성껏 적으면 당첨 확률이 올라간다고 해요. · 추첨으로 50명에게 모바일 기프티콘 1만원 상당을 줘요. · 발표는 2027-01-08, 마감은 12/31 24시예요.",
-      "image": null,
-      "url": "https://form.naver.com/response/KR6kMKBvSHQ",
-      "cta": "설문 참여",
-      "verifiedAt": "2026-12-31",
-      "addedAt": "2026-12-31"
-    },
-    {
-      "id": "quiz-namuk-culture-goods-survey-2026",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "국립농업박물관",
-      "pkey": "gov",
-      "tag": "펜슬 파우치",
-      "title": "국립농업박물관 문화상품 공모전 선정작 선호도 조사 — 펜슬 파우치 50명",
-      "highlight": "펜슬 파우치 · 50명",
-      "highlightSub": "8쪽 25문항 · 12/31 18:00 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "국립농업박물관 · 네이버폼(로그인 없음)",
-        "설문 12/14~12/31 18:00 · 경품 2027년 1월 중 배송",
-        "8쪽 25문항 약 3~5분"
-      ],
-      "note": "국립농업박물관이 2026년 문화상품 공모전에 올라온 선정작 가운데 어떤 디자인이 좋은지 묻는 선호도 조사예요. · 네이버폼 8쪽 25문항으로 3~5분쯤 걸리고 로그인은 없어요. · 추첨으로 50명에게 펜슬 파우치를 보내줘요(2027년 1월 중 배송). · 마감은 12/31 18시예요.",
-      "image": null,
-      "url": "https://form.naver.com/response/HGXHQpO0R8Z",
-      "cta": "설문 참여",
-      "verifiedAt": "2026-12-31",
-      "addedAt": "2026-12-31"
-    },
-    {
-      "id": "quiz-seoul-spc-top10-vote-2026",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "서울시자살예방센터",
-      "pkey": "gov",
-      "tag": "기프티콘",
-      "title": "서울시자살예방센터 「2026 10대 뉴스 — 올해의 사업 투표」 — 기프티콘 5,000원 100명",
-      "highlight": "기프티콘 5,000원 · 100명",
-      "highlightSub": "5부문 각 1택 약 1분 · 12/31 마감",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "서울시자살예방센터 · 구글폼(로그인 없음)",
-        "투표 2026-12-24~12-31 · 결과 SIGNAL 1월호",
-        "당첨 2027년 1월 중 개별 문자 · 1인 1회"
-      ],
-      "note": "서울시자살예방센터가 2026년에 한 사업 가운데 '올해의 사업'을 뽑는 투표예요. · 연결·배움·곁·협력·동행 5개 부문에서 각각 1개씩 고르면 되고, 약 1분이면 끝나요. · 로그인 없이 참여할 수 있어요. · 추첨으로 100명에게 5,000원 상당 기프티콘을 줘요. · 결과는 SIGNAL 1월호에, 당첨은 2027년 1월 중 개별 문자로 알려줘요. · 마감은 12/31까지예요.",
-      "image": null,
-      "url": "https://forms.gle/SJimwYngRas1nquEA",
-      "cta": "투표 참여",
-      "verifiedAt": "2026-12-31",
-      "addedAt": "2026-12-31"
-    },
-    {
-      "id": "quiz-hangeul-museum-webzine-202612",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "국립한글박물관",
-      "pkey": "gov",
-      "tag": "네이버페이·메가커피",
-      "title": "국립한글박물관 《한박웃음》 12월호 정답 맞히기 — 네이버페이 5,000원 20명",
-      "highlight": "네이버페이 5,000원 · 20명",
-      "highlightSub": "글자판 3문제 · 12/31 마감",
-      "answer": [
-        "퀴즈형 — 글자판 3문제 (정답은 웹진에서 확인)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "국립한글박물관 웹진 《한박웃음》 2026년 12월호(제160호) · 로그인 없음",
-        "① 소식지 읽고 정답 맞히기 — 네이버페이 5,000원 20명",
-        "② 짝맞추기 '뒤집어라, 이달의 장면' — 메가커피 3,000원 20명(별도 창구)",
-        "이벤트 12/4~12/31 · 당첨 개별 연락"
-      ],
-      "note": "국립한글박물관 웹진 《한박웃음》 12월호(제160호)를 읽고 정답을 맞히는 이벤트예요. · 30초 제한 글자판 3문제를 풀면 응모 구글폼이 열려요. · 추첨으로 20명에게 네이버페이 포인트 5,000원을 줘요. · 같은 웹진의 '뒤집어라, 이달의 장면' 짝맞추기는 메가커피 3,000원 20명을 주는 별도 창구예요. · 마감은 12/31까지예요.",
-      "image": null,
-      "url": "https://www.hangeul.go.kr/webzine/202612/sub3_1.html",
-      "cta": "정답 맞히기",
-      "verifiedAt": "2026-12-31",
-      "addedAt": "2026-12-31"
-    },
-    {
-      "id": "quiz-ts-magazine-survey-2026h2",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "한국교통안전공단 《TS매거진》",
-      "pkey": "gov",
-      "tag": "커피 교환권",
-      "title": "《TS매거진》 2026년 하반기 만족도 조사 — 커피 교환권 50명",
-      "highlight": "커피 교환권 · 50명",
-      "highlightSub": "12문항 약 3분 · 12/31 마감 · 이메일 당첨",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "한국교통안전공단 《TS매거진》 · 구글폼(로그인 없음)",
-        "설문 ~12/31 · 당첨 이메일 개별",
-        "구글폼 1쪽 12문항 · 이름·이메일 입력(gmail 주소는 입력 불가)"
-      ],
-      "note": "한국교통안전공단이 내는 《TS매거진》의 2026년 하반기 만족도 조사예요. · 구글폼 1쪽 12문항으로 짧고 로그인은 없어요. · 이름과 이메일을 적는데, 폼 안내상 gmail 주소는 입력할 수 없어요(네이버 등 다른 메일 주소를 적어요). · 추첨으로 50명에게 커피 교환권을 줘요. · 마감은 12/31까지예요.",
-      "image": null,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSesO5I65gNsFNRFlwjDeIJex6XRyUXTjP3SfHuaXVx3AmhFxA/viewform",
-      "cta": "설문 참여",
-      "verifiedAt": "2026-12-31",
-      "addedAt": "2026-12-31"
-    },
-    {
-      "id": "quiz-dbins-promy-postbox-2026",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "DB손해보험 프로미",
-      "pkey": "etc",
-      "tag": "즉석 당첨",
-      "title": "DB손해보험 2026 연말 프로미 우체통 — 즉석 당첨 6,000명",
-      "highlight": "즉석 당첨 · 총 6,000명",
-      "highlightSub": "이름·휴대폰만 · 12/31 마감",
-      "answer": [
-        "이벤트형 — 안전퀴즈(매일 1문제) 또는 카드 보내기"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "DB손해보험 프로미(dbins-promy.com/postbox) · 앱·로그인 불필요",
-        "기간 11/23~12/31 · 이름·휴대폰만 입력",
-        "즉석 룰렛: 신세계 1만원 50 · 우산 100 · 배민 1만원 100 · 네이버페이 5,000원 매일 3+1,000원 매일 47 · GS25 1,000원 3,000 등",
-        "안전퀴즈 또는 '나에게 보내기' 카드만 해도 참여 · SNS 공유는 빼도 됨"
-      ],
-      "note": "DB손해보험이 연말에 여는 프로미 우체통 이벤트예요. · 이름과 휴대폰 번호만 적으면 되고 앱이나 로그인은 필요 없어요. · 매일 1문제씩 나오는 안전퀴즈를 풀거나 카드를 '나에게 보내기'로 보내면 즉석 룰렛이 돌아가요. · SNS 공유는 필수가 아니에요. · 신세계상품권 1만원·배민 1만원·네이버페이 5,000원·GS25 1,000원 등 총 6,000명 규모예요. · 마감은 12/31까지예요.",
-      "image": null,
-      "url": "https://dbins-promy.com/postbox",
-      "cta": "우체통 열기",
-      "verifiedAt": "2026-12-31",
-      "addedAt": "2026-12-31"
-    },
-    {
-      "id": "quiz-nhpay-parkjihun-quiz-2026",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "NH농협카드 NH pay",
-      "pkey": "etc",
-      "tag": "아이폰·가전",
-      "title": "NH pay X 박지훈 광고 온에어 퀴즈 — iPhone DUO 등 23명(약 1천만원)",
-      "highlight": "iPhone DUO 등 23명",
-      "highlightSub": "광고 영상 초 단위 정답 · 12/31 마감 · 발표 1/8",
-      "answer": [
-        "이벤트형 — 영상에서 '박지훈이 손바닥을 펼친 순간'이 몇 초 뒤인지 입력"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "NH농협카드 NH pay(nhpay-action.kr) · 구글폼(로그인 없음)",
-        "이벤트 12/3~12/31 · 발표 2027-01-08",
-        "경품: iPhone DUO 1 · LG 스탠바이미2 MAX 1 · 닌텐도 스위치2 1 · 마샬 윌렌2 스피커 20명",
-        "이름·휴대전화만 입력 · 광고 영상 시청 필수"
-      ],
-      "note": "NH농협카드 NH pay가 배우 박지훈과 함께 여는 광고 온에어 이벤트예요. · nhpay-action.kr에서 응모하기를 누르면 구글폼이 열리고, 이름과 휴대전화만 적으면 돼요. · 정답은 광고 영상에서 '박지훈이 손바닥을 펼친 순간이 시작 후 몇 초 뒤인지'를 초 단위로 적는 것이에요. · iPhone DUO 1명, LG 스탠바이미2 MAX 1명, 닌텐도 스위치2 1명, 마샬 윌렌2 스피커 20명 등 총 23명에게 줘요. · 발표는 2027-01-08, 마감은 12/31까지예요.",
-      "image": null,
-      "url": "https://nhpay-action.kr/",
-      "cta": "이벤트 보기",
-      "verifiedAt": "2026-12-31",
-      "addedAt": "2026-12-31"
-    },
-    {
-      "id": "quiz-sol-ai-optical-etf-quiz-2026",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "신한자산운용 SOL ETF",
-      "pkey": "etc",
-      "tag": "메가커피",
-      "title": "SOL 미국AI광통신TOP2플러스 ETF(0282E0) 상장 기념 퀴즈 — 메가커피 500명",
-      "highlight": "메가커피 아메리카노 500명",
-      "highlightSub": "네이버 로그인 필요 · 12/31 마감 · 발표 1/15",
-      "answer": [
-        "마벨 · 루멘텀 · 코히런트 (참고값 · 폼에서 확인)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "신한자산운용 SOL ETF · 네이버폼(네이버 로그인 필요)",
-        "이벤트 12/9~12/31 · 발표 2027-01-15",
-        "SOL 미국AI광통신TOP2플러스 ETF(0282E0) 상장 기념 퀴즈"
-      ],
-      "note": "신한자산운용이 SOL 미국AI광통신TOP2플러스 ETF(0282E0) 상장을 기념해 여는 퀴즈예요. · 폼을 열면 네이버 로그인 화면으로 넘어가서, 네이버 계정으로 로그인해야 응모할 수 있어요. · 정답은 '마벨·루멘텀·코히런트'라고 알려져 있는데, 입력 전 폼의 문항을 한 번 더 확인해 주세요. · 추첨으로 500명에게 메가커피 아메리카노를 줘요. · 발표는 2027-01-15, 마감은 12/31까지예요.",
-      "image": null,
-      "url": "https://form.naver.com/response/5IJ47nZMnTU",
-      "cta": "퀴즈 풀기",
-      "verifiedAt": "2026-12-31",
-      "addedAt": "2026-12-31"
-    },
-    {
-      "id": "quiz-komipo-vision2040-survey-2026",
-      "cat": "quiz",
-      "hot": null,
-      "platform": "한국중부발전",
-      "pkey": "gov",
-      "tag": "투썸플레이스",
-      "title": "한국중부발전 「비전 2040」 전략 공유도 설문조사 — 투썸 아메리카노 100명",
-      "highlight": "투썸 아메리카노 100명",
-      "highlightSub": "네이버 로그인 필요 · 12/31 18:00 마감 · 발표 1/6",
-      "answer": [
-        "설문 참여형 (정답 없음)"
-      ],
-      "deadline": "2026-12-31",
-      "deadlineText": null,
-      "meta": [
-        "한국중부발전 · 네이버폼(네이버 로그인 필요)",
-        "설문 12/18~12/31 18:00 · 발표 2027-01-06",
-        "12문항 약 5분"
-      ],
-      "note": "한국중부발전이 「비전 2040」 전략을 공유하고 의견을 묻는 설문조사예요. · 폼을 열면 네이버 로그인 화면으로 넘어가서, 네이버 계정으로 로그인해야 응모할 수 있어요. · 12문항, 약 5분이면 끝나요. · 추첨으로 100명에게 투썸플레이스 아메리카노(T)를 줘요. · 발표는 2027-01-06, 마감은 12/31 18시예요.",
-      "image": null,
-      "url": "https://form.naver.com/response/BTPcSQhcKOc",
-      "cta": "설문 참여",
-      "verifiedAt": "2026-12-31",
-      "addedAt": "2026-12-31"
-    },
-    {
       "id": "contest-hkust-ai-film-festival-2027",
       "cat": "contest",
       "hot": null,
@@ -5266,6 +4350,146 @@ window.DEUKTEM_DATA = {
       "cta": "응모하기",
       "verifiedAt": "2026-12-31",
       "addedAt": "2026-12-31"
+    },
+    {
+      "id": "quiz-apptech-answers-0101",
+      "cat": "quiz",
+      "hot": null,
+      "platform": "앱테크 퀴즈",
+      "pkey": "etc",
+      "tag": "포인트",
+      "title": "오늘의 앱테크 퀴즈 정답 (1/1) — 신한 쏠야구·SOL페이·KB스타뱅킹·하나원큐",
+      "highlight": "10개 퀴즈 정답",
+      "highlightSub": "2027-01-01(금) 기준 · 날마다 바뀜 · KB Pay·옥션·카카오페이 10시 오픈",
+      "answer": [
+        "신한 쏠야구 · 투수 / SOL페이 · bhc / 슈퍼SOL · SOLgit",
+        "비트버니 상식 · 대환대출, OX · O / KB 스타퀴즈 · ② 119일",
+        "KB 한국사 · ② 주로 동굴과 막집에서 거주하였다",
+        "하나원큐 OX · X / 하나증권 OX · O / NH올원뱅크 · O",
+        "카카오뱅크 OX · O / 케이뱅크 AI · ① 야누스",
+        "토스 행운퀴즈 · 패트로누스 (앱별 상이)"
+      ],
+      "deadline": "2027-01-01",
+      "deadlineText": null,
+      "meta": [
+        "신한 쏠퀴즈(쏠야구) · SOL페이 퀴즈팡팡 · 슈퍼SOL 출석퀴즈 · 비트버니 상식·OX",
+        "KB스타뱅킹 스타퀴즈·한국사 · 하나원큐 금융생활 OX · 하나증권 OX · NH올원뱅크 디깅",
+        "카카오뱅크 OX · 케이뱅크 AI퀴즈 · 토스 행운퀴즈(수시)",
+        "출처: team_chat #3314 (리츠인 · 2027-01-01 06:27 KST) · 교차 확인: 스티어링 업데이트",
+        "오전 10시 오픈 예정: KB Pay 오늘의 퀴즈 · 옥션 · 카카오페이 퀴즈타임"
+      ],
+      "note": "2027년 새해 첫날 오전에 공개된 앱테크 퀴즈 정답이에요. · 신한 쏠야구 퀴즈는 '투수', SOL페이 퀴즈팡팡은 'bhc', 슈퍼SOL 출석퀴즈는 'SOLgit(솔깃)'이에요. · 비트버니 상식은 '대환대출', OX는 'O'이고 KB스타뱅킹 스타퀴즈는 '② 119일'이에요. · KB스타뱅킹 한국사는 '② 주로 동굴과 막집에서 거주하였다'예요. · 하나원큐 금융생활 OX는 'X', 하나증권 OX는 'O', NH올원뱅크 디깅퀴즈는 'O'예요. · 카카오뱅크 OX는 'O', 케이뱅크 AI퀴즈는 '① 야누스'예요. · 토스 행운퀴즈는 '패트로누스'로 확인됐는데 앱·회차마다 문제가 달라서 풀기 전에 한 번 더 확인해 주세요. · KB Pay·옥션·카카오페이는 오전 10시에 열려요. · 앱테크 퀴즈는 보통 자정에 다음 문제로 바뀌니 오늘 안에 풀어 주세요.",
+      "image": null,
+      "url": "https://apptechking.com/quiz",
+      "cta": "오늘의 퀴즈 정답 보기",
+      "verifiedAt": "2027-01-01",
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "contest-eucnff-ai-cinema-2027",
+      "cat": "contest",
+      "hot": null,
+      "platform": "EU–China Film Festival (브뤼셀)",
+      "pkey": "etc",
+      "tag": "AI 영화제",
+      "title": "AI Cinema & Future Storytelling — 제9회 EU–China Film Festival AI 영화 공모 (총 €18,000)",
+      "highlight": "총상금 €18,000 · 18작품 각 €1,000",
+      "highlightSub": "무료 · 전 세계 · ~2027-03-16 07:59 KST",
+      "deadline": "2027-03-16",
+      "deadlineText": "2027-03-15 23:59 브뤼셀 시간(= 03-16 07:59 KST)",
+      "meta": [
+        "EU–China Film Festival(2015~) AI Cinema & Future Storytelling 섹션 · 참가비 0원 · 전 세계 개인·팀·기관",
+        "접수 2026-12-08~2027-03-15 23:59 CET(= 2027-03-16 07:59 KST) · 결과는 브뤼셀 상영·시상",
+        "2024-01-01 이후 완성작 · AI가 창작·스토리텔링·제작에 실질 기여(비율 제한 없음) · 기출품·수상작도 가능",
+        "부문: AI Film(40분 이상) · AI Short Film(40분 미만) · AI Microdrama(회당 5분 권장·대표 3~5화) · AI Animation & Digital Art",
+        "상금: 부문상 4 + 프로페셔널상 5(감독·각본·VFX·인간-AI 협업·AI 캐릭터 연기) = 9개 상 × 중국/국제 각 1 = 18작품 · 각 €1,000(총 €18,000)",
+        "제출: 영문 제목·시놉시스·AI 제작 설명서(AI Production Statement)·영어 자막본·스틸 1장 이상(3~5 권장)"
+      ],
+      "note": "벨기에 브뤼셀의 EU–China Film Festival이 여는 AI Cinema & Future Storytelling 공모예요. · 전 세계 개인·팀·기관이 무료로 낼 수 있고, 2024년 1월 1일 이후에 만든 작품이면 이미 공개·수상한 작품도 다시 낼 수 있어요. · AI가 창작·스토리텔링·제작에 실질적으로 쓰였으면 되고 AI 생성 비율 제한은 없어요. · 부문은 AI Film(40분 이상), AI Short Film(40분 미만), AI Microdrama(회당 5분 권장·대표 3~5화), AI Animation & Digital Art 네 가지예요. · 부문상 4개와 프로페셔널상 5개, 각각 중국 작품 1편과 국제 작품 1편을 뽑아 총 18작품에 €1,000씩, 모두 €18,000을 줘요. · 영문 시놉시스, AI 도구와 제작 과정을 적은 AI Production Statement, 영어 자막본, 스틸컷 1장 이상을 함께 내야 해요. · 마감은 2027년 3월 15일 23:59 브뤼셀 시간(= 3월 16일 07:59 KST)이에요.",
+      "image": null,
+      "url": "https://www.eucnff.com/ai-cinema/call-for-entries-en/",
+      "cta": "공모 요강 보기",
+      "verifiedAt": "2027-01-01",
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "contest-meshy-z-axis-awards-2027",
+      "cat": "contest",
+      "hot": null,
+      "platform": "Meshy · Make it 3D Fund",
+      "pkey": "etc",
+      "tag": "3D 어워드",
+      "title": "Z-Axis Awards — Meshy AI 3D 제작 글로벌 어워드 (총상금 $300,000 · 6개 부문)",
+      "highlight": "총상금 $300,000 · 수상자 70명+",
+      "highlightSub": "무료 · 전 세계 · ~2027-01-24 23:59 UTC (01-25 08:59 KST)",
+      "deadline": "2027-01-25",
+      "deadlineText": "2027-01-24 23:59 UTC(= 2027-01-25 08:59 KST)",
+      "meta": [
+        "Meshy 설립 · Make it 3D Fund 후원 · 전 세계 누구나 · 참가비 0원 · 제출 무제한",
+        "접수 2026-11-17~2027-01-24(UTC) · 심사 1/25~2/14 · 발표 2027-02-17 · 시상 3월 GDC",
+        "트랙 6개: 게이밍 · 3D 프린팅 · 영화&비주얼 · 테이블탑 · XR · 로보틱스 — 트랙 어워드 최대 $10,000",
+        "Build in Public: 제작 영상을 SNS에 올리면 게시물당 최대 $5,000 · 크리에이터당 최대 $50,000",
+        "Best Use상: Meshy·Manus·PixVerse 최고 활용 최대 $6,500 · 출품작 1개로 세 가지 모두 도전",
+        "일정·마감은 UTC 기준 · 공식 페이지의 참가 FAQ·규정 확인"
+      ],
+      "note": "3D 생성 AI 서비스 Meshy가 여는 AI 기반 3D 제작 어워드예요. · 전 세계 누구나 무료로 낼 수 있고, 한 작품으로 트랙 어워드와 Build in Public(제작 과정 공유 보상), Best Use상 세 가지에 모두 도전할 수 있어요. · 트랙은 게이밍, 3D 프린팅, 영화&비주얼, 테이블탑, XR, 로보틱스 6개이고 트랙 어워드는 최대 $10,000이에요. · 제작 과정 영상을 인스타그램·틱톡·유튜브·X·페이스북에 올려 출품작에 연결하면 게시물당 최대 $5,000, 한 사람당 최대 $50,000을 더 받을 수 있어요. · 접수는 2027년 1월 24일 23:59 UTC(= 1월 25일 08:59 KST)까지고, 수상자 발표는 2월 17일이에요.",
+      "image": null,
+      "url": "https://www.meshy.ai/z-axis-awards",
+      "cta": "공모 요강 보기",
+      "verifiedAt": "2027-01-01",
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "contest-edf-ai-vibecoding-2027",
+      "cat": "contest",
+      "hot": null,
+      "platform": "Endangered Developers Foundation (EDF)",
+      "pkey": "etc",
+      "tag": "AI 해커톤",
+      "title": "AI Vibecoding Hackathon 2027 — 4일 온라인 AI 바이브코딩 해커톤 (1위 $5,000+크레딧)",
+      "highlight": "1위 $5,000 · 총 $8,000 현금+AI 크레딧",
+      "highlightSub": "2/21~25 온라인 · 팀 1~4명 · 무료 · 신청 마감 별도 공지 없음",
+      "deadline": "2027-02-21",
+      "deadlineText": "신청 마감일 페이지에 별도 표기 없음 · 2/21 09:00 IST(12:30 KST) 빌드 시작 전 신청",
+      "meta": [
+        "EDF(Endangered Developers Foundation) · Cohortea 공동 · 전 세계 누구나 · 참가비 0원 · 팀 1~4명",
+        "빌드 2027-02-21~02-25 온라인·자율 진행 · 모든 마감 23:59 IST(UTC+5:30)",
+        "2/21 크레딧·저장소 지급 → 2/22 아이디어 마감 → 2/24 앱 제출 → 2/25 7팀 발표",
+        "상금: 1위 $5,000 · 2위 $2,000 · 3위 $1,000 + 같은 금액의 AI 크레딧 · 4~7위 AI 크레딧 패키지",
+        "혼자 신청하면 팀을 배정 · 미완성 제품 반입 불가(보일러플레이트·라이브러리는 가능) · 4일간의 저장소 커밋으로 심사",
+        "아이디어를 적어 신청한 팀을 우선 검토 · endangered.dev 계정 필요"
+      ],
+      "note": "AI 미래를 걱정하는 개발자 단체 EDF가 여는 4일짜리 온라인 바이브코딩 해커톤이에요. · 전 세계 누구나 무료로 참여하고, 혼자 신청하면 팀을 배정해 주며 최대 4명 팀으로 뛰어요. · 2027년 2월 21일 크레딧과 저장소를 받고 빌드를 시작해, 22일까지 아이디어를, 24일까지 앱을 내면 25일에 7팀을 발표해요. · 상금은 1위 $5,000, 2위 $2,000, 3위 $1,000에 같은 금액의 AI 크레딧이 붙고, 4~7위에게도 AI 크레딧 패키지를 줘요. · 이미 만든 코드는 반입할 수 없고, 4일간 저장소에 쌓은 커밋 기록으로 심사해요. · 신청 마감일은 페이지에 따로 적혀 있지 않으니 빌드 시작 전에 신청해 두고, 아이디어를 함께 적으면 검토에서 유리해요.",
+      "image": null,
+      "url": "https://endangered.dev/hackathon-AI-vibecoding-2027-Online",
+      "cta": "공모 요강 보기",
+      "verifiedAt": "2027-01-01",
+      "addedAt": "2027-01-01"
+    },
+    {
+      "id": "contest-naivy-best-2027-01",
+      "cat": "contest",
+      "hot": null,
+      "platform": "nAIvy (나이비)",
+      "pkey": "etc",
+      "tag": "AI 영상 공모",
+      "title": "1월 nAIver 베스트 AI 영상 — 상금 총 50만 원 (1등 25만·2등 15만·3등 10만)",
+      "highlight": "총상금 50만 원 · 베스트 3편",
+      "highlightSub": "무료 · 1/1~1/31 23:59 · 발표 2027-02-26",
+      "deadline": "2027-01-31",
+      "deadlineText": "2027-01-31 23:59 마감 · 발표 2027-02-26 10:00",
+      "meta": [
+        "nAIvy(나이비) · 참가비 없음 · 접수 2027-01-01 00:00~01-31 23:59 · 발표 2027-02-26 10:00",
+        "naivy.io에 AI 영상 프로젝트를 올리면 자동 참여 · 유튜브·릴스·틱톡·스레드·X 영상 주소",
+        "장르 제한 없음(뮤직비디오·숏폼·애니·광고·단편) · 예전에 만든 영상도 가능 · 여러 편 출품 OK",
+        "수상은 한 사람당 베스트 1편 · 아이디어·완성도·AI 활용으로 선발 · 올린 날짜·좋아요 수는 미반영"
+      ],
+      "note": "AI 크리에이터 커뮤니티 nAIvy가 1월에 여는 베스트 AI 영상 공모전이에요. · 1월 1일부터 31일까지 naivy.io에 AI 영상 프로젝트를 올리면 자동으로 참여돼요. · 유튜브·인스타그램 릴스·틱톡·스레드·X에 올린 영상 주소를 붙여 넣으면 되고, 예전에 만든 영상도 이 기간에 올리면 돼요. · 여러 편을 올려도 수상은 한 사람당 베스트 1편만 인정해요. · 상금은 1등 25만 원, 2등 15만 원, 3등 10만 원으로 총 50만 원이에요. · 심사는 아이디어·완성도·AI 활용을 보고, 올린 날짜나 좋아요 수는 반영하지 않아요. · 마감은 1월 31일 23:59, 발표는 2월 26일 10시예요.",
+      "image": null,
+      "url": "https://www.naivy.io/contests/best-2027-01",
+      "cta": "공모 요강 보기",
+      "verifiedAt": "2027-01-01",
+      "addedAt": "2027-01-01"
     }
   ]
 };

@@ -1,6 +1,6 @@
 ---
 slug: health-insurance-refund
-order: 9
+order: 10
 emoji: "🏥"
 category: "돈 관리"
 title: 건강보험 본인부담금·환급금 찾아가는 방법

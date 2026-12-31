@@ -1,6 +1,6 @@
 ---
 slug: boiler-no-hot-water-check
-order: 24
+order: 25
 emoji: "🔥"
 category: "생활 절약"
 title: 보일러 온수 안 나올 때, 집에서 확인하는 순서

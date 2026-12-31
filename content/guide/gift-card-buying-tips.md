@@ -1,6 +1,6 @@
 ---
 slug: gift-card-buying-tips
-order: 12
+order: 13
 emoji: "🎫"
 category: "쇼핑"
 title: 상품권·기프티콘 할인 구매할 때 확인할 것

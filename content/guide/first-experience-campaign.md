@@ -1,6 +1,6 @@
 ---
 slug: first-experience-campaign
-order: 90
+order: 91
 emoji: "🎁"
 category: "무료 체험단"
 title: 무료 체험단 첫 선정 받는 법 — 블로그·인스타 기준 정리

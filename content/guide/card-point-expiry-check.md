@@ -1,6 +1,6 @@
 ---
 slug: card-point-expiry-check
-order: 36
+order: 37
 emoji: "💳"
 category: "돈 관리"
 title: 카드포인트 소멸일은 12월 31일이 아니에요, 3분 통합조회로 1포인트부터 계좌입금

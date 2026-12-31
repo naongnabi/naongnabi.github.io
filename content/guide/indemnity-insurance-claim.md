@@ -1,6 +1,6 @@
 ---
 slug: indemnity-insurance-claim
-order: 18
+order: 19
 emoji: "🏥"
 category: "돈 관리"
 title: "실손보험 비급여 청구, 막히지 않고 받는 순서"

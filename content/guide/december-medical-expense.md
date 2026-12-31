@@ -1,6 +1,6 @@
 ---
 slug: december-medical-expense
-order: 33
+order: 34
 emoji: "🏥"
 category: "돈 관리"
 title: 12월 병원비, 연말정산과 실손 사이에서 손해 안 보는 순서

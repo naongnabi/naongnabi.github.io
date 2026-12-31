@@ -1,6 +1,6 @@
 ---
 slug: winter-condensation-mold
-order: 25
+order: 26
 emoji: "💧"
 category: "생활 절약"
 title: 겨울 창문 결로·곰팡이, 오늘부터 3단계

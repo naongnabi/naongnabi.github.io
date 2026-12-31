@@ -1,6 +1,6 @@
 ---
 slug: flu-season-checklist
-order: 16
+order: 17
 emoji: "🤒"
 category: "건강"
 title: 독감 유행철, 집에서 확인할 것 5가지

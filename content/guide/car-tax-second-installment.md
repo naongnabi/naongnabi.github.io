@@ -1,6 +1,6 @@
 ---
 slug: car-tax-second-installment
-order: 38
+order: 39
 emoji: "🧾"
 category: "돈 관리"
 title: 자동차세 2기분 12월 16~31일, 고지서가 안 왔다면 이유가 있어요
