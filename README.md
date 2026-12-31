@@ -118,11 +118,12 @@ python3 -m http.server 8000
 | 항목 | 값 |
 |---|---|
 | 공개 주소(검색 노출) | **https://oneuldeuktem.com/** (루트 저장소 `naongnabi.github.io`) |
-| 미러 주소 | **https://oneuldeuktem.com/onen1-deuktem/** (저장소 `naongnabi/onen1-deuktem`, 같은 파일) |
+| 미러 저장소 | `naongnabi/onen1-deuktem` (public) — **백업 푸시 전용**. 2027-01-01 GitHub Pages 게시 중단(`has_pages:false`) → `https://oneuldeuktem.com/onen1-deuktem/` 는 404 (Search Console 중복 색인 원인 제거) |
 | 저장소 | `naongnabi/onen1-deuktem` (public) · 브랜치 `main` · 폴더 `/ (root)` |
 | 배포용 로컬 경로 | `apps/oneul-deuktem` (이 폴더 자체가 git 저장소, origin = 위 저장소) |
 
 > 저장소 이름을 `oneul-deuktem`으로 바꾸면 주소도 `https://oneuldeuktem.com/oneul-deuktem/` 가 됩니다(로컬 origin URL도 함께 수정).
+> 미러 저장소 `onen1-deuktem` 의 Pages 를 다시 켜면 같은 내용이 `/onen1-deuktem/` 아래에 또 게시되어 중복 색인이 생기므로 켜지 않습니다(저장소 Settings → Pages 의 Source 를 None 으로 둠).
 
 ### 참여형 페이지 — 숨은 돈 체크 · 소비 성향 테스트 · 2026-11-29 추가
 | 페이지 | 주소 | 내용 |
@@ -170,7 +171,7 @@ bash tools/deploy.sh "커밋 메시지 직접 지정"
 > **탭별 페이지**(`/quiz/`, `/invite/`, `/deal/`, `/contest/`, `/apptech/`)와 `sitemap.xml`은
 > `index.html` 하나에서 **`tools/build_tabs.py`** 가 만들어 냅니다. `deploy.sh` 가 배포 전에 자동으로
 > 다시 만들므로 고칠 곳은 `index.html` 하나뿐이고, 커밋된 `quiz/index.html` 같은 파일은 직접 고치지 마세요.
-> 루트(`naongnabi.github.io`)·미러(`/onen1-deuktem/`) 어느 쪽에 올려도 상대 경로로 동작합니다.
+> 루트(`naongnabi.github.io`) 기준 상대 경로라 하위 경로로 옮겨도 동작합니다(미러 `/onen1-deuktem/` Pages 게시는 2027-01-01 중단).
 > 확인: `python3 tools/build_tabs.py --check` (달라진 파일이 있으면 exit 1).
 
 > **검색 색인용 정적 프리렌더**: 6개 HTML 은 목록·핫 TOP 카드를 **자바스크립트 없이도** 담고 있습니다
@@ -392,7 +393,7 @@ cd icons && python3 make_icons.py    # 512·192·maskable·apple-touch 전부 �
 
 | 항목 | 값 |
 |---|---|
-| 주소 | `https://oneuldeuktem.com/tarot/` (미러 `/onen1-deuktem/tarot/` 도 동작) |
+| 주소 | `https://oneuldeuktem.com/tarot/` |
 | 파일 | `tarot/index.html` · `tarot/tarot.css` · `tarot/tarot.js` |
 | 카드 | **16장**(태양·금화 에이스/3/10·황제·여황제·별·달·바보·마법사·힘·수레바퀴·정의·은둔자·연인·탑) — 카드마다 키워드 3개 · 금전운 4줄 · 짠테크 1개 · 행운 숫자·색 · 분위기 태그 |
 | 카드 데이터 | `tarot/tarot.js` 의 `/*CARDS_START*/ ~ /*CARDS_END*/` 사이가 **JSON 그대로** — 카드 도감(HTML)도 이 내용과 맞춰 둡니다 |
