@@ -6,7 +6,7 @@
 > 사이트에는 일반 체험단(레뷰·리뷰노트·리뷰플레이스 등)을 싣지 않고, 영화 시사회·연극·뮤지컬·클래식 공연 초대권만 담습니다.
 > 예전 `/exp/` 주소는 `/invite/` 로 안내·이동만 합니다. (개인 대리 신청용 0원 체험단 검색은 그대로 유지)
 >
-> **2026-12-19 애드센스 보강** — 얇은 페이지 `/exp/`(이동 안내)·`/contest/`·`/privacy.html` 은 `noindex, follow` + `sitemap.xml` 제외를 유지하고, 색인하는 탭 4장(`/quiz/` `/invite/` `/deal/` `/apptech/`)에 목록 위 고유 해설·체크리스트(`.tabintro ul.tabcheck`)와 목록 아래 탭 전용 FAQ 5문항(`#tabFaq`, `tools/build_tabs.py` 의 `TAB_FAQ`)을 넣었습니다. 체류 3장(타로·환급·소비 성향)에도 점검 질문·조회 순서·실천 항목을 보강했고, `validate.py` 의 `check_noindex`·`check_adsense_depth` 가 이를 검사합니다.
+> **2026-12-19 애드센스 보강** — 얇은 페이지 `/exp/`(이동 안내)·`/privacy.html` 은 `noindex, follow` + `sitemap.xml` 제외를 유지하고, 색인하는 탭(`/quiz/` `/invite/` `/deal/` `/contest/` `/apptech/`)에 목록 위 고유 해설·체크리스트(`.tabintro ul.tabcheck`)와 목록 아래 탭 전용 FAQ 5문항(`#tabFaq`, `tools/build_tabs.py` 의 `TAB_FAQ`)을 넣었습니다. 체류 3장(타로·환급·소비 성향)에도 점검 질문·조회 순서·실천 항목을 보강했고, `validate.py` 의 `check_noindex`·`check_adsense_depth` 가 이를 검사합니다. **2027-01-01** — 공모전이 33건으로 늘어 `/contest/` 도 `index, follow` + 사이트맵 포함으로 전환(당시 `TAB_FAQ` 에 contest 5문항 추가), 미러 저장소 `naongnabi/onen1-deuktem` 의 GitHub Pages 게시는 중단했습니다(저장소·백업 푸시는 유지).
 > 로그인 없이 열리고, 팝업·전면광고 없이 **1초 안에 가격·혜택·마감·플랫폼**을 볼 수 있게 만든 정적 웹앱입니다.
 
 - 기준 데이터: **2026-12-18 확인분** (특가 120 · 초대권 10 · 퀴즈 27 · 공모전 7 · 앱테크 13)
