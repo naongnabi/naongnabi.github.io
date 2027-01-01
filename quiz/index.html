@@ -38,7 +38,7 @@
 <meta name="twitter:title" content="경품 퀴즈 정답 모음 · 오늘의 경품퀴즈 정답 바로 보기 | 오늘도득템" />
 <meta name="twitter:description" content="경품 퀴즈 정답을 카드마다 바로 보여 드려요. 오늘의 경품퀴즈 정답과 마감일을 한 화면에서 확인하고 바로 응모하세요." />
 
-<link rel="stylesheet" href="../assets/styles.css?v=20261230b" />
+<link rel="stylesheet" href="../assets/styles.css?v=20270101a" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -358,29 +358,6 @@
       <p class="store-note"><span class="aff-badge">제휴</span>쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 받을 수 있어요.</p>
     </section>
 
-    <!-- ── 상단 광고 자리 ─────────────────────────────────────────
-         ◎ 애드핏(카카오) — 2026-11-23 설치 · 2026-11-23 스토어 배너 아래(상단)로 이동.
-            광고단위 DAN-uGDXjD28L8ogr0Vq · 320×100.
-            애드핏 규격대로 <ins> 는 style="display:none" 으로 두고, ba.min.js 가 광고를
-            채우면 스스로 보입니다. (심사 봇이 HTML 원본에서 바로 읽도록 주석 없이 둡니다.)
-         ◎ 2026-12-10 바라님 지시 — 애드핏은 이 상단 1자리만 남기고 정리.
-            중간(300×250)·하단(320×100) 슬롯과 텐핑·애드픽 대체 광고는 모두 뺐습니다.
-            ba.min.js 도 이 자리에서 한 번만 부릅니다. -->
-    <section class="adslot adslot--adfit" id="adfitSlot" aria-label="광고">
-      <div class="adslot-head">
-        <span class="adslot-tag" aria-hidden="true">AD</span>
-        <span class="adslot-note">광고</span>
-        <span class="adslot-by">· 외부 광고 (카카오 애드핏)</span>
-      </div>
-      <div class="adslot-adfit">
-        <ins class="kakao_ad_area" style="display:none;"
-        data-ad-unit = "DAN-uGDXjD28L8ogr0Vq"
-        data-ad-width = "320"
-        data-ad-height = "100"></ins>
-        <script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
-      </div>
-      <p class="adslot-cap">이 영역은 오늘도득템과 무관한 외부 광고입니다. 광고를 누르면 광고주 페이지로 이동합니다.</p>
-    </section>
 
 
 
@@ -472,6 +449,36 @@
         </a>
       </div>
     </section>
+
+    <!--adfit-block:start-->
+    <!-- ── 광고 자리 (카카오 애드핏 1곳) ───────────────────────────────
+         ◎ 2027-01-01 AdSense 「사이트 행동: 탐색」 대응(감사 보고서 ①):
+            상단 배너 묶음(스토어 배너 아래)에서 빼서 본문 안쪽(#guideRead 뒤 · #faq 앞)으로 옮겼습니다.
+            고정 탭바 바로 밑에 광고가 붙어 탭 목록의 하위 항목처럼 보이던 문제를 없앱니다.
+            탭별 페이지(/quiz/ 등)는 tools/build_tabs.py 가 adfit-block 마커 사이의 이 블록을
+            목록 뒤 · #tabFaq 앞으로 옮겨 씁니다.
+         ◎ 광고단위 DAN-uGDXjD28L8ogr0Vq · 320×100.
+            애드핏 규격대로 <ins> 는 style="display:none" 으로 두고, ba.min.js 가 광고를
+            채우면 스스로 보입니다. (심사 봇이 HTML 원본에서 바로 읽도록 주석 없이 둡니다.)
+         ◎ 2026-12-10 바라님 지시 — 애드핏은 이 1자리만 남기고 정리.
+            중간(300×250)·하단(320×100) 슬롯과 텐핑·애드픽 대체 광고는 모두 뺐습니다.
+            ba.min.js 도 이 자리에서 한 번만 부릅니다. -->
+    <section class="adslot adslot--adfit" id="adfitSlot" aria-label="광고">
+      <div class="adslot-head">
+        <span class="adslot-tag" aria-hidden="true">AD</span>
+        <span class="adslot-note">광고</span>
+        <span class="adslot-by">· 외부 광고 (카카오 애드핏)</span>
+      </div>
+      <div class="adslot-adfit">
+        <ins class="kakao_ad_area" style="display:none;"
+        data-ad-unit = "DAN-uGDXjD28L8ogr0Vq"
+        data-ad-width = "320"
+        data-ad-height = "100"></ins>
+        <script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+      </div>
+      <p class="adslot-cap">광고 · 이 영역은 오늘도득템과 무관한 외부 광고입니다. 광고를 누르면 광고주 페이지로 이동합니다.</p>
+    </section>
+    <!--adfit-block:end-->
 
     <section class="faq tabfaq" id="tabFaq" data-tab="quiz" aria-labelledby="tabFaqTitle">
       <h2 id="tabFaqTitle">❓ 경품 퀴즈 응모, 자주 묻는 질문</h2>
@@ -655,6 +662,6 @@
 </div>
 
 <script src="../data/items.js"></script>
-<script src="../assets/app.js?v=20261215a"></script>
+<script src="../assets/app.js?v=20270101a"></script>
 </body>
 </html>

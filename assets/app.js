@@ -367,6 +367,10 @@
      여기서는 숨길 것도 없습니다. (홈 HTML 원문에는 남겨 크롤러·심사 로봇은 그대로 읽습니다) */
   var guideBlocks = ["#guideStrip", "#guideRead", "#faq", "#siteGuide"]
     .map(function (sel) { return $(sel); }).filter(Boolean);
+  /* 2027-01-01 — 광고(#adfitSlot)는 #guideRead 와 #faq 사이(본문 안쪽)에 있습니다.
+     홈에서 검색·찜으로 목록을 열면 위 가이드 블록이 숨으면서 광고가 배너 바로 밑(고정 탭바 아래)으로
+     떠오르므로, 그때는 광고도 같이 숨깁니다. 탭 페이지(/quiz/ 등)는 광고가 목록 뒤라 그대로 둡니다. */
+  var homeAdSlot = TAB_PAGE ? null : $("#adfitSlot");
 
   function placeGuideBlocks(searching) {
     if (!guideBlocks.length) return;
@@ -374,6 +378,7 @@
        그러지 않으면 검색 결과가 가이드 35편·FAQ 아래로 밀려 첫 화면에 보이지 않습니다. */
     var show = state.tab === "all" && !searching;
     guideBlocks.forEach(function (el) { el.hidden = !show; });
+    if (homeAdSlot) homeAdSlot.hidden = !show;
     /* 카테고리 화면('전체'가 아닐 때): 위 블록들이 숨으면 상단 320×100 배너가
        첫 카드보다 먼저 보입니다. 그래서 탭 페이지 레이아웃을 .main.is-cat 으로 잡아 둡니다
        (2026-12-10 광고를 상단 1곳으로 정리 — 중간·하단 슬롯 없음). */

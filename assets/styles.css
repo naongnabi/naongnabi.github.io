@@ -646,14 +646,20 @@ h1,h2,h3,p{margin:0}
 .adslot-by{font-size:10px;font-weight:600;letter-spacing:-.2px;color:#7E756D}
 .adslot-cap{margin:8px 0 0;font-size:10px;line-height:1.5;color:#7E756D;letter-spacing:-.2px;word-break:keep-all}
 
-/* 카카오 애드핏 배너(320×100) — 스토어 배너 아래 상단 한 곳.
-   광고가 채워지면 가운데, 비어 있으면 라벨과 안내만 남습니다. */
+/* 카카오 애드핏 배너(320×100) — 페이지당 한 곳.
+   2027-01-01 AdSense '탐색' 대응: 홈은 본문 안쪽(#guideRead 뒤·#faq 앞), 탭 페이지는 목록 뒤·#tabFaq 앞,
+   가이드 글은 첫 H2 섹션 뒤, 체류 3장은 본문(FAQ) 뒤. 광고가 채워지면 가운데, 비어 있으면 라벨과 안내만 남습니다. */
 .adslot--adfit{
   display:flex;flex-direction:column;align-items:stretch;margin:28px 16px;
   padding:12px;background:#F7F3EF;border:1px solid #E1D8CF;border-radius:16px;
 }
 .adslot--adfit .adslot-head{align-self:flex-start;margin:0 0 8px;padding-left:0}
 .adslot--adfit .adslot-cap{align-self:flex-start}
+/* 앞 요소 버튼(CTA)과 광고 사이 48px 이상 (2027-01-01 AdSense '탐색' 대응 · 감사 보고서 ①·④)
+   · 홈: #guideRead 맨 아래 '가이드 전체 보기' 버튼과 → 8px(버튼 아래 여백)+4px(구역 아래 padding)+48px = 60px
+   · 탭 페이지: 카드 목록(#list) 마지막 카드의 '자세히 보기' 버튼과 → 56px (퀴즈 탭은 '다음 할 일' 카드 뒤 56px) */
+.gread + .adslot--adfit{margin-top:48px}
+.list ~ .adslot--adfit{margin-top:56px}
 /* 카테고리 화면(홈의 카테고리 탭 · 탭 페이지)은 상단 배너가 카드보다 먼저 보이지 않게
    푸터를 맨 아래로 보내는 순서만 잡아 둡니다. */
 .main.is-cat{display:flex;flex-direction:column}

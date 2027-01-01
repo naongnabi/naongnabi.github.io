@@ -304,6 +304,9 @@
 /* ───────── 애드핏 자리 — 상단 320×100 · 중간 300×250 · 하단 320×100 ─────────
    2026-12-30 AdSense '탐색' 대응 — 위아래 28px · 카드형 경계(styles.css .adslot--adfit) */
 .app--tarot .adslot--adfit{margin:28px 16px}
+/* 2027-01-01 AdSense '탐색' 대응 — 광고를 결과 CTA·도감 앞에서 본문(FAQ) 뒤·다음 링크 앞으로 옮겼습니다.
+   앞 FAQ 카드(padding-bottom 15px)와 56px 띄워 결과 버튼·질문 버튼과 붙지 않게 합니다. */
+.app--tarot .t-article + .adslot--adfit{margin-top:56px}
 .app--tarot .adslot--adfit-square{margin:18px 16px 6px}
 @media (max-width:340px){
   .app--tarot .adslot--adfit{margin-left:12px;margin-right:12px}

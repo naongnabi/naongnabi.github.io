@@ -227,6 +227,10 @@
 /* 가이드 페이지의 광고 자리 여백 — 2026-12-10 부터 상단(320×100) 1곳만
    2026-12-30 AdSense '탐색' 대응 — 위아래 28px (본문·목차와 분리) */
 .g-main .adslot--adfit{margin:28px 16px}
+/* 2027-01-01 AdSense '탐색' 대응 — 가이드 본문 첫 H2 섹션 뒤에 들어오는 애드핏 자리(body_with_ad).
+   .g-body 좌우 padding(18px) 안이라 좌우 margin 은 0(390폭 안쪽 354px → 320 광고가 잘리지 않음),
+   위아래는 36px 띄웁니다. (위 .g-main .adslot--adfit 보다 뒤에 둬야 같은 특이성으로 이깁니다) */
+.g-main .g-body .adslot--adfit{margin:36px 0}
 .g-main .g-body + .g-takeaway{margin-top:20px}
 
 @media (min-width:480px){
