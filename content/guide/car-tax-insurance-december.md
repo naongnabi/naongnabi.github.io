@@ -1,6 +1,6 @@
 ---
 slug: car-tax-insurance-december
-order: 35
+order: 39
 emoji: "🚗"
 category: "생활 절약"
 title: 자동차세 2기분과 자동차보험 — 12월에 보면 1월이 편해요

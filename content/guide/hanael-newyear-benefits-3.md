@@ -1,6 +1,6 @@
 ---
 slug: hanael-newyear-benefits-3
-order: 43
+order: 47
 emoji: "🏛️"
 category: "돈 관리"
 title: "행안부 '새해 알뜰혜택 3종' — 은행 앱 숨은 국세 환급금 조회·연말정산 맞춤 안내·정부24 혜택알리미 자동 신청"

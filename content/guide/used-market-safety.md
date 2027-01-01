@@ -1,6 +1,6 @@
 ---
 slug: used-market-safety
-order: 22
+order: 26
 emoji: "🤝"
 category: "쇼핑"
 title: "중고거래 안전결제 — 사기 패턴과 거래 전 확인 순서"

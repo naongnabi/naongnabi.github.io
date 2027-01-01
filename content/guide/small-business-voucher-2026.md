@@ -1,6 +1,6 @@
 ---
 slug: small-business-voucher-2026
-order: 42
+order: 46
 emoji: "🏪"
 category: "돈 관리"
 title: 소상공인 경영안정 바우처 25만 원, 신청 12월 31일 18시·사용 2027년 2월 26일까지 | 예산 96% 이미 나갔어요

@@ -1,6 +1,6 @@
 ---
 slug: freelancer-tax-december
-order: 32
+order: 36
 emoji: "🧾"
 category: "돈 관리"
 title: 프리랜서·부업 12월 세금 정리 — 부가세와 종합소득세 준비

@@ -1,6 +1,6 @@
 ---
 slug: flu-vaccine-winter-2026
-order: 41
+order: 45
 emoji: "💉"
 category: "건강 관리"
 title: 독감 무료접종 12월 31일까지 아니에요, 2027년 4월 30일까지 | 49주 정점 찍고 2주째 감소, 그래도 유행기준 3배

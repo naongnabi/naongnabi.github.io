@@ -1,6 +1,6 @@
 ---
 slug: year-end-points-expiry
-order: 33
+order: 37
 emoji: "⏳"
 category: "돈 관리"
 title: 12월 31일에 사라지는 포인트·마일리지 — 소멸 전 확인 순서

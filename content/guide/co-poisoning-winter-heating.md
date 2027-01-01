@@ -1,6 +1,6 @@
 ---
 slug: co-poisoning-winter-heating
-order: 38
+order: 42
 emoji: "🔥"
 category: "건강 관리"
 title: 일산화탄소 중독은 감기 몸살처럼 와요, 12월에 119 신고가 몰리는 이유

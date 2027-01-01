@@ -1,6 +1,6 @@
 ---
 slug: black-friday-deal-check
-order: 16
+order: 20
 emoji: "🛍️"
 category: "쇼핑"
 title: 블랙프라이데이·연말 세일에서 안 속고 사는 5단계

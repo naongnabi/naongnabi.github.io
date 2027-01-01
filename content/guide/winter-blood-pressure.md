@@ -1,6 +1,6 @@
 ---
 slug: winter-blood-pressure
-order: 30
+order: 34
 emoji: "🌡️"
 category: "건강 관리"
 title: 겨울철 혈압, 집에서 재는 법 6단계

@@ -1,6 +1,6 @@
 ---
 slug: delivery-claim-guide
-order: 15
+order: 19
 emoji: "📦"
 category: "쇼핑"
 title: 택배 파손·오배송·분실 대응 순서

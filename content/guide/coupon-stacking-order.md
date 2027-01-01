@@ -1,6 +1,6 @@
 ---
 slug: coupon-stacking-order
-order: 8
+order: 12
 emoji: "🎟️"
 category: "쇼핑"
 title: 쿠폰·포인트·카드할인 겹쳐 쓰는 순서

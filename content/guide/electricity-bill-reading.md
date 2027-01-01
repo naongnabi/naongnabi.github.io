@@ -1,6 +1,6 @@
 ---
 slug: electricity-bill-reading
-order: 11
+order: 15
 emoji: "⚡"
 category: "생활 절약"
 title: 전기요금 고지서 읽는 법 — 누진구간과 기본요금

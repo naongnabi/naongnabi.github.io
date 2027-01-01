@@ -1,6 +1,6 @@
 ---
 slug: frozen-pipe-winter
-order: 36
+order: 40
 emoji: "🚰"
 category: "생활 절약"
 title: 한파에 수도관·계량기 동파 — 예방과 해동 순서

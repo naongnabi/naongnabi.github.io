@@ -1,6 +1,6 @@
 ---
 slug: indoor-air-dusty-day
-order: 27
+order: 31
 emoji: "🌫️"
 category: "생활 절약"
 title: 미세먼지 나쁨인 날 환기, 창문은 언제 몇 분

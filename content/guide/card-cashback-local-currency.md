@@ -1,6 +1,6 @@
 ---
 slug: card-cashback-local-currency
-order: 20
+order: 24
 emoji: "💳"
 category: "생활 절약"
 title: "카드 캐시백·지역화폐, 새는 돈 막고 챙기는 순서"

@@ -1,6 +1,6 @@
 ---
 slug: mvno-plan-compare
-order: 18
+order: 22
 emoji: "📶"
 category: "통신"
 title: "알뜰폰 요금제 고르는 법 — 비교 항목과 번호이동 체크리스트"

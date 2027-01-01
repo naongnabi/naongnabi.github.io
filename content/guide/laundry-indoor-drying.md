@@ -1,6 +1,6 @@
 ---
 slug: laundry-indoor-drying
-order: 28
+order: 32
 emoji: "🧺"
 category: "생활 절약"
 title: 비 오는 날 실내건조, 쉰내 안 나게 5단계

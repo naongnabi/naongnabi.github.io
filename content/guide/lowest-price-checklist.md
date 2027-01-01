@@ -1,6 +1,6 @@
 ---
 slug: lowest-price-checklist
-order: 7
+order: 11
 emoji: "🛒"
 category: "쇼핑"
 title: 온라인 최저가·특가 비교 체크리스트 7단계

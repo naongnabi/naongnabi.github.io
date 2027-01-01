@@ -1,6 +1,6 @@
 ---
 slug: national-health-checkup-deadline
-order: 31
+order: 35
 emoji: "🩺"
 category: "건강 관리"
 title: 2026 국가건강검진 12월 31일 마감, 대상 확인부터

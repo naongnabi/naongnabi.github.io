@@ -1,6 +1,6 @@
 ---
 slug: christmas-gift-pick-checklist
-order: 24
+order: 28
 emoji: "🎁"
 category: "쇼핑"
 title: 크리스마스 선물, 2만원으로 실패 안 하는 체크 4
