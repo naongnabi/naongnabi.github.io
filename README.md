@@ -1,5 +1,7 @@
 # 오늘도득템 — 모바일 웹앱 (PWA)
 
+[![첫선 Verified Debut](https://cheotseon.com/expo/verified/entry-mxlp9pbz-bdf18.svg)](https://cheotseon.com/expo/cert/CS-R1-E0038)
+
 `@naong_nabi`(오늘도득템)의 **오늘의 특가 · 초대권 · 경품 퀴즈 · 앱테크** 큐레이션 앱입니다.
 
 > **2026-12-18 바라님 지시** — `🎁 무료 체험단` 탭을 없애고 **`🎟️ 초대권` 탭(`/invite/`)** 으로 전면 교체했습니다.
@@ -28,7 +30,7 @@
 | 카드 | 플랫폼 배지 · **NEW**(오늘·어제 올린 항목) · D-day · **상품 사진 80×80 썸네일** · 제목 · 가격/경품 · 마감·확인일 · 메모 · **보기 / 블로그 / 찜 / 공유** |
 | 정렬 | 목록 바로 위 **`최신순`(기본) / `마감임박순`** 칩 — 기본은 `verifiedAt` 내림차순(같은 날은 `items.json` 순서), 고른 정렬은 `localStorage`(`deuktem.sort`)에 기억 |
 | 광고 | **2026-12-10 바라님 지시 — 디스플레이 광고는 카카오 애드핏 상단 1자리(`#adfitSlot` 320×100, 스토어 배너 아래)만.** 목록 속 텐핑 배너(`#adSlot`)·애드픽 카드·중간(300×250)·하단(320×100) 슬롯은 모두 제거 |
-| 푸터 | 홈 화면 추가(PWA 설치) · 채널 링크(**블로그 후기 · 쓰레드 · 유튜브**) · 대가성 안내 재노출 · 마지막 확인일 |
+| 푸터 | 홈 화면 추가(PWA 설치) · 채널 링크(**블로그 후기 · 쓰레드 · 유튜브**) · 대가성 안내 재노출 · 마지막 확인일 · **🏅 첫선 AI 등단전 1회차 Verified Debut 공식 배지(CS-R1-E0038, 맨 아래 `.foot-debut`)** |
 
 **수익 구조**: 카드의 `보기` 버튼이 3사 제휴 링크(쿠팡 파트너스 · 네이버 쇼핑 커넥트 · 토스 셰어링크)로 바로 이동하고,
 `블로그` 버튼과 헤더/푸터의 블로그 링크가 `blog.naver.com/allmine1981`으로 연결됩니다(제휴 수수료 + 애드포스트 유입).
@@ -444,3 +446,10 @@ cd icons && python3 make_icons.py    # 512·192·maskable·apple-touch 전부 �
 - 위치: 홈·탭 5장(`/quiz/` 등)은 `index.html` 의 이 구역 하나를 `tools/build_tabs.py` 가 복사하고, 목록이 없는 `about·privacy·contact`(생성기 `tools/build_pages.py` → `bg.SEONBOM_TOP`)·`tarot·refund-check·spending-test`(직접 HTML)는 크럼 아래에 같은 모양으로 둡니다. 가이드 글 30편은 외부 링크 0 조건(`validate.check_guide`)이라 넣지 않습니다.
 - 결과 공유 문구: `assets/share-result.js` 가 세 페이지 공유 문구 맨 아래에 `🏆 선봄 AI 박람회 출품작 구경하기 → https://seonbom.com/b/ondo-deukteem-year-end-tax-ele-8721p` 한 줄을 붙입니다.
 - 점검: `python3 tools/qa_share_season.py` — 홈 390·320 에서 배지 1칸·두께 90px 이하·첫 화면 안·옛 시즌 칸 0·푸터 중복 0, 타로 클립보드에 배지 한 줄.
+
+### 🏅 첫선 AI 등단전 1회차 Verified Debut 배지 (`.foot-debut`)
+- **2027-01-02** 첫선(`cheotseon.com`)이 「오늘도득템」에 발급한 공식 **Verified Debut** 인증서 **CS-R1-E0038**(작품명·제작자 오늘도득템 · 분야 생활 · 등록일 2026-12-13 · 제1회 2026.12.12~2027.01.31 · ARCHIVE NO. 0038)의 공식 배지입니다. 확인서: `https://cheotseon.com/expo/cert/CS-R1-E0038`
+- 첫선이 발급한 코드 그대로 — Markdown(README 상단): `[![첫선 Verified Debut](https://cheotseon.com/expo/verified/entry-mxlp9pbz-bdf18.svg)](https://cheotseon.com/expo/cert/CS-R1-E0038)` · HTML(푸터): `<a href="https://cheotseon.com/expo/cert/CS-R1-E0038" target="_blank" rel="noopener noreferrer"><img src="https://cheotseon.com/expo/verified/entry-mxlp9pbz-bdf18.svg" alt="첫선 Verified Debut" width="350" height="48" /></a>` (임의 제작 이미지 없음 · 첫선 공식 SVG 350×48 그대로)
+- 위치: 푸터 맨 아래(`.foot-meta` 뒤)의 조용한 인증 줄 — 한 줄 캡션 `첫선 AI 등단전 1회차 · 공식 Verified Debut` + 배지 1개. 광고 영역·상단 내비게이션·본문 레이아웃은 건드리지 않습니다. 데스크톱 263×36, 320px 에서는 폭에 맞춰 비율 유지(styles.css `.foot-debut`).
+- 들어가는 페이지: 홈·탭 5장(`index.html` → `tools/build_tabs.py` 가 복사) · 신뢰 4장(`tools/build_pages.py` → `bg.FOOT_DEBUT`) · 체류 3장(`tarot`·`refund-check`·`spending-test` 직접 HTML). **꿀팁 가이드 글은 '외부 링크 0' 조건(`validate.check_guide`)이라 넣지 않습니다.**
+- 외부 링크는 `target="_blank" rel="noopener noreferrer"` · 배지 그림은 `loading="lazy"`.
